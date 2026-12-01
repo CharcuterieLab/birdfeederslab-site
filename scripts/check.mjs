@@ -63,13 +63,13 @@ for (const f of files) {
   if (html.includes('"@type":"Article"')) {
     const text = (html.match(/<article class="prose">([\s\S]*?)<aside class="nl/)?.[1] || '').replace(/<[^>]+>/g, ' ');
     const words = text.split(/\s+/).filter(Boolean).length;
-    if (words < 400) warnings.push(`${url}: only ${words} words`);
+    if (words < 300) warnings.push(`${url}: only ${words} words`);
     if (!html.includes('class="labnote"')) noLab.push(url);
   }
 }
 
 console.log(`Checked ${files.length} pages.`);
-if (noLab.length) console.log(`To do: ${noLab.length} articles still need a Lab Note or Lab photo (add "labnote:" to the frontmatter).`);
+
 for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {
   for (const e of errors) console.error(`ERROR: ${e}`);

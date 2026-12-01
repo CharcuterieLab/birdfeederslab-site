@@ -8,7 +8,7 @@ cluster: winter
 updated: 2026-12-01
 answer: "In winter, offer high-fat foods: black oil sunflower, suet, peanuts and sunflower chips, plus white millet on the ground for juncos and sparrows. Keep feeders full, especially before storms and late in the day, provide open water with a heated birdbath, and put feeders near shelter from wind."
 facts: Best foods=Suet, black oil sunflower, peanuts | Ground feeders=White millet, sunflower chips | Water=Heated birdbath | Refill=Before storms and late afternoon | Shelter=Evergreens, brush piles
-related: /foods/suet/, /foods/black-oil-sunflower/, /birds/dark-eyed-junco/, /birds/downy-woodpecker/
+related: /seasons/feeding-birds-before-a-snowstorm/, /seasons/heated-birdbaths/, /seasons/feeding-birds-in-december/, /foods/suet/
 sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
 ---
 Winter is when feeders matter most. Days are short, nights are long and cold, insects are gone and seeds are buried under snow. Small birds have to eat a lot just to make it through each night, so high-energy food and open water make a real difference.

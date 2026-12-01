@@ -1,0 +1,66 @@
+---
+title: "House Finch: What House Finches Eat and How to Keep Them Healthy"
+h1: "House finch"
+card: "House finch"
+description: "What house finches eat at feeders, how to tell them from purple finches, why males can be red, orange or yellow, and how to prevent house finch eye disease."
+imageAlt: "Illustration: a male and female house finch at a tube feeder"
+cluster: finches
+updated: 2026-12-01
+answer: "House finches eat black oil sunflower, sunflower chips, nyjer and safflower at feeders and use almost any seed feeder. Males have red, orange or occasionally yellow heads and breasts; females are plain streaky brown. They're prone to an eye disease that spreads at dirty feeders, so clean feeders every week or two."
+facts: Top foods=Sunflower, nyjer, safflower | Feeders=Tube, hopper, finch | Season=Year-round resident | Look-alike=Purple finch | Health=Watch for crusty eyes
+related: /foods/black-oil-sunflower/, /foods/nyjer/, /start/how-to-clean-a-bird-feeder/, /birds/american-goldfinch/
+sources: Cornell Lab of Ornithology: House Finch|https://www.allaboutbirds.org/guide/House_Finch/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+---
+The house finch is one of the most common feeder birds in North America and one of the most cheerful, with a long, warbling song heard in every season.
+
+## How to identify a house finch
+
+- **Males**: red head, breast and rump, with brown streaks on the sides and belly. Some males are **orange or yellow**; the color comes from pigments in their diet.
+- **Females**: plain gray-brown with blurry streaks and no strong face pattern.
+- A short, curved, seed-cracking bill.
+
+## House finch vs purple finch
+
+| | House finch | Purple finch |
+| --- | --- | --- |
+| Male color | Red mostly on head, breast and rump | Raspberry wash over head, back and wings |
+| Flanks | Brown streaks | Clean, little streaking |
+| Female face | Plain | Bold white eyebrow and dark cheek |
+| Where | Towns, suburbs, nearly everywhere | Forests; at feeders mostly in winter |
+
+## What house finches eat
+
+1. **[Black oil sunflower](/foods/black-oil-sunflower/)** and sunflower chips
+2. **[Nyjer](/foods/nyjer/)**
+3. **[Safflower](/foods/safflower/)**
+4. Fruit and buds, plus weed seeds in the wild
+
+## Feeders house finches use
+
+Almost all of them: [tube feeders](/feeders/tube-feeders/), [hoppers](/feeders/hopper-feeders/), finch feeders, platform trays. Upside-down finch feeders favor goldfinches over house finches, if you want to share the nyjer.
+
+## House finch eye disease
+
+House finches are especially prone to **mycoplasmal conjunctivitis**, which causes red, swollen, crusty eyes and spreads at crowded feeders. If you see a finch with crusty eyes:
+
+1. **Clean all feeders** with a 1-to-9 bleach solution; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
+2. Consider taking feeders down for a week or two so birds disperse.
+3. Spread feeders out and keep the ground below clean.
+
+## Where house finches live
+
+House finches are native to the West. Birds released in the New York area in the 1940s spread across the East, and today they're year-round residents across most of the US, southern Canada and Mexico.
+
+## Questions
+
+### Why are some house finches orange or yellow?
+
+The red comes from carotenoid pigments in their food. Males with less of those pigments in their diet grow orange or yellow feathers.
+
+### Are house finches bad for other birds?
+
+No. They're native to North America and share feeders well. The bigger concern is disease, which clean feeders help prevent.
+
+### Do house finches eat nyjer?
+
+Yes, readily, alongside goldfinches.

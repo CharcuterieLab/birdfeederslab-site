@@ -8,7 +8,7 @@ cluster: squirrels
 updated: 2026-12-01
 answer: "Put the feeder on a smooth pole about 10 feet from anything a squirrel can jump from (trees, fences, roofs, decks), with a wide baffle on the pole below the feeder and its top about 4 to 5 feet off the ground. That setup stops most squirrels. Squirrel-resistant feeders, safflower and hot pepper seed help, but placement and a baffle do the heavy lifting."
 facts: Distance from launch points=About 10 ft | Baffle height=Top about 4 to 5 ft up | Best baffle=Wide cone or cylinder on the pole | Helps=Safflower, hot pepper seed, weight-activated feeders | Never=Grease or sticky stuff on poles
-related: /foods/safflower/, /start/where-to-put-a-bird-feeder/, /feeders/tube-feeders/, /feeders/hopper-feeders/
+related: /feeders/bird-feeder-baffles/, /feeders/squirrel-proof-bird-feeders/, /feeders/bird-feeder-poles/, /foods/safflower/
 sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
 ---
 Squirrels are athletic, patient and smart, and most "squirrel-proof" gadgets only slow them down. What actually works is geometry: put the food where a squirrel can't jump to it and can't climb to it. Everything else is a bonus.

@@ -158,7 +158,7 @@ if (fs.existsSync(sdir)) {
 }
 const byUrl = new Map(pages.map((p) => [p.url, p]));
 const builtHubs = hubs.filter((h) => pages.some((p) => p.hub.slug === h.slug));
-const NAV_ORDER = ['birds', 'foods', 'feeders', 'problems', 'seasons', 'lab', 'best', 'states', 'diy', 'reviews', 'vs', 'tools', 'gifts'];
+const NAV_ORDER = ['birds', 'foods', 'feeders', 'problems', 'seasons', 'best', 'lab', 'states', 'diy', 'products', 'vs', 'tools', 'gifts'];
 const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter(Boolean);
 
 // ---------- layout ----------
@@ -208,13 +208,22 @@ ${body}
   <div class="wrap footer-inner">
     <div>
       <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
-      <p>${esc(site.tagline)} Field-tested in a real backyard.</p>
+      <p>${esc(site.tagline)} Researched, sourced, straight answers.</p>
     </div>
-    <nav aria-label="Footer"><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-test/">How We Test</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
 <script src="/assets/site.js" defer></script>
+<!-- Default Statcounter code for Bird Feeders Lab http://birdfeederslab.com -->
+<script type="text/javascript">
+var sc_project=13375920;
+var sc_invisible=1;
+var sc_security="5162fb7b";
+</script>
+<script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+<noscript><div class="statcounter"><a title="Web Analytics" href="https://statcounter.com/" target="_blank"><img class="statcounter" src="https://c.statcounter.com/13375920/0/5162fb7b/1/" alt="Web Analytics" referrerPolicy="no-referrer-when-downgrade"></a></div></noscript>
+<!-- End of Statcounter Code -->
 </body>
 </html>`;
 }
@@ -273,7 +282,7 @@ function renderArticle(p) {
   ${headings.length > 2 ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong>${headings.map((h) => `<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
   <article class="prose">
     ${html}
-    ${fm.labnote ? `<aside class="labnote"><strong>Lab Note · ${esc(site.author)}</strong><p>${inline(fm.labnote)}</p></aside>` : ''}
+    ${fm.labnote ? `<aside class="labnote"><strong>${esc(site.author)}\'s note</strong><p>${inline(fm.labnote)}</p></aside>` : ''}
     ${newsletterBox(true)}
     ${rel.length ? `<section class="related" aria-label="Related guides"><h2>Keep reading</h2><div class="cards">${rel.map(card).join('')}</div></section>` : ''}
     ${sources.length ? `<p class="sources"><strong>Sources:</strong> ${sources.map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(' · ')}</p>` : ''}
@@ -324,9 +333,9 @@ function renderHome() {
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="eyebrow">Tested in a real backyard</p>
+      <p class="eyebrow">Researched bird feeding advice</p>
       <h1>${esc(site.tagline)}</h1>
-      <p class="lead">Feeder, seed and squirrel advice from a working backyard lab. Every recommendation is checked against trusted bird science and, as our tests run, our own feeder-cam data.</p>
+      <p class="lead">Feeder, seed and squirrel advice built from bird science and careful product research. We compare the field guides, the citizen-science data and the product specs so you get one straight answer.</p>
       <div class="hero-ctas"><a class="btn btn-orange btn-lg" href="/start/">New to feeding birds? Start here</a><a class="btn btn-outline btn-lg" href="/problems/keep-squirrels-off-bird-feeders/">Stop the squirrels</a></div>
     </div>
     <div class="hero-panel">

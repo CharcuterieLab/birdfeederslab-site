@@ -9,15 +9,36 @@
     "intro": "Everything you need to put up your first feeder and actually get birds to it: what to buy, where to hang it, what to fill it with and how to keep it clean.",
     "description": "New to feeding birds? Start here: the first feeder to buy, the seed that brings the most species, where to hang it and how to keep it clean.",
     "clusters": [
-      {"id": "getting-started", "name": "Getting started"},
-      {"id": "placement", "name": "Placement"},
-      {"id": "care", "name": "Feeder care"},
-      {"id": "safety", "name": "Feeding birds safely"},
-      {"id": "watching", "name": "Watching and counting"}
+      {
+        "id": "getting-started",
+        "name": "Getting started"
+      },
+      {
+        "id": "placement",
+        "name": "Placement"
+      },
+      {
+        "id": "care",
+        "name": "Feeder care"
+      },
+      {
+        "id": "safety",
+        "name": "Feeding birds safely"
+      },
+      {
+        "id": "watching",
+        "name": "Watching and counting"
+      }
     ],
     "faqs": [
-      {"q": "What is the best first bird feeder?", "a": "A hopper or tube feeder filled with black oil sunflower seed. Together they bring in the widest range of common backyard birds for the least money and mess."},
-      {"q": "How long does it take birds to find a new feeder?", "a": "Anywhere from a day to a few weeks. Birds that already visit your yard usually find it first; placing it near shrubs or trees and scattering a little seed underneath speeds things up."}
+      {
+        "q": "What is the best first bird feeder?",
+        "a": "A hopper or tube feeder filled with black oil sunflower seed. Together they bring in the widest range of common backyard birds for the least money and mess."
+      },
+      {
+        "q": "How long does it take birds to find a new feeder?",
+        "a": "Anywhere from a day to a few weeks. Birds that already visit your yard usually find it first; placing it near shrubs or trees and scattering a little seed underneath speeds things up."
+      }
     ]
   },
   {
@@ -30,23 +51,68 @@
     "intro": "Species guides for the birds that actually show up at feeders: what each one eats, which feeder it will use, when it visits and how to tell look-alikes apart.",
     "description": "Guides to common backyard feeder birds: what each species eats, the feeder it prefers, when it visits and how to attract it.",
     "clusters": [
-      {"id": "id", "name": "Bird ID at the feeder"},
-      {"id": "cardinals-buntings", "name": "Cardinals and buntings"},
-      {"id": "chickadees-nuthatches", "name": "Chickadees, titmice and nuthatches"},
-      {"id": "finches", "name": "Finches and grosbeaks"},
-      {"id": "sparrows-juncos", "name": "Sparrows, juncos and towhees"},
-      {"id": "woodpeckers", "name": "Woodpeckers"},
-      {"id": "jays-crows", "name": "Jays and crows"},
-      {"id": "hummingbirds", "name": "Hummingbirds"},
-      {"id": "orioles-tanagers", "name": "Orioles and tanagers"},
-      {"id": "bluebirds-wrens", "name": "Bluebirds, thrushes and wrens"},
-      {"id": "doves-ground", "name": "Doves and ground birds"},
-      {"id": "invaders", "name": "Blackbirds and invasive species"},
-      {"id": "attract", "name": "How to attract"}
+      {
+        "id": "id",
+        "name": "Bird ID at the feeder"
+      },
+      {
+        "id": "cardinals-buntings",
+        "name": "Cardinals and buntings"
+      },
+      {
+        "id": "chickadees-nuthatches",
+        "name": "Chickadees, titmice and nuthatches"
+      },
+      {
+        "id": "finches",
+        "name": "Finches and grosbeaks"
+      },
+      {
+        "id": "sparrows-juncos",
+        "name": "Sparrows, juncos and towhees"
+      },
+      {
+        "id": "woodpeckers",
+        "name": "Woodpeckers"
+      },
+      {
+        "id": "jays-crows",
+        "name": "Jays and crows"
+      },
+      {
+        "id": "hummingbirds",
+        "name": "Hummingbirds"
+      },
+      {
+        "id": "orioles-tanagers",
+        "name": "Orioles and tanagers"
+      },
+      {
+        "id": "bluebirds-wrens",
+        "name": "Bluebirds, thrushes and wrens"
+      },
+      {
+        "id": "doves-ground",
+        "name": "Doves and ground birds"
+      },
+      {
+        "id": "invaders",
+        "name": "Blackbirds and invasive species"
+      },
+      {
+        "id": "attract",
+        "name": "How to attract"
+      }
     ],
     "faqs": [
-      {"q": "What seed attracts the most kinds of birds?", "a": "Black oil sunflower. Its thin shell and high fat content make it a favorite of cardinals, chickadees, titmice, nuthatches, finches and many more."},
-      {"q": "Which birds visit feeders in winter?", "a": "Across most of the US and southern Canada, expect chickadees, nuthatches, titmice, cardinals, juncos, woodpeckers, finches and jays. Many of them are year-round residents; juncos arrive from the north for winter."}
+      {
+        "q": "What seed attracts the most kinds of birds?",
+        "a": "Black oil sunflower. Its thin shell and high fat content make it a favorite of cardinals, chickadees, titmice, nuthatches, finches and many more."
+      },
+      {
+        "q": "Which birds visit feeders in winter?",
+        "a": "Across most of the US and southern Canada, expect chickadees, nuthatches, titmice, cardinals, juncos, woodpeckers, finches and jays. Many of them are year-round residents; juncos arrive from the north for winter."
+      }
     ]
   },
   {
@@ -59,17 +125,44 @@
     "intro": "Deep dives on every common bird food: which birds eat it, which feeder it works in, what it costs you in waste, and how to store it so it stays fresh.",
     "description": "Every common bird seed and food explained: which birds eat it, the best feeder for it, how much waste it makes and how to store it.",
     "clusters": [
-      {"id": "seeds", "name": "Seeds"},
-      {"id": "mixes", "name": "Mixes and blends"},
-      {"id": "suet", "name": "Suet and fats"},
-      {"id": "insects", "name": "Mealworms and insects"},
-      {"id": "nectar-fruit", "name": "Nectar and fruit"},
-      {"id": "scraps", "name": "Kitchen scraps"},
-      {"id": "storage", "name": "Buying and storage"}
+      {
+        "id": "seeds",
+        "name": "Seeds"
+      },
+      {
+        "id": "mixes",
+        "name": "Mixes and blends"
+      },
+      {
+        "id": "suet",
+        "name": "Suet and fats"
+      },
+      {
+        "id": "insects",
+        "name": "Mealworms and insects"
+      },
+      {
+        "id": "nectar-fruit",
+        "name": "Nectar and fruit"
+      },
+      {
+        "id": "scraps",
+        "name": "Kitchen scraps"
+      },
+      {
+        "id": "storage",
+        "name": "Buying and storage"
+      }
     ],
     "faqs": [
-      {"q": "Is cheap bird seed worth it?", "a": "Usually not. Cheap mixes are often padded with red millet, milo and wheat that most feeder birds kick out onto the ground, so you pay for seed that goes to waste."},
-      {"q": "How long does bird seed stay fresh?", "a": "Kept cool and dry in a sealed container, most seed stays good for several months. Nyjer and hulled seeds go stale faster, so buy those in smaller amounts."}
+      {
+        "q": "Is cheap bird seed worth it?",
+        "a": "Usually not. Cheap mixes are often padded with red millet, milo and wheat that most feeder birds kick out onto the ground, so you pay for seed that goes to waste."
+      },
+      {
+        "q": "How long does bird seed stay fresh?",
+        "a": "Kept cool and dry in a sealed container, most seed stays good for several months. Nyjer and hulled seeds go stale faster, so buy those in smaller amounts."
+      }
     ]
   },
   {
@@ -82,12 +175,24 @@
     "intro": "How each kind of feeder works, which birds use it, what food it takes and where it fits, so you buy the right one the first time.",
     "description": "A guide to every type of bird feeder: tube, hopper, platform, suet and more, with the birds and foods each one suits.",
     "clusters": [
-      {"id": "types", "name": "Feeder types"},
-      {"id": "station", "name": "Poles, baffles and station gear"},
-      {"id": "habitat", "name": "Water, shelter and habitat"}
+      {
+        "id": "types",
+        "name": "Feeder types"
+      },
+      {
+        "id": "station",
+        "name": "Poles, baffles and station gear"
+      },
+      {
+        "id": "habitat",
+        "name": "Water, shelter and habitat"
+      }
     ],
     "faqs": [
-      {"q": "What type of bird feeder attracts the most birds?", "a": "A hopper or a platform feeder, because both give birds of many sizes room to perch. Adding a tube feeder and a suet feeder covers almost every common feeder bird."}
+      {
+        "q": "What type of bird feeder attracts the most birds?",
+        "a": "A hopper or a platform feeder, because both give birds of many sizes room to perch. Adding a tube feeder and a suet feeder covers almost every common feeder bird."
+      }
     ]
   },
   {
@@ -100,12 +205,30 @@
     "intro": "The feeder birds you can expect in all 50 states and the 10 Canadian provinces, season by season, with a free printable checklist for each.",
     "description": "Common backyard feeder birds in every US state and Canadian province, by season, with a free printable checklist.",
     "clusters": [
-      {"id": "northeast", "name": "Northeast"},
-      {"id": "southeast", "name": "Southeast"},
-      {"id": "midwest", "name": "Midwest"},
-      {"id": "southwest", "name": "Southwest"},
-      {"id": "west", "name": "West"},
-      {"id": "canada", "name": "Canada"}
+      {
+        "id": "northeast",
+        "name": "Northeast"
+      },
+      {
+        "id": "southeast",
+        "name": "Southeast"
+      },
+      {
+        "id": "midwest",
+        "name": "Midwest"
+      },
+      {
+        "id": "southwest",
+        "name": "Southwest"
+      },
+      {
+        "id": "west",
+        "name": "West"
+      },
+      {
+        "id": "canada",
+        "name": "Canada"
+      }
     ],
     "faqs": []
   },
@@ -119,15 +242,36 @@
     "intro": "What to put out, what to take down and which birds to expect, month by month, plus the migration timing that matters at the feeder.",
     "description": "Month-by-month bird feeding: what to put out each season, which birds to expect and when migrants arrive.",
     "clusters": [
-      {"id": "winter", "name": "Winter"},
-      {"id": "spring", "name": "Spring"},
-      {"id": "summer", "name": "Summer"},
-      {"id": "fall", "name": "Fall"},
-      {"id": "months", "name": "Month by month"},
-      {"id": "events", "name": "Bird counts and events"}
+      {
+        "id": "winter",
+        "name": "Winter"
+      },
+      {
+        "id": "spring",
+        "name": "Spring"
+      },
+      {
+        "id": "summer",
+        "name": "Summer"
+      },
+      {
+        "id": "fall",
+        "name": "Fall"
+      },
+      {
+        "id": "months",
+        "name": "Month by month"
+      },
+      {
+        "id": "events",
+        "name": "Bird counts and events"
+      }
     ],
     "faqs": [
-      {"q": "Should you feed birds in winter?", "a": "Winter is when feeders help birds most. Natural food is scarce and cold nights burn energy, so high-fat foods like suet and black oil sunflower, plus open water, are worth keeping up all season."}
+      {
+        "q": "Should you feed birds in winter?",
+        "a": "Winter is when feeders help birds most. Natural food is scarce and cold nights burn energy, so high-fat foods like suet and black oil sunflower, plus open water, are worth keeping up all season."
+      }
     ]
   },
   {
@@ -140,16 +284,40 @@
     "intro": "Fixes for squirrels, bully birds, predators, pests, mess and empty feeders, starting with what works and skipping what doesn't.",
     "description": "How to fix common bird feeder problems: squirrels, bully birds, hawks, raccoons, insects, mess, and feeders the birds ignore.",
     "clusters": [
-      {"id": "squirrels", "name": "Squirrels"},
-      {"id": "bully-birds", "name": "Bully and invasive birds"},
-      {"id": "predators", "name": "Predators"},
-      {"id": "mammals", "name": "Raccoons, bears and rodents"},
-      {"id": "insects", "name": "Insects"},
-      {"id": "health", "name": "Health and hygiene"},
-      {"id": "why", "name": "Why is this happening?"}
+      {
+        "id": "squirrels",
+        "name": "Squirrels"
+      },
+      {
+        "id": "bully-birds",
+        "name": "Bully and invasive birds"
+      },
+      {
+        "id": "predators",
+        "name": "Predators"
+      },
+      {
+        "id": "mammals",
+        "name": "Raccoons, bears and rodents"
+      },
+      {
+        "id": "insects",
+        "name": "Insects"
+      },
+      {
+        "id": "health",
+        "name": "Health and hygiene"
+      },
+      {
+        "id": "why",
+        "name": "Why is this happening?"
+      }
     ],
     "faqs": [
-      {"q": "What is the most reliable way to stop squirrels?", "a": "Mount the feeder on a pole away from anything a squirrel can jump from, and put a wide baffle on the pole below it. Placement plus a baffle beats any single squirrel-proof feeder."}
+      {
+        "q": "What is the most reliable way to stop squirrels?",
+        "a": "Mount the feeder on a pole away from anything a squirrel can jump from, and put a wide baffle on the pole below it. Placement plus a baffle beats any single squirrel-proof feeder."
+      }
     ]
   },
   {
@@ -162,29 +330,55 @@
     "intro": "Suet recipes, nectar, feeders to build and projects to do with kids.",
     "description": "Homemade suet and nectar recipes, bird feeders to build and bird projects for kids.",
     "clusters": [
-      {"id": "recipes", "name": "Food recipes"},
-      {"id": "build", "name": "Feeders to build"},
-      {"id": "station", "name": "Station and habitat projects"},
-      {"id": "kids", "name": "Kids and family"},
-      {"id": "gifts", "name": "Make and give"}
+      {
+        "id": "recipes",
+        "name": "Food recipes"
+      },
+      {
+        "id": "build",
+        "name": "Feeders to build"
+      },
+      {
+        "id": "station",
+        "name": "Station and habitat projects"
+      },
+      {
+        "id": "kids",
+        "name": "Kids and family"
+      },
+      {
+        "id": "gifts",
+        "name": "Make and give"
+      }
     ],
     "faqs": []
   },
   {
     "slug": "lab",
-    "nav": "Lab Tests",
-    "name": "Lab Tests",
+    "nav": "Lab Reports",
+    "name": "Lab Reports",
     "group": "prove",
-    "title": "Bird Feeders Lab Tests: Seed Trials, Squirrel Tests and Camera Data",
-    "h1": "Lab tests",
-    "intro": "Seed trials, squirrel torture tests and camera-feeder showdowns, run in our own backyard and counted by camera.",
-    "description": "Original backyard tests of bird seed, squirrel-proof feeders and camera feeders, with camera-counted results.",
+    "title": "Bird Feeders Lab Reports: Research Roundups on Seed, Feeders and Squirrels",
+    "h1": "Lab reports",
+    "intro": "Research roundups that pull bird science, citizen-science data and product specs into one clear answer.",
+    "description": "Research roundups on bird seed, feeders and squirrel solutions, built from bird science, citizen-science data and product specs.",
     "clusters": [
-      {"id": "seed-trials", "name": "Seed trials"},
-      {"id": "squirrel-tests", "name": "Squirrel and pest tests"},
-      {"id": "cameras", "name": "Camera feeder showdowns"},
-      {"id": "durability", "name": "Durability and care"},
-      {"id": "cam-log", "name": "Monthly Feeder Cam Log"}
+      {
+        "id": "seed-research",
+        "name": "Seed research"
+      },
+      {
+        "id": "squirrel-research",
+        "name": "Squirrel solutions"
+      },
+      {
+        "id": "feeder-research",
+        "name": "Feeder comparisons"
+      },
+      {
+        "id": "bird-data",
+        "name": "Backyard bird data"
+      }
     ],
     "faqs": []
   },
@@ -197,7 +391,12 @@
     "h1": "Bird feeding tools",
     "intro": "Calculators, quizzes and planners for your feeder setup.",
     "description": "Free bird feeding tools: the Feeder Matchmaker, seed cost calculator, nectar calculator and more.",
-    "clusters": [{"id": "tools", "name": "Tools"}],
+    "clusters": [
+      {
+        "id": "tools",
+        "name": "Tools"
+      }
+    ],
     "faqs": []
   },
   {
@@ -205,30 +404,53 @@
     "nav": "Best Picks",
     "name": "Best Picks",
     "group": "buy",
-    "title": "The Best Bird Feeders and Gear, Ranked by Our Tests",
+    "title": "The Best Bird Feeders and Gear, Chosen by Research",
     "h1": "Best picks",
-    "intro": "Buyer guides ranked by our own test results.",
-    "description": "Buyer guides for bird feeders, seed and gear, ranked by backyard test results.",
+    "intro": "Buyer guides ranked with a published scoring method: design, durability, cleaning, owner feedback and value.",
+    "description": "Research-based buyer guides for bird feeders, seed and gear, scored on design, durability, ease of cleaning, owner feedback and value.",
     "clusters": [
-      {"id": "by-type", "name": "By feeder type"},
-      {"id": "by-bird", "name": "By bird"},
-      {"id": "by-problem", "name": "By problem"},
-      {"id": "by-situation", "name": "By situation"},
-      {"id": "gear", "name": "Gear and optics"},
-      {"id": "food", "name": "Food"}
+      {
+        "id": "by-type",
+        "name": "By feeder type"
+      },
+      {
+        "id": "by-bird",
+        "name": "By bird"
+      },
+      {
+        "id": "by-problem",
+        "name": "By problem"
+      },
+      {
+        "id": "by-situation",
+        "name": "By situation"
+      },
+      {
+        "id": "gear",
+        "name": "Gear and optics"
+      },
+      {
+        "id": "food",
+        "name": "Food"
+      }
     ],
     "faqs": []
   },
   {
-    "slug": "reviews",
-    "nav": "Reviews",
-    "name": "Reviews",
+    "slug": "products",
+    "nav": "Product Guides",
+    "name": "Product Guides",
     "group": "buy",
-    "title": "Bird Feeder Reviews",
-    "h1": "Reviews",
-    "intro": "Hands-on reviews after at least 30 days of use.",
-    "description": "Hands-on bird feeder and gear reviews after 30 days in a real backyard.",
-    "clusters": [{"id": "reviews", "name": "Reviews"}],
+    "title": "Bird Feeder Product Guides",
+    "h1": "Product guides",
+    "intro": "One product at a time: what it does well, where owners say it falls short and who it suits.",
+    "description": "Research-based guides to individual bird feeders and gear: features, common owner complaints and who each one suits.",
+    "clusters": [
+      {
+        "id": "reviews",
+        "name": "Reviews"
+      }
+    ],
     "faqs": []
   },
   {
@@ -241,9 +463,18 @@
     "intro": "Feeders, seeds and gear compared side by side.",
     "description": "Side-by-side comparisons of bird feeders, seeds and gear.",
     "clusters": [
-      {"id": "products", "name": "Product vs product"},
-      {"id": "types", "name": "Type vs type"},
-      {"id": "foods", "name": "Food vs food"}
+      {
+        "id": "products",
+        "name": "Product vs product"
+      },
+      {
+        "id": "types",
+        "name": "Type vs type"
+      },
+      {
+        "id": "foods",
+        "name": "Food vs food"
+      }
     ],
     "faqs": []
   },
@@ -256,7 +487,12 @@
     "h1": "Gifts for bird lovers",
     "intro": "Gift guides for backyard birders, by budget and by person.",
     "description": "Gift ideas for bird lovers by budget, person and occasion.",
-    "clusters": [{"id": "gifts", "name": "Gift guides"}],
+    "clusters": [
+      {
+        "id": "gifts",
+        "name": "Gift guides"
+      }
+    ],
     "faqs": []
   }
 ]

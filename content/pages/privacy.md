@@ -15,7 +15,7 @@ When you click an affiliate link (for example to Amazon), that retailer may set 
 
 ## Analytics
 
-We may use privacy-respecting analytics to count visits and see which pages are useful. We do not sell personal information.
+We use [Statcounter](https://statcounter.com/) to count visits and see which pages are useful. It may set cookies and record information such as your browser, device type, approximate location and the pages you view. We do not sell personal information.
 
 ## Contact
 

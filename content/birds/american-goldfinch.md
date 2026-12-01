@@ -1,0 +1,69 @@
+---
+title: "American Goldfinch: What Goldfinches Eat and Why They Turn Drab in Winter"
+h1: "American goldfinch"
+card: "American goldfinch"
+description: "What American goldfinches eat, the best feeders for them, why they change color twice a year, when they nest and how to attract them year-round."
+imageAlt: "Illustration: American goldfinches in winter plumage on a finch feeder"
+cluster: finches
+updated: 2026-12-01
+answer: "American goldfinches eat almost only seeds: nyjer and sunflower chips at feeders, plus thistle, coneflower and sunflower seed heads in gardens. Use a finch feeder with small ports. They molt twice a year, so the bright yellow males of summer turn dull olive-brown in winter, and they nest late, in July and August."
+facts: Top foods=Nyjer, sunflower chips | Feeder=Finch tube or mesh sock | Winter look=Dull olive-brown | Nesting=Late summer | Season=Year-round in much of the US
+related: /foods/nyjer/, /foods/black-oil-sunflower/, /birds/house-finch/, /feeders/tube-feeders/
+sources: Cornell Lab of Ornithology: American Goldfinch|https://www.allaboutbirds.org/guide/American_Goldfinch/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+---
+Goldfinches are the bird many people put up their first finch feeder for. In summer the males are brilliant yellow; in winter you may not recognize them at all.
+
+## How to identify an American goldfinch
+
+- **Breeding males** (spring and summer): bright lemon yellow with a **black cap** and black wings with white bars
+- **Females**: duller yellow-olive below, olive above
+- **Winter birds**: both sexes turn **dull olive-brown or buffy**, with black wings and **pale wing bars**, often just a hint of yellow at the throat
+- A bouncing, roller-coaster flight with a *po-ta-to-chip* call
+
+## Why they change color
+
+American goldfinches **molt twice a year**: once in late winter and spring into bright breeding colors, and again in fall into drab winter plumage. A feeder full of "plain brown birds" with black wings in December may well be goldfinches.
+
+## What goldfinches eat
+
+Goldfinches are almost strictly seed eaters.
+1. **[Nyjer](/foods/nyjer/)**, the classic goldfinch food
+2. **Sunflower chips** (hulled sunflower)
+3. **[Black oil sunflower](/foods/black-oil-sunflower/)**
+4. Garden seed heads: thistles, coneflowers, sunflowers, asters
+
+## Feeders for goldfinches
+
+- **Finch tube feeders** with tiny slit ports; see [tube feeders](/feeders/tube-feeders/)
+- **Mesh socks** filled with nyjer
+- **Upside-down finch feeders**, which goldfinches can use and house finches mostly can't
+
+Keep nyjer fresh: goldfinches abandon feeders when it goes stale.
+
+## A late nester
+
+Goldfinches nest in **July and August**, later than most songbirds, timing it with the peak of thistle and other seeds, and they line nests with thistle down.
+
+## Where goldfinches live
+
+Across most of the US and southern Canada. Northern birds move south in winter, so in much of the US they're present all year but numbers at feeders shift with the seasons.
+
+## How to attract goldfinches
+
+1. Offer fresh nyjer or sunflower chips in a finch feeder.
+2. Leave seed heads standing in fall: coneflowers, sunflowers, asters.
+3. Add water; goldfinches visit birdbaths often.
+
+## Questions
+
+### Where did my goldfinches go?
+
+They're likely still around in winter colors, or moving with natural seed crops. Fresh nyjer usually brings them back.
+
+### Do goldfinches eat safflower?
+
+Rarely. Nyjer and sunflower chips work far better.
+
+### When do goldfinches turn yellow?
+
+Usually from late winter into spring, as they molt into breeding plumage.
