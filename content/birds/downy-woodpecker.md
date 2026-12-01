@@ -3,6 +3,7 @@ title: "Downy Woodpecker: What It Eats and How to Tell It From a Hairy"
 h1: "Downy woodpecker"
 card: "Downy woodpecker"
 description: "What downy woodpeckers eat at feeders, the best suet setup, how to tell a downy from a hairy woodpecker and how to attract them year-round."
+imageAlt: "Illustration: a male downy woodpecker at a suet feeder"
 cluster: woodpeckers
 updated: 2026-12-01
 answer: "Downy woodpeckers eat suet, black oil sunflower, peanuts and sunflower chips at feeders, and they're year-round residents across most of the US and Canada. A suet cage hung near trees is the surest way to attract them. Tell them from the larger hairy woodpecker by the bill: a downy's bill is much shorter than its head."

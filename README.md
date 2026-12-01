@@ -27,6 +27,7 @@ becomes the page FAQ and its FAQPage schema automatically.
 - Hubs, their clusters and hub FAQs live in `src/data/hubs.json`. A hub page is built only once it has at least one article.
 - Provinces: put them in `content/states/` with `folder: provinces` in the frontmatter so they build at `/provinces/<slug>/`.
 - Static pages (about, disclosure, privacy, newsletter, how we test) are in `content/pages/`.
+- Images: save to `public/images/<hub>/<slug>.webp` (or .jpg/.png) and the page uses it automatically. Hub banners: `public/images/hubs/<hub>.webp`; homepage: `public/images/home/hero.webp`. Alt text comes from `imageAlt:` in the frontmatter.
 - Site settings (name, newsletter form URL, disclosure text) are in `src/data/site.json`. Paste the beehiiv form action into `newsletterFormAction` to turn on the sign-up form.
 
 ## Check before publishing

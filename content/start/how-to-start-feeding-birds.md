@@ -3,6 +3,7 @@ title: "How to Start Feeding Birds: A Beginner's Setup That Works"
 h1: "How to start feeding birds"
 card: "How to start feeding birds"
 description: "A simple beginner setup for feeding backyard birds: the first feeder to buy, the best seed, where to hang it and how long before birds show up."
+imageAlt: "Illustration: a simple beginner bird feeding setup with a hopper feeder, suet cage and birdbath"
 cluster: getting-started
 updated: 2026-12-01
 answer: "Buy one hopper or tube feeder, fill it with black oil sunflower seed, and hang it about 10 feet from shrubs or trees where you can see it from a window. Add a suet feeder in winter and a birdbath year-round. Most yards get their first visitors within a few days to a couple of weeks."

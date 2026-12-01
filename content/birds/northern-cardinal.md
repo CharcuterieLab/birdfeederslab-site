@@ -3,6 +3,7 @@ title: "Northern Cardinal: What Cardinals Eat and How to Attract Them"
 h1: "Northern cardinal"
 card: "Northern cardinal"
 description: "What northern cardinals eat at feeders, the feeder they prefer, when they visit, where they live year-round and how to attract a pair to your yard."
+imageAlt: "Illustration: a male and female northern cardinal on a snowy branch"
 cluster: cardinals-buntings
 updated: 2026-12-01
 answer: "At feeders, cardinals eat black oil sunflower and safflower above all, and they prefer a wide, steady perch: a hopper, a platform or a tube with a seed tray. Put food within a short flight of dense shrubs, and expect them most at dawn and dusk. They live year-round across the eastern and central US and into southeastern Canada."

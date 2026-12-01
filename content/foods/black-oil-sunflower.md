@@ -3,6 +3,7 @@ title: "Black Oil Sunflower Seed: The One Bird Seed to Buy First"
 h1: "Black oil sunflower seed"
 card: "Black oil sunflower seed"
 description: "Why black oil sunflower is the best all-around bird seed: which birds eat it, which feeders it works in, hulled vs in-shell, and how to store it."
+imageAlt: "Illustration: black oil sunflower seeds with a chickadee holding a seed"
 cluster: seeds
 updated: 2026-12-01
 answer: "Black oil sunflower is the best single bird seed. Its thin shell and high fat content make it a favorite of cardinals, chickadees, titmice, nuthatches, finches and many more, and it works in tube, hopper and platform feeders. Its only real drawback is the hull mess, which hulled sunflower chips avoid."

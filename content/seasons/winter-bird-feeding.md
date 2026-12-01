@@ -3,6 +3,7 @@ title: "Winter Bird Feeding: What to Feed Birds When It's Cold"
 h1: "Winter bird feeding"
 card: "Winter bird feeding guide"
 description: "How to feed birds in winter: the highest-energy foods, open water, keeping feeders full before storms, shelter, and which birds to expect."
+imageAlt: "Illustration: birds at feeders and a heated birdbath in a snowy yard"
 cluster: winter
 updated: 2026-12-01
 answer: "In winter, offer high-fat foods: black oil sunflower, suet, peanuts and sunflower chips, plus white millet on the ground for juncos and sparrows. Keep feeders full, especially before storms and late in the day, provide open water with a heated birdbath, and put feeders near shelter from wind."

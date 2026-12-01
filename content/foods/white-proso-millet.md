@@ -3,6 +3,7 @@ title: "White Proso Millet: The Best Seed for Juncos and Ground Birds"
 h1: "White proso millet"
 card: "White proso millet"
 description: "White proso millet explained: which ground-feeding birds eat it, how to offer it, why it can attract house sparrows and blackbirds, and when to skip it."
+imageAlt: "Illustration: juncos and a sparrow eating white millet on a low platform"
 cluster: seeds
 updated: 2026-12-01
 answer: "White proso millet is a small, round seed that ground-feeding birds such as juncos, native sparrows, towhees, doves and quail love. Offer it on a low platform or scattered near shrubs. Skip it if house sparrows, cowbirds or blackbirds are a problem, since they love it too."

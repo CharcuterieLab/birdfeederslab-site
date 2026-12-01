@@ -3,6 +3,7 @@ title: "Safflower Seed for Birds: Cardinals Love It, Squirrels Mostly Don't"
 h1: "Safflower seed"
 card: "Safflower seed"
 description: "Safflower seed explained: which birds eat it, why many squirrels and blackbirds leave it alone, the best feeders for it and how to switch birds over."
+imageAlt: "Illustration: a cardinal eating white safflower seed from a hopper feeder"
 cluster: seeds
 updated: 2026-12-01
 answer: "Safflower is a white, bitter-tasting seed that cardinals, chickadees, titmice, house finches and doves eat readily, while many squirrels, grackles, starlings and house sparrows tend to ignore it. It's the go-to seed when bully birds or squirrels are emptying your sunflower feeder, though it is not a guaranteed squirrel stopper."

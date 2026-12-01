@@ -3,6 +3,7 @@ title: "Nyjer Seed (Thistle): How to Feed Goldfinches and Keep It Fresh"
 h1: "Nyjer seed"
 card: "Nyjer seed (thistle)"
 description: "Nyjer seed explained: why goldfinches love it, the feeder you need, why it goes stale and why birds stop eating it, plus how to store it."
+imageAlt: "Illustration: goldfinches in winter plumage feeding on nyjer seed from a finch feeder"
 cluster: seeds
 updated: 2026-12-01
 answer: "Nyjer is a tiny, oil-rich black seed that goldfinches, pine siskins, redpolls and house finches love. It needs a finch feeder with very small ports or a mesh sock, and it goes stale quickly, so buy small amounts and replace it if birds stop eating it."

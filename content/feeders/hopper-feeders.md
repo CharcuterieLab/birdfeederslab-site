@@ -3,6 +3,7 @@ title: "Hopper Bird Feeders: The Best All-Around Feeder for Beginners"
 h1: "Hopper bird feeders"
 card: "Hopper feeders"
 description: "How hopper bird feeders work, why cardinals and jays prefer them, what seed to use and what to look for in a hopper that's easy to fill and clean."
+imageAlt: "Illustration: a cardinal and a blue jay at a hopper feeder"
 cluster: types
 updated: 2026-12-01
 answer: "A hopper feeder is a house-shaped feeder that releases seed onto a ledge as birds eat. Its wide perches suit cardinals, jays and grosbeaks as well as chickadees, titmice and finches, which makes it the best all-around first feeder. Look for one that opens easily, drains well and has a roof that keeps seed dry."

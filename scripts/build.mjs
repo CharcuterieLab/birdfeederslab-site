@@ -125,6 +125,16 @@ function extractFaqs(body) {
   return faqs;
 }
 
+// ---------- images ----------
+// Drop a file at public/images/<hub>/<slug>.(webp|jpg|png) and the page picks it up.
+const IMG_EXT = ['webp', 'jpg', 'jpeg', 'png'];
+function findImage(base) {
+  for (const e of IMG_EXT) {
+    if (fs.existsSync(path.join(ROOT, 'public/images', `${base}.${e}`))) return `/images/${base}.${e}`;
+  }
+  return '';
+}
+
 // ---------- load content ----------
 const pages = [];
 for (const hub of hubs) {
@@ -135,7 +145,7 @@ for (const hub of hubs) {
     if (fm.draft === 'true') continue;
     const slug = f.replace(/\.md$/, '');
     const folder = fm.folder || hub.slug; // e.g. provinces live in the states hub
-    pages.push({ hub, slug, url: `/${folder}/${slug}/`, fm, body, faqs: extractFaqs(body) });
+    pages.push({ hub, slug, url: `/${folder}/${slug}/`, fm, body, faqs: extractFaqs(body), image: findImage(`${hub.slug}/${slug}`) });
   }
 }
 const statics = [];
@@ -154,7 +164,7 @@ const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter
 // ---------- layout ----------
 const LOGO = `<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#1D4F91"/><path d="M10 13h14M12 13v11h10V13M17 8v5M14 19h6" stroke="#E8833A" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
 
-function layout({ title, description, url, body, schema = [], current = '', ogType = 'website' }) {
+function layout({ title, description, url, body, schema = [], current = '', ogType = 'website', image = '' }) {
   const fullTitle = url === '/' ? title : `${title} | ${site.name}`;
   const nav = navHubs.map((h) => `<a href="/${h.slug}/"${current === h.slug ? ' aria-current="page"' : ''}>${esc(h.nav)}</a>`).join('');
   const ld = schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
@@ -171,7 +181,7 @@ function layout({ title, description, url, body, schema = [], current = '', ogTy
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${abs(url)}">
 <meta property="og:site_name" content="${esc(site.name)}">
-<meta name="twitter:card" content="summary">
+${image ? `<meta property="og:image" content="${abs(image)}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -227,7 +237,7 @@ function newsletterBox(compact = false) {
 }
 
 const pageTitle = (p) => p.fm.h1 || p.fm.title;
-const card = (p) => `<a class="card" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}"><strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
+const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : ''}<strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
 
 // ---------- article ----------
 function renderArticle(p) {
@@ -256,6 +266,7 @@ function renderArticle(p) {
   <h1>${esc(pageTitle(p))}</h1>
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
+  ${p.image ? `<figure class="hero-img"><img src="${p.image}" alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
 </div>
 <div class="wrap article-grid">
@@ -268,7 +279,8 @@ function renderArticle(p) {
     ${sources.length ? `<p class="sources"><strong>Sources:</strong> ${sources.map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(' · ')}</p>` : ''}
   </article>
 </div>`;
-  return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article' });
+  if (p.image) schema[1].image = abs(p.image);
+  return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article', image: p.image });
 }
 
 // ---------- hub ----------
@@ -277,6 +289,7 @@ function renderHub(hub) {
   const clusters = hub.clusters.filter((c) => hp.some((p) => p.fm.cluster === c.id));
   const loose = hp.filter((p) => !hub.clusters.some((c) => c.id === p.fm.cluster));
   const url = `/${hub.slug}/`;
+  const hubImg = findImage(`hubs/${hub.slug}`);
   const items = [{ name: 'Home', url: '/' }, { name: hub.name, url }];
   const schema = [crumbs(items), { '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.title, description: hub.description, url: abs(url) }];
   if (hub.faqs?.length) schema.push(faqSchema(hub.faqs));
@@ -285,6 +298,7 @@ function renderHub(hub) {
   ${crumbHtml(items)}
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
+  ${hubImg ? `<figure class="hub-img"><img src="${hubImg}" alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
   <div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
     ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}
@@ -297,13 +311,14 @@ function renderHub(hub) {
 </section>
 ${hub.faqs?.length ? `<section class="wrap hub-faq"><h2>Questions</h2>${hub.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
 <div class="wrap">${newsletterBox()}</div>`;
-  return layout({ title: hub.title, description: hub.description, url, body, schema, current: hub.slug });
+  return layout({ title: hub.title, description: hub.description, url, body, schema, current: hub.slug, image: hubImg });
 }
 
 // ---------- home ----------
 function renderHome() {
   const latest = [...pages].sort((a, b) => (b.fm.updated || '').localeCompare(a.fm.updated || '')).slice(0, 6);
   const featured = ['/problems/keep-squirrels-off-bird-feeders/', '/start/how-to-start-feeding-birds/', '/seasons/winter-bird-feeding/'].map((u) => byUrl.get(u)).filter(Boolean);
+  const homeImg = findImage('home/hero');
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, description: site.description }];
   const body = `
 <section class="hero">
@@ -329,7 +344,7 @@ function renderHome() {
 <section class="wrap section">
   <h2 class="section-title">Start with your question</h2>
   <div class="hub-grid">
-    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/"><strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
+    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? `<img src="${findImage(`hubs/${h.slug}`)}" alt="" loading="lazy">` : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
   </div>
 </section>
 ${featured.length ? `<section class="wrap section"><h2 class="section-title">Most useful right now</h2><div class="cards cards-3">${featured.map(card).join('')}</div></section>` : ''}
@@ -354,7 +369,7 @@ ${featured.length ? `<section class="wrap section"><h2 class="section-title">Mos
   </div>
 </section>
 <div class="wrap">${newsletterBox()}</div>`;
-  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body, schema });
+  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body: homeImg ? body.replace('<div class="hero-panel">', `<div class="hero-panel has-img"><img class="panel-img" src="${homeImg}" alt="Illustration: backyard birds at a feeder in winter">`) : body, schema, image: homeImg });
 }
 
 function renderStatic(s) {

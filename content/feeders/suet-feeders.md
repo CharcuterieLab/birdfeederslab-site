@@ -3,6 +3,7 @@ title: "Suet Feeders: Cages, Tail Props and Upside-Down Feeders Explained"
 h1: "Suet feeders"
 card: "Suet feeders"
 description: "The types of suet feeders, which birds each one suits, how tail-prop and upside-down designs work, and where to hang suet for woodpeckers."
+imageAlt: "Illustration: three kinds of suet feeders with a woodpecker and a chickadee"
 cluster: types
 updated: 2026-12-01
 answer: "The standard suet feeder is a wire cage that holds a suet cake. A cage with a tail prop helps larger woodpeckers brace as they feed, and an upside-down cage lets woodpeckers, nuthatches and chickadees eat while starlings struggle. Hang suet in shade near trees, where woodpeckers already travel."

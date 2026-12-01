@@ -3,6 +3,7 @@ title: "How to Clean a Bird Feeder (and How Often)"
 h1: "How to clean a bird feeder"
 card: "How to clean a bird feeder"
 description: "How often to clean bird feeders and the simple bleach-soak method that kills germs: a step-by-step routine for seed, suet and hummingbird feeders."
+imageAlt: "Illustration: a tube bird feeder taken apart, scrubbed and drying in the sun"
 cluster: care
 updated: 2026-12-01
 answer: "Clean seed and suet feeders every week or two, and more often in wet weather or heavy use. Empty the feeder, scrub out old seed and droppings, soak the parts for 10 minutes in 1 part bleach to 9 parts water, rinse well and let everything dry completely before refilling."

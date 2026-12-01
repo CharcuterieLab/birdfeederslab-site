@@ -3,6 +3,7 @@ title: "How to Keep Squirrels Off Bird Feeders: What Actually Works"
 h1: "How to keep squirrels off bird feeders"
 card: "How to keep squirrels off bird feeders"
 description: "How to keep squirrels off bird feeders for good: the pole-and-baffle setup, the distances that matter, squirrel-resistant feeders, safflower and hot pepper seed."
+imageAlt: "Illustration: a squirrel stopped by a baffle on a pole below a bird feeder"
 cluster: squirrels
 updated: 2026-12-01
 answer: "Put the feeder on a smooth pole about 10 feet from anything a squirrel can jump from (trees, fences, roofs, decks), with a wide baffle on the pole below the feeder and its top about 4 to 5 feet off the ground. That setup stops most squirrels. Squirrel-resistant feeders, safflower and hot pepper seed help, but placement and a baffle do the heavy lifting."

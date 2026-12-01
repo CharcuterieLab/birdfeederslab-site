@@ -3,6 +3,7 @@ title: "Dark-eyed Junco: The Snowbird That Feeds on the Ground"
 h1: "Dark-eyed junco"
 card: "Dark-eyed junco"
 description: "What dark-eyed juncos eat, why they feed on the ground, when these winter 'snowbirds' arrive and leave, and how to set up a feeding spot they'll use."
+imageAlt: "Illustration: dark-eyed juncos on snow, one flashing white tail feathers"
 cluster: sparrows-juncos
 updated: 2026-12-01
 answer: "Dark-eyed juncos feed on the ground and eat small seeds such as white proso millet, sunflower chips and cracked corn. Scatter seed or use a low platform near shrubs. Across much of the US they arrive in fall and leave in spring, which is why many people call them snowbirds."

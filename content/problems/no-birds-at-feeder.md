@@ -3,6 +3,7 @@ title: "No Birds at Your Feeder? 9 Reasons and How to Fix Each One"
 h1: "Why are there no birds at my feeder?"
 card: "No birds at your feeder? 9 fixes"
 description: "Why birds aren't coming to your feeder and how to fix it: new feeders, placement, stale seed, hawks, bully birds, the season and more."
+imageAlt: "Illustration: an empty bird feeder with birds hiding in a nearby shrub"
 cluster: why
 updated: 2026-12-01
 answer: "The usual reasons are that the feeder is new and birds haven't found it, it's too far from cover, the seed is stale, moldy or the wrong kind, a hawk or cat is nearby, or it's late summer or early fall when natural food is everywhere. Fix placement and seed first, then give it two to three weeks."

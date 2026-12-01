@@ -3,6 +3,7 @@ title: "Suet for Birds: Which Birds Eat It, Best Types and Summer Tips"
 h1: "Suet for birds"
 card: "Suet for birds"
 description: "Suet explained: which birds eat it, suet cakes vs no-melt dough vs plugs, the best feeders, and how to offer suet safely in warm weather."
+imageAlt: "Illustration: a downy woodpecker and a nuthatch at a suet cage"
 cluster: suet
 updated: 2026-12-01
 answer: "Suet is a high-fat food, usually rendered beef fat mixed with seed or other ingredients, that woodpeckers, nuthatches, chickadees, titmice and wrens love, especially in cold weather. Offer it in a suet cage; in warm weather switch to no-melt dough and replace it before it goes soft or rancid."

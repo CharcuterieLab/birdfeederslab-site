@@ -3,6 +3,7 @@ title: "Tube Bird Feeders: Which Birds Use Them and How to Choose One"
 h1: "Tube bird feeders"
 card: "Tube feeders"
 description: "How tube bird feeders work, which birds use them, the seeds they hold, and what to look for: metal ports, seed trays and easy cleaning."
+imageAlt: "Illustration: a tube feeder with metal ports and small birds feeding"
 cluster: types
 updated: 2026-12-01
 answer: "A tube feeder is a clear cylinder with feeding ports and short perches. It suits small and medium birds like chickadees, titmice, nuthatches and finches, keeps seed drier than open feeders and wastes little. Choose one with metal ports, a removable base for cleaning and sunflower-size ports unless it's a dedicated finch feeder."
