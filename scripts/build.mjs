@@ -1,0 +1,400 @@
+// Bird Feeders Lab static site builder.
+// Content: content/<hub>/<slug>.md  ->  /<hub>/<slug>/
+// Static pages: content/pages/<slug>.md  ->  /<slug>/
+// No dependencies: Node 20+ only.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const DIST = path.join(ROOT, 'dist');
+const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/site.json'), 'utf8'));
+const hubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/hubs.json'), 'utf8'));
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+
+// ---------- helpers ----------
+const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const slugify = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const abs = (p) => site.url + p;
+const fmtDate = (d) => {
+  if (!d) return '';
+  const [y, m, day] = d.split('-').map(Number);
+  const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  return `${months[m - 1]} ${day}, ${y}`;
+};
+
+function parseFile(file) {
+  const raw = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+  const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+  if (!m) throw new Error(`No frontmatter in ${file}`);
+  const fm = {};
+  for (const line of m[1].split('\n')) {
+    const mm = line.match(/^([A-Za-z0-9_]+):\s*(.*)$/);
+    if (!mm) continue;
+    let v = mm[2].trim();
+    if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) v = v.slice(1, -1);
+    fm[mm[1]] = v;
+  }
+  return { fm, body: m[2].trim() };
+}
+
+// ---------- tiny markdown ----------
+function inline(s) {
+  let t = esc(s);
+  t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
+  t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  t = t.replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, txt, url) => {
+    const ext = /^https?:\/\//.test(url) && !url.startsWith(site.url);
+    return `<a href="${url}"${ext ? ' rel="noopener" target="_blank"' : ''}>${txt}</a>`;
+  });
+  return t;
+}
+
+function markdown(src) {
+  const lines = src.split('\n');
+  const out = [];
+  const headings = [];
+  let para = [];
+  const flush = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    if (!line.trim()) { flush(); continue; }
+    const h = line.match(/^(#{2,4})\s+(.*)$/);
+    if (h) {
+      flush();
+      const level = h[1].length;
+      const text = h[2].trim();
+      const id = slugify(text);
+      if (level === 2) headings.push({ id, text });
+      out.push(`<h${level} id="${id}">${inline(text)}</h${level}>`);
+      continue;
+    }
+    if (/^\s*[-*]\s+/.test(line)) {
+      flush();
+      const items = [];
+      while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*[-*]\s+/, '')); i++; }
+      i--;
+      out.push(`<ul>${items.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>`);
+      continue;
+    }
+    if (/^\s*\d+\.\s+/.test(line)) {
+      flush();
+      const items = [];
+      while (i < lines.length && /^\s*\d+\.\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*\d+\.\s+/, '')); i++; }
+      i--;
+      out.push(`<ol>${items.map((x) => `<li>${inline(x)}</li>`).join('')}</ol>`);
+      continue;
+    }
+    if (/^>\s?/.test(line)) {
+      flush();
+      const q = [];
+      while (i < lines.length && /^>\s?/.test(lines[i])) { q.push(lines[i].replace(/^>\s?/, '')); i++; }
+      i--;
+      out.push(`<blockquote><p>${inline(q.join(' '))}</p></blockquote>`);
+      continue;
+    }
+    if (line.trim().startsWith('|') && lines[i + 1] && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i + 1])) {
+      flush();
+      const cells = (l) => l.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+      const head = cells(line);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) { rows.push(cells(lines[i])); i++; }
+      i--;
+      out.push(`<div class="table-wrap"><table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      continue;
+    }
+    para.push(line.trim());
+  }
+  flush();
+  return { html: out.join('\n'), headings };
+}
+
+// FAQ = the "## Questions" section: each "### question" followed by its answer paragraphs.
+function extractFaqs(body) {
+  const m = body.match(/^## (Questions|FAQ)[^\n]*\n([\s\S]*?)(?=^## |$(?![\s\S]))/m);
+  if (!m) return [];
+  const faqs = [];
+  const parts = m[2].split(/^### /m).slice(1);
+  for (const p of parts) {
+    const [q, ...rest] = p.split('\n');
+    const a = rest.join(' ').replace(/\s+/g, ' ').replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*?/g, '').trim();
+    if (q.trim() && a) faqs.push({ q: q.trim(), a });
+  }
+  return faqs;
+}
+
+// ---------- load content ----------
+const pages = [];
+for (const hub of hubs) {
+  const dir = path.join(ROOT, 'content', hub.slug);
+  if (!fs.existsSync(dir)) continue;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.md')).sort()) {
+    const { fm, body } = parseFile(path.join(dir, f));
+    if (fm.draft === 'true') continue;
+    const slug = f.replace(/\.md$/, '');
+    const folder = fm.folder || hub.slug; // e.g. provinces live in the states hub
+    pages.push({ hub, slug, url: `/${folder}/${slug}/`, fm, body, faqs: extractFaqs(body) });
+  }
+}
+const statics = [];
+const sdir = path.join(ROOT, 'content/pages');
+if (fs.existsSync(sdir)) {
+  for (const f of fs.readdirSync(sdir).filter((x) => x.endsWith('.md'))) {
+    const { fm, body } = parseFile(path.join(sdir, f));
+    statics.push({ slug: f.replace(/\.md$/, ''), url: `/${f.replace(/\.md$/, '')}/`, fm, body });
+  }
+}
+const byUrl = new Map(pages.map((p) => [p.url, p]));
+const builtHubs = hubs.filter((h) => pages.some((p) => p.hub.slug === h.slug));
+const NAV_ORDER = ['birds', 'foods', 'feeders', 'problems', 'seasons', 'lab', 'best', 'states', 'diy', 'reviews', 'vs', 'tools', 'gifts'];
+const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter(Boolean);
+
+// ---------- layout ----------
+const LOGO = `<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#1D4F91"/><path d="M10 13h14M12 13v11h10V13M17 8v5M14 19h6" stroke="#E8833A" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+
+function layout({ title, description, url, body, schema = [], current = '', ogType = 'website' }) {
+  const fullTitle = url === '/' ? title : `${title} | ${site.name}`;
+  const nav = navHubs.map((h) => `<a href="/${h.slug}/"${current === h.slug ? ' aria-current="page"' : ''}>${esc(h.nav)}</a>`).join('');
+  const ld = schema.map((s) => `<script type="application/ld+json">${JSON.stringify(s)}</script>`).join('\n');
+  return `<!doctype html>
+<html lang="${site.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(fullTitle)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${abs(url)}">
+<meta property="og:type" content="${ogType}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${abs(url)}">
+<meta property="og:site_name" content="${esc(site.name)}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+${ld}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
+    <nav class="main-nav" aria-label="Main">${nav}</nav>
+    <div class="header-actions">
+      <a class="btn btn-ghost" href="/start/">Start Here</a>
+      <a class="btn btn-blue" href="/newsletter/">Get ${esc(site.newsletterName)}</a>
+    </div>
+  </div>
+</header>
+<main id="main">
+${body}
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
+      <p>${esc(site.tagline)} Field-tested in a real backyard.</p>
+    </div>
+    <nav aria-label="Footer"><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-test/">How We Test</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
+    <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>`;
+}
+
+const crumbs = (items) => ({
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, item: abs(it.url) })),
+});
+const faqSchema = (faqs) => ({
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+});
+const crumbHtml = (items) => `<nav class="crumbs" aria-label="Breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.url}">${esc(it.name)}</a>` : `<span aria-current="page">${esc(it.name)}</span>`).join(' <span aria-hidden="true">›</span> ')}</nav>`;
+
+function newsletterBox(compact = false) {
+  const form = site.newsletterFormAction
+    ? `<form class="nl-form" action="${esc(site.newsletterFormAction)}" method="post" target="_blank"><label><span>Email address</span><input type="email" name="email" required placeholder="you@example.com"></label><button class="btn btn-orange" type="submit">Send me Mondays</button></form>`
+    : `<a class="btn btn-orange" href="/newsletter/">Get the free Seed Cheat Sheet</a>`;
+  return `<aside class="nl${compact ? ' nl-compact' : ''}" aria-label="Newsletter"><div><h2>${esc(site.newsletterName)}</h2><p>Every Monday: what's arriving at feeders in your region, one Lab result and one DIY. Join and get the free Seed Cheat Sheet.</p></div>${form}</aside>`;
+}
+
+const pageTitle = (p) => p.fm.h1 || p.fm.title;
+const card = (p) => `<a class="card" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}"><strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
+
+// ---------- article ----------
+function renderArticle(p) {
+  const { fm } = p;
+  const { html, headings } = markdown(p.body);
+  const facts = (fm.facts || '').split('|').map((x) => x.split('=').map((s) => s.trim())).filter((x) => x.length === 2 && x[0]);
+  const related = (fm.related || '').split(',').map((s) => s.trim()).filter(Boolean).map((u) => byUrl.get(u)).filter(Boolean);
+  const siblings = pages.filter((q) => q !== p && q.hub === p.hub && q.fm.cluster === fm.cluster && !related.includes(q)).slice(0, 3);
+  const others = pages.filter((q) => q !== p && q.hub === p.hub && !related.includes(q) && !siblings.includes(q)).slice(0, Math.max(0, 4 - siblings.length - related.length));
+  const rel = [...related, ...siblings, ...others].slice(0, 6);
+  const sources = (fm.sources || '').split(';').map((s) => s.split('|').map((x) => x.trim())).filter((x) => x[0]);
+  const items = [{ name: 'Home', url: '/' }, { name: p.hub.name, url: `/${p.hub.slug}/` }, { name: fm.card || pageTitle(p), url: p.url }];
+  const schema = [
+    crumbs(items),
+    {
+      '@context': 'https://schema.org', '@type': 'Article', headline: pageTitle(p), description: fm.description,
+      datePublished: fm.published || fm.updated, dateModified: fm.updated, mainEntityOfPage: abs(p.url),
+      author: { '@type': 'Person', name: site.author, url: abs('/about/') },
+      publisher: { '@type': 'Organization', name: site.name, url: site.url },
+    },
+  ];
+  if (p.faqs.length) schema.push(faqSchema(p.faqs));
+  const body = `
+<div class="wrap article-head">
+  ${crumbHtml(items)}
+  <h1>${esc(pageTitle(p))}</h1>
+  <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
+  ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
+  ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+</div>
+<div class="wrap article-grid">
+  ${headings.length > 2 ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong>${headings.map((h) => `<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
+  <article class="prose">
+    ${html}
+    ${fm.labnote ? `<aside class="labnote"><strong>Lab Note · ${esc(site.author)}</strong><p>${inline(fm.labnote)}</p></aside>` : ''}
+    ${newsletterBox(true)}
+    ${rel.length ? `<section class="related" aria-label="Related guides"><h2>Keep reading</h2><div class="cards">${rel.map(card).join('')}</div></section>` : ''}
+    ${sources.length ? `<p class="sources"><strong>Sources:</strong> ${sources.map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(' · ')}</p>` : ''}
+  </article>
+</div>`;
+  return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article' });
+}
+
+// ---------- hub ----------
+function renderHub(hub) {
+  const hp = pages.filter((p) => p.hub === hub);
+  const clusters = hub.clusters.filter((c) => hp.some((p) => p.fm.cluster === c.id));
+  const loose = hp.filter((p) => !hub.clusters.some((c) => c.id === p.fm.cluster));
+  const url = `/${hub.slug}/`;
+  const items = [{ name: 'Home', url: '/' }, { name: hub.name, url }];
+  const schema = [crumbs(items), { '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.title, description: hub.description, url: abs(url) }];
+  if (hub.faqs?.length) schema.push(faqSchema(hub.faqs));
+  const body = `
+<section class="wrap hub-head">
+  ${crumbHtml(items)}
+  <h1>${esc(hub.h1)}</h1>
+  <p class="lead">${esc(hub.intro)}</p>
+  <div class="finder">
+    <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
+    ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}
+  </div>
+</section>
+<section class="wrap hub-body" data-finder>
+  ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${hp.filter((p) => p.fm.cluster === c.id).map(card).join('')}</div></div>`).join('')}
+  ${loose.length ? `<div class="cluster" data-cluster-group=""><h2>More guides</h2><div class="cards">${loose.map(card).join('')}</div></div>` : ''}
+  <p class="empty" hidden data-finder-empty>No guides match that search yet.</p>
+</section>
+${hub.faqs?.length ? `<section class="wrap hub-faq"><h2>Questions</h2>${hub.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
+<div class="wrap">${newsletterBox()}</div>`;
+  return layout({ title: hub.title, description: hub.description, url, body, schema, current: hub.slug });
+}
+
+// ---------- home ----------
+function renderHome() {
+  const latest = [...pages].sort((a, b) => (b.fm.updated || '').localeCompare(a.fm.updated || '')).slice(0, 6);
+  const featured = ['/problems/keep-squirrels-off-bird-feeders/', '/start/how-to-start-feeding-birds/', '/seasons/winter-bird-feeding/'].map((u) => byUrl.get(u)).filter(Boolean);
+  const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, description: site.description }];
+  const body = `
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Tested in a real backyard</p>
+      <h1>${esc(site.tagline)}</h1>
+      <p class="lead">Feeder, seed and squirrel advice from a working backyard lab. Every recommendation is checked against trusted bird science and, as our tests run, our own feeder-cam data.</p>
+      <div class="hero-ctas"><a class="btn btn-orange btn-lg" href="/start/">New to feeding birds? Start here</a><a class="btn btn-outline btn-lg" href="/problems/keep-squirrels-off-bird-feeders/">Stop the squirrels</a></div>
+    </div>
+    <div class="hero-panel">
+      <p class="panel-title">Put out this week</p>
+      <ul class="panel-list">
+        <li><b>Suet</b><span>Woodpeckers, nuthatches, chickadees</span></li>
+        <li><b>Black oil sunflower</b><span>Cardinals, chickadees, finches, titmice</span></li>
+        <li><b>White millet, low</b><span>Juncos and sparrows feed on the ground</span></li>
+        <li><b>Open water</b><span>A heated birdbath matters most when it freezes</span></li>
+      </ul>
+      <a href="/seasons/winter-bird-feeding/">The full winter feeding guide</a>
+    </div>
+  </div>
+</section>
+<section class="wrap section">
+  <h2 class="section-title">Start with your question</h2>
+  <div class="hub-grid">
+    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/"><strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
+  </div>
+</section>
+${featured.length ? `<section class="wrap section"><h2 class="section-title">Most useful right now</h2><div class="cards cards-3">${featured.map(card).join('')}</div></section>` : ''}
+<section class="wrap section split">
+  <div>
+    <h2 class="section-title">Which seed brings which bird</h2>
+    <p class="muted">The short version of our Seed Cheat Sheet.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Food</th><th>Brings in</th><th>Feeder</th></tr></thead>
+      <tbody>
+        <tr><td><a href="/foods/black-oil-sunflower/">Black oil sunflower</a></td><td>Cardinals, chickadees, titmice, nuthatches, finches</td><td>Tube, hopper</td></tr>
+        <tr><td><a href="/foods/safflower/">Safflower</a></td><td>Cardinals, chickadees, titmice, doves</td><td>Hopper, platform</td></tr>
+        <tr><td><a href="/foods/nyjer/">Nyjer</a></td><td>Goldfinches, siskins, redpolls</td><td>Finch tube, sock</td></tr>
+        <tr><td><a href="/foods/suet/">Suet</a></td><td>Woodpeckers, nuthatches, chickadees, wrens</td><td>Suet cage</td></tr>
+        <tr><td><a href="/foods/white-proso-millet/">White proso millet</a></td><td>Juncos, sparrows, doves</td><td>Platform, ground</td></tr>
+      </tbody>
+    </table></div>
+  </div>
+  <div>
+    <h2 class="section-title">Newest guides</h2>
+    <div class="cards">${latest.map(card).join('')}</div>
+  </div>
+</section>
+<div class="wrap">${newsletterBox()}</div>`;
+  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body, schema });
+}
+
+function renderStatic(s) {
+  const { html } = markdown(s.body);
+  const items = [{ name: 'Home', url: '/' }, { name: s.fm.h1 || s.fm.title, url: s.url }];
+  const body = `<div class="wrap article-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1></div><div class="wrap narrow"><article class="prose">${html}${s.slug === 'newsletter' ? newsletterBox() : ''}</article></div>`;
+  return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body, schema: [crumbs(items)] });
+}
+
+// ---------- write ----------
+function write(url, html) {
+  const file = url === '/' ? path.join(DIST, 'index.html') : path.join(DIST, url, 'index.html');
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+}
+function copyDir(from, to) {
+  if (!fs.existsSync(from)) return;
+  fs.mkdirSync(to, { recursive: true });
+  for (const e of fs.readdirSync(from, { withFileTypes: true })) {
+    const a = path.join(from, e.name), b = path.join(to, e.name);
+    e.isDirectory() ? copyDir(a, b) : fs.copyFileSync(a, b);
+  }
+}
+
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.mkdirSync(DIST, { recursive: true });
+copyDir(path.join(ROOT, 'public'), DIST);
+
+write('/', renderHome());
+for (const h of builtHubs) write(`/${h.slug}/`, renderHub(h));
+for (const p of pages) write(p.url, renderArticle(p));
+for (const s of statics) write(s.url, renderStatic(s));
+fs.writeFileSync(path.join(DIST, '404.html'), layout({
+  title: 'Page not found', description: 'That page flew off.', url: '/404.html',
+  body: `<div class="wrap narrow article-head"><h1>That page flew off</h1><p class="lead">Try <a href="/start/">Start Here</a> or one of the guides below.</p></div><div class="wrap"><div class="hub-grid">${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/"><strong>${esc(h.name)}</strong></a>`).join('')}</div></div>`,
+}).replace('<link rel="canonical"', '<meta name="robots" content="noindex">\n<link rel="canonical"'));
+
+const urls = ['/', ...builtHubs.map((h) => `/${h.slug}/`), ...pages.map((p) => p.url), ...statics.map((s) => s.url)];
+const lastmod = (u) => byUrl.get(u)?.fm.updated || BUILD_DATE;
+fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${abs(u)}</loc><lastmod>${lastmod(u)}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+
+console.log(`Built ${urls.length} pages: ${pages.length} articles, ${builtHubs.length} hubs, ${statics.length} static pages + home.`);

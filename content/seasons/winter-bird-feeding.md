@@ -1,0 +1,65 @@
+---
+title: "Winter Bird Feeding: What to Feed Birds When It's Cold"
+h1: "Winter bird feeding"
+card: "Winter bird feeding guide"
+description: "How to feed birds in winter: the highest-energy foods, open water, keeping feeders full before storms, shelter, and which birds to expect."
+cluster: winter
+updated: 2026-12-01
+answer: "In winter, offer high-fat foods: black oil sunflower, suet, peanuts and sunflower chips, plus white millet on the ground for juncos and sparrows. Keep feeders full, especially before storms and late in the day, provide open water with a heated birdbath, and put feeders near shelter from wind."
+facts: Best foods=Suet, black oil sunflower, peanuts | Ground feeders=White millet, sunflower chips | Water=Heated birdbath | Refill=Before storms and late afternoon | Shelter=Evergreens, brush piles
+related: /foods/suet/, /foods/black-oil-sunflower/, /birds/dark-eyed-junco/, /birds/downy-woodpecker/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+---
+Winter is when feeders matter most. Days are short, nights are long and cold, insects are gone and seeds are buried under snow. Small birds have to eat a lot just to make it through each night, so high-energy food and open water make a real difference.
+
+## The best winter foods
+
+| Food | Who eats it | Why it helps |
+| --- | --- | --- |
+| [Suet](/foods/suet/) | Woodpeckers, nuthatches, chickadees, wrens | Pure fat, the densest energy you can offer |
+| [Black oil sunflower](/foods/black-oil-sunflower/) | Cardinals, chickadees, titmice, finches, jays | High fat, thin shell, widest appeal |
+| Sunflower chips | Almost everyone, including birds that can't crack shells | No energy spent shelling |
+| Peanuts (unsalted) | Jays, woodpeckers, chickadees, nuthatches | Fat and protein |
+| [White proso millet](/foods/white-proso-millet/) | Juncos, sparrows, doves | Feeds the ground birds |
+| [Nyjer](/foods/nyjer/) | Goldfinches, siskins, redpolls | High-oil food for finches |
+
+## Keep feeders full at the right times
+
+1. **Before storms.** Birds feed heavily ahead of snow and cold snaps.
+2. **Late afternoon.** Birds fuel up before the long night.
+3. **First thing in the morning.** They've just burned through their reserves.
+
+Clear snow and ice off platforms and from a patch of ground for [juncos](/birds/dark-eyed-junco/) and sparrows after each storm.
+
+## Open water
+
+Water is hard to find when everything freezes, and birds still need to drink. A **heated birdbath**, or a de-icer in an existing bath, can bring in as many birds as a feeder. Keep it shallow and change the water every couple of days.
+
+## Shelter
+
+- **Evergreens and dense shrubs** give birds cover from wind and predators.
+- **Brush piles** made from fallen branches or old Christmas trees make great winter refuges near feeders.
+- **Roosting boxes**, similar to nest boxes but with the entrance near the bottom, give small birds a warm place to sleep.
+- Put feeders on the **sheltered side** of the house, out of the prevailing wind.
+
+## Keep it clean
+
+Crowded winter feeders can spread disease. Keep cleaning every week or two, rake up hulls and spilled seed, and dry feeders fully before refilling. See [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
+
+## Winter feeder birds to expect
+
+Across most of the US and southern Canada: chickadees, nuthatches, titmice, [cardinals](/birds/northern-cardinal/), blue jays, [downy](/birds/downy-woodpecker/) and other woodpeckers, house finches, goldfinches, juncos and native sparrows. In some winters, northern finches such as pine siskins and redpolls move south in large numbers.
+
+## Questions
+
+### Is it bad to stop feeding birds in winter?
+
+Birds use many food sources and won't starve if one feeder stops, but winter is when feeders help most. If you can only feed part of the year, choose winter.
+
+### Can birds eat frozen suet?
+
+Yes. Woodpeckers and nuthatches peck at frozen suet without trouble, and winter is the easiest season to offer it.
+
+### Should I put out bread in winter?
+
+No. Bread fills birds up without the fat and nutrients they need. Stick to seed, suet and peanuts.

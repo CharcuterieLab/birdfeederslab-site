@@ -1,0 +1,63 @@
+---
+title: "Black-capped Chickadee: What Chickadees Eat and How to Attract Them"
+h1: "Black-capped chickadee"
+card: "Black-capped chickadee"
+description: "What black-capped chickadees eat, the feeders they use, why they grab one seed and fly, how they survive winter and how to tell them from Carolina chickadees."
+cluster: chickadees-nuthatches
+updated: 2026-12-01
+answer: "Black-capped chickadees eat black oil sunflower, sunflower chips, suet, peanuts and mealworms at feeders. They use almost any feeder, take one seed at a time and fly off to eat or hide it. They live year-round across the northern US, Canada and Alaska and are often the first birds to find a new feeder."
+facts: Top foods=Sunflower, suet, peanuts | Feeders=Tube, hopper, suet, window | Habit=Takes one seed and flies off | Season=Year-round resident | Nesting=Uses nest boxes
+related: /foods/black-oil-sunflower/, /foods/suet/, /feeders/tube-feeders/, /birds/downy-woodpecker/
+sources: Cornell Lab of Ornithology: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+---
+Chickadees are the welcome committee of the feeder world: curious, bold and usually the first birds to discover a new feeder. Once they find it, other species often follow.
+
+## How to identify a black-capped chickadee
+
+- A small, round songbird with a **black cap and black bib**, **white cheeks**, a gray back and buffy sides.
+- Its namesake call is a clear *chick-a-dee-dee-dee*; its song is a whistled *fee-bee*.
+
+In the southeastern US, the very similar **Carolina chickadee** replaces it. Where their ranges meet, the two can hybridize and are hard to tell apart.
+
+## What chickadees eat at feeders
+
+- **[Black oil sunflower](/foods/black-oil-sunflower/)** and sunflower chips
+- **[Suet](/foods/suet/)**, especially in winter
+- **Peanuts**, shelled and unsalted
+- **Mealworms**
+- **Safflower**, in many yards
+
+In the wild they eat insects, spiders and their eggs in summer, and seeds and berries in winter.
+
+## Why chickadees grab a seed and fly
+
+Watch a chickadee and you'll see it take a single seed, fly to a branch, hold it with its feet and hammer it open. Chickadees also **cache** food, hiding seeds in bark crevices and other spots to eat later, and they're remarkably good at remembering where they put them.
+
+## Feeders chickadees use
+
+Almost all of them: [tube feeders](/feeders/tube-feeders/), [hoppers](/feeders/hopper-feeders/), [suet cages](/feeders/suet-feeders/), window feeders, platform feeders and even hand-held seed for patient people.
+
+## Surviving winter
+
+Chickadees stay through brutal northern winters. They put on fat during the day and can lower their body temperature at night to save energy, roosting in tree cavities. High-fat foods at feeders help, which is why they're constant [winter feeding](/seasons/winter-bird-feeding/) visitors.
+
+## How to attract chickadees
+
+1. Offer sunflower and suet near trees.
+2. Put up a **nest box** with an entrance about 1⅛ inches across, in a wooded or shrubby spot, before spring.
+3. Leave dead branches and snags where it's safe; chickadees forage and sometimes nest in them.
+4. Avoid pesticides, which remove the insects they feed their young.
+
+## Questions
+
+### Where do black-capped chickadees live?
+
+Year-round across the northern half of the United States, most of Canada and Alaska. In the Southeast, look for the Carolina chickadee instead.
+
+### Do chickadees migrate?
+
+Generally no. They're year-round residents, though some move short distances in winters when food is scarce.
+
+### What does it mean when a chickadee adds more "dee" notes?
+
+Research suggests chickadees add more *dee* notes to their alarm call when a predator is more dangerous, and other birds pay attention.
