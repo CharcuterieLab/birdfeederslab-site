@@ -48,7 +48,7 @@ Red-winged blackbirds live year-round across much of the US. Northern birds migr
 ## How to manage blackbird flocks at feeders
 
 If redwings and other blackbirds are crowding out smaller birds:
-1. **Stop scattering corn and millet** on the ground for a while.
+1. **Stop scattering corn and millet** on the ground for a while. See also [how to keep grackles off bird feeders](/problems/keep-grackles-off-bird-feeders/).
 2. Offer **[safflower](/foods/safflower/)** and **[nyjer](/foods/nyjer/)**, which blackbirds rarely eat.
 3. Use **caged feeders** or weight-activated [squirrel-proof feeders](/feeders/squirrel-proof-bird-feeders/) that close under heavier birds.
 4. Remove perch ledges or use tube feeders with short perches.

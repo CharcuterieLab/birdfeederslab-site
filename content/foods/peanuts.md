@@ -56,7 +56,7 @@ Yes, if they're plain dry-roasted with no salt, oil, coating or flavoring.
 
 ### Is peanut butter safe for birds?
 
-Plain peanut butter mixed with cornmeal or suet is widely used. Avoid brands with added sugar, salt or the sweetener xylitol, and don't offer it in thick sticky globs on its own.
+Yes. Plain peanut butter mixed with cornmeal or suet is widely used; see [peanut butter for birds](/foods/peanut-butter-for-birds/). Avoid brands with added sugar, salt or the sweetener xylitol, and don't offer it in thick sticky globs on its own.
 
 ### Do peanuts attract squirrels?
 

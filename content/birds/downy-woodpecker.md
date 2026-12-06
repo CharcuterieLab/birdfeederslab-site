@@ -34,7 +34,7 @@ The hairy woodpecker looks almost identical but is larger. The fastest check is 
 
 - **[Suet](/foods/suet/)**, their top feeder food
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** and sunflower chips
-- **Peanuts** and peanut butter blends
+- **Peanuts** and [peanut butter](/foods/peanut-butter-for-birds/) blends
 - Occasionally sips from hummingbird feeders
 
 In the wild they eat insects, larvae and insect eggs, including larvae inside plant galls, plus seeds and berries.

@@ -23,7 +23,7 @@ A baffle is the single most effective squirrel-stopper you can buy. It isn't cle
 
 ## Size matters
 
-A baffle has to be **wider than a squirrel can reach around**. Small decorative baffles often fail. Go for a wide cone or a long cylinder, and if raccoons visit, choose a cylinder.
+A baffle has to be **wider than a squirrel can reach around**. Small decorative baffles often fail. Go for a wide cone or a long cylinder, and if [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) visit, choose a cylinder.
 
 ## How high to mount it
 

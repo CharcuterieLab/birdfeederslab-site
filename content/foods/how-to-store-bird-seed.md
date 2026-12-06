@@ -53,6 +53,8 @@ Seed sometimes arrives with insect eggs. To stop an outbreak:
 2. Keep seed **away from your kitchen pantry**.
 3. Empty and wipe out containers between bags.
 
+More in [bugs in bird seed](/problems/bugs-in-bird-seed/) and [moldy bird seed](/problems/moldy-bird-seed/).
+
 ## Questions
 
 ### Can bird seed go bad?

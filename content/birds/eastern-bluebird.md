@@ -26,7 +26,7 @@ A flash of eastern bluebird blue on a gray winter day is one of the best rewards
 In spring and summer bluebirds eat mostly **insects**: beetles, grasshoppers, crickets and caterpillars. In fall and winter they shift to **fruit and berries**, such as dogwood, holly, sumac, juniper, hackberry and wild grape.
 
 At feeders they choose:
-1. **Mealworms**, live or dried (soak dried ones in warm water)
+1. **[Mealworms](/foods/mealworms/)**, live or dried (soak dried ones in warm water)
 2. **Suet nuggets** or crumbled no-melt suet (see [no-melt suet](/foods/no-melt-suet/))
 3. **Chopped fruit**: raisins, blueberries, chopped apple
 4. Occasionally **[sunflower hearts](/foods/sunflower-hearts/)**

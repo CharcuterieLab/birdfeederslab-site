@@ -26,7 +26,7 @@ Get those four right and most yards are squirrel-free at that feeder.
 
 | Baffle type | Where it goes | Notes |
 | --- | --- | --- |
-| Cylinder ("torpedo" or "stovepipe") | On the pole, below the feeder | Squirrels can't get a grip or reach around it; also stops raccoons |
+| Cylinder ("torpedo" or "stovepipe") | On the pole, below the feeder | Squirrels can't get a grip or reach around it; also stops [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) |
 | Cone | On the pole, below the feeder | Works well if it's wide enough and wobbles slightly |
 | Dome | Above a hanging feeder | For feeders hung from a branch or line; squirrels slide off |
 
@@ -47,6 +47,8 @@ Small yards often have no spot far enough from everything. Options:
 - **Spinning feeders**: a motor spins the perch ring under a squirrel's weight. Effective and entertaining, but they need batteries or charging.
 
 Avoid thin plastic feeders where squirrels can reach; they chew through them.
+
+Chipmunks too? The same pole-and-baffle setup works; see [chipmunks at bird feeders](/problems/chipmunks-at-bird-feeders/).
 
 ## Food squirrels like less
 

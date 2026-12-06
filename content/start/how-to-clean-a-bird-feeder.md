@@ -11,7 +11,7 @@ facts: Seed and suet feeders=Every 1 to 2 weeks | Hummingbird feeders=Every refi
 related: /start/how-to-start-feeding-birds/, /start/where-to-put-a-bird-feeder/, /problems/no-birds-at-feeder/
 sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
 ---
-A feeder full of birds is also a place where diseases spread: droppings, wet seed and mold all build up in the ports and tray. Regular cleaning is the single most important thing you can do to make feeding safe for the birds.
+A feeder full of birds is also a place where diseases spread: droppings, wet seed and mold all build up in the ports and tray. Regular cleaning is the single most important thing you can do to make feeding safe for the birds. See [sick birds at your feeder](/problems/sick-birds-at-feeder/) for warning signs, and [bird flu and bird feeders](/problems/bird-flu-and-bird-feeders/) for current guidance.
 
 ## How often to clean
 
@@ -46,7 +46,7 @@ Doing this with two feeders, one in use while the other dries, means the birds n
 
 ## Don't forget the ground
 
-Hulls and spilled seed pile up under feeders and turn moldy, drawing rodents. Rake or sweep the area every week or two, or move the feeder a few feet now and then so the ground can recover. A seed catcher tray under the feeder cuts the mess.
+Hulls and spilled seed pile up under feeders and turn moldy, drawing [rodents](/problems/rats-under-bird-feeders/). Rake or sweep the area every week or two, or move the feeder a few feet now and then so the ground can recover. A seed catcher tray under the feeder cuts the mess.
 
 ## Signs a feeder needs cleaning now
 

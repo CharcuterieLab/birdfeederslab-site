@@ -23,7 +23,7 @@ White proso millet is the seed for birds that won't use a hanging feeder. It's s
 
 ## Birds you may not want
 
-- **House sparrows**, **brown-headed cowbirds**, **red-winged blackbirds** and **grackles** also love millet. If they dominate your yard, cutting the millet is often the quickest fix.
+- **House sparrows**, **brown-headed cowbirds**, **[red-winged blackbirds](/birds/red-winged-blackbird/)** and **[grackles](/problems/keep-grackles-off-bird-feeders/)** also love millet. If they dominate your yard, cutting the millet is often the quickest fix.
 
 ## How to offer it
 

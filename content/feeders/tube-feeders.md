@@ -22,7 +22,7 @@ Seed sits in a clear tube and flows down to a series of ports. Each port has a s
 - **Chickadees** and **titmice**
 - **White-breasted** and **red-breasted nuthatches**
 - **House finches**, **purple finches** and **goldfinches**
-- **Pine siskins** in irruption years
+- **[Pine siskins](/birds/pine-siskin/)** in irruption years
 - **Downy woodpeckers**, which cling to the tube
 - **Cardinals** use tubes reluctantly unless there's a seed tray underneath or the perches are long; they prefer a [hopper](/feeders/hopper-feeders/)
 

@@ -23,11 +23,11 @@ A feeder alone in the middle of a lawn feels dangerous to small birds. Move it t
 
 ## 3. It's too close to danger
 
-If cats lurk in nearby bushes, or the feeder hangs right next to a dense hedge where a predator can hide, birds may avoid it. About 10 feet from cover is the balance point.
+If [cats](/problems/cats-and-bird-feeders/) lurk in nearby bushes, or the feeder hangs right next to a dense hedge where a predator can hide, birds may avoid it. About 10 feet from cover is the balance point.
 
 ## 4. The seed is stale, wet or moldy
 
-Birds notice. Old [nyjer](/foods/nyjer/) dries out, damp seed clumps and molds, and hulled seed goes rancid. Dump it, [clean the feeder](/start/how-to-clean-a-bird-feeder/) and refill with a small amount of fresh seed.
+Birds notice. Old [nyjer](/foods/nyjer/) dries out, damp seed clumps and [molds](/problems/moldy-bird-seed/), and hulled seed goes rancid. Dump it, [clean the feeder](/start/how-to-clean-a-bird-feeder/) and refill with a small amount of fresh seed.
 
 ## 5. It's the wrong food for your birds
 
@@ -35,11 +35,13 @@ Cheap mixes full of red millet, milo and wheat attract few feeder birds. Switch 
 
 ## 6. A hawk has moved in
 
+See [hawks at bird feeders](/problems/hawks-at-bird-feeders/) for the full guide.
+
 Cooper's and sharp-shinned hawks hunt at feeders. When one is around, small birds hide or leave for a while. It's natural and usually temporary. More nearby cover helps birds escape; if a hawk becomes a fixture, take feeders down for a week or two so the birds disperse.
 
 ## 7. Bully birds are taking over
 
-Flocks of starlings, grackles or house sparrows can crowd out smaller birds. Try:
+Flocks of [starlings](/problems/keep-starlings-off-bird-feeders/), [grackles](/problems/keep-grackles-off-bird-feeders/) or [house sparrows](/problems/house-sparrows-at-bird-feeders/) can crowd out smaller birds. Try:
 
 - **[Safflower](/foods/safflower/)**, which they tend to avoid
 - **Tube feeders** with short perches, or caged feeders

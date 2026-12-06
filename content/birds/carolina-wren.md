@@ -25,8 +25,8 @@ For a small bird, the Carolina wren has an enormous voice. Its ringing *teakettl
 
 They're mostly **insect eaters**, foraging in leaf litter, brush and tangles for beetles, caterpillars, spiders and more. At feeders they choose:
 1. **[Suet](/foods/suet/)**, especially insect or peanut suet
-2. **Mealworms**, live or dried
-3. **Peanut pieces** and peanut butter blends
+2. **[Mealworms](/foods/mealworms/)**, live or dried
+3. **Peanut pieces** and [peanut butter](/foods/peanut-butter-for-birds/) blends
 4. Occasionally **sunflower chips**
 
 ## Why winter feeding matters for wrens

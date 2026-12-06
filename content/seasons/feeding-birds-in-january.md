@@ -42,7 +42,7 @@ Lay your real Christmas tree (all tinsel and hooks removed) on its side near the
 
 - **Clean and repair nest boxes** now, before birds start scouting in late winter.
 - **Order seed in bulk** if prices are good, but only what you can store well; see [how to store bird seed](/foods/how-to-store-bird-seed/).
-- **Mark the Great Backyard Bird Count** in February on your calendar. It's a free four-day count you can do from your own yard. February is also National Bird-Feeding Month in the US.
+- **Mark the [Great Backyard Bird Count](/seasons/great-backyard-bird-count/)** in February on your calendar. It's a free four-day count you can do from your own yard. February is also National Bird-Feeding Month in the US.
 
 ## Questions
 

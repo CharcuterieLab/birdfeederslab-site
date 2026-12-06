@@ -24,9 +24,9 @@ Project FeederWatch notes that cracked corn attracts doves, quail and sparrows. 
 
 ## What else it attracts
 
-- **Blackbirds, grackles, cowbirds** and **house sparrows**
+- **Blackbirds, [grackles](/problems/keep-grackles-off-bird-feeders/), cowbirds** and **[house sparrows](/problems/house-sparrows-at-bird-feeders/)**
 - **Squirrels**, **chipmunks**, **raccoons**, **deer** and, in some areas, **bears**
-- **Rats and mice**, if it piles up on the ground
+- **[Rats and mice](/problems/rats-under-bird-feeders/)**, if it piles up on the ground
 
 If those are a problem, cut the corn first; see [no birds at your feeder](/problems/no-birds-at-feeder/) for other bully-bird fixes.
 

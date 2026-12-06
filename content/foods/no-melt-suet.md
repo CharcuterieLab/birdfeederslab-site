@@ -15,7 +15,7 @@ Regular [suet](/foods/suet/) is perfect in winter, but in warm weather it soften
 
 ## What makes it "no-melt"
 
-No-melt suet (also called suet dough) mixes rendered fat with dry ingredients such as **cornmeal, flour or oats**, often plus **peanut butter**, seeds or dried insects. The dry ingredients bind the fat so it holds its shape at higher temperatures. It's not truly heat-proof, but it lasts far better than plain suet.
+No-melt suet (also called suet dough) mixes rendered fat with dry ingredients such as **cornmeal, flour or oats**, often plus **[peanut butter](/foods/peanut-butter-for-birds/)**, seeds or dried insects. The dry ingredients bind the fat so it holds its shape at higher temperatures. It's not truly heat-proof, but it lasts far better than plain suet.
 
 ## Birds that eat no-melt suet
 

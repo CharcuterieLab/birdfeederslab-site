@@ -44,6 +44,8 @@ Shy birds may take a few days to get used to people moving inside.
 3. **Warm the cups** in cold weather so they seal.
 4. Check the cups every few weeks.
 
+For more ways to prevent collisions at other windows, see [how to stop birds hitting windows](/problems/birds-hitting-windows/).
+
 ## Squirrels and window feeders
 
 Squirrels can reach window feeders from nearby sills, railings and shrubs. Pick a window about 10 feet from anything they can jump from, or accept some visits; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).

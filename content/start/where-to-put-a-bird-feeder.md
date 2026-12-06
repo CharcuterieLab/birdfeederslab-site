@@ -22,7 +22,7 @@ You'll enjoy a feeder you can watch from the kitchen table far more than one at 
 Birds feel safest when shelter is nearby. Project FeederWatch recommends a quiet spot near natural cover such as trees or shrubs, but roughly 10 feet away so squirrels and cats can't jump onto the feeder.
 
 - **Too close** (under about 6 feet): squirrels leap on and cats can ambush birds from the bushes.
-- **Too far** (open lawn, no cover at all): many birds hesitate, especially smaller species, because hawks can catch them in the open.
+- **Too far** (open lawn, no cover at all): many birds hesitate, especially smaller species, because [hawks](/problems/hawks-at-bird-feeders/) can catch them in the open.
 
 Dense evergreens, a hedge or even a brush pile make good cover.
 
@@ -34,7 +34,7 @@ Ground-feeding birds like [juncos](/birds/dark-eyed-junco/), sparrows and doves 
 
 ## Rule 4: Very close to windows, or far away
 
-Window strikes kill huge numbers of birds. Feeders very close to a window (within about 3 feet) mean a bird leaving in a hurry can't build up speed before it reaches the glass. Feeders far from windows (over about 30 feet) are less likely to send birds toward glass at all. The risky zone is in between.
+Window strikes kill huge numbers of birds (see [how to stop birds hitting windows](/problems/birds-hitting-windows/)). Feeders very close to a window (within about 3 feet) mean a bird leaving in a hurry can't build up speed before it reaches the glass. Feeders far from windows (over about 30 feet) are less likely to send birds toward glass at all. The risky zone is in between.
 
 Window feeders stuck to the glass are the extreme version of "close" and are a safe choice. FeederWatch also suggests marking the outside of windows with patterns spaced no more than 2 inches apart, or installing outside screens.
 

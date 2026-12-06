@@ -1,0 +1,55 @@
+---
+title: "Bears and Bird Feeders: When to Take Feeders Down in Bear Country"
+h1: "Bears and bird feeders"
+card: "Bears and bird feeders"
+description: "Why bird feeders attract black bears, when to take feeders down in bear country, what to do if a bear visits, and safer ways to keep feeding birds."
+imageAlt: "Illustration: a black bear standing at the edge of a wooded yard looking at an empty feeder pole"
+cluster: mammals
+updated: 2026-12-06
+answer: "Bird seed and suet are packed with calories, and bird feeders are one of the most common things that draw black bears into yards. In bear country, wildlife agencies recommend feeding birds only in winter, when bears are hibernating: take feeders down from early spring (usually March or April) until late fall (November or December), clean up spilled seed and store seed indoors."
+facts: Risk=Feeders draw bears to homes | Safe season=Winter, while bears hibernate | Take down=Early spring to late fall | Bear visited=Remove feeders right away | Seed storage=Indoors, sealed
+related: /problems/keep-raccoons-out-of-bird-feeders/, /foods/how-to-store-bird-seed/, /seasons/winter-bird-feeding/, /start/how-to-start-feeding-birds/
+sources: BearWise|https://bearwise.org/; U.S. Forest Service: Be Bear Aware|https://www.fs.usda.gov/visit/know-before-you-go/bears; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+---
+A single bird feeder can hold more calories than a bear finds in hours of foraging. Once a bear learns that yards mean food, it keeps coming back, which can end badly for the bear. If you live in black bear country, a few simple rules keep both birds and bears safe.
+
+## Why feeders attract bears
+
+Black oil sunflower, peanuts and suet are rich in fat and protein, and bears have an extraordinary sense of smell. A bear that finds a feeder will often return, lose its fear of people and start raiding trash, grills and garages. Bears that become a problem are often relocated or killed. That's why many wildlife agencies say "a fed bear is a dead bear."
+
+## When to feed birds in bear country
+
+Black bears hibernate in winter, so the safest time to feed birds is during the **coldest months**.
+
+- **Take feeders down** in early spring, usually **March or April**, when bears wake up, or earlier in a warm year.
+- **Put feeders back up** in late fall, usually **November or December**, after bears den.
+- Southern bears may stay active longer or all winter, so check with your **state or provincial wildlife agency** for local timing.
+
+## If a bear visits your feeder
+
+1. **Take all feeders down** right away and leave them down for the season.
+2. **Clean up** every bit of spilled seed and hulls.
+3. Store seed, suet and pet food **indoors** in sealed containers.
+4. Never approach the bear. Make noise from a safe distance, such as a doorway, to scare it off.
+5. Report repeated visits or bold behavior to your local wildlife agency.
+
+## Feed birds without feeders in warm months
+
+In bear season, attract birds in other ways:
+- Plant **native shrubs and flowers** with seeds and berries.
+- Offer a **birdbath**; bears aren't drawn to water the same way.
+- Put up **nest boxes** for spring.
+
+## Questions
+
+### Can I just hang my feeder higher?
+
+No. Bears climb trees and poles, bend metal hooks and can reach 8 feet or more when standing.
+
+### Do baffles stop bears?
+
+No. Baffles stop squirrels and raccoons, but a bear will simply pull the pole down.
+
+### Is it illegal to feed bears?
+
+In many states and provinces, it's illegal to feed bears, even unintentionally, once you've been warned. Check local rules.

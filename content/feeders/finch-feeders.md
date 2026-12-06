@@ -25,8 +25,8 @@ Finch feeders are built around one problem: [nyjer](/foods/nyjer/) seed is so sm
 ## Birds that use finch feeders
 
 - **[American goldfinches](/birds/american-goldfinch/)** and lesser goldfinches
-- **[House finches](/birds/house-finch/)** and purple finches
-- **Pine siskins** and **common redpolls**, especially in [irruption winters](/seasons/winter-finch-irruptions/)
+- **[House finches](/birds/house-finch/)** and [purple finches](/birds/purple-finch/)
+- **[Pine siskins](/birds/pine-siskin/)** and **[common redpolls](/birds/common-redpoll/)**, especially in [irruption winters](/seasons/winter-finch-irruptions/)
 - **Chickadees**, occasionally, at mesh feeders
 
 ## Upside-down feeders

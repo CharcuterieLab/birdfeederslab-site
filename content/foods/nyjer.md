@@ -20,9 +20,9 @@ Nyjer (also spelled niger) is the seed of an African daisy-family plant, *Guizot
 ## Birds that eat nyjer
 
 - **American goldfinches**, year-round in much of the US and southern Canada
-- **Pine siskins**, especially in irruption winters
-- **Common redpolls** in northern winters
-- **House finches** and **purple finches**
+- **[Pine siskins](/birds/pine-siskin/)**, especially in irruption winters
+- **[Common redpolls](/birds/common-redpoll/)** in northern winters
+- **[House finches](/birds/house-finch/)** and **[purple finches](/birds/purple-finch/)**
 - **Lesser goldfinches** in the West
 - Juncos and doves pick up spilled seed on the ground
 

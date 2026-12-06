@@ -16,7 +16,7 @@ Sunflower hearts (whole kernels) and sunflower chips (broken kernels) are what's
 ## Birds that eat sunflower hearts
 
 Nearly every common seed eater, including:
-- **[American goldfinches](/birds/american-goldfinch/)**, **house finches** and **pine siskins**
+- **[American goldfinches](/birds/american-goldfinch/)**, **house finches** and **[pine siskins](/birds/pine-siskin/)**
 - **Chickadees**, **titmice** and **nuthatches**
 - **[Northern cardinals](/birds/northern-cardinal/)**
 - **[Juncos](/birds/dark-eyed-junco/)**, native sparrows and doves, from the ground

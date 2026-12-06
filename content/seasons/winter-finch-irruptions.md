@@ -23,10 +23,10 @@ Each fall, a **Winter Finch Forecast** for North America uses reports of cone an
 
 | Bird | Look for | Feeder food |
 | --- | --- | --- |
-| Pine siskin | Small, heavily streaked brown finch, thin bill, yellow in wings | Nyjer, sunflower chips |
-| Common redpoll | Small, red cap, black chin, streaky sides | Nyjer, sunflower chips |
-| Evening grosbeak | Chunky, yellow and black, huge pale bill | Black oil sunflower |
-| Purple finch | Raspberry-washed males, bold-faced females | Black oil sunflower |
+| [Pine siskin](/birds/pine-siskin/) | Small, heavily streaked brown finch, thin bill, yellow in wings | Nyjer, sunflower chips |
+| [Common redpoll](/birds/common-redpoll/) | Small, red cap, black chin, streaky sides | Nyjer, sunflower chips |
+| [Evening grosbeak](/birds/evening-grosbeak/) | Chunky, yellow and black, huge pale bill | Black oil sunflower |
+| [Purple finch](/birds/purple-finch/) | Raspberry-washed males, bold-faced females | Black oil sunflower |
 | [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Black eye line, rusty belly | Suet, sunflower |
 
 ## What to feed
@@ -39,7 +39,7 @@ Add extra feeders and perches if flocks crowd in.
 
 ## Keep irruption flocks healthy
 
-Big flocks crowding feeders spread disease. Pine siskins in particular have suffered salmonella outbreaks at feeders. If you see lethargic, fluffed-up birds:
+Big flocks crowding feeders spread disease. Pine siskins in particular have suffered salmonella outbreaks at feeders (see [sick birds at your feeder](/problems/sick-birds-at-feeder/)). If you see lethargic, fluffed-up birds:
 1. **Take feeders down** for a week or two so birds disperse.
 2. **Clean everything** with a 1-to-9 bleach solution; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 3. **Rake up seed and hulls** under feeders.

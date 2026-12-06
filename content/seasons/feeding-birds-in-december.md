@@ -28,7 +28,7 @@ December is when backyard feeding gets busy. Winter visitors have arrived, insec
 Across much of the US and southern Canada:
 - **Year-round residents**: [cardinals](/birds/northern-cardinal/), [chickadees](/birds/black-capped-chickadee/), [titmice](/birds/tufted-titmouse/), [nuthatches](/birds/white-breasted-nuthatch/), woodpeckers, [blue jays](/birds/blue-jay/), [house finches](/birds/house-finch/)
 - **Winter arrivals**: [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), American tree sparrows
-- **Possible visitors**: [red-breasted nuthatches](/birds/red-breasted-nuthatch/), pine siskins and other northern finches in irruption years
+- **Possible visitors**: [red-breasted nuthatches](/birds/red-breasted-nuthatch/), [pine siskins](/birds/pine-siskin/) and other northern finches in irruption years
 
 ## December to-do list
 
@@ -41,9 +41,9 @@ Across much of the US and southern Canada:
 
 ## The Christmas Bird Count
 
-Audubon's **Christmas Bird Count** runs each year from mid-December to early January. Volunteers count every bird in set circles on a single day, and some counts include feeder watchers who tally birds from home. Search for a count near you on Audubon's site.
+Audubon's **Christmas Bird Count** runs each year from mid-December to early January. Volunteers count every bird in set circles on a single day, and some counts include feeder watchers who tally birds from home. Search for a count near you on Audubon's site, or read our guide to the [Christmas Bird Count](/seasons/christmas-bird-count/).
 
-Project FeederWatch, run by the Cornell Lab and Birds Canada, also runs through winter if you'd like to count birds at your own feeders.
+[Project FeederWatch](/seasons/project-feederwatch/), run by the Cornell Lab and Birds Canada, also runs through winter if you'd like to count birds at your own feeders.
 
 ## Questions
 

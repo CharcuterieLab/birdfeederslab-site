@@ -42,6 +42,8 @@ The standard is a **wire suet cage**. A cage with a **tail prop** (a longer back
 
 ## Stopping starlings
 
+For more methods, see [how to keep starlings off bird feeders](/problems/keep-starlings-off-bird-feeders/).
+
 Starlings can't easily feed hanging upside down, so an **upside-down suet feeder**, open only on the bottom, lets woodpeckers, nuthatches and chickadees eat while starlings struggle.
 
 ## Suet in warm weather
@@ -65,7 +67,7 @@ Suet matters most from late fall through early spring, when insects are scarce a
 
 ### Do squirrels eat suet?
 
-Yes, and raccoons too. Mount the cage on a baffled pole away from launch points, or try hot pepper suet, which birds eat but mammals dislike.
+Yes, and [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) too. Mount the cage on a baffled pole away from launch points, or try hot pepper suet, which birds eat but mammals dislike.
 
 ### Is suet bad for birds in summer?
 

@@ -21,6 +21,8 @@ The house finch is one of the most common feeder birds in North America and one 
 
 ## House finch vs purple finch
 
+For a full guide to the look-alike, see the [purple finch](/birds/purple-finch/).
+
 | | House finch | Purple finch |
 | --- | --- | --- |
 | Male color | Red mostly on head, breast and rump | Raspberry wash over head, back and wings |
@@ -46,6 +48,8 @@ House finches are especially prone to **mycoplasmal conjunctivitis**, which caus
 1. **Clean all feeders** with a 1-to-9 bleach solution; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 2. Consider taking feeders down for a week or two so birds disperse.
 3. Spread feeders out and keep the ground below clean.
+
+See [sick birds at your feeder](/problems/sick-birds-at-feeder/) for other diseases to watch for.
 
 ## Where house finches live
 

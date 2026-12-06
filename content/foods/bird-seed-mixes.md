@@ -30,7 +30,7 @@ A bag of mixed seed looks like the easy choice, but mixes vary hugely. A good on
 - **Wheat**, **oats** and **rice**: rarely eaten by common feeder birds.
 - **Large amounts of [cracked corn](/foods/cracked-corn/)**: fine for doves in small amounts, but it draws blackbirds and squirrels.
 
-Birds at hanging feeders flick filler out to reach the sunflower, so filler ends up on the ground, where it molds and attracts rodents.
+Birds at hanging feeders [flick filler out](/problems/birds-throwing-seed-out-of-feeder/) to reach the sunflower, so filler ends up on the ground, where it molds and attracts rodents.
 
 ## How to read the bag
 

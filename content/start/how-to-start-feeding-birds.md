@@ -34,7 +34,7 @@ Placement makes or breaks a feeder. The short version:
 
 1. Somewhere you can see it from a window you use every day.
 2. About 10 feet from shrubs or trees, close enough for birds to dart to cover, but far enough that squirrels and cats can't jump straight onto it.
-3. Either very close to a window (within 3 feet) or well away from it (more than 30 feet) to cut down on window strikes.
+3. Either very close to a window (within 3 feet) or well away from it (more than 30 feet) to cut down on [window strikes](/problems/birds-hitting-windows/).
 
 The full guide is [where to put a bird feeder](/start/where-to-put-a-bird-feeder/).
 

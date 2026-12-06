@@ -63,4 +63,4 @@ For most yards, a sturdy metal weight-activated tube or hopper feeder.
 
 ### Will a squirrel-proof feeder stop raccoons and bears?
 
-No. Raccoons can often defeat them, and bears can destroy any feeder. Bring feeders in at night or take them down in bear country.
+No. [Raccoons](/problems/keep-raccoons-out-of-bird-feeders/) can often defeat them, and [bears](/problems/bears-and-bird-feeders/) can destroy any feeder. Bring feeders in at night or take them down in bear country.

@@ -27,14 +27,14 @@ The platform feeder is the simplest feeder there is: a flat tray with a rim. Bec
 - **[Dark-eyed juncos](/birds/dark-eyed-junco/)** and native sparrows, on low trays
 - **[Blue jays](/birds/blue-jay/)**
 - **Grosbeaks**, chickadees, titmice and nuthatches
-- **Bluebirds** and **robins**, for mealworms and fruit
+- **[Bluebirds](/birds/eastern-bluebird/)** and **robins**, for mealworms and fruit
 
 ## What to put on a platform
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or a [good mix](/foods/bird-seed-mixes/)
 - **[White proso millet](/foods/white-proso-millet/)** on low trays
 - **[Peanuts](/foods/peanuts/)** for jays and woodpeckers
-- **Mealworms**, fruit and suet nuggets
+- **[Mealworms](/foods/mealworms/)**, fruit and suet nuggets
 
 ## Keep it dry and clean
 
@@ -48,7 +48,7 @@ Open trays collect rain, snow and droppings, so:
 
 - **Bully birds and squirrels** get easy access. A tray behind a baffle on a pole helps; caged trays exist too.
 - **Wet seed spoils fast** without drainage.
-- **Ground trays attract rodents** if seed sits overnight.
+- **Ground trays attract [rodents](/problems/rats-under-bird-feeders/)** if seed sits overnight.
 
 ## Platform vs hopper
 
