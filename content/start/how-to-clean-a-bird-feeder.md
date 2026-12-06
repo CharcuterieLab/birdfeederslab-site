@@ -15,6 +15,8 @@ A feeder full of birds is also a place where diseases spread: droppings, wet see
 
 ## How often to clean
 
+Many people clean every second or third refill; see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/).
+
 Project FeederWatch's guidance:
 
 | Feeder | How often |

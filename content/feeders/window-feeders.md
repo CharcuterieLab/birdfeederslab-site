@@ -15,6 +15,8 @@ A window feeder brings birds within arm's length of your kitchen table. It's the
 
 ## How window feeders work
 
+Live in an apartment? See [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/).
+
 Most are a clear acrylic tray or small hopper held to the outside of the glass with **suction cups**. Others hang from a bracket on the window frame. Many have a removable tray for refilling and cleaning.
 
 ## Why close to glass is safer

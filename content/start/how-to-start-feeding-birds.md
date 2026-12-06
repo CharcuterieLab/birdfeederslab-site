@@ -15,6 +15,8 @@ Feeding birds is one of the easiest hobbies to start and one of the easiest to g
 
 ## Step 1: Pick one good feeder
 
+Not sure which? See [the best bird feeder for beginners](/start/best-bird-feeder-for-beginners/).
+
 Start with **one** feeder that suits many species rather than three that suit few.
 
 - A **hopper feeder** (the little house with a seed tray) gives cardinals, jays and doves room to perch and also feeds chickadees, titmice and finches. See [how hopper feeders work](/feeders/hopper-feeders/).
@@ -40,12 +42,16 @@ The full guide is [where to put a bird feeder](/start/where-to-put-a-bird-feeder
 
 ## Step 4: Add suet and water
 
+See [water for birds](/start/water-for-birds/) for birdbath basics.
+
 Once the first feeder is busy, the two best additions are:
 
 - **A suet cage** for woodpeckers, nuthatches and chickadees, especially in cold weather. See our [suet guide](/foods/suet/).
 - **Water.** A shallow birdbath brings in birds that never eat seed, and it matters most in winter when water freezes and in summer heat. Change the water every couple of days.
 
 ## Step 5: Be patient for the first week or two
+
+Any season works; see [when to put out bird feeders](/start/when-to-put-out-bird-feeders/).
 
 Birds have to discover a new feeder. If your yard already has birds nearby, the first visitors usually arrive within a few days; in a new neighborhood or a yard with little cover, it can take a couple of weeks. Scattering a handful of seed on the ground under the feeder helps them find it.
 

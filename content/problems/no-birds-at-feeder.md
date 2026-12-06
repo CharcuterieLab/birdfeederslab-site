@@ -15,6 +15,8 @@ An empty feeder is frustrating, but there's almost always a reason, and most are
 
 ## 1. The feeder is new
 
+Any season works for a new feeder; see [when to put out bird feeders](/start/when-to-put-out-bird-feeders/).
+
 Birds have to discover a feeder. In a yard with birds already around, that can take a few days; elsewhere, two to three weeks. Speed it up by scattering a little seed on the ground or a tray below, and by putting the feeder where birds already travel, near trees and shrubs.
 
 ## 2. It's too far from cover
@@ -59,6 +61,8 @@ Feeder traffic naturally drops in **late summer and early fall**, when seeds, fr
 - It's swinging wildly in the wind
 
 ## Still nothing?
+
+See [how to attract birds to your yard](/start/how-to-attract-birds-to-your-yard/) for ten proven steps.
 
 Look at your yard from a bird's point of view. Yards with native plants, shrubs, trees and water draw more birds than bare lawns. A birdbath alone can bring in birds that later find the feeder.
 

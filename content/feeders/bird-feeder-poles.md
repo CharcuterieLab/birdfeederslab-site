@@ -23,6 +23,8 @@ The pole decides more about your feeding station than any feeder does. A sturdy 
 
 ## Pole types
 
+Other options for yards without trees: [how to hang a bird feeder without a tree](/start/how-to-hang-a-bird-feeder-without-a-tree/).
+
 | Type | Good for | Watch out for |
 | --- | --- | --- |
 | Shepherd's hook | One or two light feeders | Bends, sways; hard to baffle well |

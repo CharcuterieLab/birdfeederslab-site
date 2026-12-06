@@ -15,6 +15,8 @@ Winter is when feeders matter most. Days are short, nights are long and cold, in
 
 ## The best winter foods
 
+For a year-round food chart by bird, see [what to feed backyard birds](/start/what-to-feed-backyard-birds/).
+
 | Food | Who eats it | Why it helps |
 | --- | --- | --- |
 | [Suet](/foods/suet/) | Woodpeckers, nuthatches, chickadees, wrens | Pure fat, the densest energy you can offer |
@@ -33,6 +35,8 @@ Winter is when feeders matter most. Days are short, nights are long and cold, in
 Clear snow and ice off platforms and from a patch of ground for [juncos](/birds/dark-eyed-junco/) and sparrows after each storm.
 
 ## Open water
+
+Birdbath basics for every season: [water for birds](/start/water-for-birds/).
 
 Water is hard to find when everything freezes, and birds still need to drink. A **heated birdbath**, or a de-icer in an existing bath, can bring in as many birds as a feeder. Keep it shallow and change the water every couple of days.
 

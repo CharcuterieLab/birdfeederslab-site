@@ -25,6 +25,8 @@ Most models are **thermostatically controlled**, switching on only near freezing
 
 ## Where to put it
 
+For choosing and cleaning a birdbath in any season, see [water for birds](/start/water-for-birds/).
+
 1. **Near cover**, about 10 feet from shrubs, like a feeder.
 2. **Visible from a window**, so you can enjoy it and spot when it needs cleaning.
 3. **Within reach of an outdoor GFCI outlet** without long cord runs across walkways.

@@ -46,7 +46,7 @@ FeederWatch data have helped scientists track:
 
 - Learn your **regular visitors** first: cardinals, chickadees, juncos, finches.
 - Keep a **notebook and binoculars** by the window.
-- Use the free **Merlin Bird ID** app if you're stuck.
+- Use the free **Merlin Bird ID** app if you're stuck; see [how to identify backyard birds](/start/how-to-identify-backyard-birds/).
 - Count only birds attracted by your **feeders, plantings or water**, not birds flying over.
 
 ## Questions

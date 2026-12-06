@@ -21,7 +21,7 @@ The house finch is one of the most common feeder birds in North America and one 
 
 ## House finch vs purple finch
 
-For a full guide to the look-alike, see the [purple finch](/birds/purple-finch/).
+For a full guide to the look-alike, see the [purple finch](/birds/purple-finch/), and for general tips, [how to identify backyard birds](/start/how-to-identify-backyard-birds/).
 
 | | House finch | Purple finch |
 | --- | --- | --- |

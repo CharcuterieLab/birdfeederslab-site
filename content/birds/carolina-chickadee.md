@@ -23,6 +23,8 @@ If you live in the Southeast and see a chickadee, it's almost certainly a Caroli
 
 ## Carolina vs black-capped chickadee
 
+Where the two ranges meet, they can be very hard to tell apart; see [how to identify backyard birds](/start/how-to-identify-backyard-birds/) for general tips.
+
 | | Carolina | [Black-capped](/birds/black-capped-chickadee/) |
 | --- | --- | --- |
 | Range | Southeastern US | Northern US, Canada, Alaska |

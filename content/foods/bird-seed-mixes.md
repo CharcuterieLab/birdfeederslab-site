@@ -26,6 +26,8 @@ A bag of mixed seed looks like the easy choice, but mixes vary hugely. A good on
 
 ## Common fillers
 
+More foods to skip: [what not to feed birds](/start/what-not-to-feed-birds/).
+
 - **Red millet** and **milo** (sorghum): Project FeederWatch advises avoiding milo in eastern areas, where few feeder birds eat it. Some western ground birds, such as quail and doves, do eat it.
 - **Wheat**, **oats** and **rice**: rarely eaten by common feeder birds.
 - **Large amounts of [cracked corn](/foods/cracked-corn/)**: fine for doves in small amounts, but it draws blackbirds and squirrels.
