@@ -17,7 +17,7 @@ Mealworms are the fastest way to bring bluebirds and wrens to a feeder. They're 
 
 - **[Eastern bluebirds](/birds/eastern-bluebird/)** and other bluebirds
 - **[Carolina wrens](/birds/carolina-wren/)** and house wrens
-- **American robins**, mockingbirds and catbirds
+- **[American robins](/birds/american-robin/)**, [mockingbirds](/birds/northern-mockingbird/) and catbirds
 - **Chickadees**, titmice and nuthatches
 - **Woodpeckers**
 - **Towhees** and some sparrows

@@ -46,7 +46,7 @@ FeederWatch recommends replacing birdbath water every couple of days and scrubbi
 
 ## Birds you may see
 
-Drinking and bathing in winter: [American goldfinches](/birds/american-goldfinch/), house finches, chickadees, [cardinals](/birds/northern-cardinal/), jays, robins, bluebirds, starlings and [Carolina wrens](/birds/carolina-wren/).
+Drinking and bathing in winter: [American goldfinches](/birds/american-goldfinch/), house finches, chickadees, [cardinals](/birds/northern-cardinal/), jays, [robins](/birds/american-robin/), bluebirds, starlings and [Carolina wrens](/birds/carolina-wren/).
 
 ## Questions
 

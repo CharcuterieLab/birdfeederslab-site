@@ -18,7 +18,7 @@ A suet feeder is the cheapest way to add woodpeckers to your yard. The feeder it
 | Type | How it works | Best for |
 | --- | --- | --- |
 | Single cage | Wire cage holding one cake | Downy woodpeckers, nuthatches, chickadees |
-| Tail-prop cage | Cage on a longer back panel birds brace their tails against | Hairy, red-bellied and pileated woodpeckers, flickers |
+| Tail-prop cage | Cage on a longer back panel birds brace their tails against | Hairy, red-bellied and [pileated woodpeckers](/birds/pileated-woodpecker/), flickers |
 | Upside-down cage | Open only on the bottom | Keeping starlings off |
 | Double cage | Holds two cakes | Busy winter yards |
 | Log feeder | Holes drilled in a log, filled with plugs or spread | A natural look; woodpeckers and nuthatches |

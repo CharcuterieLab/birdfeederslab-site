@@ -19,7 +19,7 @@ At first every small brown bird looks the same. With a simple method and a littl
 
 Compare the bird to ones you know:
 - **Sparrow-sized** (chickadee, finch, junco)
-- **Robin-sized** (cardinal, starling, flicker)
+- **Robin-sized** (cardinal, [starling](/birds/european-starling/), flicker)
 - **Crow-sized** (jay, crow, hawk)
 
 Then look at shape: the bill (thick seed-cracker, thin insect-picker, chisel), tail length, crest, and body build.

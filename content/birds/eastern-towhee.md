@@ -24,7 +24,7 @@ Hear a loud rustling in the dry leaves under your shrubs, like something much bi
 **Females**
 - The same pattern, but **warm chocolate brown** where the male is black
 
-Towhees are **large sparrows**, nearly robin-sized, with a long tail and a thick, dark bill.
+Towhees are **large sparrows**, nearly robin-sized (the [fox sparrow](/birds/fox-sparrow/) also double-scratches), with a long tail and a thick, dark bill.
 
 ### Song and call
 

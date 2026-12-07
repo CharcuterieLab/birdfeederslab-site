@@ -15,7 +15,7 @@ If you see a big brown woodpecker hopping across your lawn, it's almost certainl
 
 ## How to identify a northern flicker
 
-- A **large woodpecker**, bigger than a robin, with a brown, **black-barred back**
+- A **large woodpecker**, bigger than a robin (only the [pileated woodpecker](/birds/pileated-woodpecker/) is bigger at most feeders), with a brown, **black-barred back**
 - A **black crescent bib** across the chest and **round black spots** on a buff belly
 - A gray or tan face; males have a **mustache stripe** (black in the East, red in the West)
 - A **bright white rump** that flashes as it flies off

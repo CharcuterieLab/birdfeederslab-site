@@ -22,7 +22,7 @@ No-melt suet (also called suet dough) mixes rendered fat with dry ingredients su
 - **Woodpeckers**: [downy](/birds/downy-woodpecker/), [hairy](/birds/hairy-woodpecker/), [red-bellied](/birds/red-bellied-woodpecker/), flickers
 - **Nuthatches**, **chickadees** and **titmice**
 - **[Carolina wrens](/birds/carolina-wren/)**
-- **Bluebirds** and **mockingbirds** in some yards, especially crumbled
+- **Bluebirds** and **[mockingbirds](/birds/northern-mockingbird/)** in some yards, especially crumbled
 - **Starlings**, unfortunately; an upside-down feeder helps
 
 ## How to feed suet in warm weather

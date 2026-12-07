@@ -25,7 +25,7 @@ Song sparrows vary a lot across North America. Birds in the desert Southwest are
 
 ### Look-alikes
 
-The [white-throated sparrow](/birds/white-throated-sparrow/) has a plain gray breast and a white throat patch. Fox sparrows are larger and redder, with arrow-shaped spots. Savannah sparrows have finer streaks, a shorter tail and often a yellow eyebrow.
+The [white-throated sparrow](/birds/white-throated-sparrow/) has a plain gray breast and a white throat patch. [Fox sparrows](/birds/fox-sparrow/) are larger and redder, with arrow-shaped spots. Savannah sparrows have finer streaks, a shorter tail and often a yellow eyebrow.
 
 ## What song sparrows eat
 

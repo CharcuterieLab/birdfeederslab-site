@@ -15,6 +15,8 @@ House sparrows are among the most common birds in towns and cities, and a flock 
 
 ## How to identify a house sparrow
 
+Full species profile: [house sparrow](/birds/house-sparrow/).
+
 - **Males:** gray crown, **chestnut** sides of the head, **black bib**, white cheeks and a pale gray chest
 - **Females:** plain **buffy brown** with a pale eyebrow and streaky brown-and-black back
 - Stocky, with a thick, conical bill

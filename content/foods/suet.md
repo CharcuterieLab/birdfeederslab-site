@@ -19,7 +19,7 @@ Traditional suet is hard fat from around beef kidneys. Bird suet sold today is u
 
 ## Birds that eat suet
 
-- **Woodpeckers**: [downy](/birds/downy-woodpecker/), hairy, red-bellied, pileated and northern flickers
+- **Woodpeckers**: [downy](/birds/downy-woodpecker/), hairy, red-bellied, [pileated](/birds/pileated-woodpecker/) and northern flickers
 - **Nuthatches**, both white-breasted and red-breasted
 - **Chickadees** and **titmice**
 - **Wrens**, especially Carolina wrens

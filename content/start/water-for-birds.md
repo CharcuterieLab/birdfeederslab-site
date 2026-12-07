@@ -11,7 +11,7 @@ facts: Depth=1 to 2 inches | Placement=Near cover, about 10 feet away | Change w
 related: /seasons/heated-birdbaths/, /start/how-to-attract-birds-to-your-yard/, /start/how-to-clean-a-bird-feeder/, /problems/sick-birds-at-feeder/
 sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Water for Birds|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
 ---
-Birds need water every day to drink and to bathe, which keeps their feathers clean and working. A birdbath draws robins, bluebirds, warblers, waxwings and other birds that rarely visit seed feeders.
+Birds need water every day to drink and to bathe, which keeps their feathers clean and working. A birdbath draws [robins](/birds/american-robin/), bluebirds, warblers, [waxwings](/birds/cedar-waxwing/) and other birds that rarely visit seed feeders.
 
 ## Choosing a birdbath
 

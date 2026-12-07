@@ -22,7 +22,7 @@ Different birds eat different foods, but you don't need a pantry full of them. T
 5. **[Peanuts](/foods/peanuts/)**: for jays, woodpeckers, nuthatches and titmice.
 6. **[Safflower](/foods/safflower/)**: for cardinals, and avoided by many squirrels, starlings and grackles.
 7. **[Sunflower hearts](/foods/sunflower-hearts/)**: no shells, no mess, loved by finches.
-8. **[Mealworms](/foods/mealworms/)** and **fruit**: for bluebirds, robins, wrens and mockingbirds.
+8. **[Mealworms](/foods/mealworms/)** and **fruit**: for bluebirds, [robins](/birds/american-robin/), wrens and [mockingbirds](/birds/northern-mockingbird/).
 
 ## Food chart by bird
 

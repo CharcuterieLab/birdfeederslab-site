@@ -27,7 +27,7 @@ The platform feeder is the simplest feeder there is: a flat tray with a rim. Bec
 - **[Dark-eyed juncos](/birds/dark-eyed-junco/)** and native sparrows, on low trays
 - **[Blue jays](/birds/blue-jay/)**
 - **Grosbeaks**, chickadees, titmice and nuthatches
-- **[Bluebirds](/birds/eastern-bluebird/)** and **robins**, for mealworms and fruit
+- **[Bluebirds](/birds/eastern-bluebird/)** and **[robins](/birds/american-robin/)**, for mealworms and fruit
 
 ## What to put on a platform
 

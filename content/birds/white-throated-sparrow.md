@@ -56,4 +56,4 @@ Rarely. They prefer the ground or a low platform.
 
 ### Are they the same as white-crowned sparrows?
 
-No. White-crowned sparrows lack the white throat and yellow spot and have a pinkish or yellowish bill.
+No. [White-crowned sparrows](/birds/white-crowned-sparrow/) lack the white throat and yellow spot and have a pinkish or yellowish bill.

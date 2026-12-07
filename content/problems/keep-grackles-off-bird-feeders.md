@@ -15,8 +15,8 @@ Grackles arrive like a storm: dozens of big, glossy birds landing at once, fling
 
 ## Know your blackbirds
 
-- **Common grackle:** large and long-tailed, with a glossy purple-bronze head, pale yellow eyes and a long, heavy bill. Walks with a strut.
-- **Brown-headed cowbird:** smaller, with a stubby finch-like bill. Males are black with a brown head; females are plain gray-brown. Cowbirds lay their eggs in other birds' nests.
+- **[Common grackle](/birds/common-grackle/):** large and long-tailed, with a glossy purple-bronze head, pale yellow eyes and a long, heavy bill. Walks with a strut.
+- **[Brown-headed cowbird](/birds/brown-headed-cowbird/):** smaller, with a stubby finch-like bill. Males are black with a brown head; females are plain gray-brown. Cowbirds lay their eggs in other birds' nests.
 - **[Red-winged blackbird](/birds/red-winged-blackbird/):** males black with red shoulder patches; females streaky brown.
 
 ## 7 ways to keep grackles off feeders

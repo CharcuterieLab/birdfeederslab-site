@@ -23,7 +23,7 @@ A [suet feeder](/feeders/suet-feeders/) brings woodpeckers, nuthatches and wrens
 
 ## 3. Offer water
 
-A birdbath is often the single biggest boost. Birds that never eat seed, such as robins, warblers and bluebirds, come to drink and bathe. See [water for birds](/start/water-for-birds/).
+A birdbath is often the single biggest boost. Birds that never eat seed, such as [robins](/birds/american-robin/), warblers and bluebirds, come to drink and bathe. See [water for birds](/start/water-for-birds/).
 
 ## 4. Put feeders near cover
 

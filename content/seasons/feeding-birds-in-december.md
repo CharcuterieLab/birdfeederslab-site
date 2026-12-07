@@ -27,7 +27,7 @@ December is when backyard feeding gets busy. Winter visitors have arrived, insec
 
 Across much of the US and southern Canada:
 - **Year-round residents**: [cardinals](/birds/northern-cardinal/), [chickadees](/birds/black-capped-chickadee/), [titmice](/birds/tufted-titmouse/), [nuthatches](/birds/white-breasted-nuthatch/), woodpeckers, [blue jays](/birds/blue-jay/), [house finches](/birds/house-finch/)
-- **Winter arrivals**: [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), American tree sparrows
+- **Winter arrivals**: [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [American tree sparrows](/birds/american-tree-sparrow/)
 - **Possible visitors**: [red-breasted nuthatches](/birds/red-breasted-nuthatch/), [pine siskins](/birds/pine-siskin/) and other northern finches in irruption years
 
 ## December to-do list

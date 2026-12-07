@@ -16,14 +16,14 @@ White proso millet is the seed for birds that won't use a hanging feeder. It's s
 ## Birds that eat white proso millet
 
 - **[Dark-eyed juncos](/birds/dark-eyed-junco/)**, the classic winter millet bird
-- **Native sparrows**: song, white-throated, white-crowned, chipping and American tree sparrows
+- **Native sparrows**: [song](/birds/song-sparrow/), [white-throated](/birds/white-throated-sparrow/), [white-crowned](/birds/white-crowned-sparrow/), chipping and [American tree sparrows](/birds/american-tree-sparrow/)
 - **Towhees**
 - **Mourning doves** and **quail**
 - **Indigo** and **painted buntings** in some regions
 
 ## Birds you may not want
 
-- **House sparrows**, **brown-headed cowbirds**, **[red-winged blackbirds](/birds/red-winged-blackbird/)** and **[grackles](/problems/keep-grackles-off-bird-feeders/)** also love millet. If they dominate your yard, cutting the millet is often the quickest fix.
+- **[House sparrows](/birds/house-sparrow/)**, **[brown-headed cowbirds](/birds/brown-headed-cowbird/)**, **[red-winged blackbirds](/birds/red-winged-blackbird/)** and **[grackles](/problems/keep-grackles-off-bird-feeders/)** also love millet. If they dominate your yard, cutting the millet is often the quickest fix.
 
 ## How to offer it
 

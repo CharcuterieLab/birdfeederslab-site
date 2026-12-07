@@ -15,6 +15,8 @@ A flock of starlings can wipe out a suet cake in an hour and crowd every other b
 
 ## Know your starling
 
+Full species profile: [European starling](/birds/european-starling/).
+
 - **Stocky, short-tailed** black bird, about robin-sized
 - In winter: glossy black covered in **white spots**, with a dark bill
 - In spring and summer: **purple-green iridescent** gloss and a **yellow bill**
