@@ -32,6 +32,8 @@ Across much of the US and southern Canada:
 
 ## December to-do list
 
+Holiday projects for the birds: decorate a [Christmas tree for the birds](/diy/christmas-tree-for-birds/), make [bird seed ornaments](/diy/bird-seed-ornaments/) or give a [bird seed wreath](/diy/bird-seed-wreath/).
+
 1. Switch feeders to winter foods if you haven't.
 2. Set up a [heated birdbath](/seasons/heated-birdbaths/) before the first hard freeze.
 3. Fill feeders before cold snaps and storms.

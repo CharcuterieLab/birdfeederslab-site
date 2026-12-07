@@ -39,7 +39,7 @@ If a pileated is digging in a tree in your yard, it's often a sign the tree alre
 
 ## How to attract pileated woodpeckers
 
-1. **Offer [suet](/foods/suet/)**: a large cage or a [suet feeder](/feeders/suet-feeders/) with a **tail prop** lets these heavy birds brace themselves.
+1. **Offer [suet](/foods/suet/)** (store-bought or [homemade](/diy/homemade-suet-recipe/)): a large cage or a [suet feeder](/feeders/suet-feeders/) with a **tail prop** lets these heavy birds brace themselves.
 2. **Hang suet on a big tree trunk**, near woods, rather than in an open lawn.
 3. **Leave dead trees (snags)** and logs standing where it's safe.
 4. **Offer peanuts** and [peanut butter mixes](/foods/peanut-butter-for-birds/).

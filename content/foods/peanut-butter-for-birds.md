@@ -36,6 +36,8 @@ Yes. The old worry that peanut butter sticks in birds' throats and chokes them h
 
 ## Easy no-melt peanut butter mix
 
+For a full cake recipe, see [homemade suet](/diy/homemade-suet-recipe/).
+
 1. Melt **1 cup of peanut butter** and **1 cup of lard or vegetable shortening** together over low heat.
 2. Stir in **2 cups of cornmeal** and **2 cups of quick oats**.
 3. Optional: add a handful of sunflower hearts, chopped peanuts, raisins or dried mealworms.
@@ -47,7 +49,7 @@ For a quicker version, just mix **1 part peanut butter with 3 to 5 parts cornmea
 
 - **Log feeders:** a log with drilled holes, packed with peanut butter mix. Woodpeckers love them.
 - **Suet cages** with peanut butter cakes
-- **Smeared on tree bark** or pine cones
+- **Smeared on tree bark** or [pine cones](/diy/pine-cone-bird-feeder/)
 - **Peanut butter jars** made for birds, with feeding holes
 
 ## Questions

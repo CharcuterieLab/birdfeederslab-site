@@ -35,7 +35,7 @@ No-melt suet (also called suet dough) mixes rendered fat with dry ingredients su
 
 ## Homemade no-melt suet (outline)
 
-A common approach: melt one part rendered fat or lard with one part plain, unsalted peanut butter, stir in about two to three parts dry ingredients (cornmeal, quick oats, a little flour), add seeds or dried mealworms, then press into molds and chill. Use plain ingredients only: no salt, sugar or flavorings, and never peanut butter containing xylitol.
+For a full step-by-step version, see our [homemade suet recipe](/diy/homemade-suet-recipe/). A common approach: melt one part rendered fat or lard with one part plain, unsalted peanut butter, stir in about two to three parts dry ingredients (cornmeal, quick oats, a little flour), add seeds or dried mealworms, then press into molds and chill. Use plain ingredients only: no salt, sugar or flavorings, and never peanut butter containing xylitol.
 
 ## Store-bought options
 

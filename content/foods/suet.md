@@ -57,7 +57,7 @@ Soft suet can smear on feathers and spoils faster. In warm weather:
 
 ## Making your own
 
-Homemade suet is easy with rendered fat, peanut butter, cornmeal and seed. Use plain, unsalted ingredients, and skip bacon grease, which is salty and can hold preservatives.
+Homemade suet is easy with rendered fat, peanut butter, cornmeal and seed; see our [homemade suet recipe](/diy/homemade-suet-recipe/). Use plain, unsalted ingredients, and skip bacon grease, which is salty and can hold preservatives.
 
 ## Questions
 

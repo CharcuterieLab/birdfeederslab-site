@@ -30,7 +30,7 @@ Keep it high-fat and reliable:
 
 ## Recycle your Christmas tree
 
-Lay your real Christmas tree (all tinsel and hooks removed) on its side near the feeders, or prop it against a fence. It becomes instant **shelter from wind and hawks** for juncos, sparrows and cardinals. Pile branches around it to make a bigger brush pile.
+Lay your real [Christmas tree](/diy/christmas-tree-for-birds/) (all tinsel and hooks removed) on its side near the feeders, or prop it against a fence. It becomes instant **shelter from wind and hawks** for juncos, sparrows and cardinals. Pile branches around it to make a bigger brush pile.
 
 ## Shelter and water
 

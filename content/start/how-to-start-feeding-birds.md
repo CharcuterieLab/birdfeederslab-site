@@ -15,6 +15,8 @@ Feeding birds is one of the easiest hobbies to start and one of the easiest to g
 
 ## Step 1: Pick one good feeder
 
+On a budget or feeding with kids? Start with a [homemade feeder](/diy/diy-bird-feeder-ideas/).
+
 Not sure which? See [the best bird feeder for beginners](/start/best-bird-feeder-for-beginners/).
 
 Start with **one** feeder that suits many species rather than three that suit few.

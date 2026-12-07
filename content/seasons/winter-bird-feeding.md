@@ -15,6 +15,8 @@ Winter is when feeders matter most. Days are short, nights are long and cold, in
 
 ## The best winter foods
 
+Want to make your own? Try our [homemade suet recipe](/diy/homemade-suet-recipe/).
+
 For a year-round food chart by bird, see [what to feed backyard birds](/start/what-to-feed-backyard-birds/).
 
 | Food | Who eats it | Why it helps |

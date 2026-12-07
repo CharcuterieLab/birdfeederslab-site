@@ -15,6 +15,8 @@ The platform feeder is the simplest feeder there is: a flat tray with a rim. Bec
 
 ## Types of platform feeders
 
+Handy with tools? [Build your own platform feeder](/diy/diy-platform-bird-feeder/) from cedar and screen.
+
 - **Hanging trays** suspended from a hook or branch
 - **Pole-mounted platforms**, sometimes with a roof
 - **Ground or low platforms** a few inches up, for ground feeders

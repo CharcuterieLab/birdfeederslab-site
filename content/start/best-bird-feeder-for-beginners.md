@@ -45,6 +45,8 @@ Start with [black oil sunflower](/foods/black-oil-sunflower/). It's the food tha
 
 ## What to add next
 
+Or make your own: see [DIY bird feeder ideas](/diy/diy-bird-feeder-ideas/).
+
 - **Second: a [suet feeder](/feeders/suet-feeders/).** Cheap and simple, it adds woodpeckers, nuthatches and wrens.
 - **Third: water.** A shallow birdbath brings in birds that never eat seed. See [water for birds](/start/water-for-birds/).
 - **Later:** a [finch feeder](/feeders/finch-feeders/) for goldfinches, a [platform feeder](/feeders/platform-feeders/) for ground birds, or a [window feeder](/feeders/window-feeders/) for close-up views.

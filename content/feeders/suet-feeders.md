@@ -29,6 +29,8 @@ See our [suet guide](/foods/suet/) for the full list. In most yards the regulars
 
 ## Beating starlings
 
+Make your own cakes with our [homemade suet recipe](/diy/homemade-suet-recipe/).
+
 See also [how to keep starlings off bird feeders](/problems/keep-starlings-off-bird-feeders/).
 
 Starlings arrive in groups and can strip a cake in an afternoon. Two fixes:
