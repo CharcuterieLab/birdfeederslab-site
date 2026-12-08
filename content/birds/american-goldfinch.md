@@ -17,7 +17,7 @@ Goldfinches are the bird many people put up their first finch feeder for. In sum
 
 - **Breeding males** (spring and summer): bright lemon yellow with a **black cap** and black wings with white bars
 - **Females**: duller yellow-olive below, olive above
-- **Winter birds**: both sexes turn **dull olive-brown or buffy**, with black wings and **pale wing bars**, often just a hint of yellow at the throat
+- **Winter birds**: both sexes turn **dull olive-brown or buffy**, with black wings and **pale wing bars**, often just a hint of yellow at the throat (see [yellow birds at the feeder](/birds/yellow-birds-at-feeders/))
 - A bouncing, roller-coaster flight with a *po-ta-to-chip* call
 
 ## Why they change color

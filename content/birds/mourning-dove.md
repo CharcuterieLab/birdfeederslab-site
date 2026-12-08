@@ -15,6 +15,8 @@ The soft, sad-sounding coo of the mourning dove is one of the most familiar soun
 
 ## How to identify a mourning dove
 
+In the South and Southwest, compare the [white-winged dove](/birds/white-winged-dove/), which has bold white wing stripes.
+
 - A slim, **soft tan-gray** body with a **small round head**
 - A **long, pointed tail** with white edges that flash in flight
 - **Black spots** on the wings

@@ -15,6 +15,8 @@ For a small bird, the Carolina wren has an enormous voice. Its ringing *teakettl
 
 ## How to identify a Carolina wren
 
+The smaller, plainer [house wren](/birds/house-wren/) visits in spring and summer.
+
 - **Rich rusty-brown** above, warm buff below
 - A long, bold **white eyebrow stripe**
 - A slightly **curved bill**

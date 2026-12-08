@@ -15,6 +15,8 @@ Blue jays are loud, clever and impossible to ignore. They're also some of the mo
 
 ## How to identify a blue jay
 
+Out West? Compare the [Steller's jay](/birds/stellers-jay/) and [California scrub-jay](/birds/california-scrub-jay/), or see [blue birds at the feeder](/birds/blue-birds-at-feeders/).
+
 - **Bright blue** crest, back, wings and tail
 - **White** face and underparts with a **black necklace**
 - Black bars and white spots on the wings and tail
@@ -28,6 +30,8 @@ Blue jays are loud, clever and impossible to ignore. They're also some of the mo
 4. **Acorns** and other nuts in the wild, plus insects, fruit and occasionally eggs
 
 ## Why jays take so much
+
+Their larger cousin, the [American crow](/birds/american-crow/), caches food the same way.
 
 A blue jay can carry several seeds or nuts at once in its throat and bill, then fly off to bury or hide them. They're **caching**, storing food to eat later. It looks greedy, but much of it is stored rather than eaten on the spot.
 

@@ -15,6 +15,8 @@ A flash of eastern bluebird blue on a gray winter day is one of the best rewards
 
 ## How to identify an eastern bluebird
 
+Other blue visitors: [blue birds at the feeder](/birds/blue-birds-at-feeders/).
+
 - **Males:** vivid **royal blue** head, back, wings and tail, a **rusty orange** throat and breast, and a white belly
 - **Females:** grayish above with **blue in the wings and tail** and a softer orange-brown breast
 - A round head, plump body and short, thin bill

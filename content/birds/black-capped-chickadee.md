@@ -40,6 +40,8 @@ Almost all of them: [tube feeders](/feeders/tube-feeders/), [hoppers](/feeders/h
 
 ## Surviving winter
 
+Winter chickadee flocks often include [golden-crowned kinglets](/birds/golden-crowned-kinglet/) and [brown creepers](/birds/brown-creeper/).
+
 Chickadees stay through brutal northern winters. They put on fat during the day and can lower their body temperature at night to save energy, roosting in tree cavities. High-fat foods at feeders help, which is why they're constant [winter feeding](/seasons/winter-bird-feeding/) visitors.
 
 ## How to attract chickadees

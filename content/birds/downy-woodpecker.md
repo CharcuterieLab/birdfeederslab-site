@@ -21,6 +21,8 @@ The downy woodpecker is the woodpecker most people see first. It's the smallest 
 
 ## Downy vs hairy woodpecker
 
+More look-alikes: [black and white birds at the feeder](/birds/black-and-white-birds-at-feeders/).
+
 The hairy woodpecker looks almost identical but is larger. The fastest check is the bill.
 
 | | Downy | Hairy |

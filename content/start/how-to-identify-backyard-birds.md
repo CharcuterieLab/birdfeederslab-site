@@ -62,6 +62,8 @@ Many birds are easier to hear than see. Learn a few common calls, such as the ch
 
 ## Tricky look-alikes at feeders
 
+Sort by color: [red](/birds/red-birds-at-feeders/), [yellow](/birds/yellow-birds-at-feeders/), [blue](/birds/blue-birds-at-feeders/), [black and white](/birds/black-and-white-birds-at-feeders/) and [small brown](/birds/small-brown-birds-at-feeders/) birds.
+
 - [House finch](/birds/house-finch/) vs. [purple finch](/birds/purple-finch/)
 - [Downy](/birds/downy-woodpecker/) vs. [hairy woodpecker](/birds/hairy-woodpecker/)
 - [Black-capped](/birds/black-capped-chickadee/) vs. [Carolina chickadee](/birds/carolina-chickadee/)

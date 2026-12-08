@@ -24,7 +24,7 @@ Despite its name, the American tree sparrow spends little time in trees. It nest
 
 ### Look-alikes
 
-The **chipping sparrow** also has a rusty cap, but it has a sharp black eye line, an all-dark bill and no breast spot, and it's mostly gone from the North in winter. The [song sparrow](/birds/song-sparrow/) has heavy streaks on its breast; the tree sparrow's breast is plain.
+The **[chipping sparrow](/birds/chipping-sparrow/)** also has a rusty cap, but it has a sharp black eye line, an all-dark bill and no breast spot, and it's mostly gone from the North in winter. The [song sparrow](/birds/song-sparrow/) has heavy streaks on its breast; the tree sparrow's breast is plain.
 
 ## What tree sparrows eat
 

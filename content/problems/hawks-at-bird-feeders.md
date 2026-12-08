@@ -17,8 +17,8 @@ One minute the feeder is busy; the next, every bird has vanished and a hawk is s
 
 Two hawks do most of the feeder hunting in North America:
 
-- **Cooper's hawk:** crow-sized, with a long, rounded tail, blue-gray back and orange-barred chest in adults. Common in towns and suburbs year-round.
-- **Sharp-shinned hawk:** a smaller look-alike, about jay-sized, with a square-tipped tail and a tiny head. More common at feeders in winter.
+- **[Cooper's hawk](/birds/coopers-hawk/):** crow-sized, with a long, rounded tail, blue-gray back and orange-barred chest in adults. Common in towns and suburbs year-round.
+- **[Sharp-shinned hawk](/birds/sharp-shinned-hawk/):** a smaller look-alike, about jay-sized, with a square-tipped tail and a tiny head. More common at feeders in winter.
 
 Young birds of both species are brown and streaky. Both hunt by surprise, flying low and fast around corners and through shrubs.
 

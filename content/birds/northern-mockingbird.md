@@ -21,7 +21,7 @@ If a bird in your yard sings a long string of different songs, repeating each ph
 - A thin dark bill and **pale yellow eye**
 - Often perches high on rooftops, wires and shrub tops
 
-Similar birds: the gray catbird is darker slate-gray with a black cap; the loggerhead shrike has a bold black mask and a hooked bill.
+Similar birds: the [gray catbird](/birds/gray-catbird/) is darker slate-gray with a black cap; the loggerhead shrike has a bold black mask and a hooked bill.
 
 ## The great mimic
 
