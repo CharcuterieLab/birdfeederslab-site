@@ -30,6 +30,8 @@ Crows are everywhere, from farm fields to city parking lots, and they're among t
 
 ## How smart are crows?
 
+More on this in [do birds recognize the person who feeds them?](/start/do-birds-recognize-the-person-who-feeds-them/)
+
 Very. Research has shown that crows:
 - **Recognize individual human faces** and remember people who threatened them, for years
 - **Use and even make simple tools**

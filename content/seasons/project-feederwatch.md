@@ -36,6 +36,8 @@ The annual participation fee is **$18 for US residents**. **Canadians** particip
 
 ## Why your counts matter
 
+FeederWatch also collects reports of unusual-looking birds; see [white birds at the feeder](/birds/white-birds-at-feeders-leucism-albinism/).
+
 FeederWatch data have helped scientists track:
 - Range expansions, such as **Carolina wrens** and **red-bellied woodpeckers** moving north
 - Disease outbreaks, such as **house finch eye disease** and **salmonella** in siskins (see [sick birds at your feeder](/problems/sick-birds-at-feeder/))

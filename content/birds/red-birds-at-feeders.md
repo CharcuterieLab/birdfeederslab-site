@@ -46,6 +46,8 @@ A tiny, streaky gray-brown finch with a **red forehead** and **black chin** is a
 
 ## Summer red birds
 
+Seeing a yellow cardinal or a white-patched bird? See [leucism vs. albinism](/birds/white-birds-at-feeders-leucism-albinism/).
+
 In spring and summer, **scarlet tanagers** (red with black wings) and **summer tanagers** (all red, no crest) may visit fruit or birdbaths in the East and South. **Vermilion flycatchers** appear in the Southwest.
 
 ## Questions

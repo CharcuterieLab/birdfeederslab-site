@@ -51,6 +51,8 @@ Water is hard to find when everything freezes, and birds still need to drink. A 
 
 ## Keep it clean
 
+Metal feeders are safe in winter, too: [can birds' feet freeze to metal perches?](/start/can-birds-feet-freeze-to-metal-perches/)
+
 Crowded winter feeders can spread disease. Keep cleaning every week or two, rake up hulls and spilled seed, and dry feeders fully before refilling. See [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 ## Winter feeder birds to expect

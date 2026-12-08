@@ -32,6 +32,8 @@ In the wild they eat insects, spiders and their eggs in summer, and seeds and be
 
 ## Why chickadees grab a seed and fly
 
+Chickadees also learn the people who feed them; see [do birds recognize the person who feeds them?](/start/do-birds-recognize-the-person-who-feeds-them/)
+
 Watch a chickadee and you'll see it take a single seed, fly to a branch, hold it with its feet and hammer it open. Chickadees also **cache** food, hiding seeds in bark crevices and other spots to eat later, and they're remarkably good at remembering where they put them.
 
 ## Feeders chickadees use

@@ -64,6 +64,8 @@ Our picks: [the best binoculars for bird watching](/best/binoculars-for-bird-wat
 
 ## Tricky look-alikes at feeders
 
+Seeing a white or patchy bird? See [leucism vs. albinism](/birds/white-birds-at-feeders-leucism-albinism/).
+
 Sort by color: [red](/birds/red-birds-at-feeders/), [yellow](/birds/yellow-birds-at-feeders/), [blue](/birds/blue-birds-at-feeders/), [black and white](/birds/black-and-white-birds-at-feeders/) and [small brown](/birds/small-brown-birds-at-feeders/) birds.
 
 - [House finch](/birds/house-finch/) vs. [purple finch](/birds/purple-finch/)

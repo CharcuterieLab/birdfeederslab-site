@@ -25,6 +25,8 @@ Similar birds: the [gray catbird](/birds/gray-catbird/) is darker slate-gray wit
 
 ## The great mimic
 
+Mockingbirds can also recognize individual people; see [do birds recognize the person who feeds them?](/start/do-birds-recognize-the-person-who-feeds-them/)
+
 Mockingbirds can learn **dozens of songs** from other birds, plus car alarms, squeaky gates and other sounds. Males keep adding new songs throughout their lives. Unmated males often **sing at night**, especially in spring and under streetlights.
 
 ## What mockingbirds eat

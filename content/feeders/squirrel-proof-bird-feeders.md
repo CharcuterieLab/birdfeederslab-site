@@ -15,6 +15,8 @@ sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feedin
 
 ## Weight-activated feeders
 
+Worried about metal perches in winter? They're safe: see [can birds' feet freeze to metal perches?](/start/can-birds-feet-freeze-to-metal-perches/)
+
 **How they work:** perches or an outer shroud are spring-loaded. A bird is too light to move them; a squirrel's weight pushes the shroud down and closes the ports.
 
 **Good for:** tube and hopper feeders for sunflower, safflower and mixes. Many let you adjust the closing weight, so you can also shut out heavier birds like grackles.

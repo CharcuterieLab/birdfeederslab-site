@@ -15,6 +15,8 @@ A pile of spilled seed under a feeder is a free buffet for rats and mice. Once t
 
 ## Signs of rodents under feeders
 
+Rodents under feeders can also draw snakes; see [do bird feeders attract snakes?](/problems/do-bird-feeders-attract-snakes/)
+
 - **Burrow holes** about 2 to 4 inches wide near the feeder, woodpile or foundation
 - **Runways** worn through grass
 - **Droppings** and gnawed hulls

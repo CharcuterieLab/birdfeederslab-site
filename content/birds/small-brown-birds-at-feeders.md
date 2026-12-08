@@ -15,6 +15,8 @@ sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.o
 
 ## Step 1: Look at the bill
 
+Bird looks oddly pale or patchy? See [leucism vs. albinism](/birds/white-birds-at-feeders-leucism-albinism/).
+
 - **Thick, cone-shaped** (seed-cracker): sparrows, finches, juncos
 - **Thin and pointed**: siskins, warblers
 - **Thin and curved**: wrens, creepers

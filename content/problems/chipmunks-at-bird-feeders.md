@@ -32,6 +32,8 @@ Chipmunks are cute, until one carries off a pound of seed a day and starts tunne
 
 ## Protect your patio and garden
 
+Chipmunks and mice can draw snakes too; see [do bird feeders attract snakes?](/problems/do-bird-feeders-attract-snakes/)
+
 - Keep **woodpiles, rock piles and dense ground cover** away from the house.
 - Use **gravel or hardware cloth** around foundations and patios where they burrow.
 - Plant bulbs in wire cages if chipmunks dig them up.
