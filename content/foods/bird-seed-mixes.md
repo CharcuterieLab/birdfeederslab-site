@@ -42,6 +42,8 @@ Birds at hanging feeders [flick filler out](/problems/birds-throwing-seed-out-of
 
 ## No-waste blends
 
+Our picks for seed and blends: [the best bird seed](/best/bird-seed/).
+
 "No-mess" or "no-waste" mixes use **hulled seeds** (sunflower chips, hulled millet, peanut pieces). They cost more per pound but leave no shells and almost no rejected seed. Good for decks and patios.
 
 ## When to skip mixes altogether

@@ -41,6 +41,8 @@ Different birds eat different foods, but you don't need a pantry full of them. T
 
 ## A simple three-food setup
 
+Which brands? See [the best bird seed](/best/bird-seed/).
+
 - A [hopper or tube feeder](/start/best-bird-feeder-for-beginners/) with **black oil sunflower**
 - A [suet feeder](/feeders/suet-feeders/) with **plain or peanut suet**
 - A little **white millet** on a low tray for ground birds

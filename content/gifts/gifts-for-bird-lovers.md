@@ -40,11 +40,11 @@ For anyone who complains about squirrels, this is the gift they'll thank you for
 
 ### A heated birdbath
 
-Open water in winter draws more birds than almost anything else. Learn what to look for in our [heated birdbath guide](/seasons/heated-birdbaths/). Check that the recipient has an outdoor outlet nearby.
+Open water in winter draws more birds than almost anything else. See our picks in [the best heated birdbaths](/best/heated-birdbaths/). Check that the recipient has an outdoor outlet nearby.
 
 ### A feeding station
 
-A sturdy pole with arms for several feeders and a baffle solves placement and squirrels at once. See [bird feeder poles](/feeders/bird-feeder-poles/) and [baffles](/feeders/bird-feeder-baffles/).
+A sturdy pole with arms for several feeders and a baffle solves placement and squirrels at once. See [the best bird feeder poles](/best/bird-feeder-poles/) and [the best squirrel baffles](/best/squirrel-baffles/).
 
 ## Small gifts and stocking stuffers
 
@@ -59,7 +59,7 @@ Every birder needs one for their region. Popular choices:
 
 ### A window feeder
 
-Cheap, giftable and perfect for apartments, kids and older relatives who want birds up close. See [window bird feeders](/feeders/window-feeders/) and [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/).
+Cheap, giftable and perfect for apartments, kids and older relatives who want birds up close. See [the best window bird feeders](/best/window-bird-feeders/) and [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/).
 
 ### Good seed
 

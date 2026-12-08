@@ -42,6 +42,8 @@ The standard is a **wire suet cage**. A cage with a **tail prop** (a longer back
 
 ## Stopping starlings
 
+Specific models: [the best suet feeders](/best/suet-feeders/).
+
 For more methods, see [how to keep starlings off bird feeders](/problems/keep-starlings-off-bird-feeders/).
 
 Starlings can't easily feed hanging upside down, so an **upside-down suet feeder**, open only on the bottom, lets woodpeckers, nuthatches and chickadees eat while starlings struggle.

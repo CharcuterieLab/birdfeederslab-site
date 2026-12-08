@@ -117,7 +117,7 @@ If you already own a Ring or Blink outdoor camera, this plastic feeder case lets
 1. **Check Wi-Fi at the feeder spot.** Walk out with your phone. If the signal is weak, add a mesh node or extender, or pick a feeder closer to the house.
 2. **Give the solar panel sun.** At least a few hours of direct sun a day keeps it charged.
 3. **Decide on subscriptions** before you buy, using the totals above.
-4. **Plan for squirrels.** A camera feeder is expensive bait. Hang it from a pole with a [baffle](/feeders/bird-feeder-baffles/), 10 feet from jump-off points. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+4. **Plan for squirrels.** A camera feeder is expensive bait. Hang it from a pole with a [baffle](/best/squirrel-baffles/), 10 feet from jump-off points. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 5. **Place it for the photos.** Facing away from the sun gives better light; a plain background, such as shrubs a few feet behind, makes birds pop. Follow the usual [placement rules](/start/where-to-put-a-bird-feeder/), including window safety.
 6. **Keep it clean.** Wipe the lens and clean the tray every week or two; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 

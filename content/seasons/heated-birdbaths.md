@@ -15,6 +15,8 @@ When everything freezes, birds still need to drink and keep their feathers clean
 
 ## Heated birdbath vs de-icer
 
+Ready to buy? See [the best heated birdbaths](/best/heated-birdbaths/).
+
 | | Heated birdbath | Birdbath de-icer |
 | --- | --- | --- |
 | What it is | A bath with a built-in heating element | A thermostatic heater that sits in your existing bath |

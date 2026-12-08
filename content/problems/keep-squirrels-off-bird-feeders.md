@@ -24,6 +24,8 @@ Get those four right and most yards are squirrel-free at that feeder.
 
 ## Choosing a baffle
 
+Specific models: [the best squirrel baffles](/best/squirrel-baffles/) and [the best bird feeder poles](/best/bird-feeder-poles/).
+
 | Baffle type | Where it goes | Notes |
 | --- | --- | --- |
 | Cylinder ("torpedo" or "stovepipe") | On the pole, below the feeder | Squirrels can't get a grip or reach around it; also stops [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) |

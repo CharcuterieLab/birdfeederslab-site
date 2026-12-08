@@ -15,6 +15,8 @@ Walk into any store and you'll see dozens of feeders. You don't need a fancy one
 
 ## The two best first feeders
 
+Our top pick in every type: [the best bird feeders](/best/bird-feeders/).
+
 ### Hopper feeder
 
 A [hopper feeder](/feeders/hopper-feeders/) is a house-shaped box with clear sides and a ledge where birds perch.

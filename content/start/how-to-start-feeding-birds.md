@@ -65,6 +65,8 @@ Dirty feeders spread disease. Clean seed and suet feeders every week or two, and
 
 ## What a beginner setup costs
 
+See [the best bird feeders](/best/bird-feeders/) and [the best bird seed](/best/bird-seed/) for specific picks.
+
 | Item | Typical cost |
 | --- | --- |
 | Hopper or tube feeder | $25 to $50 |

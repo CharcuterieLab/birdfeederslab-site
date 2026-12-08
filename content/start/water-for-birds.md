@@ -43,6 +43,8 @@ Birds notice moving water from a distance. A **dripper**, **bubbler** or small s
 
 ## Water in winter
 
+Our picks: [the best heated birdbaths](/best/heated-birdbaths/).
+
 Open water is scarce when everything freezes, and birds will flock to it.
 - A **[heated birdbath](/seasons/heated-birdbaths/)** keeps water from freezing.
 - A **de-icer** can sit in an existing bath.

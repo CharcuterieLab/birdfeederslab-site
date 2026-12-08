@@ -95,7 +95,7 @@ When a squirrel steps on the perch ring, a **battery-powered motor** spins it an
 ## How to make any squirrel-proof feeder work
 
 1. **Hang it with room around it.** Keep it at least 18 inches from anything a squirrel can stand on, and ideally 10 feet from trees, fences and roofs it could jump from.
-2. **Add a baffle** if it's on a pole; see [bird feeder baffles](/feeders/bird-feeder-baffles/).
+2. **Add a baffle** if it's on a pole; see [the best squirrel baffles](/best/squirrel-baffles/).
 3. **Use foods squirrels like less**, such as [safflower](/foods/safflower/).
 4. **Clean up spilled seed**, which draws squirrels, [chipmunks](/problems/chipmunks-at-bird-feeders/) and [rats](/problems/rats-under-bird-feeders/).
 5. **Bring feeders in at night** if [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) visit.
