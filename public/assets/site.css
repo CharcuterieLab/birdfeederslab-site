@@ -158,3 +158,12 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
 .hub-img img { aspect-ratio: 21 / 9; }
 .card img, .hub-card img { width: calc(100% + 40px); margin: -20px -20px 8px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px 16px 0 0; }
 .panel-img { width: calc(100% + 56px); margin: -28px -28px 18px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 20px 20px 0 0; display: block; }
+
+/* Best Picks: product cards and disclosure */
+.disclosure { font-size: 13.5px; color: var(--muted); margin: 0 0 14px; max-width: 860px; }
+.pick { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--white); border: 2px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 14px 0 6px; }
+.pick-badge { background: var(--blue); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; border-radius: 999px; padding: 4px 10px; }
+.pick-main { display: flex; flex-direction: column; flex: 1 1 260px; }
+.pick-name { font-size: 18px; }
+.pick-for { color: var(--muted); font-size: 14.5px; }
+.pick-btn { white-space: nowrap; }

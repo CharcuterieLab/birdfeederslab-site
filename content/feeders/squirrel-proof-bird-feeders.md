@@ -39,6 +39,8 @@ sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feedin
 
 ## Comparison
 
+Ready to buy? See [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/) for specific models.
+
 | Type | Stops squirrels | Lets larger birds feed | Maintenance |
 | --- | --- | --- | --- |
 | Weight-activated | Very well | Yes (adjustable) | Low |

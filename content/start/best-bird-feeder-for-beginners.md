@@ -45,6 +45,8 @@ Start with [black oil sunflower](/foods/black-oil-sunflower/). It's the food tha
 
 ## What to add next
 
+Want photos of every visitor? See [the best bird feeders with cameras](/best/bird-feeders-with-cameras/).
+
 Or make your own: see [DIY bird feeder ideas](/diy/diy-bird-feeder-ideas/).
 
 - **Second: a [suet feeder](/feeders/suet-feeders/).** Cheap and simple, it adds woodpeckers, nuthatches and wrens.

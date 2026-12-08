@@ -16,6 +16,9 @@ const BUILD_DATE = new Date().toISOString().slice(0, 10);
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const slugify = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const abs = (p) => site.url + p;
+// Amazon: links and buttons only render once site.amazonTag is set AND the product has a real ASIN.
+const ASIN_RE = /^[A-Z0-9]{10}$/;
+const amazonUrl = (asin) => (site.amazonTag && ASIN_RE.test(asin || '') ? `https://www.amazon.com/dp/${asin}?tag=${encodeURIComponent(site.amazonTag)}` : '');
 const fmtDate = (d) => {
   if (!d) return '';
   const [y, m, day] = d.split('-').map(Number);
@@ -44,6 +47,10 @@ function inline(s) {
   t = t.replace(/`([^`]+)`/g, '<code>$1</code>');
   t = t.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   t = t.replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
+  t = t.replace(/\[([^\]]+)\]\(amazon:([^)\s]*)\)/g, (_, txt, asin) => {
+    const u = amazonUrl(asin);
+    return u ? `<a href="${u}" rel="sponsored nofollow noopener" target="_blank">${txt}</a>` : txt;
+  });
   t = t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (_, txt, url) => {
     const ext = /^https?:\/\//.test(url) && !url.startsWith(site.url);
     return `<a href="${url}"${ext ? ' rel="noopener" target="_blank"' : ''}>${txt}</a>`;
@@ -60,6 +67,18 @@ function markdown(src) {
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (!line.trim()) { flush(); continue; }
+    const pk = line.match(/^::pick\s+(.*)$/);
+    if (pk) {
+      flush();
+      const o = {};
+      for (const part of pk[1].split(';')) {
+        const k = part.indexOf('=');
+        if (k > 0) o[part.slice(0, k).trim()] = part.slice(k + 1).trim();
+      }
+      const u = amazonUrl(o.asin);
+      out.push(`<div class="pick"${ASIN_RE.test(o.asin || '') ? '' : ' data-asin-missing="1"'}>${o.badge ? `<span class="pick-badge">${esc(o.badge)}</span>` : ''}<div class="pick-main"><strong class="pick-name">${esc(o.name || '')}</strong>${o.for ? `<span class="pick-for">${inline(o.for)}</span>` : ''}</div>${u ? `<a class="btn btn-orange pick-btn" href="${u}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a>` : ''}</div>`);
+      continue;
+    }
     const h = line.match(/^(#{2,4})\s+(.*)$/);
     if (h) {
       flush();
@@ -274,6 +293,7 @@ function renderArticle(p) {
   ${crumbHtml(items)}
   <h1>${esc(pageTitle(p))}</h1>
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
+  ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
   ${p.image ? `<figure class="hero-img"><img src="${p.image}" alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}

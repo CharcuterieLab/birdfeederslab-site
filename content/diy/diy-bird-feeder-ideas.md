@@ -28,6 +28,8 @@ Homemade feeders are fun, cheap and a great way to get kids interested in birds.
 
 ## Make-and-give
 
+Shopping instead? See our [gift guide for bird lovers](/gifts/gifts-for-bird-lovers/).
+
 8. **[Bird seed wreath](/diy/bird-seed-wreath/)**: seed packed in a Bundt pan and tied with a burlap bow.
 9. **Teacup feeder**: an old teacup and saucer glued together with outdoor-rated, waterproof adhesive, hung by the handle and filled with seed or suet.
 10. **[Homemade suet cakes](/diy/homemade-suet-recipe/)**: wrapped in wax paper with a ribbon.

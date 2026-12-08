@@ -44,6 +44,8 @@ If a hawk has made your yard a regular stop, **take feeders down for one to two 
 
 ## Enjoy the show
 
+Good binoculars help; see [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
 Many people come to appreciate their resident hawk. A Cooper's hawk sitting quietly in a tree is a chance to see a top predator up close. Keep a camera or binoculars handy.
 
 ## Questions

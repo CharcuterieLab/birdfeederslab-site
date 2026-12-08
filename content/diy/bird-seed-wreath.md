@@ -43,6 +43,8 @@ A bird seed wreath looks beautiful on a fence or gate and feeds birds for weeks.
 
 ## Make it a gift
 
+More ideas: [gifts for bird lovers](/gifts/gifts-for-bird-lovers/).
+
 - Wrap the dry wreath in **cellophane** with a ribbon.
 - Add a tag with the birds it attracts and a note: "Hang outside. Remove the ribbon when the seed is gone."
 - Pair it with a bag of seed or a set of [bird seed ornaments](/diy/bird-seed-ornaments/).

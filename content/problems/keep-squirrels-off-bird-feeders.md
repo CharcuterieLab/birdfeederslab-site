@@ -42,6 +42,8 @@ Small yards often have no spot far enough from everything. Options:
 
 ## Squirrel-resistant feeders
 
+Our research-based picks: [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
 - **Weight-activated feeders**: a squirrel's weight on the perch or shroud closes the ports. These are among the most effective designs on the market.
 - **Caged feeders**: an outer cage lets small birds through but keeps squirrels (and larger birds) out. Squirrels with patience sometimes reach in.
 - **Spinning feeders**: a motor spins the perch ring under a squirrel's weight. Effective and entertaining, but they need batteries or charging.

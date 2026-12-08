@@ -24,6 +24,8 @@ const errors = [];
 const warnings = [];
 const titles = new Map();
 const noLab = [];
+let picksWaiting = 0;
+const pagesWaiting = new Set();
 
 const urlOf = (f) => {
   const rel = path.relative(DIST, f).split(path.sep).join('/');
@@ -57,6 +59,11 @@ for (const f of files) {
   for (const m of html.matchAll(/(?:href|src)="(\/[^"]*)"/g)) {
     if (!exists(m[1])) errors.push(`${url}: broken internal link ${m[1]}`);
   }
+  const waiting = (html.match(/data-asin-missing="1"/g) || []).length;
+  if (waiting) { picksWaiting += waiting; pagesWaiting.add(url); }
+  for (const m of html.matchAll(/<a [^>]*href="https:\/\/www\.amazon\.[^"]+"[^>]*>/g)) {
+    if (!/rel="[^"]*sponsored/.test(m[0])) errors.push(`${url}: Amazon link without rel="sponsored"`);
+  }
   for (const m of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
     try { JSON.parse(m[1]); } catch { errors.push(`${url}: invalid JSON-LD`); }
   }
@@ -69,6 +76,10 @@ for (const f of files) {
 }
 
 console.log(`Checked ${files.length} pages.`);
+if (picksWaiting) {
+  const msg = `${picksWaiting} product pick(s) on ${pagesWaiting.size} page(s) need an Amazon ID (ASIN); their buttons stay hidden until then.`;
+  if (site.amazonTag) warnings.push(msg); else console.log(`note: ${msg} Buttons also need amazonTag in src/data/site.json.`);
+}
 
 for (const w of warnings) console.log(`warning: ${w}`);
 if (errors.length) {

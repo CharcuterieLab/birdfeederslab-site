@@ -56,6 +56,8 @@ Many birds are easier to hear than see. Learn a few common calls, such as the ch
 
 ## Gear for beginners
 
+Our picks: [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
 - **Binoculars**: an 8x42 pair is a good all-around choice.
 - **A regional field guide** for the East or West, with illustrations of each species.
 - **A notebook** by the window to jot down marks and behavior.

@@ -25,6 +25,8 @@ Feeders placed very close to windows reduce the risk of serious collisions, beca
 
 ## Birds that use window feeders
 
+Want photos too? Compare [bird feeders with cameras](/best/bird-feeders-with-cameras/).
+
 - **[Chickadees](/birds/black-capped-chickadee/)** and **[titmice](/birds/tufted-titmouse/)**, often first to arrive
 - **[Nuthatches](/birds/white-breasted-nuthatch/)**
 - **[House finches](/birds/house-finch/)** and **[goldfinches](/birds/american-goldfinch/)**

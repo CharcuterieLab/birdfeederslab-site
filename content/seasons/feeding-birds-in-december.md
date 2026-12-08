@@ -32,6 +32,8 @@ Across much of the US and southern Canada:
 
 ## December to-do list
 
+Shopping for someone? See our [gift guide for bird lovers](/gifts/gifts-for-bird-lovers/).
+
 Holiday projects for the birds: decorate a [Christmas tree for the birds](/diy/christmas-tree-for-birds/), make [bird seed ornaments](/diy/bird-seed-ornaments/) or give a [bird seed wreath](/diy/bird-seed-wreath/).
 
 1. Switch feeders to winter foods if you haven't.
