@@ -15,6 +15,8 @@ A baffle is the single most effective squirrel-stopper you can buy. It isn't cle
 
 ## Types of baffles
 
+Want to build one? See the [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
+
 | Type | Where it goes | Stops | Notes |
 | --- | --- | --- | --- |
 | Cylinder ("torpedo," "stovepipe") | On the pole, below the feeder | Squirrels and raccoons | Hard to grip or reach around |
@@ -32,6 +34,8 @@ A baffle has to be **wider than a squirrel can reach around**. Small decorative 
 - **Dome baffles**: directly above a hanging feeder, wide enough to overhang it.
 
 ## The 10-foot rule
+
+Why 10 feet and not 7? See [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
 
 A baffle is useless if a squirrel can jump past it. Keep the pole about **10 feet from trees, fences, roofs, decks and anything else squirrels launch from**. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 

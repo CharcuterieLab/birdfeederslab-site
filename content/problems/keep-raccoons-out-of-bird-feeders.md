@@ -23,6 +23,8 @@ If your feeder is empty in the morning, knocked down or pried open, and squirrel
 
 ## How to keep raccoons out of feeders
 
+A stovepipe baffle stops raccoons too: [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
+
 1. **Mount feeders on a pole with a cylinder baffle.** Raccoons can wrap around small cone baffles. A **cylinder (stovepipe) baffle at least 24 inches long** and 6 to 8 inches wide, mounted about 4 feet up, stops most of them. See [bird feeder baffles](/feeders/bird-feeder-baffles/).
 2. **Place the pole well away from launch points:** at least 10 feet from trees, fences, decks and roofs.
 3. **Choose a sturdy pole.** Raccoons can bend thin shepherd's hooks. A heavy [feeder pole](/feeders/bird-feeder-poles/) 1 inch or more in diameter holds up.

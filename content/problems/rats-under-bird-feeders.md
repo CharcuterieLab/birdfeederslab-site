@@ -37,6 +37,8 @@ If the problem is bad, take feeders down for **two to three weeks**. Rodents wil
 
 ## Why not use rat poison?
 
+Feeding squirrels on purpose can feed rats too; see [diversion feeders](/problems/feeding-squirrels-away-from-bird-feeders/).
+
 Rodenticides don't stop at rats. Hawks, owls, foxes, cats and dogs that eat poisoned rodents can be poisoned too. Snap traps in covered boxes, placed where birds and pets can't reach, are a safer option if you must trap.
 
 ## Health precautions

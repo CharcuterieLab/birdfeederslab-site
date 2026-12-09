@@ -28,6 +28,8 @@ Dense evergreens, a hedge or even a brush pile make good cover.
 
 ## Rule 3: About 5 feet off the ground
 
+Squirrel distances explained: [the 5-7-9 rule](/problems/5-7-9-rule-squirrels/).
+
 No tree? See [how to hang a bird feeder without a tree](/start/how-to-hang-a-bird-feeder-without-a-tree/). Short on space? See [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/).
 
 A feeder roughly at eye level, about 5 feet up, is easy to fill and out of reach of a squirrel jumping from the ground. On a pole, this also leaves room for a [baffle](/problems/keep-squirrels-off-bird-feeders/) underneath.

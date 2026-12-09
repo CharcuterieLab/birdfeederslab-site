@@ -36,6 +36,8 @@ Shopping instead? See our [gift guide for bird lovers](/gifts/gifts-for-bird-lov
 
 ## Weekend builds
 
+Squirrel trouble? Build a [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
+
 11. **[Wooden platform feeder](/diy/diy-platform-bird-feeder/)**: a cedar tray with a screen bottom.
 12. **Log suet feeder**: a 12- to 18-inch log with 1.5-inch holes drilled into it, packed with suet or peanut butter mix and hung with an eye hook.
 

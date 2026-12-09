@@ -94,6 +94,8 @@ When a squirrel steps on the perch ring, a **battery-powered motor** spins it an
 
 ## How to make any squirrel-proof feeder work
 
+Skip the hacks that harm birds: [squirrel deterrents that don't work](/problems/squirrel-deterrents-that-dont-work/).
+
 And no, metal perches won't freeze to birds' feet in winter; see [the metal perch myth](/start/can-birds-feet-freeze-to-metal-perches/).
 
 1. **Hang it with room around it.** Keep it at least 18 inches from anything a squirrel can stand on, and ideally 10 feet from trees, fences and roofs it could jump from.

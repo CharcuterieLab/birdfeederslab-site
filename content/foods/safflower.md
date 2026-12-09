@@ -24,6 +24,8 @@ Safflower is the seed people switch to when their feeders are being emptied by t
 
 ## Birds and animals that usually avoid it
 
+Comparing squirrel-deterring foods? See [does hot pepper bird seed keep squirrels away?](/problems/does-hot-pepper-bird-seed-keep-squirrels-away/)
+
 - **Common grackles, starlings and house sparrows** tend to pass it by, which is why safflower is a favorite fix for bully birds such as [starlings](/problems/keep-starlings-off-bird-feeders/) and [grackles](/problems/keep-grackles-off-bird-feeders/).
 - **Squirrels** often leave it alone, especially when other food is around. Some squirrels learn to eat it, so treat safflower as a helper, not a guarantee. A baffle is still the reliable fix; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 

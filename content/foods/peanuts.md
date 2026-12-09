@@ -46,6 +46,8 @@ Peanuts are one of the most energy-packed foods you can offer, and some of the m
 
 ## Squirrels
 
+Some people give squirrels their own peanuts; see [feeding squirrels away from bird feeders](/problems/feeding-squirrels-away-from-bird-feeders/).
+
 Squirrels love peanuts more than almost anything. Put peanut feeders on a baffled pole away from launch points; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
 ## Questions

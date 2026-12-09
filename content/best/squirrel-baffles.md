@@ -55,6 +55,8 @@ If your feeder hangs from a tree, a **dome baffle** above it stops squirrels fro
 
 ## How to install a baffle so it works
 
+Squirrels still getting up? See [how to stop squirrels climbing a feeder pole](/problems/stop-squirrels-climbing-bird-feeder-pole/), or build a [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
+
 1. **Height:** the bottom of a pole baffle should be about **4 to 5 feet** off the ground.
 2. **Distance:** keep the pole about **10 feet** from trees, fences, roofs and decks.
 3. **Check from the squirrel's view:** look for any branch, chair or railing within jumping range.

@@ -36,6 +36,8 @@ Other options for yards without trees: [how to hang a bird feeder without a tree
 
 ## Where to put the pole
 
+How far is far enough? See [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
+
 Follow the placement rules in [where to put a bird feeder](/start/where-to-put-a-bird-feeder/): visible from a window, about **10 feet** from cover and from anything a squirrel can jump from, and away from the 3-to-30-foot window collision zone.
 
 ## Setting it up

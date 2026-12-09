@@ -51,6 +51,8 @@ Ready to buy? See [the best squirrel-proof bird feeders](/best/squirrel-proof-bi
 
 ## Make any feeder harder to raid
 
+Feeder already gnawed? See [squirrels chewing bird feeders](/problems/squirrels-chewing-bird-feeders/).
+
 1. **Placement first**: a pole about 10 feet from launch points, with a [baffle](/feeders/bird-feeder-baffles/) below. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 2. **Metal parts**: squirrels chew thin plastic.
 3. **Less appealing food**: [safflower](/foods/safflower/), [nyjer](/foods/nyjer/) and hot pepper seed.

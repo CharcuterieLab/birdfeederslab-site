@@ -15,6 +15,8 @@ Squirrels are athletic, patient and smart, and most "squirrel-proof" gadgets onl
 
 ## The setup that stops most squirrels
 
+Where the distances come from: [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
+
 1. **A smooth metal pole**, not a tree branch, fence or shepherd's hook attached to a deck rail.
 2. **About 10 feet from any launch point**: trees, branches, fences, roofs, decks, sheds and even patio furniture. Squirrels can leap a long way sideways, and they'll find the one branch you didn't notice.
 3. **A baffle on the pole below the feeder**, with its top about 4 to 5 feet off the ground so a squirrel can't jump over it from below.
@@ -56,23 +58,31 @@ Chipmunks too? The same pole-and-baffle setup works; see [chipmunks at bird feed
 
 ## Food squirrels like less
 
+How well does hot pepper really work? See [does hot pepper bird seed keep squirrels away?](/problems/does-hot-pepper-bird-seed-keep-squirrels-away/)
+
 - **[Safflower](/foods/safflower/)**: many squirrels ignore it, though some learn to eat it.
-- **Hot pepper (capsaicin) seed and suet**: birds don't sense capsaicin the way mammals do, so they eat it while squirrels find it unpleasant.
+- **Hot pepper (capsaicin) seed and suet**: birds don't sense capsaicin the way mammals do, so they eat it while many squirrels find it unpleasant. Results are mixed: hungry squirrels can adapt.
 - **[Nyjer](/foods/nyjer/)**: squirrels mostly leave it alone.
 
 Peanuts, corn and sunflower are squirrel favorites; keep those behind a baffle.
 
 ## The decoy option
 
+Full guide: [feeding squirrels away from bird feeders](/problems/feeding-squirrels-away-from-bird-feeders/).
+
 Some people give squirrels their own feeder of corn and peanuts on the far side of the yard. It can reduce pressure on bird feeders, but it also feeds more squirrels. Use it alongside a baffle, not instead of one.
 
 ## What not to do
+
+More myths: [squirrel deterrents that don't work](/problems/squirrel-deterrents-that-dont-work/).
 
 - **Don't grease poles** or use sticky products. They can harm squirrels and coat birds' feathers.
 - **Don't use poison or traps** that aren't legal and humane where you live.
 - **Don't count on a gadget alone** if the feeder is within jumping distance of a tree.
 
 ## Troubleshooting
+
+Related fixes: [squirrels climbing the pole](/problems/stop-squirrels-climbing-bird-feeder-pole/), [squirrels chewing feeders](/problems/squirrels-chewing-bird-feeders/) and [feeders emptied overnight](/problems/flying-squirrels-at-bird-feeders/).
 
 - **Squirrel still getting on?** Watch from inside to find the launch point. It's usually a branch overhead, a fence rail or the baffle being too low.
 - **Squirrel climbing past the baffle?** It's too small, too low or mounted too far below the feeder.
@@ -86,7 +96,7 @@ Weight-activated feeders are the most reliable designs, but the best "feeder" is
 
 ### Does cayenne pepper keep squirrels away?
 
-Hot pepper seed and suet do deter many squirrels, and birds eat them without trouble. Buy products made for birds rather than sprinkling powder yourself.
+Hot pepper seed and suet can deter some squirrels, though hungry ones may eat it anyway. Birds eat it without trouble at normal strengths. Buy products made for birds rather than sprinkling powder yourself.
 
 ### Can squirrels climb a metal pole?
 
