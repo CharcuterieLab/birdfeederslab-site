@@ -1,71 +1,86 @@
 ---
-title: "Platform Bird Feeders: The Open Tray That Feeds the Most Species"
-h1: "Platform bird feeders"
-card: "Platform (tray) feeders"
-description: "How platform and tray bird feeders work, which birds use them, what food to offer, hanging vs ground-level trays, and how to keep them clean and dry."
+title: "Platform Feeders: The Tray That Feeds the Most Birds"
+h1: "Platform feeders"
+card: "Platform feeders"
+description: "Platform and tray feeders explained: why they attract the most species, how height changes which birds come, screened bottoms, and the cleaning they need."
 imageAlt: "Illustration: a cardinal, dove and junco feeding on a platform tray feeder"
 cluster: types
-updated: 2026-12-01
-answer: "A platform feeder is an open tray, hung, pole-mounted or set low near the ground, that almost any bird can use, including cardinals, doves, jays, juncos and sparrows. It holds seed, peanuts, fruit and mealworms. The trade-off is exposure: seed gets wet and bully birds and squirrels have easy access, so pick one with a mesh floor and refill in small amounts."
-facts: Best for=Cardinals, doves, juncos, jays | Foods=Seed, peanuts, fruit, mealworms | Must have=Mesh or drainage floor | Downside=Wet seed, easy for squirrels | Clean=Often
-related: /feeders/hopper-feeders/, /birds/mourning-dove/, /foods/white-proso-millet/, /start/how-to-clean-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "A platform (tray) feeder is an open tray of food. Cornell says it attracts the widest variety of seed-eating birds, from cardinals and jays to doves, juncos and sparrows, but it's also the most open to squirrels, rain and bully birds. Height decides who comes: low trays draw ground birds, raised ones draw tube and hopper birds. Choose a screened bottom, put out about two days' food at a time, and clean it more often than any other feeder."
+facts: Attracts=The most species | Low trays=Doves, juncos, towhees, sparrows | Raised trays=Cardinals, jays, finches | Must have=Screened bottom | Clean=Every couple of days' refill
+related: /feeders/hopper-feeders/, /birds/mourning-dove/, /feeders/which-birds-use-which-feeder/, /start/how-to-clean-a-bird-feeder/
+sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder; University of Florida EDIS: Attracting Birds to Your Backyard Feeder (UW192)|https://edis.ifas.ufl.edu/publication/UW192; Mississippi State Extension: How to Choose a Bird Feeder|https://extension.msstate.edu/blogs/extension-for-real-life/how-choose-bird-feeder; Cornell Lab of Ornithology: How to Clean Your Bird Feeder|https://allaboutbirds.org/news/how-to-clean-your-bird-feeder
+labnote: "The University of Florida flags platform feeders as the type most often linked to disease spread in studies, because droppings collect on the tray and mix with the food. A screened bottom that rain can wash through is the simplest fix."
 ---
-The platform feeder is the simplest feeder there is: a flat tray with a rim. Because birds can land anywhere and face the food, it draws the widest variety of species of any feeder type.
+If you want to see the most kinds of birds, a platform feeder is the place to start. It's also the feeder that needs the most care.
+
+::diagram src=/images/diagrams/platform-feeder-heights.png; alt=Diagram: three platform feeder heights, a ground tray for doves and juncos, a low platform for sparrows and cardinals, and a pole platform for cardinals, jays and finches, with a close-up of a screened bottom; caption=Platform height decides who comes. Free to share with a link back.
 
 ## Types of platform feeders
 
-Handy with tools? [Build your own platform feeder](/diy/diy-platform-bird-feeder/) from cedar and screen.
+- **Ground trays:** low frames with a mesh bottom, a few inches up.
+- **Low platforms:** on short legs, a foot or two off the ground.
+- **Pole or post platforms:** at feeder height, often with a baffle.
+- **Hanging trays:** suspended from a hook or under another feeder.
+- **Covered platforms:** with a roof to keep off some rain.
 
-- **Hanging trays** suspended from a hook or branch
-- **Pole-mounted platforms**, sometimes with a roof
-- **Ground or low platforms** a few inches up, for ground feeders
-- **Fly-through feeders**: a roofed platform birds can walk or fly straight through
+Build one yourself: see the [DIY platform bird feeder](/diy/diy-platform-bird-feeder/).
 
-## Birds that use platform feeders
+## Height decides who comes
 
-- **[Northern cardinals](/birds/northern-cardinal/)**, which prefer to face their food
-- **[Mourning doves](/birds/mourning-dove/)**
-- **[Dark-eyed juncos](/birds/dark-eyed-junco/)** and native sparrows, on low trays
-- **[Blue jays](/birds/blue-jay/)**
-- **Grosbeaks**, chickadees, titmice and nuthatches
-- **[Bluebirds](/birds/eastern-bluebird/)** and **[robins](/birds/american-robin/)**, for mealworms and fruit
+The University of Florida notes platforms close to the ground attract doves, juncos, blackbirds, towhees and sparrows, while higher platforms attract many of the birds that visit tube and hopper feeders.
+
+| Bird | Low tray | Raised platform |
+| --- | --- | --- |
+| [Mourning dove](/birds/mourning-dove/) | Regularly | Regularly |
+| [Dark-eyed junco](/birds/dark-eyed-junco/), native sparrows | Regularly | Sometimes |
+| [Northern cardinal](/birds/northern-cardinal/) | Regularly | Regularly |
+| [Blue jay](/birds/blue-jay/) | Regularly | Regularly |
+| Chickadees, titmice, finches | Sometimes | Regularly |
+| [American robin](/birds/american-robin/), [eastern bluebird](/birds/eastern-bluebird/) | With fruit or mealworms | With fruit or mealworms |
+| House sparrows, starlings, grackles | Regularly (the downside) | Regularly |
+
+Full comparison: [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 
 ## What to put on a platform
 
-- **[Black oil sunflower](/foods/black-oil-sunflower/)** or a [good mix](/foods/bird-seed-mixes/)
-- **[White proso millet](/foods/white-proso-millet/)** on low trays
-- **[Peanuts](/foods/peanuts/)** for jays and woodpeckers
-- **[Mealworms](/foods/mealworms/)**, fruit and suet nuggets
+- **[Black oil sunflower](/foods/black-oil-sunflower/)** for the widest range of birds
+- **[White proso millet](/foods/white-proso-millet/)** on low trays for juncos and sparrows
+- **[Peanuts](/foods/peanuts/)** in the shell for jays
+- **[Mealworms](/foods/mealworms/)** and fruit for bluebirds and robins
+- **A good [seed mix](/foods/bird-seed-mixes/)**; platforms are the one place mixes work well, since ground birds clean up what others leave
 
 ## Keep it dry and clean
 
-Open trays collect rain, snow and droppings, so:
-1. Choose a **fine mesh or perforated floor** that drains.
-2. Add a **roof** if you can.
-3. Put out **only what birds eat in a day**.
-4. **Scrub and dry** the tray often; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
+Cornell's advice:
+
+1. **Choose a screened bottom**, not solid wood, so water drains.
+2. **Offer about two days' food at a time**, then shake out old seed and hose the tray before refilling.
+3. **Wash it with a dilute bleach solution** every couple of weeks.
+
+Wet seed sprouts and molds on a solid tray within days. Full steps: [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 ## The downsides
 
-- **Bully birds and squirrels** get easy access. A tray behind a baffle on a pole helps; caged trays exist too.
-- **Wet seed spoils fast** without drainage.
-- **Ground trays attract [rodents](/problems/rats-under-bird-feeders/)** if seed sits overnight.
+- **Squirrels, chipmunks, raccoons and deer** can all reach most platforms. Cornell recommends a baffle on the support.
+- **Bully birds:** pigeons, starlings, house sparrows and grackles can crowd out other species.
+- **Rodents:** leftover seed draws [rats and mice](/problems/rats-under-bird-feeders/). Feed only what's eaten in a day or two.
+- **Disease:** droppings mix with food more easily than on tubes or hoppers.
 
 ## Platform vs hopper
 
-A [hopper](/feeders/hopper-feeders/) keeps seed dry and dispenses it slowly; a platform is more open and welcoming but needs more attention. Many yards use both.
+A platform draws more species; a [hopper](/feeders/hopper-feeders/) keeps seed drier and needs less cleaning. Many yards use a hopper for daily feeding and a small tray for treats.
 
 ## Questions
 
-### What birds like platform feeders?
+### What birds use platform feeders?
 
-Cardinals, doves, juncos, sparrows, jays, grosbeaks and many others. It's the most inclusive feeder type.
+The widest range of any feeder: cardinals, jays, doves, juncos, sparrows, finches and, with the right food, robins and bluebirds.
 
-### How do you keep squirrels off a platform feeder?
+### How high should a platform feeder be?
 
-Mount it on a pole with a baffle, about 10 feet from launch points.
+Low for ground birds, about 5 feet on a baffled pole for cardinals, jays and finches.
 
-### Should a platform feeder have a roof?
+### Do platform feeders attract squirrels?
 
-A roof keeps seed drier and lasts longer, though birds use open trays happily.
+Yes, more than any other type. A baffled pole 8 to 10 feet from launch points is the best defense.

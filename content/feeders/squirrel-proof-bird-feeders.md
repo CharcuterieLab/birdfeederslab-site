@@ -1,72 +1,78 @@
 ---
-title: "Squirrel-Proof Bird Feeders: How Each Type Works (and Where It Fails)"
+title: "Squirrel-Proof Bird Feeders: How Each Type Works"
 h1: "Squirrel-proof bird feeders"
-card: "Squirrel-proof feeders explained"
-description: "How squirrel-proof bird feeders work: weight-activated, caged and spinning designs, where each one fails, and how to make any feeder harder to raid."
+card: "Squirrel-proof feeders"
+description: "How weight-activated, caged and spinning squirrel-proof feeders work, where each fails, and how to hang them so squirrels can't win."
 imageAlt: "Illustration: a squirrel on a weight-activated feeder with its ports closed"
 cluster: types
-updated: 2026-12-01
-answer: "Squirrel-proof feeders use one of three tricks: weight-activated perches or shrouds that close the ports under a squirrel's weight, outer cages that let small birds in but keep squirrels out, or motorized perches that spin squirrels off. Weight-activated designs are usually the most reliable. None is foolproof, and every one works better on a baffled pole away from launch points."
-facts: Types=Weight-activated, caged, spinning | Most reliable=Weight-activated | Weak point=Placement near launch points | Pair with=Pole and baffle | Material=Metal, not thin plastic
-related: /problems/keep-squirrels-off-bird-feeders/, /feeders/bird-feeder-baffles/, /feeders/bird-feeder-poles/, /foods/safflower/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Squirrel-proof feeders use one of three tricks: weight-activated feeders close their ports when a squirrel's weight pulls a shroud down, caged feeders keep squirrels (and big birds) at arm's length, and motorized spinners fling squirrels off. All three work much better when hung 8 to 10 feet from anything a squirrel can jump from, and none of them stop a squirrel that can drop onto the roof from a branch. Metal parts matter: squirrels chew plastic."
+facts: Weight-activated=Ports close under a squirrel's weight | Caged=Small birds only | Spinner=Motor flings squirrels off | Still need=8 to 10 ft from launch points | Look for=Metal lid, ports and shroud
+related: /problems/keep-squirrels-off-bird-feeders/, /feeders/bird-feeder-baffles/, /feeders/which-birds-use-which-feeder/, /best/squirrel-proof-bird-feeders/
+sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder; National Wildlife Federation: Thwarting Backyard Squirrels|https://nwf.org/Magazines/National-Wildlife/2013/OctNov/Animals/Thwarting-Backyard-Squirrels; Audubon: How to Stop Squirrels From Raiding Your Bird Feeders (2025)|https://www.audubon.org/magazine/how-stop-squirrels-raiding-your-bird-feeders; Nebraska Extension: Preventing Conflicts With Tree Squirrels|https://newsroom.unl.edu/announce/stories/64541
+labnote: "Nebraska Extension makes the point every squirrel-proof feeder box leaves out: hungry squirrels find ways into feeders designed to keep them out. The feeder is the second line of defense; placement is the first."
 ---
-"Squirrel-proof" is a promise no feeder fully keeps. But some designs do a much better job than others, and knowing how each works tells you which fits your yard.
+"Squirrel-proof" is a promise no feeder can fully keep. But the right design, in the right spot, comes close.
+
+::diagram src=/images/diagrams/squirrel-proof-feeder-types.png; alt=Diagram: how three squirrel-proof feeders work, a weight-activated feeder whose shroud closes the ports, a caged feeder that lets small birds through, and a motorized spinner; caption=How squirrel-proof feeders work. Free to share with a link back.
 
 ## Weight-activated feeders
 
-Worried about metal perches in winter? They're safe: see [can birds' feet freeze to metal perches?](/start/can-birds-feet-freeze-to-metal-perches/)
+A spring-loaded outer shroud or perch bar sits around the tube. When something heavy, like a squirrel, grabs it, the shroud slides down and covers the ports. Birds are too light to trigger it.
 
-**How they work:** perches or an outer shroud are spring-loaded. A bird is too light to move them; a squirrel's weight pushes the shroud down and closes the ports.
-
-**Good for:** tube and hopper feeders for sunflower, safflower and mixes. Many let you adjust the closing weight, so you can also shut out heavier birds like grackles.
-
-**Where they fail:** if a squirrel hangs from the roof or reaches from a nearby surface without putting weight on the perch. Place them where squirrels can't do that.
+- **Strengths:** the most popular design, works for cardinals and small birds, no power needed.
+- **Weak spots:** a squirrel hanging from the roof or lid without touching the shroud; springs set too stiff; plastic lids that get chewed.
+- **Tip:** many let you adjust the weight setting, which can also keep out grackles and pigeons.
 
 ## Caged feeders
 
-**How they work:** a wire cage around a tube or tray lets small birds through the gaps and keeps squirrels and larger birds out.
+An outer wire cage surrounds a tube. Small birds slip through the gaps; squirrels can't reach the seed.
 
-**Good for:** chickadees, titmice, finches, nuthatches, and keeping starlings and grackles off.
-
-**Where they fail:** determined squirrels sometimes reach a paw through the cage, and cardinals, jays and other larger birds you may want are shut out too.
+- **Strengths:** also blocks [grackles](/problems/keep-grackles-off-bird-feeders/), doves and other big birds; simple and durable.
+- **Weak spots:** blocks cardinals and jays too; patient squirrels sometimes reach in; small squirrels and chipmunks can squeeze through wide cages.
+- **Cornell** suggests caged tube designs where squirrels are a problem.
 
 ## Spinning (motorized) feeders
 
-**How they work:** a battery-powered motor spins the perch ring when a squirrel's weight triggers it, flinging the squirrel off.
+A battery motor spins the perch ring when a squirrel's weight lands on it.
 
-**Good for:** persistent squirrels, and they're undeniably entertaining.
-
-**Where they fail:** they need charging or batteries, and electronics can fail in harsh weather.
+- **Strengths:** very effective and entertaining.
+- **Weak spots:** batteries or charging; more parts to fail in cold or wet weather; usually the priciest.
 
 ## Comparison
 
-Ready to buy? See [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/) for specific models.
+| Design | Stops squirrels | Cardinals can use it | Blocks big bully birds | Upkeep |
+| --- | --- | --- | --- | --- |
+| Weight-activated | Excellent | Yes | Some (adjustable) | Low |
+| Caged | Good | No | Yes | Low |
+| Spinning | Excellent | Yes | No | Medium |
 
-| Type | Stops squirrels | Lets larger birds feed | Maintenance |
-| --- | --- | --- | --- |
-| Weight-activated | Very well | Yes (adjustable) | Low |
-| Caged | Fairly well | No | Low |
-| Spinning | Very well | Yes | Batteries or charging |
+For brands and models, see [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/). For which birds each feeder suits, see [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 
 ## Make any feeder harder to raid
 
 Feeder already gnawed? See [squirrels chewing bird feeders](/problems/squirrels-chewing-bird-feeders/).
 
-1. **Placement first**: a pole about 10 feet from launch points, with a [baffle](/feeders/bird-feeder-baffles/) below. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
-2. **Metal parts**: squirrels chew thin plastic.
-3. **Less appealing food**: [safflower](/foods/safflower/), [nyjer](/foods/nyjer/) and hot pepper seed.
+1. **Distance first.** Hang it 8 to 10 feet from trees, fences, decks and roofs. Squirrels can leap about 8 feet, the National Wildlife Federation says.
+2. **Add a [baffle](/feeders/bird-feeder-baffles/)** on the pole or a dome above a hanging feeder.
+3. **Choose metal** lids, ports and shrouds; squirrels chew plastic.
+4. **Change the food.** [Safflower](/foods/safflower/) and [nyjer](/foods/nyjer/) appeal less to squirrels than sunflower and peanuts.
+5. **Clean up spilled seed** below, which keeps squirrels interested.
+
+Wondering about metal in winter? Bird feet don't stick to cold metal; see [can birds' feet freeze to metal perches?](/start/can-birds-feet-freeze-to-metal-perches/)
+
+Squirrels aren't the only raiders. For bigger animals, see [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) and [bears](/problems/bears-and-bird-feeders/). The full plan: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
 ## Questions
 
 ### Do squirrel-proof feeders really work?
 
-The best weight-activated designs work well, especially combined with good placement and a baffle.
+The good ones do, if squirrels can't jump onto them from above or the side. Placement matters as much as design.
 
-### What's the best type of squirrel-proof feeder?
+### Will a squirrel-proof feeder keep out cardinals?
 
-For most yards, a sturdy metal weight-activated tube or hopper feeder.
+Caged feeders will. Weight-activated feeders with a ring perch let cardinals feed.
 
-### Will a squirrel-proof feeder stop raccoons and bears?
+### Are squirrel-proof feeders cruel?
 
-No. [Raccoons](/problems/keep-raccoons-out-of-bird-feeders/) can often defeat them, and [bears](/problems/bears-and-bird-feeders/) can destroy any feeder. Bring feeders in at night or take them down in bear country.
+No. They close or spin; they don't trap or injure squirrels.

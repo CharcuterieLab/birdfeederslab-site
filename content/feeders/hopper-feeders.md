@@ -1,69 +1,89 @@
 ---
-title: "Hopper Bird Feeders: The Best All-Around Feeder for Beginners"
+title: "Hopper Bird Feeders: The Best All-Around Feeder"
 h1: "Hopper bird feeders"
 card: "Hopper feeders"
-description: "How hopper bird feeders work, why cardinals and jays prefer them, what seed to use and what to look for in a hopper that's easy to fill and clean."
+description: "How hopper feeders work, which birds use them, the best seed, features to look for, and how to keep seed dry and squirrels out. With a diagram."
 imageAlt: "Illustration: a cardinal and a blue jay at a hopper feeder"
 cluster: types
-updated: 2026-12-01
-answer: "A hopper feeder is a house-shaped feeder that releases seed onto a ledge as birds eat. Its wide perches suit cardinals, jays and grosbeaks as well as chickadees, titmice and finches, which makes it the best all-around first feeder. Look for one that opens easily, drains well and has a roof that keeps seed dry."
-facts: Best for=Cardinals, jays, chickadees | Foods=Black oil sunflower, safflower, mixes | Capacity=Usually large | Look for=Easy-open roof, drainage, metal or recycled plastic
-related: /foods/safflower/, /birds/northern-cardinal/, /feeders/tube-feeders/, /start/how-to-start-feeding-birds/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
+updated: 2026-12-13
+answer: "A hopper feeder is a roofed box of seed that trickles out onto a ledge as birds eat. It draws everything a tube feeder does plus larger birds like cardinals, jays and grosbeaks, holds several days of seed and keeps it dry. The catches: seed molds if water gets in, they're harder to clean than trays, and most are easy for squirrels. Pick one with a drainage floor, mount it on a baffled pole and fill it with black oil sunflower or safflower."
+facts: Best for=Cardinals, jays, grosbeaks, finches, chickadees | Fill with=Black oil sunflower or safflower | Look for=Drainage floor, removable panels | Mount=Baffled pole, about 5 ft up | Downside=Squirrels, harder to clean
+related: /foods/safflower/, /birds/northern-cardinal/, /feeders/which-birds-use-which-feeder/, /feeders/tube-feeders/
+sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder; University of Florida EDIS: Attracting Birds to Your Backyard Feeder (UW192)|https://edis.ifas.ufl.edu/publication/UW192; Audubon: The Audubon Guide to Winter Bird Feeding|https://www.audubon.org/articles/living/audubon-guide-winter-bird-feeding; New York Audubon: Choosing a Bird Feeder|https://ny.audubon.org/node/6351; Cornell Lab of Ornithology: How to Clean Your Bird Feeder|https://allaboutbirds.org/news/how-to-clean-your-bird-feeder
+labnote: "Hoppers are the feeder most likely to hide a problem. The roof keeps rain off the top, but water that gets in from the sides or ledge pools in the bottom, where you can't see it. Check the seed at the bottom after every storm."
 ---
-If you want one feeder that welcomes the widest range of common birds, a hopper is hard to beat. It feeds small birds like a tube feeder does, but its wide ledge also suits the bigger birds that tubes frustrate.
+The hopper, or "house," feeder is the classic backyard feeder: a little roofed box with seed showing through the sides. It's the best single feeder for cardinals.
+
+::diagram src=/images/diagrams/hopper-feeder-anatomy.png; alt=Diagram: anatomy of a hopper feeder, showing the hinged roof, clear sides, seed gap, wide ledge, drainage floor, optional suet cages and baffled pole; caption=What makes a good hopper feeder. Free to share with a link back.
 
 ## How a hopper feeder works
 
-Seed sits in a central bin, usually with clear sides so you can see the level. As birds eat from the ledge at the bottom, gravity feeds more seed down. A sloped roof keeps rain off. Most hoppers hang from a hook or mount on a pole.
+Seed sits in a central bin under a roof. A gap at the bottom lets seed trickle onto a ledge as birds eat. Cornell notes it holds enough seed for several days, the roof keeps it dry, and birds are less likely to soil it with droppings than on a tray.
 
 ## Birds that use hopper feeders
 
-- **[Northern cardinals](/birds/northern-cardinal/)**, which like to face their food on a stable perch
-- **Blue jays** and other jays
-- **Grosbeaks**
-- **Chickadees**, **titmice** and **nuthatches**
-- **House finches** and **purple finches**
-- **Mourning doves**, if the ledge is wide enough
+The University of Florida says hoppers attract all the same species as tube feeders, plus larger birds like blue jays, cardinals, grosbeaks and woodpeckers.
+
+| Bird | How often |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Regularly; a favorite design |
+| Blue jays, grosbeaks | Regularly |
+| Chickadees, titmice, nuthatches, finches | Regularly |
+| Red-bellied woodpeckers | Regularly |
+| Grackles, red-winged blackbirds | Regularly (the downside) |
+| Doves, juncos, sparrows | Sometimes, from spilled seed |
+
+Full comparison: [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 
 ## Best seed for a hopper
 
-- [Black oil sunflower](/foods/black-oil-sunflower/), the all-rounder
-- [Safflower](/foods/safflower/), if squirrels or blackbirds are a problem
-- A quality mix based on sunflower and white millet
+- **[Black oil sunflower](/foods/black-oil-sunflower/):** the best all-round fill.
+- **[Safflower](/foods/safflower/):** the pick for cardinals, and a fix when grackles or squirrels are taking over.
+- **Sunflower hearts:** a good no-mess choice here, since hoppers keep seed drier than tubes. Fill smaller amounts.
+- **Avoid cheap mixes**; birds sort out the filler.
 
 ## What to look for
 
-1. **An easy-open roof** that stays open while you pour.
-2. **Drainage holes or mesh** in the ledge so seed doesn't sit in water.
-3. **Durable material.** Recycled plastic and metal outlast plain wood, which can rot and is hard to disinfect.
-4. **Removable panels** or a design that opens fully for cleaning.
-5. **Squirrel features** if you need them, such as weight-activated perches that close the ledge under a heavy animal.
+1. **A hinged or lift-off roof** for easy filling.
+2. **Clear sides** to check the seed level; removable panels make cleaning easier.
+3. **A wide ledge** so cardinals can stand and face the food.
+4. **A drainage floor**, mesh or drilled, so water doesn't pool. Cornell notes seed spoils if it gets wet and stays wet.
+5. **Sturdy materials:** recycled plastic or metal outlasts thin wood and soft plastic.
+6. **Optional suet cages** on the ends.
+
+## Where to hang it
+
+Cornell suggests a pole or a branch, with a baffle on the pole or rope to deter squirrels. New York Audubon recommends a pole about five feet up. Keep it 8 to 10 feet from anything a squirrel can jump from; see [where to put a bird feeder](/start/where-to-put-a-bird-feeder/).
 
 ## Downsides
 
-- **Big capacity can mean stale seed** if traffic is light. Fill it partway until you know how fast it empties.
-- **Seed can clump** in wet weather in the corners of the bin. Check after storms.
-- **Squirrels** love an open ledge. A pole with a baffle is the fix; see [stopping squirrels](/problems/keep-squirrels-off-bird-feeders/).
+- **Squirrels.** Cornell says most designs let squirrels in easily. Use a baffle; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+- **Harder to clean** than a tray. Take it apart and scrub it about every two weeks, more often in wet weather.
+- **Hidden wet seed** in the bottom after storms.
 
 ## Hopper vs tube
 
-| | Hopper | Tube |
+| | Hopper | [Tube](/feeders/tube-feeders/) |
 | --- | --- | --- |
-| Larger birds (cardinals, jays) | Good | Poor without a tray |
+| Cardinals and jays | Excellent | Fair |
 | Small birds | Good | Excellent |
-| Seed protection from rain | Good | Very good |
-| Bully birds | More exposed | Less exposed |
-| Ease of cleaning | Depends on design | Depends on design |
+| Seed capacity | High | Medium |
+| Keeps seed dry | Good | Good |
+| Ease of cleaning | Fair | Good |
+| Squirrel resistance | Fair | Fair |
 
-Many yards end up with both: a hopper for cardinals and jays, a tube for small birds.
+Many yards use both: a hopper for big birds and a tube for small ones.
 
 ## Questions
 
-### Is a hopper feeder good for beginners?
+### Do cardinals like hopper feeders?
 
-Yes. It's the most versatile single feeder you can buy. Pair it with black oil sunflower and you'll cover most common backyard birds.
+Yes. A wide ledge lets them stand and face their food, which they prefer.
 
-### Where should I hang a hopper feeder?
+### How often should I clean a hopper feeder?
 
-About 5 feet up, roughly 10 feet from trees and shrubs. See [where to put a bird feeder](/start/where-to-put-a-bird-feeder/).
+About every two weeks, and after any rain that soaks the seed.
+
+### Can I use a hopper feeder without a pole?
+
+Yes, from a branch, but squirrels will reach it more easily. A domed baffle above it helps.

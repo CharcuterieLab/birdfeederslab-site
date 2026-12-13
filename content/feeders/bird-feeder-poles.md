@@ -1,63 +1,72 @@
 ---
-title: "Bird Feeder Poles: How to Choose and Set Up a Feeding Station"
+title: "Bird Feeder Poles: Set Up a Squirrel-Proof Station"
 h1: "Bird feeder poles"
-card: "Bird feeder poles and stations"
-description: "How to choose a bird feeder pole: height, diameter, ground sockets and stability, plus how to set up a squirrel-resistant pole station with a baffle."
+card: "Bird feeder poles"
+description: "How to choose a bird feeder pole and set up a station squirrels can't beat: distances, baffle height, pole types and installation, with a diagram."
 imageAlt: "Illustration: a pole feeding station with a baffle and several feeders"
 cluster: station
-updated: 2026-12-01
-answer: "A good feeder pole is sturdy, smooth metal, tall enough to hold feeders about 5 feet up with a baffle below, and anchored so it won't lean under weight. Place it about 10 feet from trees, fences and roofs. Modular pole systems let you add arms for several feeders, a seed tray and a baffle in one station."
-facts: Material=Smooth metal | Feeder height=About 5 ft | Distance from launch points=About 10 ft | Anchor=Ground socket or auger base | Add=Baffle below feeders
-related: /feeders/bird-feeder-baffles/, /problems/keep-squirrels-off-bird-feeders/, /start/where-to-put-a-bird-feeder/, /feeders/squirrel-proof-bird-feeders/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "A good feeder pole is sturdy, smooth and tall enough to put feeders about 5 feet up, with room for a baffle below them. Place it 8 to 10 feet from trees, fences, decks and roofs, with no branches within about 9 feet overhead, and fit a baffle whose top sits 4 to 5 feet off the ground. Distance stops jumping squirrels; the baffle stops climbing ones. You need both."
+facts: Distance=8 to 10 ft from launch points | Overhead=About 9 ft clear of branches | Baffle top=4 to 5 ft up | Feeders=About 5 ft up | Look for=Sturdy pole, ground socket, baffle mount
+related: /feeders/bird-feeder-baffles/, /problems/keep-squirrels-off-bird-feeders/, /start/where-to-put-a-bird-feeder/, /best/bird-feeder-poles/
+sources: Audubon: How to Stop Squirrels From Raiding Your Bird Feeders (2025)|https://www.audubon.org/magazine/how-stop-squirrels-raiding-your-bird-feeders; National Wildlife Federation: Thwarting Backyard Squirrels|https://nwf.org/Magazines/National-Wildlife/2013/OctNov/Animals/Thwarting-Backyard-Squirrels; Nebraska Extension: Selective Bird Feeding (EC1783)|https://extensionpubs.unl.edu/publication/ec1783/pdf/view/ec1783-2012.pdf; New York Audubon: Choosing a Bird Feeder|https://ny.audubon.org/node/6351; Wildlife Online: Squirrel Behaviour - Locomotion|https://www.wildlifeonline.me.uk/animals/article/squirrel-behaviour-locomotion
+labnote: "In experiments by Smithsonian biologist Richard Thorington, gray squirrels cleared gaps of about 8.2 feet. That's why this site recommends 8 to 10 feet from launch points, more than the 7 feet in the popular 5-7-9 rule."
 ---
-The pole decides more about your feeding station than any feeder does. A sturdy pole in the right spot, with a baffle, keeps squirrels off, keeps feeders steady and lets you grow your setup over time.
+A pole is the backbone of a feeding station. Set it up right once and squirrels, raccoons and cats have a much harder time.
+
+::diagram src=/images/diagrams/feeding-station-setup.png; alt=Diagram: a squirrel-proof feeding station, with the pole 8 to 10 feet from a tree and a fence, 9 feet clear of overhanging branches, and a baffle whose top is 4 to 5 feet off the ground; caption=Build a squirrel-proof feeding station. Free to share with a link back.
 
 ## What to look for
 
-1. **Smooth metal**, at least an inch in diameter for a single feeder and thicker for multi-arm stations, so it doesn't bend or sway.
-2. **Enough height**: feeders about 5 feet up, with room for a [baffle](/feeders/bird-feeder-baffles/) below them.
-3. **A solid anchor**: a ground socket, an auger base that screws into soil, or a pole set in concrete for heavy stations.
-4. **Modular arms** if you want several feeders, a seed tray or a suet cage on one pole.
-5. **Rust-resistant finish**.
+- **Thick, sturdy steel** that won't sway or bend with several full feeders.
+- **Height** to hang feeders about 5 feet up, with room for a baffle below. New York Audubon suggests about five feet for hoppers.
+- **A ground socket or auger base** so it stays straight in wind and soft soil.
+- **Baffle-ready:** a smooth section, or a mount, where a cylinder baffle can sit.
+- **Arms and hooks** for several feeders, plus a spot for a seed tray.
 
 ## Pole types
 
-Our picks: [the best bird feeder poles](/best/bird-feeder-poles/).
-
-Other options for yards without trees: [how to hang a bird feeder without a tree](/start/how-to-hang-a-bird-feeder-without-a-tree/).
-
-| Type | Good for | Watch out for |
+| Type | Best for | Watch out for |
 | --- | --- | --- |
-| Shepherd's hook | One or two light feeders | Bends, sways; hard to baffle well |
-| Straight pole with hanger | One feeder and a baffle | Need a strong anchor |
-| Modular system | Several feeders, trays, suet | Higher cost, needs a deep anchor |
-| Deck-mount arm | Balconies and decks | Squirrels can reach from the railing |
+| **Shepherd's hook** | One or two light feeders | Bends under weight; often placed near fences and beds |
+| **Multi-arm pole system** | A full station | Arms that reach too close to trees |
+| **Telescoping pole** | Adjustable heights | Joints that loosen |
+| **Deck-mounted arm** | Patios and balconies | Almost impossible to baffle; squirrels use the railing |
+| **4×4 wood post** | DIY stations | Squirrels climb wood easily; needs a wraparound baffle |
+
+No tree to hang from? See [how to hang a bird feeder without a tree](/start/how-to-hang-a-bird-feeder-without-a-tree/). Brands and models: [the best bird feeder poles](/best/bird-feeder-poles/).
 
 ## Where to put the pole
 
 How far is far enough? See [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
 
-Follow the placement rules in [where to put a bird feeder](/start/where-to-put-a-bird-feeder/): visible from a window, about **10 feet** from cover and from anything a squirrel can jump from, and away from the 3-to-30-foot window collision zone.
+1. **8 to 10 feet** from anything a squirrel can jump from: trees, fences, decks, roofs, sheds and grills. The National Wildlife Federation says squirrels can long-jump about 8 feet; a bird store expert told Audubon 8 to 10 feet.
+2. **About 9 feet clear** of overhanging branches.
+3. **Near cover, but not too near.** Birds like shrubs within a short flight for safety, but shrubs right next to feeders hide cats.
+4. **Within 3 feet of a window or more than 30 feet away**, to prevent collisions; see [window feeders](/feeders/window-feeders/).
+5. **Where you can see it**, and reach it for refills in snow.
+
+More placement tips: [where to put a bird feeder](/start/where-to-put-a-bird-feeder/).
 
 ## Setting it up
 
-1. Mark the spot and check for underground utility lines before digging.
-2. Sink the socket or auger straight and deep enough that the pole won't lean when loaded.
-3. Mount the **baffle** on the pole so its top is about 4 to 5 feet off the ground.
-4. Hang feeders **above** the baffle, spaced so birds aren't crowded.
-5. Add a **seed tray** below feeders to reduce mess, if you like.
+1. **Pick the spot first.** A squirrel that can jump to the feeder never needs to climb the pole.
+2. **Set the pole** straight and deep enough to stay put.
+3. **Add a [baffle](/feeders/bird-feeder-baffles/)** below the feeders, top 4 to 5 feet up, as Audubon and Nebraska Extension recommend.
+4. **Hang feeders** above the baffle, out of reach from the baffle top.
+5. **Add a seed tray** to catch spills and keep the ground cleaner.
+6. **Watch for a few days** to see whether squirrels find a route, then adjust.
 
 ## Questions
 
 ### How tall should a bird feeder pole be?
 
-Tall enough to hold feeders about 5 feet off the ground with a baffle below them, which usually means a pole around 6 to 8 feet above ground.
+Tall enough to hang feeders about 5 feet up with a baffle below, so usually 6 to 8 feet above ground.
 
-### Do I need to set a feeder pole in concrete?
+### How far should a feeder pole be from a tree?
 
-Not usually for a single feeder. Heavy multi-arm stations are more stable with a deep socket or concrete.
+About 8 to 10 feet from the trunk and branches, and clear of branches overhead.
 
-### Can squirrels climb metal poles?
+### Do I need a baffle if my pole is far from trees?
 
-Many can. That's why a baffle below the feeders is essential.
+Yes. Distance stops jumpers, but squirrels can still climb the pole from the ground.

@@ -1,71 +1,83 @@
 ---
-title: "Window Bird Feeders: Close-Up Views and Why They're Safe for Birds"
+title: "Window Bird Feeders: Close-Up Views, Safer for Birds"
 h1: "Window bird feeders"
 card: "Window feeders"
-description: "How window bird feeders work, which birds use them, why feeders very close to glass reduce window strikes, and tips for suction cups, cleaning and squirrels."
+description: "How window feeders work, why a feeder right on the glass is safer for birds, the 3-or-30 rule, which birds use them, best foods and how to make one stay put."
 imageAlt: "Illustration: a chickadee at a clear window feeder seen from inside a house"
 cluster: types
-updated: 2026-12-01
-answer: "A window feeder attaches to the outside of the glass with suction cups, giving you close-up views. Placing food very close to a window is also one of the safer options for birds, because they can't build up speed before reaching the glass. Chickadees, titmice, nuthatches, finches and cardinals use them readily; keep the cups clean so it stays put."
-facts: Mounts with=Suction cups or brackets | Best for=Chickadees, titmice, finches | Window safety=Very close is safer | Foods=Sunflower, chips, peanuts | Tip=Clean cups and glass first
-related: /start/where-to-put-a-bird-feeder/, /birds/black-capped-chickadee/, /foods/sunflower-hearts/, /feeders/tube-feeders/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "A window feeder sticks to the glass with suction cups or hooks into the window frame. It gives close-up views and, counterintuitively, is the safest feeder for preventing window strikes: birds see the feeder before the glass, and a bird that flies off from within 3 feet can't build up enough speed to be hurt. That's the 3-or-30 rule: keep feeders within 3 feet of windows or more than 30 feet away. Chickadees, titmice, nuthatches and finches use them most."
+facts: Safety=Safest feeder for window strikes | 3-or-30 rule=Within 3 ft or beyond 30 ft | Best birds=Chickadees, titmice, nuthatches, finches | Best foods=Sunflower hearts, black oil sunflower | Patience=Birds may take days to come
+related: /start/where-to-put-a-bird-feeder/, /problems/birds-hitting-windows/, /feeders/which-birds-use-which-feeder/, /best/window-bird-feeders/
+sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder; US Fish and Wildlife Service: Bird-Window Collisions (Youth Fish and Wildlife Club, 2025)|https://fws.gov/sites/default/files/documents/2025-01/01.29.2025-learn-more-about-bird-window-collisions-vyfwc.pdf; Audubon Minnesota: Feeder placement|https://mn.audubon.org/node/4341; Audubon: Think You Have a Bird-Friendly Backyard? Think Again.|https://www.audubon.org/magazine/think-you-have-bird-friendly-backyard-think-again; Clemson Extension HGIC: Reducing Bird Strikes at Your Home|https://hgic.clemson.edu/factsheet/reducing-bird-strikes-at-your-home/
+labnote: "A University of Alberta citizen-science study found homes with bird feeders had almost twice as many window collisions as homes without them, the US Fish and Wildlife Service reports. Where you put the feeder matters as much as what's in it."
 ---
-A window feeder brings birds within arm's length of your kitchen table. It's the best feeder for apartments, renters, kids and anyone who wants to see birds up close.
+A window feeder brings birds so close you can see the feather detail from your chair. It also happens to be one of the safest places to feed them.
+
+::diagram src=/images/diagrams/window-feeder-3-or-30-rule.png; alt=Diagram: the 3-or-30 rule, showing that feeders within 3 feet of a window or more than 30 feet away are safe, and feeders between 3 and 30 feet are in the danger zone for window collisions; caption=The 3-or-30 rule for feeders near windows. Free to share with a link back.
 
 ## How window feeders work
 
-Our picks: [the best window bird feeders](/best/window-bird-feeders/).
+- **Suction-cup feeders:** clear acrylic trays or small hoppers that stick to the outside of the glass.
+- **Frame-mounted feeders:** trays that hook into a window frame or sit on the sill.
+- **In-window feeders:** fit inside an open window so birds feed at the sill.
 
-Live in an apartment? See [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/).
-
-Most are a clear acrylic tray or small hopper held to the outside of the glass with **suction cups**. Others hang from a bracket on the window frame. Many have a removable tray for refilling and cleaning.
+Cornell notes they're among the easiest feeders to reach for filling and cleaning.
 
 ## Why close to glass is safer
 
-Feeders placed very close to windows reduce the risk of serious collisions, because birds leaving the feeder can't build up much speed before they reach the glass. The riskier zone is a few feet to about 30 feet out. See [where to put a bird feeder](/start/where-to-put-a-bird-feeder/). Project FeederWatch also suggests marking the outside of windows with patterns spaced no more than 2 inches apart.
+Cornell calls window feeders the safest feeder type for preventing collisions, because birds see the feeder before they reach the glass.
+
+The **3-or-30 rule** explains why:
+
+- **Within 3 feet:** a startled bird can't build up enough speed to hurt itself if it hits the glass, Audubon Minnesota explains.
+- **More than 30 feet:** a bird has room to see the window and maneuver around it.
+- **In between:** birds flushed by a hawk or a noise reach full speed right as they reach the glass.
+
+Feeders also raise the stakes: homes with feeders have almost twice as many collisions as homes without. For window fixes, see [birds hitting windows](/problems/birds-hitting-windows/) and [where to put a bird feeder](/start/where-to-put-a-bird-feeder/).
 
 ## Birds that use window feeders
 
-Want photos too? Compare [bird feeders with cameras](/best/bird-feeders-with-cameras/).
+Cornell lists small birds such as finches, chickadees, titmice, nuthatches and sparrows.
 
-- **[Chickadees](/birds/black-capped-chickadee/)** and **[titmice](/birds/tufted-titmouse/)**, often first to arrive
-- **[Nuthatches](/birds/white-breasted-nuthatch/)**
-- **[House finches](/birds/house-finch/)** and **[goldfinches](/birds/american-goldfinch/)**
-- **[Cardinals](/birds/northern-cardinal/)**, on trays with room to perch
+- **[Black-capped chickadees](/birds/black-capped-chickadee/)**, usually first
+- **[Tufted titmice](/birds/tufted-titmouse/)** and **[white-breasted nuthatches](/birds/white-breasted-nuthatch/)**
+- **[American goldfinches](/birds/american-goldfinch/)** and **[house finches](/birds/house-finch/)**
+- **[Northern cardinals](/birds/northern-cardinal/)**, on larger tray styles
 
-Shy birds may take a few days to get used to people moving inside.
+Full comparison: [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 
 ## Best foods
 
-- **[Sunflower chips](/foods/sunflower-hearts/)**: no shells to clean off the sill
-- **[Black oil sunflower](/foods/black-oil-sunflower/)**
-- **[Peanuts](/foods/peanuts/)**, pieces
-- **[Safflower](/foods/safflower/)**
+- **[Sunflower hearts](/foods/sunflower-hearts/):** no shells on your windowsill. Fill small amounts.
+- **[Black oil sunflower](/foods/black-oil-sunflower/)**, the all-rounder
+- **[Safflower](/foods/safflower/)**, for cardinals
+- **Shelled [peanuts](/foods/peanuts/)**, for titmice and nuthatches
 
 ## Tips for a feeder that stays put
 
-1. **Clean the glass and suction cups** with warm water or rubbing alcohol before mounting.
-2. Mount it on **smooth, flat glass**, not textured or coated windows.
-3. **Warm the cups** in cold weather so they seal.
-4. Check the cups every few weeks.
+1. **Clean the glass and suction cups** with rubbing alcohol before mounting.
+2. **Mount on a dry day** above freezing; suction cups grip poorly in cold.
+3. **Press the cups firmly** and recheck them every few weeks.
+4. **Be patient.** Cornell notes birds may take several days or more to get comfortable so close to the house.
+5. **Keep the tray clean.** Cornell notes birds can soil the tray; empty and wipe it at each refill.
 
-For more ways to prevent collisions at other windows, see [how to stop birds hitting windows](/problems/birds-hitting-windows/).
+Want to watch from closer still? See [bird feeders with cameras](/best/bird-feeders-with-cameras/), or for apartments, [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/). For specific models, see [the best window bird feeders](/best/window-bird-feeders/).
 
 ## Squirrels and window feeders
 
-Squirrels can reach window feeders from nearby sills, railings and shrubs. Pick a window about 10 feet from anything they can jump from, or accept some visits; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+Mount the feeder well away from ledges, railings and gutters squirrels can jump from. If they still reach it, see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
 ## Questions
 
-### Do birds really use window feeders?
+### Do window feeders cause birds to hit windows?
 
-Yes. Chickadees and titmice usually find them within days; other birds follow.
+No. Cornell says they help prevent strikes, because birds slow down and see the feeder before the glass.
 
-### Will a window feeder cause birds to hit the window?
+### How long does it take birds to find a window feeder?
 
-Feeders very close to glass are generally safer than feeders a few feet away, because birds can't build up speed.
+Often several days to a couple of weeks. Move it from another feeder's spot to speed things up.
 
-### Can I see birds without them seeing me?
+### What is the 3-or-30 rule?
 
-One-way film for windows exists, but most birds get used to movement inside after a few days.
+Keep feeders within 3 feet of a window or more than 30 feet away. In between is the collision danger zone.

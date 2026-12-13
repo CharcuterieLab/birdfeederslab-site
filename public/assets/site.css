@@ -167,3 +167,10 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
 .pick-name { font-size: 18px; }
 .pick-for { color: var(--muted); font-size: 14.5px; }
 .pick-btn { white-space: nowrap; }
+
+/* shareable diagrams */
+.diagram { margin: 28px auto; max-width: 640px; }
+.diagram img { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); box-shadow: 0 6px 24px rgba(20, 32, 46, 0.08); }
+.diagram figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; margin-top: 10px; font-size: 14px; color: var(--muted); }
+.diagram-share { display: flex; gap: 14px; }
+.diagram-share a { font-weight: 700; text-decoration: none; }

@@ -79,6 +79,19 @@ function markdown(src) {
       out.push(`<div class="pick"${ASIN_RE.test(o.asin || '') ? '' : ' data-asin-missing="1"'}>${o.badge ? `<span class="pick-badge">${esc(o.badge)}</span>` : ''}<div class="pick-main"><strong class="pick-name">${esc(o.name || '')}</strong>${o.for ? `<span class="pick-for">${inline(o.for)}</span>` : ''}</div>${u ? `<a class="btn btn-orange pick-btn" href="${u}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a>` : ''}</div>`);
       continue;
     }
+    const dg = line.match(/^::diagram\s+(.*)$/);
+    if (dg) {
+      flush();
+      const o = {};
+      for (const part of dg[1].split(';')) {
+        const k = part.indexOf('=');
+        if (k > 0) o[part.slice(0, k).trim()] = part.slice(k + 1).trim();
+      }
+      const src = o.src || '';
+      const pin = `https://www.pinterest.com/pin/create/button/?url=%%PAGEURL%%&media=%%ABS:${src}%%&description=${encodeURIComponent(o.alt || '')}`;
+      out.push(`<figure class="diagram"><a href="${esc(src)}" target="_blank" rel="noopener"><img src="${esc(src)}" alt="${esc(o.alt || '')}" width="1200" height="1500" loading="lazy"></a><figcaption><span>${inline(o.caption || '')}</span><span class="diagram-share"><a href="${esc(src)}" download>Download</a><a href="${pin}" target="_blank" rel="noopener">Save to Pinterest</a></span></figcaption></figure>`);
+      continue;
+    }
     const h = line.match(/^(#{2,4})\s+(.*)$/);
     if (h) {
       flush();
@@ -270,7 +283,9 @@ const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}"
 // ---------- article ----------
 function renderArticle(p) {
   const { fm } = p;
-  const { html, headings } = markdown(p.body);
+  const { html: rawHtml, headings } = markdown(p.body);
+  const html = rawHtml.replace(/%%PAGEURL%%/g, encodeURIComponent(abs(p.url))).replace(/%%ABS:([^%]+)%%/g, (m, u) => encodeURIComponent(abs(u)));
+  const diagramImg = (p.body.match(/^::diagram\s+.*?src=([^;\s]+)/m) || [])[1] || '';
   const facts = (fm.facts || '').split('|').map((x) => x.split('=').map((s) => s.trim())).filter((x) => x.length === 2 && x[0]);
   const related = (fm.related || '').split(',').map((s) => s.trim()).filter(Boolean).map((u) => byUrl.get(u)).filter(Boolean);
   const siblings = pages.filter((q) => q !== p && q.hub === p.hub && q.fm.cluster === fm.cluster && !related.includes(q)).slice(0, 3);
@@ -308,8 +323,8 @@ function renderArticle(p) {
     ${sources.length ? `<p class="sources"><strong>Sources:</strong> ${sources.map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(' · ')}</p>` : ''}
   </article>
 </div>`;
-  if (p.image) schema[1].image = abs(p.image);
-  return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article', image: p.image });
+  if (p.image || diagramImg) schema[1].image = abs(p.image || diagramImg);
+  return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article', image: p.image || diagramImg });
 }
 
 // ---------- hub ----------

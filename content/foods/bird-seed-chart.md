@@ -60,6 +60,8 @@ House sparrows, starlings, grackles and cowbirds are included so you can see whi
 
 ## Quick picks by goal
 
+The feeder matters too: see [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
+
 | Goal | Offer |
 | --- | --- |
 | The most species from one seed | [Black oil sunflower](/foods/black-oil-sunflower/) |

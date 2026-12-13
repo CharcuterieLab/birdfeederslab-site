@@ -1,17 +1,20 @@
 ---
 title: "Bird Feeder Baffles: Types, Sizes and Where to Mount Them"
 h1: "Bird feeder baffles"
-card: "Baffles: types and placement"
-description: "How bird feeder baffles stop squirrels and raccoons: cylinder vs cone vs dome baffles, what size to buy, how high to mount them and the common mistakes."
+card: "Bird feeder baffles"
+description: "Squirrel baffles explained: cylinder, cone and dome baffles, the sizes that work, the right mounting height and the mistakes that let squirrels past."
 imageAlt: "Illustration: a cylinder baffle on a feeder pole stopping a squirrel"
 cluster: station
-updated: 2026-12-01
-answer: "A baffle is a wide cone, cylinder or dome that squirrels can't climb past or grip. Put a cylinder or cone baffle on the pole below the feeder with its top about 4 to 5 feet off the ground, or a dome above a hanging feeder. It only works if the pole is about 10 feet from anything squirrels can jump from."
-facts: Pole baffles=Cylinder or cone, below feeder | Hanging baffle=Dome, above feeder | Mount height=Top about 4 to 5 ft up | Also stops=Raccoons (cylinder) | Works only if=10 ft from launch points
-related: /problems/keep-squirrels-off-bird-feeders/, /feeders/bird-feeder-poles/, /feeders/squirrel-proof-bird-feeders/, /start/where-to-put-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "A baffle is a smooth barrier squirrels can't climb past or reach around. On a pole, use a cylinder (torpedo) baffle at least 6 inches wide and 18 inches long, or a wide cone, with its top 4 to 5 feet off the ground. Above a hanging feeder, use a dome at least 18 inches across. Baffles fail when they're too small, too low, or the feeder is within jumping distance of a tree, fence or roof."
+facts: Cylinder=6 in+ wide, 18 in+ long | Dome=18 in+ across | Pole baffle top=4 to 5 ft up | Stops raccoons=Wide cylinders | Fails if=Too small, too low or near launch points
+related: /problems/keep-squirrels-off-bird-feeders/, /feeders/bird-feeder-poles/, /feeders/squirrel-proof-bird-feeders/, /best/squirrel-baffles/
+sources: National Wildlife Federation: Thwarting Backyard Squirrels|https://nwf.org/Magazines/National-Wildlife/2013/OctNov/Animals/Thwarting-Backyard-Squirrels; Cornell Lab of Ornithology: How to Deal With Unwanted Yard Visitors|https://www.allaboutbirds.org/news/?p=13012; Audubon: How to Stop Squirrels From Raiding Your Bird Feeders (2025)|https://www.audubon.org/magazine/how-stop-squirrels-raiding-your-bird-feeders; Nebraska Extension: Selective Bird Feeding (EC1783)|https://extensionpubs.unl.edu/publication/ec1783/pdf/view/ec1783-2012.pdf; Penn State Extension: Squirrels and Bird Feeders|https://extension.psu.edu/squirrels-and-bird-feeders
+labnote: "Penn State Extension notes squirrels often get past baffles. Nearly every failure traces to one of three things: the baffle is too narrow, mounted too low, or the feeder is within jumping range of something else."
 ---
-A baffle is the single most effective squirrel-stopper you can buy. It isn't clever; it's just a barrier squirrels can't get past or around. Getting the type, size and height right is what makes it work.
+A baffle is the cheapest, most reliable squirrel fix there is, if it's the right size and in the right place.
+
+::diagram src=/images/diagrams/squirrel-baffle-types.png; alt=Diagram: three squirrel baffles with sizes and heights, a cylinder baffle at least 6 inches wide and 18 inches long, a cone at least 18 inches across, both with tops 4 to 5 feet up, and a hanging dome at least 18 inches across above a feeder; caption=Baffle sizes and heights. Free to share with a link back.
 
 ## Types of baffles
 
@@ -19,43 +22,52 @@ Want to build one? See the [homemade squirrel baffle](/diy/homemade-squirrel-baf
 
 | Type | Where it goes | Stops | Notes |
 | --- | --- | --- | --- |
-| Cylinder ("torpedo," "stovepipe") | On the pole, below the feeder | Squirrels and raccoons | Hard to grip or reach around |
-| Cone | On the pole, below the feeder | Squirrels | Choose a wide one; a slight wobble helps |
-| Dome | Above a hanging feeder | Squirrels from above | Also keeps rain off seed |
+| **Cylinder (torpedo, stovepipe)** | On the pole, below the feeder | Squirrels and [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) | Most reliable pole baffle |
+| **Cone** | On the pole, below the feeder | Squirrels | Must be wide; less reliable for raccoons |
+| **Wrap-around** | Clamps onto an existing pole | Squirrels | Easy to add later |
+| **Hanging dome** | On the wire above a hanging feeder | Squirrels dropping from above | Also keeps off rain |
 
 ## Size matters
 
-A baffle has to be **wider than a squirrel can reach around**. Small decorative baffles often fail. Go for a wide cone or a long cylinder, and if [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) visit, choose a cylinder.
+- **Cylinders:** the National Wildlife Federation recommends at least **6 inches wide and 18 inches long**.
+- **Domes:** Cornell recommends tilting baffles at least **18 inches in diameter**.
+- **Cones:** wide enough that a squirrel can't reach around the edge; about 18 inches across is a common minimum.
+
+A small decorative baffle that a squirrel can reach around does nothing.
 
 ## How high to mount it
 
-- **Pole baffles**: the **top of the baffle about 4 to 5 feet off the ground**, so a squirrel can't jump over it from below.
-- **Feeder above the baffle**: high enough that a squirrel sitting on top of the baffle can't reach it.
-- **Dome baffles**: directly above a hanging feeder, wide enough to overhang it.
+- **Pole baffles:** top of the baffle **4 to 5 feet** off the ground, just below the feeders. Audubon and Nebraska Extension both put it in this range.
+- **Too low:** squirrels jump onto or over it.
+- **Too high:** they climb the pole beneath the feeder and reach out.
+- **Domes:** directly above the feeder, close enough that a squirrel sliding off can't land on the feeder.
 
 ## The 10-foot rule
 
 Why 10 feet and not 7? See [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
 
-A baffle is useless if a squirrel can jump past it. Keep the pole about **10 feet from trees, fences, roofs, decks and anything else squirrels launch from**. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+A baffle only stops climbing. If a squirrel can jump to the feeder from a tree, fence, roof or railing, it never needs the pole. Keep feeders **8 to 10 feet** from launch points. Setup steps: [bird feeder poles](/feeders/bird-feeder-poles/).
 
 ## Common mistakes
 
-1. **Mounting too low**, so squirrels jump over it.
-2. **Too small**, so squirrels reach around it.
-3. **Pole too close to a launch point**, so squirrels skip the baffle entirely.
-4. **Seed piles under the feeder**, which keep squirrels hanging around. A seed tray helps.
+1. **Too narrow:** under 6 inches for cylinders, or a cone a squirrel can reach around.
+2. **Too low:** under 4 feet to the top.
+3. **Clamped tight:** a baffle that wobbles slightly is harder to grip.
+4. **A launch point nearby:** a deck rail, fence or branch within jumping range.
+5. **Greasing the pole instead.** It harms birds; see [squirrel deterrents that don't work](/problems/squirrel-deterrents-that-dont-work/).
+
+Still losing? See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/) and [the best squirrel baffles](/best/squirrel-baffles/).
 
 ## Questions
 
-### Do baffles really stop squirrels?
+### What is the best squirrel baffle?
 
-Yes, when they're wide enough, mounted high enough and on a pole squirrels can't jump to from elsewhere.
+For poles, a cylinder baffle at least 6 inches wide and 18 inches long. For hanging feeders, a dome at least 18 inches across.
 
-### Cone or cylinder baffle?
+### How high should a squirrel baffle be?
 
-Cylinders are harder to defeat and also stop raccoons. Wide cones work well for squirrels alone.
+With its top 4 to 5 feet above the ground, just below the feeder.
 
-### Can I use a baffle on a shepherd's hook?
+### Do baffles stop raccoons?
 
-You can try, but hooks sway and often stand too close to launch points. A straight pole works better. See [bird feeder poles](/feeders/bird-feeder-poles/).
+Wide cylinder baffles do. Cones are less reliable against raccoons.
