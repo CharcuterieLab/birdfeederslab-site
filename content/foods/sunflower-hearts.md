@@ -1,65 +1,93 @@
 ---
-title: "Sunflower Hearts (Chips): No-Mess Bird Seed That Almost Every Bird Eats"
+title: "Sunflower Hearts and Chips: The No-Mess Bird Seed"
 h1: "Sunflower hearts and chips"
 card: "Sunflower hearts and chips"
-description: "Sunflower hearts and chips explained: which birds eat them, why they're the best no-mess bird seed, how they compare on cost, and how to keep them fresh."
+description: "Sunflower hearts and chips explained: which birds eat them, why they're the best no-mess seed, the feeders to use and avoid, and how to keep them fresh."
 imageAlt: "Illustration: a goldfinch and a chickadee eating sunflower chips at a tray feeder"
 cluster: seeds
-updated: 2026-12-01
-answer: "Sunflower hearts and chips are sunflower seeds with the shells removed. Almost every seed-eating bird eats them, including goldfinches and wrens that struggle with shells, and they leave no hull mess. They cost more per pound than in-shell sunflower and spoil faster, so buy smaller amounts and keep them dry."
-facts: Top birds=Finches, chickadees, cardinals | Feeders=Tube, finch, hopper, platform | Mess=Almost none | Spoilage=Faster than in-shell | Best for=Decks and patios
-related: /foods/black-oil-sunflower/, /foods/nyjer/, /birds/american-goldfinch/, /foods/how-to-store-bird-seed/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Sunflower hearts (whole kernels) and chips (pieces) are sunflower seed with the shell already removed. Any bird that eats sunflower will eat them, plus some that struggle with shells, and they leave no hulls under the feeder. They cost more per pound but have no shell waste. The catch: without shells they spoil quickly, so Cornell advises offering only what birds eat in a day or two and keeping them out of tube feeders, where moisture collects."
+facts: Eaten by=Nearly every seed-eating bird | Mess=No hulls | Cost=$$$ per pound, no shell waste | Spoils=Fast; 1 to 2 days' worth at a time | Avoid=Tube feeders in wet weather
+related: /foods/black-oil-sunflower/, /foods/nyjer/, /foods/bird-seed-chart/, /foods/how-to-store-bird-seed/
+sources: Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Safe Summer Bird Feeding (Q&A with David Bonter)|https://www.allaboutbirds.org/news/?p=16151
+labnote: "In the Geis feeder study, hulled sunflower was among the most attractive foods for American goldfinches, house finches and common grackles, and very attractive to house sparrows. Great for finches, but it won't help if sparrows are your problem."
 ---
-Sunflower hearts (whole kernels) and sunflower chips (broken kernels) are what's left of [black oil sunflower](/foods/black-oil-sunflower/) once the shells are removed. They're the easiest way to feed lots of birds without the pile of hulls under the feeder.
+Sunflower hearts are the answer to the most common feeder complaint: the mess. They're the same food birds love in [black oil sunflower](/foods/black-oil-sunflower/), minus the shell.
 
-## Birds that eat sunflower hearts
+## Hearts vs chips
 
-Nearly every common seed eater, including:
-- **[American goldfinches](/birds/american-goldfinch/)**, **house finches** and **[pine siskins](/birds/pine-siskin/)**
-- **Chickadees**, **titmice** and **nuthatches**
-- **[Northern cardinals](/birds/northern-cardinal/)**
-- **[Juncos](/birds/dark-eyed-junco/)**, native sparrows and doves, from the ground
-- **[Carolina wrens](/birds/carolina-wren/)** and woodpeckers, which eat them more readily than whole seed
+- **Hearts (kernels):** whole sunflower seeds with the shell removed.
+- **Chips (medium or fine):** broken kernel pieces. Fine chips suit finch feeders and small birds.
 
-## Why choose hearts or chips
+Both are sold as "hulled sunflower," "no-mess" or "no-waste" seed. Check the label: some no-mess blends add millet or corn.
 
-1. **No mess.** No hulls on the deck, patio or flower beds.
-2. **More birds.** Birds that can't crack shells can eat them.
-3. **Less waste.** You pay for food, not shells.
-4. **Feeder flexibility.** Chips fit finch feeders; hearts work in tube, hopper and platform feeders.
+## Birds that eat them
 
-## The downsides
+Project FeederWatch says any bird that eats sunflower in the shell will eat hulled sunflower.
 
-- **Higher price per pound** than in-shell sunflower, although part of in-shell weight is shell you throw away.
-- **Faster spoilage.** Without shells, the oily kernels go rancid or moldy in heat and damp. Buy only what you'll use in a few weeks in warm weather, and see [how to store bird seed](/foods/how-to-store-bird-seed/).
-- **Squirrels and house sparrows** love them too.
+| Bird | How much they want it |
+| --- | --- |
+| [American goldfinch](/birds/american-goldfinch/), [house finch](/birds/house-finch/), [pine siskin](/birds/pine-siskin/) | Top food |
+| [Northern cardinal](/birds/northern-cardinal/) | Top food |
+| [Chickadees](/birds/black-capped-chickadee/), [titmice](/birds/tufted-titmouse/), [nuthatches](/birds/white-breasted-nuthatch/) | Top food |
+| [Carolina wren](/birds/carolina-wren/), woodpeckers | Eats it, more readily than whole seed |
+| [Juncos](/birds/dark-eyed-junco/), sparrows, doves | Eats it, from trays and the ground |
+| [House sparrow](/birds/house-sparrow/), [common grackle](/birds/common-grackle/) | Top food (that's the downside) |
 
-## Best feeders for hearts and chips
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
-- **Tube feeders** with sunflower ports, or finch feeders for fine chips
-- **Hopper** and **platform** feeders, with good drainage
-- **Weather domes** help, because wet chips clump fast
+## What the research says
 
-## Hearts and chips vs in-shell sunflower
+In the Geis study by the US Fish and Wildlife Service, hulled sunflower was **very attractive to many species**, especially goldfinches and house sparrows, and it avoided the hull buildup of in-shell seed. For American goldfinches, hulled sunflower, nyjer and black oil sunflower were all far more attractive than striped sunflower.
 
-| | Hearts and chips | In-shell black oil |
-| --- | --- | --- |
-| Mess | Almost none | Hull piles |
-| Price per pound | Higher | Lower |
-| Shelf life | Shorter | Longer |
-| Birds that can eat it | More | Most |
+## Best feeders for them
+
+- **Hoppers and covered trays** with good drainage
+- **Mesh feeders**, where air moves around the seed
+- **Finch feeders** for fine chips, filled with small amounts
+- **Window feeders** with drain holes
+
+**Avoid regular tube feeders.** Cornell advises against putting hearts and chips in tube feeders, where moisture collects and hulled seed spoils.
+
+## How much to put out
+
+Offer only what birds will eat in **a day or two**, Cornell recommends. Without a shell, hearts absorb moisture and can grow mold and harmful bacteria quickly, especially in warm, humid weather.
+
+## Cost and waste
+
+- **Cost:** $$$ per pound, among the most expensive seeds.
+- **No shell waste:** every pound is food. With in-shell sunflower, a big share of each pound is shell, so the real gap is smaller than the price tag suggests.
+- **Savings elsewhere:** no raking hulls, no dead patches in the lawn and less food on the ground for [rats](/problems/rats-under-bird-feeders/).
+
+## When they're worth it
+
+- Feeders over **decks, patios and garden beds**
+- **Balconies and apartments**; see [bird feeding on a balcony](/start/bird-feeding-on-a-balcony/)
+- **Finch feeders** when [nyjer](/foods/nyjer/) goes stale or goldfinches ignore it
+- Anywhere neighbors complain about mess
+
+## Storage and spoilage
+
+- Buy **smaller bags** and use them within a few weeks in warm weather.
+- Store them **cool, dry and sealed**, in a metal can. See [how to store bird seed](/foods/how-to-store-bird-seed/).
+- Smell before you fill: **rancid or musty kernels** go in the trash. See [moldy bird seed](/problems/moldy-bird-seed/).
+
+## Common mistakes
+
+- **Filling a big tube feeder** and leaving it for a week in rain.
+- **Using hearts to fix a house sparrow problem.** Sparrows love them.
+- **Buying "no-mess" blends** without checking for millet and corn fillers.
 
 ## Questions
 
-### Are sunflower chips the same as hearts?
+### Are sunflower hearts worth the extra cost?
 
-Same seed: hearts are whole kernels, chips are broken pieces. Chips suit finch feeders and smaller birds.
+Often, yes. You pay more per pound, but there's no shell weight and no cleanup.
 
-### Will sunflower chips sprout under my feeder?
+### Do squirrels eat sunflower hearts?
 
-Rarely, because the kernels are usually broken. That's another reason they're good over gardens.
+Yes, eagerly. Use a baffle or squirrel-proof feeder; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
-### Can I mix sunflower chips with nyjer?
+### Can I put sunflower chips in a nyjer feeder?
 
-Yes. A finch mix of chips and nyjer brings in goldfinches plus more species than nyjer alone.
+Fine chips work in many finch feeders. Fill small amounts and empty it after rain.

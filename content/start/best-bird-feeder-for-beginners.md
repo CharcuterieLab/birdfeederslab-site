@@ -35,6 +35,8 @@ A [tube feeder](/feeders/tube-feeders/) is a clear tube with small perches and p
 
 ## Fill it with one food
 
+Which food for which birds: [the bird seed chart](/foods/bird-seed-chart/).
+
 Start with [black oil sunflower](/foods/black-oil-sunflower/). It's the food that attracts the widest variety of feeder birds. Skip cheap mixes with filler; see [bird seed mixes](/foods/bird-seed-mixes/).
 
 ## Features that matter

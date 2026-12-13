@@ -1,65 +1,91 @@
 ---
-title: "Peanuts for Birds: Shelled vs In-Shell, Which Birds Eat Them, Safety Tips"
+title: "Peanuts for Birds: Which Birds Eat Them, Safely"
 h1: "Peanuts for birds"
 card: "Peanuts for birds"
-description: "Which birds eat peanuts, shelled vs in-shell peanuts, the best peanut feeders, why peanuts must be unsalted and fresh, and how to keep squirrels off them."
+description: "Which birds eat peanuts, in-shell vs shelled vs peanut hearts, the best peanut feeders, and how to avoid moldy peanuts and aflatoxin."
 imageAlt: "Illustration: a blue jay and a titmouse at a peanut wreath feeder"
 cluster: seeds
-updated: 2026-12-01
-answer: "Peanuts are a high-fat, high-protein food loved by jays, woodpeckers, titmice, chickadees, nuthatches and wrens. Offer them raw or plain dry-roasted, never salted or flavored, and keep them dry: moldy peanuts can carry harmful toxins. Use a mesh peanut feeder for shelled peanuts and a platform or wreath for peanuts in the shell."
-facts: Top birds=Jays, woodpeckers, titmice | Feeders=Mesh tube, wreath, platform | Must be=Unsalted and unflavored | Watch for=Mold | Squirrel appeal=Very high
-related: /birds/blue-jay/, /birds/tufted-titmouse/, /foods/suet/, /problems/keep-squirrels-off-bird-feeders/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Peanuts are a top food for blue jays, titmice, chickadees, nuthatches and woodpeckers. Offer in-shell peanuts on a tray or wreath for jays, and shelled peanuts in a mesh feeder for smaller birds. Always use raw or plain roasted peanuts, never salted or coated, and keep them dry: peanuts can carry aflatoxin, a mold toxin, so put out small amounts and throw out anything moldy. Skip peanut hearts, which mostly draw starlings."
+facts: Top for=Blue jays, titmice, chickadees, nuthatches | In-shell=Jays, on trays and wreaths | Shelled=Small birds, in mesh feeders | Avoid=Salted, coated, moldy, peanut hearts | Cost=$$ to $$$ per pound
+related: /birds/blue-jay/, /birds/tufted-titmouse/, /foods/bird-seed-chart/, /foods/peanut-butter-for-birds/
+sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Cornell Lab of Ornithology: Safe Summer Bird Feeding (Q&A with David Bonter)|https://www.allaboutbirds.org/news/?p=16151; University of Florida EDIS: Peanuts, Corn, and Other Cereal Grains Can Be Toxic to Wild Birds|https://doaj.org/article/4710d3986f054627a27dea8511f284e8; Laura Erickson, For the Birds: Feeding peanuts and corn safely|https://www.lauraerickson.com/radio/program/13865/feeding-peanuts-and-corn-safely/
+labnote: "In the Geis feeder study, peanut kernels were the most attractive food for both blue jays and tufted titmice. Peanut hearts, the cheap broken bits, drew a striking number of starlings instead."
 ---
-Peanuts are one of the most energy-packed foods you can offer, and some of the most entertaining birds in the yard come for them: jays carrying off a whole peanut, woodpeckers hammering one open, titmice zipping in and out.
+Peanuts bring in some of the most entertaining feeder birds: jays grabbing three at a time, titmice and nuthatches darting in and out. They also need more care than most foods.
 
-## Birds that eat peanuts
+## In-shell, shelled or hearts?
 
-- **[Blue jays](/birds/blue-jay/)** and other jays, especially for peanuts in the shell
-- **Woodpeckers**: [downy](/birds/downy-woodpecker/), [hairy](/birds/hairy-woodpecker/), [red-bellied](/birds/red-bellied-woodpecker/)
-- **[Tufted titmice](/birds/tufted-titmouse/)** and **chickadees**
-- **[White-breasted](/birds/white-breasted-nuthatch/)** and **red-breasted nuthatches**
-- **[Carolina wrens](/birds/carolina-wren/)**, for small pieces
-
-## Shelled vs in-shell
-
-| | Shelled (halves or pieces) | In the shell |
+| Type | Best for | How to offer |
 | --- | --- | --- |
-| Who eats them | Almost every peanut-eating bird | Mostly jays, woodpeckers, titmice |
-| Feeder | Mesh tube, dish, platform | Wreath, platform, whole-peanut feeder |
-| Mess | Low | Shells pile up |
-| Entertainment | Moderate | High: jays grab and cache them |
+| **In-shell** | Blue jays, crows, woodpeckers | Tray, deck rail, wreath or window feeder |
+| **Shelled (kernels)** | Chickadees, titmice, nuthatches, woodpeckers, wrens | Mesh peanut feeder or small hopper |
+| **Peanut hearts** (small bits) | Mostly starlings | Skip them |
+
+FeederWatch notes chickadees, nuthatches and titmice **do better with shelled peanuts**, while jays take several whole ones at a time to cache.
+
+## Birds that eat them
+
+| Bird | How much they want it |
+| --- | --- |
+| [Blue jay](/birds/blue-jay/), [Steller's jay](/birds/stellers-jay/) | Top food |
+| [Tufted titmouse](/birds/tufted-titmouse/) | Top food |
+| [Chickadees](/birds/black-capped-chickadee/) | Top food |
+| [White-breasted](/birds/white-breasted-nuthatch/) and [red-breasted nuthatches](/birds/red-breasted-nuthatch/) | Top food |
+| Woodpeckers: [downy](/birds/downy-woodpecker/), [red-bellied](/birds/red-bellied-woodpecker/), [hairy](/birds/hairy-woodpecker/) | Eats it |
+| [Carolina wren](/birds/carolina-wren/) | Eats small pieces |
+| [American crow](/birds/american-crow/) | Eats it |
+| [European starling](/birds/european-starling/) | Eats it, especially hearts |
+| Squirrels, raccoons, bears | Love them (the downside) |
+
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
+
+## What the research says
+
+In the US Fish and Wildlife Service study by Aelred Geis:
+
+- **Peanut kernels** were the **most attractive food** for blue jays and tufted titmice, and very attractive to chickadees and white-throated sparrows.
+- **Peanut hearts** showed a striking attraction for **starlings**, and the report advised against using them as bird food.
+- Want fewer jays? The report suggests leaving out peanut kernels.
 
 ## Keep peanuts safe
 
-1. **Unsalted and unflavored only.** Project FeederWatch warns against salted or flavored peanuts. Raw or plain dry-roasted is fine.
-2. **Keep them dry.** Damp or moldy peanuts can contain aflatoxins, which are harmful to birds. Buy peanuts sold for birds, store them sealed and dry, and throw out any that smell musty or look discolored.
-3. **Offer small amounts** in wet weather and refill often.
-4. In nesting season, offer **pieces in a mesh feeder** rather than loose whole peanuts, so adults don't feed nestlings chunks that are too big.
+Cornell warns that peanuts have a **high likelihood of carrying aflatoxin**, a toxin made by some molds that's harmful even at low levels. (Corn is the only bird food it rates as more likely.)
 
-## Feeders for peanuts
+- **Use raw or plain roasted peanuts.** Never salted, honey-roasted, flavored or coated.
+- **Buy good-quality peanuts.** Ornithologist Laura Erickson buys hers from the grocery store, because there are no rules preventing contaminated peanuts from being sold for wildlife.
+- **Keep them dry.** Use covered feeders and bring peanuts in during rainy spells.
+- **Put out small amounts** and refill often. Cornell recommends using them up fairly quickly.
+- **Throw out any moldy or soft peanuts** at once. FeederWatch says to discard moldy pieces right away.
+- **Clean tube and mesh feeders** each time you refill in wet or humid weather.
 
-- **Mesh tube feeders**: birds peck pieces through the mesh, which slows waste
-- **Wreath feeders**: a ring of wire that holds whole peanuts in the shell
-- **Platform trays**: easy for jays and woodpeckers
-- **Suet blends** with peanut butter, for cages and log feeders
+Large die-offs of wild cranes and waterfowl have been traced to moldy peanuts and grain left in fields, according to the University of Florida.
 
-## Squirrels
+## Best feeders
+
+- **Mesh peanut feeders** for shelled peanuts. Birds peck out pieces.
+- **Wreath or spiral feeders** for in-shell peanuts.
+- **Trays and deck rails** for jays. Squirrels may get there first.
+
+Squirrels love peanuts more than almost anything. Use a baffled pole away from launch points; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
 Some people give squirrels their own peanuts; see [feeding squirrels away from bird feeders](/problems/feeding-squirrels-away-from-bird-feeders/).
 
-Squirrels love peanuts more than almost anything. Put peanut feeders on a baffled pole away from launch points; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+## Cost and waste
+
+- **Cost:** $$ to $$$ per pound.
+- **Waste:** low, but in-shell peanuts leave shells, and jays carry many away to bury.
 
 ## Questions
 
-### Can birds eat roasted peanuts?
+### Are roasted peanuts OK for birds?
 
-Yes, if they're plain dry-roasted with no salt, oil, coating or flavoring.
+Plain roasted peanuts are fine. FeederWatch says raw or roasted both work, as long as they're unsalted and uncoated.
+
+### Can birds choke on whole peanuts?
+
+Whole kernels are large for small birds. Offer shelled peanuts in a mesh feeder so birds take small pieces.
 
 ### Is peanut butter safe for birds?
 
-Yes. Plain peanut butter mixed with cornmeal or suet is widely used; see [peanut butter for birds](/foods/peanut-butter-for-birds/). Avoid brands with added sugar, salt or the sweetener xylitol, and don't offer it in thick sticky globs on its own.
-
-### Do peanuts attract squirrels?
-
-Yes, strongly. Use a baffle.
+Yes, plain peanut butter is widely used; see [peanut butter for birds](/foods/peanut-butter-for-birds/).

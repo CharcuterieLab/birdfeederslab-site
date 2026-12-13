@@ -1,58 +1,85 @@
 ---
-title: "White Proso Millet: The Best Seed for Juncos and Ground Birds"
+title: "White Proso Millet: Best Seed for Ground Birds"
 h1: "White proso millet"
 card: "White proso millet"
-description: "White proso millet explained: which ground-feeding birds eat it, how to offer it, why it can attract house sparrows and blackbirds, and when to skip it."
+description: "White proso millet explained: the top small seed for juncos, sparrows and doves, how to offer it, why it draws house sparrows and cowbirds, and when to skip it."
 imageAlt: "Illustration: juncos and a sparrow eating white millet on a low platform"
 cluster: seeds
-updated: 2026-12-01
-answer: "White proso millet is a small, round seed that ground-feeding birds such as juncos, native sparrows, towhees, doves and quail love. Offer it on a low platform or scattered near shrubs. Skip it if house sparrows, cowbirds or blackbirds are a problem, since they love it too."
-facts: Top birds=Juncos, sparrows, doves | Feeder=Low platform or ground | Squirrel appeal=Low | Watch out for=House sparrows, cowbirds | Cost=Low
-related: /birds/dark-eyed-junco/, /foods/black-oil-sunflower/, /start/where-to-put-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "White proso millet is the best small seed for ground-feeding birds: juncos, native sparrows, doves, towhees and quail. In a US Fish and Wildlife Service study, it was the top small seed and one of the two best foods overall. Scatter it on the ground or a low tray, only what birds eat in a day. Skip it if house sparrows, cowbirds or blackbirds are a problem: they love it too."
+facts: Top for=Juncos, native sparrows, doves, towhees | Offer=Ground or low tray, a day's worth | Draws=House sparrows, cowbirds, blackbirds | Better than=Red millet, milo, wheat | Cost=$ per pound
+related: /birds/dark-eyed-junco/, /foods/black-oil-sunflower/, /foods/bird-seed-chart/, /foods/cracked-corn/
+sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+labnote: "In the Geis feeder study, house sparrows ate millets 2.7 to 4.8 times as often as striped sunflower. That's why millet is a great junco food and a poor choice where house sparrows dominate."
 ---
-White proso millet is the seed for birds that won't use a hanging feeder. It's small, round and cream-colored, and it's the one cheap filler-looking seed that many birds genuinely want.
+Millet is the small, round, cream-colored seed in most mixes. On its own, white proso millet is the best way to feed the birds that hop around under your feeders.
 
-## Birds that eat white proso millet
+## What it is
 
-- **[Dark-eyed juncos](/birds/dark-eyed-junco/)**, the classic winter millet bird
-- **Native sparrows**: [song](/birds/song-sparrow/), [white-throated](/birds/white-throated-sparrow/), [white-crowned](/birds/white-crowned-sparrow/), chipping and [American tree sparrows](/birds/american-tree-sparrow/)
-- **Towhees**
-- **Mourning doves** and **quail**
-- **Indigo** and **painted buntings** in some regions
+Proso millet is a small grain. **White proso** is the variety birds prefer. **Red proso** and **golden millet** are often used in cheap mixes, but Cornell says most birds shun red millet and other fillers.
 
-## Birds you may not want
+## Birds that eat it (and birds that don't)
 
-- **[House sparrows](/birds/house-sparrow/)**, **[brown-headed cowbirds](/birds/brown-headed-cowbird/)**, **[red-winged blackbirds](/birds/red-winged-blackbird/)** and **[grackles](/problems/keep-grackles-off-bird-feeders/)** also love millet. If they dominate your yard, cutting the millet is often the quickest fix.
+| Bird | How much they want it |
+| --- | --- |
+| [Dark-eyed junco](/birds/dark-eyed-junco/) | Top food |
+| [Song sparrow](/birds/song-sparrow/), [white-throated sparrow](/birds/white-throated-sparrow/), [American tree sparrow](/birds/american-tree-sparrow/), [white-crowned sparrow](/birds/white-crowned-sparrow/) | Top food |
+| [Mourning dove](/birds/mourning-dove/) | Top food (second only to black oil sunflower) |
+| [Eastern towhee](/birds/eastern-towhee/), quail | Eats it |
+| [Northern cardinal](/birds/northern-cardinal/), [purple finch](/birds/purple-finch/) | Eats it |
+| [House sparrow](/birds/house-sparrow/), [brown-headed cowbird](/birds/brown-headed-cowbird/), [red-winged blackbird](/birds/red-winged-blackbird/) | Top food (the downside) |
+| Chickadees, titmice, goldfinches | Rarely |
+
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
+
+## What the research says
+
+The US Fish and Wildlife Service study by Aelred Geis is the best evidence on millet:
+
+- **White proso millet was the best small seed** for attracting small seed-eating species.
+- **Juncos** preferred red and white proso millets, then canary seed and fine cracked corn.
+- **Song sparrows and brown-headed cowbirds** preferred white proso; red proso was about half to two-thirds as attractive.
+- **House sparrows** ate millets 2.7 to 4.8 times as often as striped sunflower.
+- **Chickadees and titmice** found white millet unattractive.
+- **Milo, wheat and oats** were rarely eaten when white millet was available.
 
 ## How to offer it
 
-Most millet eaters feed on the ground, so meet them there:
+- **On the ground**, scattered in a sheltered spot near shrubs.
+- **On a low tray feeder** with excellent drainage. See [platform feeders](/feeders/platform-feeders/).
+- **Not in tube feeders.** Hanging-feeder birds toss millet out to get at sunflower. See [birds throwing seed out of the feeder](/problems/birds-throwing-seed-out-of-feeder/).
 
-1. **Low platform or ground tray** a few inches off the ground, with drainage holes
-2. **Scattered on the ground** near shrubs, a little at a time so it doesn't pile up and mold
-3. In a **mix** with black oil sunflower in a platform feeder
+## How much to put out
 
-Ground-feeding birds want cover close by: place millet within a short dash of shrubs or a brush pile.
+Cornell recommends scattering **only as much as birds will eat in a day**. Leftover millet on the ground gets wet, molds and draws [rats and mice](/problems/rats-under-bird-feeders/).
 
-## White vs red millet
+## When to skip it
 
-**White proso** is the one birds prefer. **Red millet**, along with milo, is a common filler in cheap mixes, and most feeder birds kick it out. Read the ingredient list: good mixes lead with sunflower and white millet.
+Cornell advises against millet if **cowbirds, blackbirds or house sparrows** are around, since the birds you want also eat black oil sunflower. Signs it's time to stop:
 
-## Keeping it clean
+- House sparrows mob the tray. See [house sparrows at bird feeders](/problems/house-sparrows-at-bird-feeders/).
+- Cowbirds or [grackles](/problems/keep-grackles-off-bird-feeders/) show up in spring and summer.
+- Millet piles up uneaten under hanging feeders.
 
-Millet on the ground gets wet and dirty fast. Put out only what birds eat in a day or two, rake up leftovers, and move ground-feeding spots now and then.
+## Cost and waste
+
+- **Cost:** $ per pound, one of the cheapest seeds.
+- **Waste:** low when offered on its own in small amounts; high in a hanging mix.
+
+## Storage
+
+Millet keeps well **sealed, cool and dry**. Watch for insects such as [Indian meal moths](/problems/bugs-in-bird-seed/), which like grain, and see [how to store bird seed](/foods/how-to-store-bird-seed/).
 
 ## Questions
 
-### Do cardinals eat white millet?
+### Do cardinals eat millet?
 
 Sometimes, but they strongly prefer [black oil sunflower](/foods/black-oil-sunflower/) and [safflower](/foods/safflower/).
 
-### Will millet attract squirrels?
+### Is red millet as good as white millet?
 
-Less than sunflower or peanuts. Rodents may still find spilled seed, so don't let it pile up.
+No. Most birds prefer white proso. Red millet is a common filler in cheap mixes.
 
-### Why is there so much millet left on the ground?
+### Why are birds throwing millet out of my feeder?
 
-Birds at hanging feeders often flick millet out to reach the sunflower in a mix. Ground feeders will clean some of it up; if it piles up, switch to straight sunflower in hanging feeders and offer millet separately, low down.
+Sunflower lovers are digging for the seed they want. Feed millet separately on the ground or a tray.

@@ -1,67 +1,85 @@
 ---
-title: "Cracked Corn for Birds: Who Eats It and How to Avoid the Downsides"
+title: "Cracked Corn for Birds: Who Eats It, Downsides"
 h1: "Cracked corn"
 card: "Cracked corn"
-description: "Which birds eat cracked corn, how to offer it, why it attracts blackbirds, squirrels and rodents, and how to keep it from going moldy."
+description: "Which birds eat cracked corn, what feeder studies found, how to offer it, why it draws blackbirds and rodents, and how to avoid moldy, aflatoxin-tainted corn."
 imageAlt: "Illustration: mourning doves and juncos eating cracked corn on a platform"
 cluster: seeds
-updated: 2026-12-01
-answer: "Cracked corn is a cheap ground and platform food that doves, quail, juncos, native sparrows and jays eat readily. It also draws blackbirds, house sparrows, squirrels and other animals, and it goes moldy fast when wet. Put out small amounts on a low platform away from your main feeders, and never let it pile up."
-facts: Top birds=Doves, juncos, sparrows, jays | Feeder=Platform or ground | Cost=Low | Watch for=Mold when wet | Also attracts=Blackbirds, squirrels, raccoons
-related: /birds/mourning-dove/, /foods/white-proso-millet/, /birds/dark-eyed-junco/, /problems/keep-squirrels-off-bird-feeders/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Cracked corn is a cheap food for doves, quail, juncos, tree sparrows, jays and turkeys, best scattered on the ground or a low tray in small amounts. It's not a favorite of most feeder birds: a US Fish and Wildlife Service study found it eaten about a third as often as white millet. It also draws house sparrows, blackbirds, squirrels and rodents, and Cornell calls corn the bird food most likely to carry aflatoxin, so keep it dry and fresh."
+facts: Eaten by=Doves, quail, juncos, tree sparrows, jays | Also draws=Blackbirds, house sparrows, squirrels, rodents | Offer=Small amounts on ground or tray | Biggest risk=Mold and aflatoxin | Cost=$ per pound
+related: /birds/mourning-dove/, /foods/white-proso-millet/, /foods/bird-seed-chart/, /problems/rats-under-bird-feeders/
+sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; University of Florida EDIS: Peanuts, Corn, and Other Cereal Grains Can Be Toxic to Wild Birds|https://doaj.org/article/4710d3986f054627a27dea8511f284e8; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+labnote: "In the Geis feeder study, fine cracked corn was eaten more than coarse by every species, but overall cracked corn drew about one-third as many visits as white proso millet. It's a cheap extra, not a main food."
 ---
-Cracked corn is dried corn broken into small pieces. It's inexpensive and popular with ground-feeding birds, but it comes with more side effects than most bird foods, so it works best in small amounts and the right spot.
+Cracked corn is the cheapest food in the bird aisle. Used well, it's a good extra for ground birds. Used carelessly, it feeds blackbirds and rats and can make birds sick.
 
-## Birds that eat cracked corn
+## Birds that eat it (and birds that don't)
 
-Project FeederWatch notes that cracked corn attracts doves, quail and sparrows. Expect:
-- **[Mourning doves](/birds/mourning-dove/)** and other doves
-- **Quail** and **wild turkeys** in rural yards
-- **[Dark-eyed juncos](/birds/dark-eyed-junco/)** and native sparrows such as **[white-throated](/birds/white-throated-sparrow/)** and song sparrows
-- **[Blue jays](/birds/blue-jay/)**, which also take whole corn
-- **[Northern cardinals](/birds/northern-cardinal/)**, occasionally
-
-## What else it attracts
+| Bird | How much they want it |
+| --- | --- |
+| [Mourning dove](/birds/mourning-dove/) | Eats it readily |
+| Quail, wild turkeys, pheasants | Eats it readily |
+| [Dark-eyed junco](/birds/dark-eyed-junco/), [American tree sparrow](/birds/american-tree-sparrow/), [white-throated sparrow](/birds/white-throated-sparrow/) | Eats fine cracked corn |
+| [Blue jay](/birds/blue-jay/), [American crow](/birds/american-crow/) | Eats it, including whole corn |
+| [Northern cardinal](/birds/northern-cardinal/) | Eats it occasionally |
+| [Common grackle](/birds/common-grackle/), [red-winged blackbird](/birds/red-winged-blackbird/), [brown-headed cowbird](/birds/brown-headed-cowbird/) | Top food (the downside) |
+| [House sparrow](/birds/house-sparrow/), [European starling](/birds/european-starling/) | Eats it |
+| Chickadees, titmice, nuthatches, finches | Rarely |
 
 Using corn to draw squirrels away? See [diversion feeders](/problems/feeding-squirrels-away-from-bird-feeders/).
 
-- **Blackbirds, [grackles](/problems/keep-grackles-off-bird-feeders/), cowbirds** and **[house sparrows](/problems/house-sparrows-at-bird-feeders/)**
-- **Squirrels**, **chipmunks**, **raccoons**, **deer** and, in some areas, **bears**
-- **[Rats and mice](/problems/rats-under-bird-feeders/)**, if it piles up on the ground
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
-If those are a problem, cut the corn first; see [no birds at your feeder](/problems/no-birds-at-feeder/) for other bully-bird fixes.
+## What the research says
 
-## How to offer cracked corn
+- **Fine beats coarse.** In the Geis study, fine cracked corn was eaten more than coarse by every species.
+- **A minor food:** overall, cracked corn was eaten about **one-third as often as white proso millet**, and the report listed it among foods that were rarely attractive when sunflower or white millet was available.
+- **Juncos and tree sparrows** used fine cracked corn after millets.
+- **Common grackles** found cracked corn and hulled sunflower the most attractive foods.
 
-1. **Low platform or tray** with drainage, near shrubs for cover
-2. **Small amounts**, only what birds eat in a day
-3. **Away from your main feeders**, so it doesn't pull bullies and squirrels toward them
-4. Or in a **quality mix** with sunflower and white millet, on a platform
+## What else it attracts
 
-## Keep it dry
+Cornell lists a long set of unwanted visitors: house sparrows, cowbirds, starlings, geese, bears, raccoons and deer. Add squirrels and, if corn piles up, [rats and mice](/problems/rats-under-bird-feeders/). If [grackles](/problems/keep-grackles-off-bird-feeders/) or [house sparrows](/problems/house-sparrows-at-bird-feeders/) are a problem, cut the corn first. See [no birds at your feeder](/problems/no-birds-at-feeder/) for other fixes.
 
-Corn molds quickly when wet, and moldy corn can carry aflatoxins that are harmful to birds. Don't let it sit in puddles, sweep up leftovers, and store bags sealed and dry. See [how to store bird seed](/foods/how-to-store-bird-seed/).
+## How to offer it
+
+- **Small amounts** on a tray or the ground. Cornell recommends only what birds eat in a day in wet or humid weather.
+- **Mixed with white millet**, as FeederWatch suggests, for doves and ground birds.
+- **Not in tube feeders**, which hold moisture.
+- **Fine or medium cracked corn** for small birds; whole corn for turkeys, jays and ducks.
+
+## Keep it safe
+
+Cornell calls corn the bird food **most likely to be contaminated with aflatoxins**, which are extremely toxic even at low levels.
+
+- **Don't buy corn in plastic bags,** which trap moisture, Cornell advises.
+- **Keep it dry** in a sealed metal can and never let it sit in puddles; see [how to store bird seed](/foods/how-to-store-bird-seed/).
+- **Rake up old corn** under feeders.
+- **Never use red-dyed corn**, which is treated seed for planting, or buttered or microwave popcorn.
+
+The University of Florida reports that thousands of wild birds, including sandhill cranes and waterfowl, have died after eating moldy grain and peanuts left in fields.
 
 ## Cracked corn vs white millet
 
 | | Cracked corn | [White proso millet](/foods/white-proso-millet/) |
 | --- | --- | --- |
-| Cost | Lowest | Low |
-| Doves and quail | Excellent | Good |
-| Juncos and sparrows | Good | Excellent |
-| Blackbirds and squirrels | Strongly attracted | Moderately attracted |
+| Best for | Doves, quail, jays, turkeys | Juncos, sparrows, doves |
+| Attractiveness | Lower | Higher |
+| Mold risk | High | Lower |
+| Draws blackbirds | Yes | Yes |
+| Cost | $ | $ |
 
 ## Questions
 
 ### Is cracked corn good for birds?
 
-It's a fine energy food for ground feeders when it's fresh and dry and offered in small amounts.
+In small, fresh amounts, yes, for doves and ground birds. It's lower in fat than sunflower and more likely to mold.
 
-### Why do cheap mixes have so much corn?
+### Does cracked corn attract rats?
 
-Corn is inexpensive filler. A good mix leads with sunflower and white millet.
+It can, if it piles up on the ground. Feed small amounts and clean up daily.
 
-### Will cracked corn attract rats?
+### Should I use cracked corn in a mix?
 
-It can, if spilled corn sits on the ground overnight. Offer only what birds finish in a day.
+A little fine cracked corn is fine in a ground mix with white millet. Avoid mixes that are mostly corn.

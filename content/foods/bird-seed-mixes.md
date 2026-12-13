@@ -15,6 +15,8 @@ A bag of mixed seed looks like the easy choice, but mixes vary hugely. A good on
 
 ## Seeds that earn their place
 
+Which seed draws which bird? See [the bird seed chart](/foods/bird-seed-chart/).
+
 | Seed | Who eats it |
 | --- | --- |
 | [Black oil sunflower](/foods/black-oil-sunflower/) | Most feeder birds |

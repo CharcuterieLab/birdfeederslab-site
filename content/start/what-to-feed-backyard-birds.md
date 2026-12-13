@@ -26,6 +26,8 @@ Different birds eat different foods, but you don't need a pantry full of them. T
 
 ## Food chart by bird
 
+The full version, with 21 birds and 7 seeds: [the bird seed chart](/foods/bird-seed-chart/).
+
 | Bird | Best foods |
 |---|---|
 | [Northern cardinal](/birds/northern-cardinal/) | Sunflower, safflower |

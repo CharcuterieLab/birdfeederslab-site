@@ -1,72 +1,91 @@
 ---
-title: "Nyjer Seed (Thistle): How to Feed Goldfinches and Keep It Fresh"
-h1: "Nyjer seed"
+title: "Nyjer (Thistle) Seed: How to Feed Finches"
+h1: "Nyjer seed (thistle)"
 card: "Nyjer seed (thistle)"
-description: "Nyjer seed explained: why goldfinches love it, the feeder you need, why it goes stale and why birds stop eating it, plus how to store it."
+description: "Nyjer (thistle) seed explained: the finches that love it, the feeder you need, why it's heat-treated, why birds ignore stale nyjer and how to keep it fresh."
 imageAlt: "Illustration: goldfinches in winter plumage feeding on nyjer seed from a finch feeder"
 cluster: seeds
-updated: 2026-12-01
-answer: "Nyjer is a tiny, oil-rich black seed that goldfinches, pine siskins, redpolls and house finches love. It needs a finch feeder with very small ports or a mesh sock, and it goes stale quickly, so buy small amounts and replace it if birds stop eating it."
-facts: Top birds=Goldfinches, siskins, redpolls | Feeder=Finch tube or mesh sock | Squirrel appeal=Very low | Shelf life=Short; buy small amounts | Mess=Low
-related: /foods/black-oil-sunflower/, /feeders/tube-feeders/, /foods/safflower/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Nyjer is a tiny, oily black seed that small finches love: American and lesser goldfinches, pine siskins, common redpolls and house finches. It isn't thistle; it comes from an African plant and is heat-treated on import so it won't sprout. Offer it on its own in a finch feeder with tiny ports or a mesh sock, and keep it fresh: birds often ignore dried-out nyjer."
+facts: Top for=Goldfinches, siskins, redpolls | Feeder=Finch tube with tiny ports, or mesh sock | Offer=On its own, not in a mix | Cost=$$$ per pound | Sprouting=Heat-treated; shouldn't grow
+related: /birds/american-goldfinch/, /foods/sunflower-hearts/, /feeders/finch-feeders/, /foods/bird-seed-chart/
+sources: Audubon: What's the Deal With Nyjer?|https://www.audubon.org/magazine/whats-deal-nyjer; Project FeederWatch: Nyjer|https://feederwatch.org/food_type/nyjer/; Wild Bird Feeding Institute: Nyjer heat treatment|https://www.wbfi.org/?p=60588; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit
+labnote: "In the Geis feeder study, thistle (nyjer) was an excellent goldfinch food and was efficient: birds got a lot of visits out of a small amount of seed. It also drew house finches, purple finches and doves."
 ---
-Nyjer is the seed for finches. It's tiny, black and rich in oil, and goldfinches, pine siskins, redpolls and house finches will cling to a nyjer feeder all day. It's often sold as "thistle," but it isn't thistle at all.
+If you want goldfinches, nyjer is the classic seed. It's small, expensive and fussy to keep fresh, but nothing else is so targeted at finches.
 
-## What it is
+## What it is (and isn't)
 
-Nyjer (also spelled niger) is the seed of an African daisy-family plant, *Guizotia abyssinica*. It is imported and heat-treated so it won't sprout under your feeder. The "thistle" name is a marketing holdover, and it is unrelated to the weedy thistles in North America.
+- **Not thistle.** It's often sold as "thistle," but nyjer comes from *Guizotia abyssinica*, a daisy-family plant grown mainly in Africa and Asia. It has no prickles.
+- **Imported and heat-treated.** The USDA requires imported nyjer to be heat-sterilized so it won't sprout or spread weed seeds. The Wild Bird Feeding Institute says the treatment is 248°F (120°C) for 15 minutes.
+- **Why the rules:** Audubon reports that contamination with dodder, a parasitic weed, led the USDA to require sterilization in the 1980s and tighten the rules in the 1990s.
 
-## Birds that eat nyjer
+## Birds that eat it
 
-- **American goldfinches**, year-round in much of the US and southern Canada
-- **[Pine siskins](/birds/pine-siskin/)**, especially in irruption winters
-- **[Common redpolls](/birds/common-redpoll/)** in northern winters
-- **[House finches](/birds/house-finch/)** and **[purple finches](/birds/purple-finch/)**
-- **Lesser goldfinches** in the West
-- Juncos and doves pick up spilled seed on the ground
+| Bird | How much they want it |
+| --- | --- |
+| [American goldfinch](/birds/american-goldfinch/) | Top food |
+| Lesser goldfinch (West) | Top food |
+| [Pine siskin](/birds/pine-siskin/) | Top food, especially in irruption winters |
+| [Common redpoll](/birds/common-redpoll/) | Top food, in northern winters |
+| [House finch](/birds/house-finch/), [purple finch](/birds/purple-finch/) | Eats it |
+| Indigo bunting | Eats it |
+| [Mourning dove](/birds/mourning-dove/) | Eats spilled seed |
+| Squirrels, most large birds | Rarely |
 
-Larger birds, squirrels and most blackbirds largely ignore it.
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
-## The feeder matters
+## What the research says
 
-Because the seed is so small, it pours straight out of normal ports. You need:
+- In the Geis study, thistle was an **excellent goldfinch food**, and **efficient**: birds made many visits relative to the amount eaten.
+- For American goldfinches, nyjer, hulled sunflower and black oil sunflower were all **far more attractive than striped sunflower**, and white millet was unattractive.
+- Cornell lists goldfinches, lesser goldfinches, indigo buntings, pine siskins and common redpolls as its main eaters.
 
-- A **finch tube feeder** with tiny slit-shaped ports. Project FeederWatch notes nyjer needs a feeder with very small ports.
-- Or a **mesh "thistle sock,"** which finches cling to and pull seed through. Socks are cheap but get soggy in rain; replace them often.
+## The right feeder
 
-Upside-down finch feeders, with ports below the perches, favor goldfinches, which can feed hanging upside down, over house finches.
+Nyjer is too small for regular ports. Use:
+
+- **Finch tube feeders** with tiny slit ports. Many have ports below the perch, so goldfinches feed upside down.
+- **Mesh socks** or **fine mesh feeders**, which goldfinches cling to.
+
+FeederWatch recommends offering nyjer **by itself rather than in a mix** to prevent waste. See [finch feeders](/feeders/finch-feeders/).
 
 ## Why birds stop eating nyjer
 
-The most common nyjer complaint is a feeder that goldfinches suddenly ignore. Usually the seed is the problem:
+The most common nyjer complaint: goldfinches ignore the feeder. Likely causes:
 
-1. **It's stale.** Nyjer's oils dry out, and birds can tell. Fresh seed is glossy and black; old seed is dull and dusty.
-2. **It's wet.** Rain clumps the seed in the bottom of tubes and socks, where it molds.
-3. **It's the season.** Goldfinch numbers at feeders shift through the year, and natural seed heads draw them away in late summer.
+- **Stale seed.** Nyjer is oily and dries out. Old or heat-damaged seed loses appeal.
+- **Wet or moldy seed** clumped in the bottom of the tube or sock.
+- **Season.** Goldfinches move around and switch to natural seeds in summer and fall.
+- **Competition.** House finches can crowd a small feeder.
 
-Fix it by dumping the old seed, cleaning the feeder and buying a small fresh bag.
+**Fixes:** buy small amounts from a store with fast turnover, squeeze a sock to check for clumps, empty and clean the feeder after wet weather, and try fine [sunflower chips](/foods/sunflower-hearts/) as an alternative.
 
-## Buying and storing
+## How much to put out
 
-- Buy amounts you'll use in about a month.
-- Store in a sealed container somewhere cool and dry.
-- Prices are higher per pound than sunflower, but finches eat it slowly and waste little.
+Fill a finch feeder **partway** so seed doesn't sit for weeks. Socks hold moisture, so replace or wash them if seed clumps.
 
-## Nyjer vs sunflower chips for finches
+## Cost and waste
 
-Hulled sunflower chips in a finch feeder attract goldfinches too, and more species overall. Many people offer both: nyjer for the finches that prefer it, chips for variety.
+- **Cost:** $$$ per pound.
+- **Waste:** low if offered alone in the right feeder. Nyjer in a mix often gets tossed out by bigger birds.
+
+## Storage
+
+- Buy only what you'll use in **a few weeks**.
+- Keep it **sealed, cool and dry**. See [how to store bird seed](/foods/how-to-store-bird-seed/).
+- Throw out seed that smells musty or looks dull and dusty.
 
 ## Questions
 
-### Will nyjer seed grow under my feeder?
+### Will nyjer seed grow in my yard?
 
-Rarely. Imported nyjer is heat-treated so it won't germinate.
+It shouldn't. Imported nyjer is heat-treated to prevent sprouting, and it isn't related to invasive thistles.
+
+### Is nyjer the same as thistle?
+
+No. It's sold as thistle, but it comes from a different plant.
 
 ### Do squirrels eat nyjer?
 
-Generally not. It's one of the least squirrel-attractive foods you can offer.
-
-### How long does nyjer seed last?
-
-It goes stale faster than most seed. Buy small bags and use them within a month or two, sooner in warm, humid weather.
+They rarely bother with it, which makes nyjer feeders easier to manage.

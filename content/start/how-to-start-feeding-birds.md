@@ -28,6 +28,8 @@ Pick metal or sturdy recycled plastic over thin plastic or bare wood; it lasts l
 
 ## Step 2: Fill it with black oil sunflower
 
+Want specific birds? See [the bird seed chart](/foods/bird-seed-chart/).
+
 If you only buy one food, make it [black oil sunflower seed](/foods/black-oil-sunflower/). Project FeederWatch calls it the most common feeder offering, attracting cardinals, chickadees, finches and sparrows among many others. Its thin shell is easy for small birds to crack and it is high in fat.
 
 Skip cheap mixed bags for now. Many are padded with filler grains most feeder birds kick to the ground.

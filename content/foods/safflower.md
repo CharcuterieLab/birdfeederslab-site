@@ -1,70 +1,90 @@
 ---
-title: "Safflower Seed for Birds: Cardinals Love It, Squirrels Mostly Don't"
+title: "Safflower Seed for Birds: Who Eats It, Who Doesn't"
 h1: "Safflower seed"
 card: "Safflower seed"
-description: "Safflower seed explained: which birds eat it, why many squirrels and blackbirds leave it alone, the best feeders for it and how to switch birds over."
+description: "Safflower seed explained: cardinals love it, many squirrels and bully birds skip it. Which birds eat it, the feeders to use and how to switch birds over."
 imageAlt: "Illustration: a cardinal eating white safflower seed from a hopper feeder"
 cluster: seeds
-updated: 2026-12-01
-answer: "Safflower is a white, bitter-tasting seed that cardinals, chickadees, titmice, house finches and doves eat readily, while many squirrels, grackles, starlings and house sparrows tend to ignore it. It's the go-to seed when bully birds or squirrels are emptying your sunflower feeder, though it is not a guaranteed squirrel stopper."
-facts: Top birds=Cardinals, chickadees, titmice | Feeders=Hopper, platform, tube | Squirrel appeal=Low to medium | Bully-bird appeal=Low | Cost=Higher than sunflower
-related: /foods/black-oil-sunflower/, /birds/northern-cardinal/, /problems/keep-squirrels-off-bird-feeders/, /feeders/hopper-feeders/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
+updated: 2026-12-13
+answer: "Safflower is a white, thick-shelled seed that cardinals love. Grosbeaks, chickadees, doves and native sparrows eat it too. Its big selling point is what it doesn't attract: according to Cornell, house sparrows, starlings and squirrels often avoid it, though some learn to eat it. Most birds still prefer sunflower, so use safflower when bully birds or squirrels are a problem, in a hopper or tray feeder."
+facts: Top for=Northern cardinals | Also eaten by=Grosbeaks, chickadees, doves, native sparrows | Often avoided by=House sparrows, starlings, squirrels | Feeders=Hopper, tray | Cost=$$ per pound
+related: /foods/black-oil-sunflower/, /birds/northern-cardinal/, /foods/bird-seed-chart/, /problems/keep-squirrels-off-bird-feeders/
+sources: Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; University of Florida IFAS: Bird seed and feeding (Ask IFAS)|https://ask.ifas.ufl.edu/uw192; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+labnote: "Safflower wasn't part of the big 1980 Fish and Wildlife Service feeder study, so the evidence here comes from Cornell and FeederWatch guidance rather than a controlled test. Both agree: cardinals love it, and most other birds still prefer sunflower."
 ---
-Safflower is the seed people switch to when their feeders are being emptied by the wrong visitors. It's a white, slightly pointed seed with a thick shell and a bitter taste that many favorite feeder birds don't mind, but that many squirrels and blackbirds do.
+Safflower is the seed people switch to when something else is eating everything. It's not the most popular seed, but it's the most selective.
 
-## Birds that eat safflower
+## What it is
 
-- **Northern cardinals**, the classic safflower bird
-- **Chickadees and titmice**
-- **House finches** and **purple finches**
-- **Mourning doves**
-- **Grosbeaks** and **nuthatches** in many areas
-- **Downy woodpeckers** occasionally
+Safflower comes from *Carthamus tinctorius*, a plant grown for cooking oil and birdseed. The seed is white, slightly pointed and has a **thicker shell than black oil sunflower**, so small-billed birds have a harder time cracking it.
 
-## Birds and animals that usually avoid it
+## Birds that eat it (and birds that don't)
+
+| Bird | How much they want it |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Top food; Cornell calls it their favorite |
+| Grosbeaks such as [evening grosbeak](/birds/evening-grosbeak/) | Eats it |
+| [Chickadees](/birds/black-capped-chickadee/) | Eats it |
+| [Mourning dove](/birds/mourning-dove/) | Eats it, often from the ground |
+| Native sparrows such as [song](/birds/song-sparrow/) and [white-throated sparrows](/birds/white-throated-sparrow/) | Eats it |
+| [House sparrow](/birds/house-sparrow/), [European starling](/birds/european-starling/) | Often avoid it |
+| Squirrels | Often avoid it |
+| [Common grackle](/birds/common-grackle/) | Often passes it by |
+
+Cornell adds a caution: in some areas house sparrows, starlings and squirrels **seem to have acquired a taste for it**. Treat it as a strong helper, not a guarantee.
 
 Comparing squirrel-deterring foods? See [does hot pepper bird seed keep squirrels away?](/problems/does-hot-pepper-bird-seed-keep-squirrels-away/)
 
-- **Common grackles, starlings and house sparrows** tend to pass it by, which is why safflower is a favorite fix for bully birds such as [starlings](/problems/keep-starlings-off-bird-feeders/) and [grackles](/problems/keep-grackles-off-bird-feeders/).
-- **Squirrels** often leave it alone, especially when other food is around. Some squirrels learn to eat it, so treat safflower as a helper, not a guarantee. A baffle is still the reliable fix; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
-## Best feeders for safflower
+## What the research says
 
-The seed is larger and harder than black oil sunflower, so match the feeder:
+- FeederWatch says safflower attracts **cardinals and other large-billed birds**, but **most birds prefer sunflower**.
+- Safflower wasn't tested in the big Fish and Wildlife Service feeder study, so there's less hard data than for sunflower and millet.
+- The University of Florida notes the thicker shell makes it **harder for some birds to crack**.
 
-- [Hopper feeders](/feeders/hopper-feeders/) and platform feeders suit cardinals best, since cardinals like a wide, steady perch where they can face the food.
-- Tube feeders work if the ports are sunflower-size and the perches are long enough.
-- It won't flow through finch (nyjer) ports.
+## Best feeders for it
+
+- **[Hopper feeders](/feeders/hopper-feeders/)** and **[platform feeders](/feeders/platform-feeders/)**. Cornell recommends these because cardinals and grosbeaks prefer them.
+- **Tube feeders** with large ports work for chickadees, but cardinals use tubes less.
+- Low trays for doves and sparrows.
 
 ## How to switch your birds to safflower
 
-Birds used to sunflower may ignore a feeder of pure safflower at first. Mix it in gradually:
+Birds used to sunflower may ignore safflower at first.
 
-1. Start with about one-quarter safflower and three-quarters sunflower.
-2. Over two to three weeks, raise the share of safflower.
-3. Finish with straight safflower, or keep a mix if squirrels aren't an issue.
+1. **Mix it in.** Start with about a quarter safflower and three-quarters of their usual seed.
+2. **Increase the share** each time you refill, over two to three weeks.
+3. **Go 100% safflower** once cardinals and chickadees are taking it.
+4. **Be patient.** Some birds take longer, and a few never switch.
 
-## Safflower vs black oil sunflower
+## Cost and waste
 
-| | Safflower | Black oil sunflower |
-| --- | --- | --- |
-| Number of species it attracts | Fewer | More |
-| Squirrels | Often ignore it | Love it |
-| Grackles, starlings, house sparrows | Usually avoid it | Eat it |
-| Price per pound | Higher | Lower |
-| Best use | Problem yards, cardinal focus | All-around feeding |
+- **Cost:** $$ per pound, usually more than black oil sunflower.
+- **Waste:** shells drop like sunflower hulls, but bully birds and squirrels waste less of it because they eat less.
+
+## When to use it
+
+- **House sparrows, starlings or grackles** are taking over; see [starlings](/problems/keep-starlings-off-bird-feeders/), [grackles](/problems/keep-grackles-off-bird-feeders/) and [house sparrows](/problems/house-sparrows-at-bird-feeders/).
+- **Squirrels** are getting to a feeder you can't baffle; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+- You mainly want **cardinals**.
+
+When those aren't problems, black oil sunflower attracts more species.
+
+## Storage
+
+Store it like any seed: **sealed, cool and dry**, in a metal can. Throw out anything musty or clumped. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 
 ## Questions
-
-### Is safflower squirrel-proof?
-
-No. Many squirrels dislike it, but hungry or experienced squirrels will eat it. Use it alongside placement and a baffle.
 
 ### Do goldfinches eat safflower?
 
 Rarely. For goldfinches, offer [nyjer](/foods/nyjer/) or sunflower chips in a finch feeder.
 
+### Is safflower squirrel-proof?
+
+No. Many squirrels skip it, but some learn to eat it. A baffle is still the most reliable fix.
+
 ### Why aren't birds eating my safflower?
 
-They may not recognize it yet. Mix it with sunflower and switch gradually over a few weeks.
+They may be used to sunflower. Mix it in gradually, and give them a few weeks.

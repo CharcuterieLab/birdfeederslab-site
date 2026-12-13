@@ -24,6 +24,8 @@ The seed matters more than the feeder. Good seed brings more species and less wa
 
 ## How they compare
 
+Match seed to the birds you want with [the bird seed chart](/foods/bird-seed-chart/).
+
 | | Black oil sunflower | Sunflower hearts | Variety mix | Nyjer | Safflower |
 |---|---|---|---|---|---|
 | Attracts | Most feeder birds | Most feeder birds, esp. finches | Many species incl. ground birds | Finches | Cardinals, chickadees, titmice |

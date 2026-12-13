@@ -1,73 +1,104 @@
 ---
-title: "Black Oil Sunflower Seed: The One Bird Seed to Buy First"
+title: "Black Oil Sunflower Seed: Which Birds Eat It and Why"
 h1: "Black oil sunflower seed"
 card: "Black oil sunflower seed"
-description: "Why black oil sunflower is the best all-around bird seed: which birds eat it, which feeders it works in, hulled vs in-shell, and how to store it."
+description: "Why black oil sunflower is the best all-around bird seed: the birds that prefer it, what feeder studies found, the right feeders, waste, cost and storage."
 imageAlt: "Illustration: black oil sunflower seeds with a chickadee holding a seed"
 cluster: seeds
-updated: 2026-12-01
-answer: "Black oil sunflower is the best single bird seed. Its thin shell and high fat content make it a favorite of cardinals, chickadees, titmice, nuthatches, finches and many more, and it works in tube, hopper and platform feeders. Its only real drawback is the hull mess, which hulled sunflower chips avoid."
-facts: Top birds=Cardinals, chickadees, finches | Feeders=Tube, hopper, platform | Fat content=High | Squirrel appeal=High | Mess=Hulls unless hulled
-related: /foods/safflower/, /foods/nyjer/, /feeders/tube-feeders/, /birds/northern-cardinal/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Black oil sunflower is the best single bird seed. Its thin shell and high-fat kernel make it a top food for cardinals, chickadees, titmice, nuthatches, finches, doves and many sparrows, and a US Fish and Wildlife Service study of 179,000+ feeder visits found it more attractive than striped sunflower to most species. It works in tube, hopper and platform feeders. The downsides: squirrels love it, and the hulls pile up."
+facts: Top for=Cardinals, chickadees, finches, titmice, doves | Feeders=Tube, hopper, platform, window | Cost=$ per pound | Waste=Hulls (no waste in hearts) | Squirrel appeal=High
+related: /foods/sunflower-hearts/, /foods/safflower/, /foods/bird-seed-chart/, /best/bird-seed/
+sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Cornell Lab of Ornithology: Safe Summer Bird Feeding (Q&A with David Bonter)|https://www.allaboutbirds.org/news/?p=16151
+labnote: "In the Geis feeder study, Carolina chickadees visited black oil sunflower 3.5 times as often as black striped sunflower, and purple finches 4 times as often. Blue jays were the one big exception: they preferred striped sunflower and peanuts."
 ---
-If you only ever buy one bird food, make it black oil sunflower. Project FeederWatch calls it the most common feeder offering and lists cardinals, chickadees, finches and sparrows among the many birds it attracts.
+If you buy only one bird food, make it black oil sunflower. Project FeederWatch calls it the most common seed offered at North American feeders, and decades of feeder research back that up.
 
 ## What it is
 
-Black oil sunflower is a small sunflower seed with a thin, all-black shell. It is different from the larger **striped sunflower** sold as a snack seed: the striped kind has a thicker shell that small birds struggle to open, while black oil seeds crack easily and carry more fat per seed.
+Black oil sunflower ("oilers") is a small sunflower seed with a thin, all-black shell. It's not the same as **striped sunflower**, the larger gray-and-black seed sold as a snack:
 
-## Birds that eat it
+| | Black oil | Striped |
+| --- | --- | --- |
+| Shell | Thin; nearly all seed-eaters can crack it | Thick; hard for small birds |
+| Fat | High | Lower per seed |
+| Preferred by | Most feeder birds | Blue jays, cardinals, grosbeaks |
+| Bully birds | House sparrows and blackbirds eat it | Harder for sparrows and blackbirds |
 
-- **Northern cardinals** and grosbeaks crack it at the feeder.
-- **Chickadees, titmice and nuthatches** grab one seed, fly off and hammer it open on a branch.
-- **House finches, purple finches and goldfinches** shell it at the perch.
-- **Blue jays** take several at once, often to cache.
-- **Woodpeckers**, especially downy and red-bellied, will eat it too.
-- **Juncos, sparrows and doves** pick up what drops to the ground.
+Cornell's tip: if house sparrows or blackbirds take over your black oil feeder, switching to striped sunflower is one way to shift the balance back.
+
+## Birds that eat it (and birds that don't)
+
+| Bird | How much they want it |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Top food |
+| [Chickadees](/birds/black-capped-chickadee/), [titmice](/birds/tufted-titmouse/), [nuthatches](/birds/white-breasted-nuthatch/) | Top food |
+| [American goldfinch](/birds/american-goldfinch/), [house finch](/birds/house-finch/), [purple finch](/birds/purple-finch/) | Top food |
+| [Mourning dove](/birds/mourning-dove/) | Top food |
+| [Evening grosbeak](/birds/evening-grosbeak/) | Top food |
+| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/), [downy woodpecker](/birds/downy-woodpecker/) | Eats it |
+| [Juncos](/birds/dark-eyed-junco/), native sparrows | Eats it, mostly from the ground |
+| [Blue jay](/birds/blue-jay/) | Eats it, but prefers peanuts and striped sunflower |
+| Brown-headed cowbirds, starlings | Rarely |
+
+Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
+
+## What the research says
+
+The best evidence comes from a study by Aelred Geis at the US Fish and Wildlife Service's Patuxent research center. Volunteers in Maryland recorded more than 179,000 bird visits to test feeders that offered foods side by side.
+
+- **Black oil beat striped** for most species. House finches visited it more than twice as often as striped sunflower, and evening grosbeaks 48% more.
+- **Mourning doves** chose black oil above every other food tested.
+- **The report's summary:** black oil sunflower and white proso millet were the best foods overall, and black oil was more attractive than striped at no extra cost.
 
 ## Best feeders for it
 
-Black oil sunflower works in nearly every seed feeder:
+Black oil works in almost every seed feeder:
 
 - [Tube feeders](/feeders/tube-feeders/) with standard (not finch-size) ports
-- [Hopper feeders](/feeders/hopper-feeders/), which suit larger birds like cardinals
-- Platform and tray feeders
-- Squirrel-resistant feeders
+- [Hopper feeders](/feeders/hopper-feeders/), good for cardinals and other larger birds
+- [Platform feeders](/feeders/platform-feeders/)
+- [Window feeders](/feeders/window-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/), which you'll want, because squirrels love it
 
-## In-shell vs hulled sunflower
+## How much to put out
 
-| | In-shell black oil | Hulled (sunflower chips or hearts) |
-| --- | --- | --- |
-| Cost per pound | Lower | Higher |
-| Mess under feeder | Hull piles that can kill grass | Almost none |
-| Birds that can eat it | Most seed eaters | Even more, including some that can't crack shells |
-| Spoilage | Slower | Faster; goes rancid in heat and damp |
+Fill feeders with what your birds empty in a few days. In-shell seed stays fresh longer in the feeder than hulled seed, but wet seed at the bottom of a tube can mold, so empty and clean feeders regularly. See [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
-Hulled seed costs more per pound, but you aren't paying for shells, so the gap is smaller than it looks. It is the best choice for decks, patios and feeders over garden beds.
+## Cost and waste
+
+- **Cost:** $ per pound, one of the cheapest seeds.
+- **Waste:** roughly the shell weight of every seed ends up on the ground as hulls. You're paying for shells.
+- **Hulled alternative:** [sunflower hearts](/foods/sunflower-hearts/) cost more per pound but have no shells, so the gap is smaller than it looks.
 
 ## Downsides
 
-- **Squirrels love it.** Pair it with a baffle or a squirrel-resistant feeder; see [keeping squirrels off feeders](/problems/keep-squirrels-off-bird-feeders/). If squirrels are winning, [safflower](/foods/safflower/) is the usual swap.
-- **Hulls pile up.** Rake them up regularly; sunflower hulls can suppress plant growth underneath.
-- **House sparrows and blackbirds** eat it too.
+- **Squirrels love it.** Use a baffle or a squirrel-proof feeder; see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/). If squirrels win anyway, [safflower](/foods/safflower/) is the usual swap.
+- **Hulls pile up** and can smother grass and plants underneath. Rake them up, use a seed tray, or switch to hearts over decks and beds.
+- **House sparrows and blackbirds** eat it too. See [bully birds](/problems/keep-starlings-off-bird-feeders/).
 
-## Buying and storing
+## Storage and spoilage
 
-- Look for clean seed without dust, sticks or clumps.
-- Store it in a metal can with a tight lid, somewhere cool and dry, to keep out rodents and moisture.
-- Buy only what you'll use in a month or two in warm weather; in-shell seed keeps longer than hulled.
+- Store it in a **metal can with a tight lid**, somewhere cool and dry. See [how to store bird seed](/foods/how-to-store-bird-seed/).
+- Cornell notes all birdseed spoils faster in summer. Buy smaller bags in warm, humid weather.
+- **Throw out seed that's moldy, clumped or musty.** Some molds produce aflatoxins that are toxic to birds. See [moldy bird seed](/problems/moldy-bird-seed/).
+
+## Common mistakes
+
+- **Buying a cheap mix instead.** Mixes padded with milo, wheat and red millet waste money; birds pick out the sunflower and toss the rest.
+- **Using salted or roasted snack seeds.** Offer only raw, unsalted seed.
+- **Putting it out with no squirrel plan.** It disappears fast.
 
 ## Questions
 
 ### Is black oil sunflower better than a seed mix?
 
-For most yards, yes. It attracts as many species as a good mix and far more than a cheap one, with less waste, because cheap mixes are often padded with filler grains feeder birds don't eat.
+For most yards, yes. It attracts as many species as a good mix and far more than a cheap one, with less waste.
 
 ### Will black oil sunflower attract cardinals?
 
-Yes. It is one of the two foods cardinals take most readily, along with [safflower](/foods/safflower/). Offer it in a hopper or on a platform where they can perch comfortably.
+Yes. It's one of their two favorite foods, along with [safflower](/foods/safflower/). Offer it in a hopper or on a platform.
 
-### Can birds eat salted or roasted sunflower seeds?
+### Black oil or striped sunflower?
 
-No. Only offer raw, unsalted seed. Salted and flavored snack seeds are not safe for birds.
+Black oil, for most yards. Switch to striped only if house sparrows or blackbirds are taking over, or if you mainly want jays.
