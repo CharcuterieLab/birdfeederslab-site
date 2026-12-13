@@ -1,70 +1,89 @@
 ---
-title: "How to Store Bird Seed: Keep It Fresh, Dry and Free of Pests"
+title: "How to Store Bird Seed: Fresh, Dry and Pest-Free"
 h1: "How to store bird seed"
 card: "How to store bird seed"
-description: "How to store bird seed so it stays fresh: the best containers, where to keep them, how long seed lasts, and how to deal with pantry moths, weevils and mice."
+description: "How to store bird seed: the best containers, where to keep them, how long each seed lasts, signs it's gone bad, and how to kill and prevent pantry moths."
 imageAlt: "Illustration: a metal seed can with a tight lid on a shed shelf"
 cluster: storage
-updated: 2026-12-01
-answer: "Store bird seed in a metal can or sealed rodent-proof bin, somewhere cool and dry, off the floor. Buy amounts you'll use in about one to two months in warm weather, longer in winter. Throw out seed that smells musty, clumps, or shows mold, and freeze new bags for a few days if pantry moths are a problem."
-facts: Best container=Metal can with tight lid | Where=Cool, dry, off the floor | How much=1 to 2 months' worth | Fastest to spoil=Hulled seed, nyjer, peanuts | Pest trick=Freeze new bags
-related: /foods/black-oil-sunflower/, /foods/sunflower-hearts/, /foods/nyjer/, /start/how-to-clean-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+updated: 2026-12-13
+answer: "Store bird seed in a metal can with a tight lid, in a cool, dry place such as a garage or shed, off the floor. Metal keeps out mice and squirrels; a tight lid keeps out moisture and pantry moths. Buy only what you'll use in a month or two in warm weather. Throw out seed that's moldy, clumped or musty, and freeze new bags for about four days if moths are a problem."
+facts: Container=Metal can, tight lid | Where=Cool, dry, off the floor | Buy=1 to 2 months' worth in warm weather | Moths=Freeze 4 days at 0°F | Throw out=Moldy, clumped or musty seed
+related: /foods/black-oil-sunflower/, /problems/bugs-in-bird-seed/, /problems/moldy-bird-seed/, /start/how-to-clean-a-bird-feeder/
+sources: University of Minnesota Extension: Pantry pests|https://extension.umn.edu/household-insects/pantry-pests-insects-found-stored-food; University of Florida EDIS: Pantry and Stored Food Pests (IG095)|https://edis.ifas.ufl.edu/publication/IG095; University of Illinois Extension: Taking care of winter pantry pests|https://extension.illinois.edu/blogs/down-garden-path/2017-02-09-taking-care-winter-pantry-pests; Cornell Lab of Ornithology: Safe Summer Bird Feeding (Q&A with David Bonter)|https://www.allaboutbirds.org/news/?p=16151; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Iowa State Extension: Indianmeal moth|https://yardandgarden.extension.iastate.edu/encyclopedia/indianmeal-moth
+labnote: "Cornell's David Bonter points out that you can't tell by looking whether mold on seed is the kind that makes aflatoxin. That's why the rule is simple: any visible mold means the whole batch goes."
 ---
-Bad seed is one of the most common reasons birds abandon a feeder. Good storage keeps seed fresh, saves money and keeps mice, moths and weevils out of your garage.
+Good seed goes bad fast in the wrong container. Storage is the cheapest way to keep birds healthy and stop wasting money.
 
 ## The best containers
 
-- **Galvanized metal cans with tight lids** are the standard. Mice and squirrels can't chew through them.
-- **Heavy plastic bins with locking lids** work indoors, but determined rodents can gnaw plastic.
-- **Never leave seed in the paper or plastic bag** on a garage floor: it's an open invitation to mice.
+| Container | Mice and squirrels | Moisture | Moths |
+| --- | --- | --- | --- |
+| Galvanized metal can with tight lid | Excellent | Good | Good |
+| Heavy plastic bin with locking lid | Fair (can be chewed) | Good | Good |
+| Glass jars (small amounts) | Excellent | Excellent | Excellent |
+| Original paper or plastic bag | Poor | Poor | Poor |
 
-Keep a scoop in the can so you're not tipping the whole bag every time.
+Extension entomologists recommend **tightly closed glass, metal or heavy plastic containers** for anything pantry pests infest, birdseed included. For a garage or shed, metal wins because rodents can't chew through it.
+
+**Tips:**
+- **Use it up before refilling.** Don't pour new seed on top of old.
+- **Clean the can** between batches to remove dust and any moth eggs.
+- **Corn:** Cornell advises not buying corn in plastic bags, which hold moisture.
 
 ## Where to keep it
 
-1. **Cool and dry.** Heat speeds up rancidity and humidity causes mold.
-2. **Off the floor**, on a shelf or block, so moisture doesn't wick up.
-3. **Out of direct sun.**
-4. A garage, shed or basement works if it stays dry.
+- **Cool and dry:** a garage, shed or basement, not a hot attic or a sunny porch.
+- **Off the floor**, on a shelf or pallet, to stay dry and away from mice.
+- **Outside the kitchen.** Seed can carry Indian meal moths into pantry flour and cereal. University of Illinois Extension suggests keeping big bags of birdseed in an unheated garage in winter.
 
 ## How long seed stays fresh
 
-It depends on the seed and the season.
-- **In-shell seed** ([black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/)) keeps longest.
-- **Hulled seed** ([sunflower hearts and chips](/foods/sunflower-hearts/)) and **peanuts** spoil faster because the oily kernel is exposed.
-- **[Nyjer](/foods/nyjer/)** dries out and goes stale quickly.
+| Seed | Keeps best | Notes |
+| --- | --- | --- |
+| [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Several months, cool and dry | Shells protect the kernel |
+| [White millet](/foods/white-proso-millet/) | Several months | Watch for moths |
+| [Sunflower hearts](/foods/sunflower-hearts/) | A few weeks in warm weather | No shell; goes rancid |
+| [Nyjer](/foods/nyjer/) | A few weeks to a couple of months | Dries out; birds ignore stale seed |
+| [Peanuts](/foods/peanuts/), [cracked corn](/foods/cracked-corn/) | Short; keep very dry | Highest mold and aflatoxin risk |
+| Suet and dough | Check the date | Rancid in heat |
 
-A good rule: buy what you'll use in **one to two months in warm weather**, longer in cold weather.
+Cornell notes birdseed **spoils faster in summer**, so buy smaller bags in warm, humid weather.
 
 ## Signs seed has gone bad
 
-- A **musty, sour or rancid** smell
-- **Clumps**, webbing or dust
-- **Visible mold**, dark or discolored seeds
-- Birds suddenly ignoring a feeder that was busy
-
-Throw it out rather than putting it in the feeder or on the ground.
+- **Mold:** fuzz, gray or green dust, or clumps. Cornell says you can't tell which molds make aflatoxin, so throw it all out. See [moldy bird seed](/problems/moldy-bird-seed/).
+- **Musty or sour smell**
+- **Clumps** that don't break apart
+- **Webbing, larvae or small moths:** see [bugs in bird seed](/problems/bugs-in-bird-seed/)
+- **Birds ignoring a feeder** they used to empty
 
 ## Pantry moths and weevils
 
-Seed sometimes arrives with insect eggs. To stop an outbreak:
-1. **Freeze new bags** for a few days before storing.
-2. Keep seed **away from your kitchen pantry**.
-3. Empty and wipe out containers between bags.
+The most common seed pest is the **Indian meal moth**, a small moth with copper-tipped wings whose larvae spin webbing in seed.
 
-More in [bugs in bird seed](/problems/bugs-in-bird-seed/) and [moldy bird seed](/problems/moldy-bird-seed/).
+**To kill pests in new or lightly infested seed:**
+- **Freeze it** at 0°F for **four days**, as the University of Florida recommends. Use it soon after, since thawing adds moisture.
+- **Or heat it** at 130°F for 30 minutes (University of Florida).
+- The University of Minnesota suggests freezing seed ornaments for at least four days if insects show up.
+
+**To prevent them:**
+- Buy from stores with fast turnover.
+- Inspect bags before buying: they should be sealed and unbroken.
+- Store seed in sealed metal or glass, away from pantry food.
+- Throw out badly infested seed in a sealed bag outdoors.
+
+Clean feeders matter as much as clean seed: see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 ## Questions
 
-### Can bird seed go bad?
+### Can I store bird seed in the garage?
 
-Yes. It can go stale, rancid or moldy, especially hulled seed in warm, humid weather.
+Yes, in a sealed metal can, off the floor. A garage is ideal: cool, dry and away from your pantry.
 
-### Is it OK to store bird seed in the garage?
+### How long does bird seed last?
 
-Yes, in a sealed metal can, off the floor, if the garage stays reasonably dry.
+In-shell seed lasts several months stored cool and dry. Hulled seed, nyjer, peanuts and corn spoil faster.
 
-### Should I freeze bird seed?
+### Does freezing bird seed hurt it?
 
-Freezing a new bag for a few days helps kill insect eggs. It isn't necessary for long-term storage.
+No. Freezing kills moth eggs and larvae. Let it come to room temperature in a sealed container before filling feeders.
