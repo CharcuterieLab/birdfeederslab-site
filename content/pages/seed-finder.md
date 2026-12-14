@@ -15,6 +15,8 @@ updated: 2026-12-13
 2. **Say what to avoid.** Squirrels, house sparrows and blackbirds, starlings, or the mess of shells under the feeder.
 3. **Get your plan.** The finder picks the fewest foods that give each bird something it loves, tells you which feeder to use for each, and ranks every food for your birds.
 
+Not sure which birds live near you? Start with [backyard birds by state](/states/). Each state page has a Seed Finder link with its common feeder birds already picked.
+
 Your choices are saved in the page address, so you can **copy the link** to come back later or send your plan to someone else.
 
 ## Where the recommendations come from

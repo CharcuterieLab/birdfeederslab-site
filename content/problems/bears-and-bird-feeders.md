@@ -21,6 +21,8 @@ Black oil sunflower, peanuts and suet are rich in fat and protein, and bears hav
 
 Black bears hibernate in winter, so the safest time to feed birds is during the **coldest months**.
 
+State wildlife agencies set their own timing. See the rules for [New York](/states/new-york/) (feeders down by April 1), [Pennsylvania](/states/pennsylvania/), [Michigan](/states/michigan/), [North Carolina](/states/north-carolina/), [Georgia](/states/georgia/), [Florida](/states/florida/) and [California](/states/california/).
+
 - **Take feeders down** in early spring, usually **March or April**, when bears wake up, or earlier in a warm year.
 - **Put feeders back up** in late fall, usually **November or December**, after bears den.
 - Southern bears may stay active longer or all winter, so check with your **state or provincial wildlife agency** for local timing.

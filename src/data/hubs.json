@@ -197,13 +197,13 @@
   },
   {
     "slug": "states",
-    "nav": "States & Provinces",
+    "nav": "States",
     "name": "Birds by State & Province",
     "group": "learn",
     "title": "Backyard Birds by State and Province",
     "h1": "Backyard birds by state and province",
-    "intro": "The feeder birds you can expect in all 50 states and the 10 Canadian provinces, season by season, with a free printable checklist for each.",
-    "description": "Common backyard feeder birds in every US state and Canadian province, by season, with a free printable checklist.",
+    "intro": "The feeder birds you can expect where you live, season by season: what to feed, how birds change across the state, and local rules such as when to take feeders down for bears. New states are added every few weeks.",
+    "description": "Common backyard feeder birds by state and province: which birds visit in each season, what to feed them, and local rules on bears and feeders.",
     "clusters": [
       {
         "id": "northeast",
@@ -230,7 +230,16 @@
         "name": "Canada"
       }
     ],
-    "faqs": []
+    "faqs": [
+      {
+        "q": "Why do feeder birds differ from state to state?",
+        "a": "Each species has its own range. Cardinals and blue jays are eastern birds, scrub-jays and towhees are western, and winter brings northern sparrows and finches south. The foods they like stay the same, so the Seed Finder works anywhere once you know your birds."
+      },
+      {
+        "q": "Where can I see live counts of birds in my state?",
+        "a": "Cornell Lab's eBird shows recent sightings for every state and province, and Project FeederWatch publishes a Top 25 feeder birds list for each one. Every state page here links to both."
+      }
+    ]
   },
   {
     "slug": "seasons",
