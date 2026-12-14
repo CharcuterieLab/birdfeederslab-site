@@ -54,6 +54,10 @@ If jays crowd out smaller birds:
 
 Across eastern and central North America, from southern Canada to the Gulf Coast and west to the Rockies' edge. Many stay year-round; some migrate in loose flocks in spring and fall, and scientists still aren't sure why some jays go and others stay.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Are blue jays bad for other birds?

@@ -52,6 +52,10 @@ Siskins crowd tightly onto feeders, which makes them especially vulnerable to **
 2. Rake up or move feeders away from piles of spilled seed and droppings.
 3. If you see sick or dead siskins, **take feeders down for two weeks** so the flock disperses.
 
+## Where to see it by state
+
+A winter visitor in [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Virginia](/states/virginia/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why do I have pine siskins this year but not last year?

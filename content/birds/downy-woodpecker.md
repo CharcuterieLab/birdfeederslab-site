@@ -54,6 +54,10 @@ In the wild they eat insects, larvae and insect eggs, including larvae inside pl
 3. **Leave dead limbs** and snags where they're safe; downies forage and excavate nest cavities in dead wood.
 4. **Plant native trees and shrubs** that host insects.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Utah](/states/utah/), [Virginia](/states/virginia/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Where do downy woodpeckers live?

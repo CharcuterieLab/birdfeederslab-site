@@ -56,6 +56,10 @@ Year-round across most of the United States, southern Canada and into Mexico, wh
 
 The [red-breasted nuthatch](/birds/red-breasted-nuthatch/) is smaller, with a **black eye line under a white eyebrow** and **rusty underparts**. It favors conifers and shows up in big numbers in some winters.
 
+## Where to see it by state
+
+A common feeder bird in [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why do nuthatches go down trees head-first?

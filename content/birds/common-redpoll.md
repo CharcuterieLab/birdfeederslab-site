@@ -62,6 +62,10 @@ Like siskins, redpolls crowd onto feeders and can catch **salmonella**.
 2. Keep the ground under feeders free of piles of old seed and droppings.
 3. If you see sick birds, take feeders down for two weeks.
 
+## Where to see it by state
+
+A winter visitor in [Illinois](/states/illinois/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New York](/states/new-york/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Where do common redpolls go in summer?

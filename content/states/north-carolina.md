@@ -13,7 +13,7 @@ sources: NC Wildlife Resources Commission: Bears in Residential Areas|https://ww
 ---
 North Carolina runs from the Outer Banks to mountain peaks over 6,000 feet, and its feeders change with the landscape. The cardinal is the state bird and visits feeders everywhere. Bears are the big local issue: they live in the mountains and on the coastal plain, and the NC Wildlife Resources Commission now reports them in Piedmont cities like Charlotte too.
 
-## The most common feeder birds in North Carolina
+## Most common backyard birds in North Carolina
 
 These birds live in North Carolina all year and visit feeders in most parts of the state.
 
@@ -75,7 +75,7 @@ Spring and summer bring hummingbirds and buntings. Rose-breasted grosbeaks nest 
 
 > **Plan your feeders:** open the [Seed Finder with North Carolina's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
 
-## North Carolina rules: bird feeders and bears
+## When to take down bird feeders in North Carolina
 
 The North Carolina Wildlife Resources Commission (NCWRC) lists "remove bird feeders when bears are active" among its BearWise basics, and says to remove both seed and hummingbird feeders if bears are in the area. If you do keep feeders up, NCWRC advises:
 
@@ -97,6 +97,10 @@ NCWRC will not trap and relocate nuisance bears. It says the long-term fix is re
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in North Carolina are actually seeing right now. [eBird's North Carolina page](https://ebird.org/region/US-NC) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Virginia](/states/virginia/), [Tennessee](/states/tennessee/), [Georgia](/states/georgia/) and [South Carolina](/states/south-carolina/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

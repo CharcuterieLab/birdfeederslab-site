@@ -54,6 +54,10 @@ Across most of the US and southern Canada. Northern birds move south in winter, 
 2. Leave seed heads standing in fall: coneflowers, sunflowers, asters.
 3. Add water; goldfinches visit birdbaths often.
 
+## Where to see it by state
+
+A common feeder bird in [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/), [Utah](/states/utah/), [Virginia](/states/virginia/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Oklahoma](/states/oklahoma/), [South Carolina](/states/south-carolina/) and [Texas](/states/texas/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Where did my goldfinches go?

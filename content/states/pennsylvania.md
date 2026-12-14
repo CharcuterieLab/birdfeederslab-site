@@ -13,7 +13,7 @@ sources: Pennsylvania Game Commission: Living with Pennsylvania Black Bears|http
 ---
 Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see black-capped chickadees; in Philadelphia, Pittsburgh and the south you'll see Carolina chickadees, and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
 
-## The most common feeder birds in Pennsylvania
+## Most common backyard birds in Pennsylvania
 
 These birds live in Pennsylvania all year and visit feeders in most parts of the state.
 
@@ -76,7 +76,7 @@ Spring and summer bring colorful migrants. In bear country the Game Commission s
 
 > **Plan your feeders:** open the [Seed Finder with Pennsylvania's common feeder birds already picked](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,redbellied,cardinal,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
 
-## Pennsylvania rules: bears and bird feeders
+## When to take down bird feeders in Pennsylvania
 
 The Pennsylvania Game Commission puts it plainly: remove bird feeders when bears are active, because birdseed is high in calories and very attractive to bears. Its advice:
 
@@ -99,6 +99,10 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/) for bear-resista
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Pennsylvania are actually seeing right now. [eBird's Pennsylvania page](https://ebird.org/region/US-PA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [New York](/states/new-york/), [New Jersey](/states/new-jersey/), [Maryland](/states/maryland/) and [Ohio](/states/ohio/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

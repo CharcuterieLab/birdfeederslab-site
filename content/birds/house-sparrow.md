@@ -49,6 +49,10 @@ House sparrows nest in cavities: building crevices, signs, streetlights and **ne
 
 Because they're **non-native**, house sparrows aren't protected by the Migratory Bird Treaty Act.
 
+## Where to see it by state
+
+A common feeder bird in [Oklahoma](/states/oklahoma/) and [Texas](/states/texas/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Are house sparrows real sparrows?

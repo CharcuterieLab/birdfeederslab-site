@@ -47,6 +47,10 @@ They prefer **[platform feeders](/feeders/platform-feeders/)**, ground feeding a
 
 White-winged doves used to breed mainly in the deserts of Arizona, southern Texas and Mexico. Since the late 1900s they've spread through **Texas, the Gulf Coast and Florida**, with many towns now hosting large year-round populations, and wanderers show up as far north as Canada. Backyard feeders, shade trees and suburban landscaping likely helped.
 
+## Where to see it by state
+
+A common feeder bird in [Arizona](/states/arizona/), [Louisiana](/states/louisiana/) and [Texas](/states/texas/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do white-winged doves migrate?

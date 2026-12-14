@@ -54,6 +54,10 @@ Year-round across most of the US, Canada and into Central America, in forests, w
 2. Keep it up through winter.
 3. Leave dead limbs and snags where safe.
 
+## Where to see it by state
+
+A common feeder bird in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New York](/states/new-york/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Is it a hairy or a downy woodpecker?

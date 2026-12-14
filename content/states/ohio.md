@@ -13,7 +13,7 @@ sources: Ohio Department of Natural Resources: Attracting Birds in Ohio (PDF)|ht
 ---
 Ohio is cardinal country: the state bird is at feeders all year in every county. The state sits on the line between northern and southern birds, so northern Ohio feeders get black-capped chickadees and southern Ohio feeders get Carolina chickadees. Winter brings juncos and sparrows, and goldfinches stay all winter.
 
-## The most common feeder birds in Ohio
+## Most common backyard birds in Ohio
 
 These birds live in Ohio all year and visit feeders in most parts of the state.
 
@@ -96,6 +96,10 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Ohio are actually seeing right now. [eBird's Ohio page](https://ebird.org/region/US-OH) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Pennsylvania](/states/pennsylvania/), [Kentucky](/states/kentucky/) and [Indiana](/states/indiana/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

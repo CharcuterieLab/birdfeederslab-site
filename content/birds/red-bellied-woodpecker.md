@@ -54,6 +54,10 @@ Year-round across the eastern United States, from Florida and Texas north to the
 | Back | Black-and-white barred | Solid black with big white wing patches |
 | Common at feeders | Very | Less so |
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why is it called red-bellied if its belly isn't red?

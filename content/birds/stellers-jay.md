@@ -51,6 +51,10 @@ Steller's jays are curious and bold around campgrounds and picnic areas. They fo
 
 Year-round in conifer and mixed forests from southern Alaska down the Pacific Coast and through the Rocky Mountains to Mexico and Central America. In cold winters, some move to lower elevations and visit backyard feeders.
 
+## Where to see it by state
+
+A common feeder bird in [Colorado](/states/colorado/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Is a Steller's jay a blue jay?

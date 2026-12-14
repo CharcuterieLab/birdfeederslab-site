@@ -13,7 +13,7 @@ sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring
 ---
 Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny brown-headed nuthatch, a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
 
-## The most common feeder birds in Georgia
+## Most common backyard birds in Georgia
 
 These birds live in Georgia all year and visit feeders in most parts of the state.
 
@@ -76,7 +76,7 @@ Spring and summer bring hummingbirds and buntings. Painted buntings nest along t
 
 > **Plan your feeders:** open the [Seed Finder with Georgia's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird) and get the fewest foods that bring them all.
 
-## Georgia rules: be BearWise
+## When to take down bird feeders in Georgia
 
 The Georgia DNR Wildlife Resources Division puts "remove bird feeders when bears are active" on its list of at-home BearWise basics, because birdseed is high in calories and very attractive to bears. The DNR estimates about 4,100 black bears statewide, mostly in the North Georgia mountains, central Georgia and the swamps of southeast Georgia.
 
@@ -100,6 +100,10 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Georgia are actually seeing right now. [eBird's Georgia page](https://ebird.org/region/US-GA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Florida](/states/florida/), [Alabama](/states/alabama/), [Tennessee](/states/tennessee/), [North Carolina](/states/north-carolina/) and [South Carolina](/states/south-carolina/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

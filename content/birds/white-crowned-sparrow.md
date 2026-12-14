@@ -53,6 +53,10 @@ They breed in Alaska, northern Canada and the western mountains, and along the P
 
 A clear, whistled song that ends in a buzzy trill. Researchers have studied it for decades because birds in different areas sing distinct local dialects.
 
+## Where to see it by state
+
+A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do white-crowned sparrows come to feeders?

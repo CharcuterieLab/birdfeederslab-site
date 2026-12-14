@@ -13,7 +13,7 @@ sources: Audubon California: Top 10 Birds in California|https://www.audubon.org/
 ---
 California has one of the longest bird lists of any state, and its feeders look nothing like those back East. There are no cardinals or blue jays here. Instead you get scrub-jays, towhees, lesser goldfinches and hummingbirds that stay all year. What you see depends heavily on whether you live on the coast, in a valley, in the mountains or in the desert.
 
-## The most common feeder birds in California
+## Most common backyard birds in California
 
 These birds live in much of California all year and are regulars at feeders in towns and suburbs.
 
@@ -73,7 +73,7 @@ Spring brings migrant hummingbirds, orioles and grosbeaks. Many need nectar or f
 
 > **Plan your feeders:** open the [Seed Finder with California's common feeder birds already picked](/seed-finder/?birds=housefinch,goldfinch,junco,dove,chickadee,nuthatch,downy) and get the fewest foods that bring them all.
 
-## California rules: bears and house finch eye disease
+## When to take down bird feeders in California
 
 **Bears.** Black bears are the only wild bears in California, and the California Department of Fish and Wildlife lists removing bird feeders among the steps to prevent bear problems. Around Lake Tahoe, the interagency bear team asks people not to feed birds at all while bears are active. A CDFW bear brochure suggests that if you do feed birds in bear country, put feeders out only from November through March and hang them where bears can't reach. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
@@ -91,6 +91,10 @@ Spring brings migrant hummingbirds, orioles and grosbeaks. Many need nectar or f
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in California are actually seeing right now. [eBird's California page](https://ebird.org/region/US-CA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Oregon](/states/oregon/) and [Arizona](/states/arizona/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

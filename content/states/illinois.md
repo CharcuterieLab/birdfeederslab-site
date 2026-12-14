@@ -13,7 +13,7 @@ sources: University of Illinois Extension: What's the best thing to feed birds?|
 ---
 Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the northern cardinal, is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
 
-## The most common feeder birds in Illinois
+## Most common backyard birds in Illinois
 
 These birds live in Illinois all year and visit feeders in most parts of the state.
 
@@ -96,6 +96,10 @@ Illinois has no bear rules to worry about for backyard feeders, so you can feed 
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Illinois are actually seeing right now. [eBird's Illinois page](https://ebird.org/region/US-IL) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Wisconsin](/states/wisconsin/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Missouri](/states/missouri/) and [Michigan](/states/michigan/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

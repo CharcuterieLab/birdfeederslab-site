@@ -57,6 +57,10 @@ Song sparrows breed across most of Canada and the northern and western US. They 
 3. Leave some seed heads standing in the garden through winter.
 4. Offer a shallow birdbath at ground level.
 
+## Where to see it by state
+
+A common feeder bird in [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do song sparrows sing in winter?

@@ -50,6 +50,10 @@ Occasionally. In winter they may eat **[suet](/foods/suet/)**, and some visit hu
 
 They breed in forests across Canada, the northeastern US and the Appalachians, and winter across the southeastern US, Mexico and the Caribbean. They're one of the few truly migratory woodpeckers in eastern North America. Out West, red-naped and red-breasted sapsuckers replace them.
 
+## Where to see it by state
+
+A winter visitor in [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### What makes rows of holes in my tree?

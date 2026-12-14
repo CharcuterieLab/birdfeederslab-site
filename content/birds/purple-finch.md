@@ -55,6 +55,10 @@ In the wild they eat seeds and buds of trees such as elm, maple and ash, plus co
 
 They breed in conifer and mixed forests across Canada, the northern US and the Pacific Coast. Many move south for winter, reaching feeders across the East and South. Their numbers swing from year to year with northern seed crops, which is why they're part of [winter finch irruptions](/seasons/winter-finch-irruptions/).
 
+## Where to see it by state
+
+A winter visitor in [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Are purple finches actually purple?

@@ -49,6 +49,10 @@ If a pileated is digging in a tree in your yard, it's often a sign the tree alre
 
 Year-round in mature forests across the eastern US, southern and central Canada, and the Pacific Northwest. They've adapted to wooded suburbs and large parks where big trees remain.
 
+## Where to see it by state
+
+A common feeder bird in [Minnesota](/states/minnesota/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Will a pileated woodpecker come to a feeder?

@@ -48,6 +48,10 @@ House wrens are fierce about nest sites. They sometimes **pierce eggs or remove 
 
 They breed across most of the US and southern Canada and winter in the southern US and Mexico. Related populations live through Central and South America.
 
+## Where to see it by state
+
+A spring and summer visitor in [Illinois](/states/illinois/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/) and [Ohio](/states/ohio/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do house wrens eat bird seed?

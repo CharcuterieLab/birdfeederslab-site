@@ -13,7 +13,7 @@ sources: Texas Parks & Wildlife Magazine: Top 11 species at Texas seed feeders|h
 ---
 Texas is big enough to hold several different feeder worlds. A yard in Tyler gets the same birds as Atlanta, a yard in El Paso gets western birds, and a yard in the Rio Grande Valley gets species you won't see anywhere else in the country. The good news is that the core group below turns up across most of the state, and black oil sunflower feeds nearly all of them.
 
-## The most common feeder birds in Texas
+## Most common backyard birds in Texas
 
 A Texas Parks and Wildlife ornithologist ranked these as the most abundant birds at Texas seed feeders. Most live here all year.
 
@@ -94,6 +94,10 @@ Two things make feeding birds in Texas different from most states.
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Texas are actually seeing right now. [eBird's Texas page](https://ebird.org/region/US-TX) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Oklahoma](/states/oklahoma/) and [Louisiana](/states/louisiana/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

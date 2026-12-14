@@ -42,6 +42,10 @@ They rarely use hanging feeders, so feed them where they forage:
 
 Across much of the lower 48, juncos show up in fall and stay until spring, then head north or up into the mountains to breed. In northern and mountain regions, and across much of Canada, they can be present year-round or in summer.
 
+## Where to see it by state
+
+A common feeder bird in [Oregon](/states/oregon/) and [Washington](/states/washington/). A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why are juncos called snowbirds?

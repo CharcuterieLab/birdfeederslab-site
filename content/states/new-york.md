@@ -13,7 +13,7 @@ sources: NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (March 2021
 ---
 New York is one of the best states for winter feeder watching. The same core birds visit feeders from Long Island to the Adirondacks, and cold winters bring finches and sparrows down from Canada. The main local rule is about bears: in bear country, feeders come down in spring.
 
-## The most common feeder birds in New York
+## Most common backyard birds in New York
 
 These birds live in New York all year and visit feeders in most parts of the state.
 
@@ -76,7 +76,7 @@ Summer brings bright migrants, but many of them need fruit, nectar or insects. I
 
 > **Plan your feeders:** open the [Seed Finder with New York's common feeder birds already picked](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,bluebird) and get the fewest foods that bring them all.
 
-## New York rules: bears and the April 1 guideline
+## When to take down bird feeders in New York
 
 The New York State Department of Environmental Conservation (DEC) advises people in bear country to take bird feeders down and clean up spilled seed by April 1, and to keep them down through spring and summer. DEC warns that feeding bears on purpose is illegal, and that indirect feeding, through bird feeders or garbage, is also unlawful once DEC has issued you a written warning.
 
@@ -100,6 +100,10 @@ If you live in New York City or on Long Island, where bears are rare, you can us
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in New York are actually seeing right now. [eBird's New York page](https://ebird.org/region/US-NY) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Massachusetts](/states/massachusetts/), [Connecticut](/states/connecticut/), [New Jersey](/states/new-jersey/) and [Pennsylvania](/states/pennsylvania/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

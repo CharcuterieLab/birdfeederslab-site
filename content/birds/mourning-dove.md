@@ -52,6 +52,10 @@ Mourning doves build flimsy stick nests in trees, shrubs, gutters and ledges, an
 
 Across the United States, southern Canada and Mexico. Many are year-round residents; northern birds move south for winter.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do mourning doves use hanging feeders?

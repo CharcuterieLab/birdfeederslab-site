@@ -50,6 +50,10 @@ Flickers live across nearly all of the US, much of Canada and into Mexico. North
 
 Flickers excavate nest holes in dead or soft trees, and they'll use a **nest box** packed with wood shavings for them to dig out. They sometimes drum on metal gutters and chimney caps in spring to announce territory, which can be loud.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Colorado](/states/colorado/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why is a woodpecker feeding on my lawn?

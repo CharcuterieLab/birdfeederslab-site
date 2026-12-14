@@ -52,6 +52,10 @@ Red-breasted nuthatches excavate nest holes in soft dead wood and smear sticky *
 2. Plant or keep **conifers** in your yard.
 3. Watch for them in fall: early arrivals often signal an irruption year.
 
+## Where to see it by state
+
+A common feeder bird in [Colorado](/states/colorado/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Oregon](/states/oregon/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/), [Utah](/states/utah/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### What's the difference between red-breasted and white-breasted nuthatches?

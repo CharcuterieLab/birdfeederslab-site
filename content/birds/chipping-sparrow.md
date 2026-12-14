@@ -53,6 +53,10 @@ Chipping sparrows breed in open woods, parks and yards with scattered trees acro
 
 The song is a fast, dry, **mechanical trill** on one pitch, easy to confuse with a junco's trill. They build small cup nests in shrubs and small trees, often lined with animal hair.
 
+## Where to see it by state
+
+A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [North Carolina](/states/north-carolina/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do chipping sparrows come to feeders?

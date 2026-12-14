@@ -53,6 +53,10 @@ Chickadees stay through brutal northern winters. They put on fat during the day 
 3. Leave dead branches and snags where it's safe; chickadees forage and sometimes nest in them.
 4. Avoid pesticides, which remove the insects they feed their young.
 
+## Where to see it by state
+
+A common feeder bird in [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Ohio](/states/ohio/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Where do black-capped chickadees live?

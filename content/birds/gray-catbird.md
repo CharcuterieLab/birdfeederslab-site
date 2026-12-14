@@ -52,6 +52,10 @@ An [orange cup feeder](/diy/orange-bird-feeder/) or a small dish on a platform w
 
 Catbirds breed across much of the US and southern Canada, except the Southwest. Most migrate to the **southeastern US coast, Mexico, Central America and the Caribbean** for winter, and a few stay farther north in mild areas.
 
+## Where to see it by state
+
+A winter visitor in [Florida](/states/florida/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/) and [Ohio](/states/ohio/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why is it called a catbird?

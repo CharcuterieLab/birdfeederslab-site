@@ -57,6 +57,10 @@ Carolina wrens nest in tree cavities and brush, but they're famous for using **h
 2. Keep a **brush pile** or a tangled corner in the yard.
 3. Leave leaf litter under shrubs, where they find insects.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do Carolina wrens eat bird seed?

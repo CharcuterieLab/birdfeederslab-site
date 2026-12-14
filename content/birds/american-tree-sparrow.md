@@ -44,6 +44,10 @@ Tree sparrows feed on the ground, often in flocks with [dark-eyed juncos](/birds
 
 They breed in shrubby areas at the edge of the tundra across Alaska and northern Canada. In winter they move to fields, hedgerows, marsh edges and yards across southern Canada and the northern two-thirds of the US. They're tough little birds that can handle bitter cold, and they need to eat almost constantly on short winter days.
 
+## Where to see it by state
+
+A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New York](/states/new-york/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### When do American tree sparrows arrive?

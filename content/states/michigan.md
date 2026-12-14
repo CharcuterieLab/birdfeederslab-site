@@ -13,7 +13,7 @@ sources: Michigan DNR: Michigan is bear country, and here they come (March 2026)
 ---
 Michigan is two feeder states in one. Southern Lower Michigan has cardinals, titmice and red-bellied woodpeckers like Ohio. The north woods and the Upper Peninsula get boreal birds and, in good years, flocks of redpolls, siskins and evening grosbeaks. The north is also bear country, which changes when you can feed.
 
-## The most common feeder birds in Michigan
+## Most common backyard birds in Michigan
 
 These birds live in Michigan all year and visit feeders in most parts of the state.
 
@@ -74,7 +74,7 @@ Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American 
 
 > **Plan your feeders:** open the [Seed Finder with Michigan's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,cardinal,bluejay,goldfinch,junco,treesparrow,siskin) and get the fewest foods that bring them all.
 
-## Michigan rules: bird feeders in bear country
+## When to take down bird feeders in Michigan
 
 The Michigan DNR's advice for bear country is to take down bird feeders, especially in spring and summer, and its outreach staff have recommended removing them through fall as well. Michigan has over 12,000 black bears, mostly in the Upper Peninsula and the northern Lower Peninsula, and the DNR says bears have been pushing south into mid-Michigan.
 
@@ -94,6 +94,10 @@ In southern Michigan, where bears are still uncommon, you can usually feed all y
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Michigan are actually seeing right now. [eBird's Michigan page](https://ebird.org/region/US-MI) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Wisconsin](/states/wisconsin/), [Indiana](/states/indiana/), [Ohio](/states/ohio/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

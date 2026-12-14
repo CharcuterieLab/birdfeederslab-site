@@ -44,6 +44,10 @@ They use the same setup as [dark-eyed juncos](/birds/dark-eyed-junco/), and the 
 
 White-throated sparrows **breed across Canada** and the northern US forests. In fall they move south to spend winter across much of the eastern and southern United States, arriving in October and November and leaving by spring.
 
+## Where to see it by state
+
+A winter visitor in [Alabama](/states/alabama/), [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why do some white-throated sparrows have tan stripes?

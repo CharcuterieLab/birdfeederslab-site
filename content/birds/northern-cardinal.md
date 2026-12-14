@@ -58,6 +58,10 @@ Cardinals don't migrate. They live year-round across the eastern and central Uni
 
 In spring, male cardinals sometimes attack their own reflection in windows or car mirrors, defending territory against a "rival." It's harmless but persistent; covering the outside of the glass for a few weeks usually stops it.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Connecticut](/states/connecticut/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Do cardinals mate for life?

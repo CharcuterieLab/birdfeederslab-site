@@ -13,7 +13,7 @@ sources: Florida Fish and Wildlife Conservation Commission: Detriments to Feedin
 ---
 Florida feeders are busiest in winter, when birds from the north join the year-round residents. Summer is quieter at seed feeders but good for hummingbirds and nesting birds. Florida also has stricter wildlife feeding rules than most states, so read the rules section before you set up.
 
-## The most common feeder birds in Florida
+## Most common backyard birds in Florida
 
 These birds live in Florida all year and visit feeders in most parts of the state.
 
@@ -71,7 +71,7 @@ Summer feeders are quieter, but hummingbirds and nesting birds keep things inter
 
 > **Plan your feeders:** open the [Seed Finder with Florida's common feeder birds already picked](/seed-finder/?birds=cardinal,bluejay,wren,titmouse,chickadee,redbellied,dove,goldfinch) and get the fewest foods that bring them all.
 
-## Florida rules: bears, cranes and wildlife feeding
+## When to take down bird feeders in Florida
 
 Florida has more specific wildlife feeding rules than most states.
 
@@ -93,6 +93,10 @@ Florida has more specific wildlife feeding rules than most states.
 ## See live counts for your area
 
 Two free Cornell Lab projects show what people in Florida are actually seeing right now. [eBird's Florida page](https://ebird.org/region/US-FL) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+
+## Nearby states
+
+Feeder birds change across state lines. Compare [Georgia](/states/georgia/) and [Alabama](/states/alabama/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

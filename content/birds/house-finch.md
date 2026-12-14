@@ -55,6 +55,10 @@ See [sick birds at your feeder](/problems/sick-birds-at-feeder/) for other disea
 
 House finches are native to the West. Birds released in the New York area in the 1940s spread across the East, and today they're year-round residents across most of the US, southern Canada and Mexico.
 
+## Where to see it by state
+
+A common feeder bird in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Virginia](/states/virginia/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). A winter visitor in [Florida](/states/florida/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why are some house finches orange or yellow?
