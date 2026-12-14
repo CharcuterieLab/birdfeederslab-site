@@ -13,6 +13,8 @@ sources: USGS Publications: Geis, Relative attractiveness of different foods at 
 ---
 Pick the birds you want, then read across to find the seeds they go for. The chart covers the 7 seeds sold most often and 21 of the most common feeder birds in eastern and central North America.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## The chart
 
 **Top** = a favorite. **Eats** = takes it readily. **—** = rarely eats it, or there's no good evidence it does.

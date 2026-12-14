@@ -16,6 +16,8 @@ Pick the birds you want, read across, and you'll see which feeders they'll actua
 
 ::diagram src=/images/diagrams/feeder-bird-chart.png; alt=Chart showing which of 17 common backyard birds use tube, hopper, platform, ground, nyjer, suet and window feeders, with house sparrows, starlings and grackles marked as bully birds; caption=Which birds use which feeder. Free to share with a link back.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## The chart
 
 **Yes** = uses it regularly. **Some** = sometimes. **—** = rarely.

@@ -14,6 +14,8 @@ labnote: "In the Geis feeder study, thistle (nyjer) was an excellent goldfinch f
 ---
 If you want goldfinches, nyjer is the classic seed. It's small, expensive and fussy to keep fresh, but nothing else is so targeted at finches.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## What it is (and isn't)
 
 - **Not thistle.** It's often sold as "thistle," but nyjer comes from *Guizotia abyssinica*, a daisy-family plant grown mainly in Africa and Asia. It has no prickles.

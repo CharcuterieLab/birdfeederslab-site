@@ -79,6 +79,13 @@ function markdown(src) {
       out.push(`<div class="pick"${ASIN_RE.test(o.asin || '') ? '' : ' data-asin-missing="1"'}>${o.badge ? `<span class="pick-badge">${esc(o.badge)}</span>` : ''}<div class="pick-main"><strong class="pick-name">${esc(o.name || '')}</strong>${o.for ? `<span class="pick-for">${inline(o.for)}</span>` : ''}</div>${u ? `<a class="btn btn-orange pick-btn" href="${u}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a>` : ''}</div>`);
       continue;
     }
+    const em = line.match(/^::embed\s+([a-z0-9-]+)\s*$/);
+    if (em) {
+      flush();
+      const f = path.join(ROOT, 'src/embeds', em[1] + '.html');
+      out.push(fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : `<!-- missing embed ${em[1]} -->`);
+      continue;
+    }
     const dg = line.match(/^::diagram\s+(.*)$/);
     if (dg) {
       flush();
@@ -228,6 +235,7 @@ ${ld}
     <a class="logo" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
     <nav class="main-nav" aria-label="Main">${nav}</nav>
     <div class="header-actions">
+      <a class="btn btn-ghost btn-finder" href="/seed-finder/">Seed Finder</a>
       <a class="btn btn-ghost" href="/start/">Start Here</a>
       <a class="btn btn-blue" href="/newsletter/">Get ${esc(site.newsletterName)}</a>
     </div>
@@ -242,7 +250,7 @@ ${body}
       <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
       <p>${esc(site.tagline)} Researched, sourced, straight answers.</p>
     </div>
-    <nav aria-label="Footer"><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
@@ -386,6 +394,24 @@ function renderHome() {
   </div>
 </section>
 <section class="wrap section">
+  <div class="home-finder">
+    <div>
+      <p class="eyebrow" style="color:#FCD9BA">Free tool</p>
+      <h2>Seed Finder</h2>
+      <p>Pick the birds you want to see. Get the exact foods and feeders that bring them, in under a minute.</p>
+      <a class="btn btn-orange btn-lg" href="/seed-finder/">Find my seed</a>
+    </div>
+    <div class="sf-presets">
+      <a href="/seed-finder/?birds=cardinal">Cardinals</a>
+      <a href="/seed-finder/?birds=goldfinch,siskin">Goldfinches</a>
+      <a href="/seed-finder/?birds=downy,redbellied">Woodpeckers</a>
+      <a href="/seed-finder/?birds=bluebird,wren">Bluebirds</a>
+      <a href="/seed-finder/?birds=chickadee,titmouse,nuthatch">Chickadees</a>
+      <a href="/seed-finder/?birds=dove,junco,songsparrow,wtsp">Ground birds</a>
+    </div>
+  </div>
+</section>
+<section class="wrap section">
   <h2 class="section-title">Start with your question</h2>
   <div class="hub-grid">
     ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? `<img src="${findImage(`hubs/${h.slug}`)}" alt="" loading="lazy">` : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
@@ -395,7 +421,7 @@ ${featured.length ? `<section class="wrap section"><h2 class="section-title">Mos
 <section class="wrap section split">
   <div>
     <h2 class="section-title">Which seed brings which bird</h2>
-    <p class="muted">The short version of our Seed Cheat Sheet.</p>
+    <p class="muted">The short version. For your own birds, try the <a href="/seed-finder/">Seed Finder</a>.</p>
     <div class="table-wrap"><table>
       <thead><tr><th>Food</th><th>Brings in</th><th>Feeder</th></tr></thead>
       <tbody>
@@ -419,6 +445,13 @@ ${featured.length ? `<section class="wrap section"><h2 class="section-title">Mos
 function renderStatic(s) {
   const { html } = markdown(s.body);
   const items = [{ name: 'Home', url: '/' }, { name: s.fm.h1 || s.fm.title, url: s.url }];
+  if (s.fm.layout === 'tool') {
+    const faqs = extractFaqs(s.body);
+    const schema = [crumbs(items), { '@context': 'https://schema.org', '@type': 'WebApplication', name: s.fm.h1 || s.fm.title, url: abs(s.url), description: s.fm.description, applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, publisher: { '@type': 'Organization', name: site.name, url: site.url } }];
+    if (faqs.length) schema.push(faqSchema(faqs));
+    const tbody = `<div class="wrap article-head tool-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1>${s.fm.lead ? `<p class="lead">${inline(s.fm.lead)}</p>` : ''}</div><div class="wrap tool-page">${html}</div><div class="wrap">${newsletterBox()}</div>`;
+    return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body: tbody, schema, image: s.fm.image || '' });
+  }
   const body = `<div class="wrap article-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1></div><div class="wrap narrow"><article class="prose">${html}${s.slug === 'newsletter' ? newsletterBox() : ''}</article></div>`;
   return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body, schema: [crumbs(items)] });
 }

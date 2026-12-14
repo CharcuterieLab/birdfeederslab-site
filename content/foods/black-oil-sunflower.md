@@ -14,6 +14,8 @@ labnote: "In the Geis feeder study, Carolina chickadees visited black oil sunflo
 ---
 If you buy only one bird food, make it black oil sunflower. Project FeederWatch calls it the most common seed offered at North American feeders, and decades of feeder research back that up.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## What it is
 
 Black oil sunflower ("oilers") is a small sunflower seed with a thin, all-black shell. It's not the same as **striped sunflower**, the larger gray-and-black seed sold as a snack:

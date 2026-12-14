@@ -13,6 +13,8 @@ sources: Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/
 ---
 Different birds eat different foods, but you don't need a pantry full of them. Two or three good foods cover almost every common backyard bird.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## The top foods
 
 1. **[Black oil sunflower](/foods/black-oil-sunflower/)**: the one food to buy if you buy only one. Thin shells and high oil make it a favorite of cardinals, chickadees, titmice, nuthatches, finches and jays.

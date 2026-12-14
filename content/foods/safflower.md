@@ -14,6 +14,8 @@ labnote: "Safflower wasn't part of the big 1980 Fish and Wildlife Service feeder
 ---
 Safflower is the seed people switch to when something else is eating everything. It's not the most popular seed, but it's the most selective.
 
+> **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
+
 ## What it is
 
 Safflower comes from *Carthamus tinctorius*, a plant grown for cooking oil and birdseed. The seed is white, slightly pointed and has a **thicker shell than black oil sunflower**, so small-billed birds have a harder time cracking it.
