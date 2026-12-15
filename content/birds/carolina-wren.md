@@ -51,6 +51,8 @@ Year-round across the eastern and central United States, and north into southern
 
 Carolina wrens nest in tree cavities and brush, but they're famous for using **hanging planters, mailboxes, old boots, garage shelves** and other nooks around houses. They'll also use nest boxes and roost pockets.
 
+A box with a 1 1/2-inch hole suits them; see the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/).
+
 ## How to attract Carolina wrens
 
 1. Offer suet and mealworms near dense cover.

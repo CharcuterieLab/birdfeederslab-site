@@ -52,6 +52,8 @@ They're year-round residents of the eastern United States, from the Gulf Coast n
 
 Titmice nest in tree cavities, often old woodpecker holes, and will use a **nest box** with an entrance about 1¼ inches across. They line nests with soft material, including fur and hair, sometimes plucked straight from live animals.
 
+See the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/).
+
 ## How to attract titmice
 
 1. Offer sunflower and peanuts near trees.

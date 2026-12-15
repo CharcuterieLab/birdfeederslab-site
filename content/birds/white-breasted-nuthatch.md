@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "White-breasted nuthatches eat black oil sunflower, peanuts and suet at feeders. They often wedge a seed into bark and hack it open, and they climb head-first down tree trunks. They live year-round across most of the US and southern Canada wherever there are mature trees."
 facts: Top foods=Sunflower, peanuts, suet | Feeders=Tube, hopper, suet | Habit=Climbs head-first down trunks | Season=Year-round resident | Call=Nasal yank-yank
 related: /foods/suet/, /foods/black-oil-sunflower/, /birds/red-breasted-nuthatch/, /feeders/suet-feeders/
-sources: Cornell Lab of Ornithology: White-breasted Nuthatch|https://www.allaboutbirds.org/guide/White-breasted_Nuthatch/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: White-breasted Nuthatch|https://www.allaboutbirds.org/guide/White-breasted_Nuthatch/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The white-breasted nuthatch is the bird that seems to defy gravity. It creeps head-first down tree trunks, pauses with its head raised at a right angle, then darts to the feeder for a seed.
 
@@ -50,7 +50,9 @@ Year-round across most of the United States, southern Canada and into Mexico, wh
 1. Hang suet and sunflower **near large trees**.
 2. Leave **dead limbs** and snags where safe; they nest in old cavities.
 3. Try a **log feeder** or spread suet into bark.
-4. Put up a nest box with about a 1¼-inch entrance in a wooded yard.
+4. Put up a nest box with a 1¼- to 1⅜-inch entrance in a wooded yard. NC State Extension lists 1⅜ inches for nuthatches.
+
+See the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) for box sizes.
 
 ## White-breasted vs red-breasted nuthatch
 

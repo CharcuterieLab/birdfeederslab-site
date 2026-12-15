@@ -47,6 +47,8 @@ House sparrows learn fast, so expect some to stick around. The aim is fewer of t
 - **Monitor boxes weekly** in spring. House sparrow nests are messy domes of grass, trash and feathers.
 - Because they're non-native, you can legally **remove house sparrow nests**. Native birds' nests must be left alone.
 
+More in [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
+
 ## Questions
 
 ### Are house sparrows native?

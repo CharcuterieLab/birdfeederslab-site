@@ -52,6 +52,8 @@ Birds like a mix of tall trees, medium shrubs and ground cover. Evergreens give 
 
 Chickadees, wrens, bluebirds, titmice and nuthatches nest in boxes. Put them up by late winter.
 
+Start with the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/).
+
 ## 9. Keep it safe
 
 - Keep **cats indoors**. See [cats and bird feeders](/problems/cats-and-bird-feeders/).

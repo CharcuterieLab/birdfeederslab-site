@@ -49,6 +49,8 @@ House sparrows nest in cavities: building crevices, signs, streetlights and **ne
 
 Because they're **non-native**, house sparrows aren't protected by the Migratory Bird Treaty Act.
 
+See [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/) for how to tell their nests apart and keep them out.
+
 ## Where to see it by state and province
 
 A common feeder bird in [Alberta](/provinces/alberta/), [Hawaii](/states/hawaii/), [Manitoba](/provinces/manitoba/), [Oklahoma](/states/oklahoma/), [Saskatchewan](/provinces/saskatchewan/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.

@@ -41,6 +41,8 @@ Starlings are aggressive **cavity nesters**. They take nest holes from bluebirds
 
 Because they're **non-native**, starlings aren't protected by the Migratory Bird Treaty Act.
 
+See the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) for the right hole for each bird.
+
 ## Murmurations
 
 In fall and winter, starlings gather in huge roosts. At dusk, thousands may swirl together in shape-shifting clouds called **murmurations**, one of the great spectacles of the bird world.

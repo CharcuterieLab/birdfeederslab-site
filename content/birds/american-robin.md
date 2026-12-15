@@ -51,6 +51,8 @@ The best robin food is a yard full of fruiting native shrubs and trees: winterbe
 
 Robins build mud-lined cup nests on branches, ledges and porch lights, and often raise two or three broods a year. They don't use enclosed nest boxes but will use a nesting shelf.
 
+See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting shelf sizes.
+
 ## Where to see it by state and province
 
 A common feeder bird in [Delaware](/states/delaware/). A winter visitor in [Texas](/states/texas/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Michigan](/states/michigan/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.

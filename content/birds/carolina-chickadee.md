@@ -51,6 +51,8 @@ Like other chickadees, they take one seed at a time and often hide food to eat l
 
 They nest in tree cavities and readily use **nest boxes** with about a 1⅛-inch entrance, placed in wooded or shrubby yards before spring.
 
+See the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/).
+
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.

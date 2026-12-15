@@ -196,6 +196,48 @@
     ]
   },
   {
+    "slug": "nest-boxes",
+    "nav": "Nest Boxes",
+    "name": "Nest Boxes",
+    "group": "learn",
+    "title": "Nest Boxes and Birdhouses: Sizes, Placement and Care",
+    "h1": "Nest boxes and birdhouses",
+    "intro": "How to put up a birdhouse that birds actually use and survive in: the right hole and box for each bird, where and when to mount it, predator guards, and how to check and clean it.",
+    "description": "How to choose, place and care for nest boxes: birdhouse hole sizes by bird, mounting height and direction, predator guards, house sparrows and cleaning.",
+    "clusters": [
+      {
+        "id": "basics",
+        "name": "Choosing a nest box"
+      },
+      {
+        "id": "placement",
+        "name": "Putting it up"
+      },
+      {
+        "id": "by-bird",
+        "name": "By bird"
+      },
+      {
+        "id": "care",
+        "name": "Checking and cleaning"
+      },
+      {
+        "id": "problems",
+        "name": "Predators and pests"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What birds use birdhouses?",
+        "a": "Cavity-nesting birds: chickadees, titmice, nuthatches, wrens, bluebirds, tree swallows, prothonotary warblers, great crested flycatchers and purple martins, plus some woodpeckers, owls and kestrels. Cardinals, goldfinches and most sparrows build open nests and won't use a birdhouse."
+      },
+      {
+        "q": "When should I put up a birdhouse?",
+        "a": "In late winter: by February in the South and by mid to late March in the North, according to Cornell Lab's NestWatch."
+      }
+    ]
+  },
+  {
     "slug": "states",
     "nav": "States",
     "name": "Birds by State & Province",

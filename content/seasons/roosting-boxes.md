@@ -25,6 +25,8 @@ Small birds lose heat fast on long winter nights. Many shelter in tree cavities,
 
 Warm air rises, so a low entrance keeps heat trapped up where the birds roost.
 
+For nest boxes, see our [nest box guides](/nest-boxes/), starting with [birdhouse hole sizes](/nest-boxes/nest-box-sizes/).
+
 ## Birds that use roosting boxes
 
 - **Eastern** and **western bluebirds**, sometimes in groups

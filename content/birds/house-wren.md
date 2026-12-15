@@ -40,6 +40,8 @@ House wrens nest in cavities and love nest boxes:
 
 Males often fill **several boxes with twigs** as "dummy nests," and the female picks one.
 
+See the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/), or [build a simple nest box](/diy/how-to-build-a-birdhouse/).
+
 ## Wrens and other birds
 
 House wrens are fierce about nest sites. They sometimes **pierce eggs or remove nests** of other cavity nesters, including bluebirds and chickadees, in boxes near their territory. If you want [bluebirds](/birds/eastern-bluebird/), place their boxes in open areas **well away from shrubs**, where wrens prefer to nest. House wrens are native and protected, so their nests can't be removed while active.

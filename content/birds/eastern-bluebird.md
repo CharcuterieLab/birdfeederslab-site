@@ -54,6 +54,8 @@ Bluebirds nest in cavities and happily use nest boxes. For the best chance:
 2. Mount it **4–6 feet high** on a pole with a predator guard, facing an **open, grassy area**.
 3. Put boxes up by **late winter**; bluebirds start choosing sites early.
 
+For hole sizes, placement, tree swallows and house sparrows, see our [bluebird house guide](/nest-boxes/bluebird-houses/).
+
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Indiana](/states/indiana/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [Vermont](/states/vermont/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.

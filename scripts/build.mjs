@@ -197,7 +197,7 @@ if (fs.existsSync(sdir)) {
 }
 const byUrl = new Map(pages.map((p) => [p.url, p]));
 const builtHubs = hubs.filter((h) => pages.some((p) => p.hub.slug === h.slug));
-const NAV_ORDER = ['birds', 'foods', 'feeders', 'problems', 'seasons', 'best', 'lab', 'states', 'diy', 'products', 'vs', 'tools', 'gifts'];
+const NAV_ORDER = ['birds', 'foods', 'feeders', 'nest-boxes', 'problems', 'seasons', 'best', 'lab', 'states', 'diy', 'products', 'vs', 'tools', 'gifts'];
 const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter(Boolean);
 
 // ---------- layout ----------
