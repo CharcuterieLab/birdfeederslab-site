@@ -54,9 +54,9 @@ Year-round across most of the US, Canada and into Central America, in forests, w
 2. Keep it up through winter.
 3. Leave dead limbs and snags where safe.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A common feeder bird in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New York](/states/new-york/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A common feeder bird in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

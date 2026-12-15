@@ -53,9 +53,9 @@ Chipping sparrows breed in open woods, parks and yards with scattered trees acro
 
 The song is a fast, dry, **mechanical trill** on one pitch, easy to confuse with a junco's trill. They build small cup nests in shrubs and small trees, often lined with animal hair.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [North Carolina](/states/north-carolina/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/) and [Virginia](/states/virginia/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Arkansas](/states/arkansas/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/) and [Virginia](/states/virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

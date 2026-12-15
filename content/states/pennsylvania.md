@@ -102,7 +102,7 @@ Two free Cornell Lab projects show what people in Pennsylvania are actually seei
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [New York](/states/new-york/), [New Jersey](/states/new-jersey/), [Maryland](/states/maryland/) and [Ohio](/states/ohio/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [New York](/states/new-york/), [New Jersey](/states/new-jersey/), [Delaware](/states/delaware/), [Maryland](/states/maryland/), [West Virginia](/states/west-virginia/) and [Ohio](/states/ohio/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

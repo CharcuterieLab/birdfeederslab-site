@@ -103,7 +103,7 @@ Two free Cornell Lab projects show what people in Tennessee are actually seeing 
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Kentucky](/states/kentucky/), [Virginia](/states/virginia/), [North Carolina](/states/north-carolina/), [Georgia](/states/georgia/), [Alabama](/states/alabama/) and [Missouri](/states/missouri/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Kentucky](/states/kentucky/), [Virginia](/states/virginia/), [North Carolina](/states/north-carolina/), [Georgia](/states/georgia/), [Alabama](/states/alabama/), [Mississippi](/states/mississippi/), [Arkansas](/states/arkansas/) and [Missouri](/states/missouri/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

@@ -49,9 +49,9 @@ Waxwings don't hold territories in winter. Flocks roam wherever fruit is plentif
 
 Sometimes. Late-winter berries can ferment, and waxwings that eat a lot can become intoxicated, fly erratically and even die from crashing into windows. See [how to stop birds hitting windows](/problems/birds-hitting-windows/).
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [California](/states/california/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [California](/states/california/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

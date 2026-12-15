@@ -94,7 +94,7 @@ Two free Cornell Lab projects show what people in California are actually seeing
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Oregon](/states/oregon/) and [Arizona](/states/arizona/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Oregon](/states/oregon/), [Nevada](/states/nevada/) and [Arizona](/states/arizona/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

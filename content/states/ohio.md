@@ -99,7 +99,7 @@ Two free Cornell Lab projects show what people in Ohio are actually seeing right
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Pennsylvania](/states/pennsylvania/), [Kentucky](/states/kentucky/) and [Indiana](/states/indiana/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Pennsylvania](/states/pennsylvania/), [West Virginia](/states/west-virginia/), [Kentucky](/states/kentucky/) and [Indiana](/states/indiana/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

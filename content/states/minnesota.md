@@ -97,9 +97,9 @@ The DNR's bear biologist has said they usually start asking people to pull feede
 
 Two free Cornell Lab projects show what people in Minnesota are actually seeing right now. [eBird's Minnesota page](https://ebird.org/region/US-MN) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
 
-## Nearby states
+## Nearby states and provinces
 
-Feeder birds change across state lines. Compare [Wisconsin](/states/wisconsin/), or see [backyard birds in every state](/states/).
+Feeder birds change across borders. Compare [Wisconsin](/states/wisconsin/), [Iowa](/states/iowa/), [South Dakota](/states/south-dakota/), [North Dakota](/states/north-dakota/), [Ontario](/provinces/ontario/) and [Manitoba](/provinces/manitoba/), or see [backyard birds in every state and province](/states/).
 
 ## Questions
 

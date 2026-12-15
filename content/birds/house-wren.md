@@ -48,9 +48,9 @@ House wrens are fierce about nest sites. They sometimes **pierce eggs or remove 
 
 They breed across most of the US and southern Canada and winter in the southern US and Mexico. Related populations live through Central and South America.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A spring and summer visitor in [Illinois](/states/illinois/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/) and [Ohio](/states/ohio/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A spring and summer visitor in [Alberta](/provinces/alberta/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Manitoba](/provinces/manitoba/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/) and [Saskatchewan](/provinces/saskatchewan/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

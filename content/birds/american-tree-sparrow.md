@@ -44,9 +44,9 @@ Tree sparrows feed on the ground, often in flocks with [dark-eyed juncos](/birds
 
 They breed in shrubby areas at the edge of the tundra across Alaska and northern Canada. In winter they move to fields, hedgerows, marsh edges and yards across southern Canada and the northern two-thirds of the US. They're tough little birds that can handle bitter cold, and they need to eat almost constantly on short winter days.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [New York](/states/new-york/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

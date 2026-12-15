@@ -45,6 +45,10 @@ Because they're **non-native**, starlings aren't protected by the Migratory Bird
 
 In fall and winter, starlings gather in huge roosts. At dusk, thousands may swirl together in shape-shifting clouds called **murmurations**, one of the great spectacles of the bird world.
 
+## Where to see it by state and province
+
+A common feeder bird in [Prince Edward Island](/provinces/prince-edward-island/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
+
 ## Questions
 
 ### Why do starlings have white spots in winter?

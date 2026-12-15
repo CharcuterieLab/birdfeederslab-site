@@ -97,7 +97,7 @@ Two free Cornell Lab projects show what people in Maryland are actually seeing r
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Pennsylvania](/states/pennsylvania/) and [Virginia](/states/virginia/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Pennsylvania](/states/pennsylvania/), [Delaware](/states/delaware/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

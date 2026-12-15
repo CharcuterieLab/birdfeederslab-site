@@ -105,7 +105,7 @@ Two free Cornell Lab projects show what people in Colorado are actually seeing r
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Oklahoma](/states/oklahoma/), [Arizona](/states/arizona/) and [Utah](/states/utah/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Wyoming](/states/wyoming/), [Nebraska](/states/nebraska/), [Kansas](/states/kansas/), [Oklahoma](/states/oklahoma/), [New Mexico](/states/new-mexico/), [Arizona](/states/arizona/) and [Utah](/states/utah/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

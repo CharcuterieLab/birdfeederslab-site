@@ -50,9 +50,9 @@ In winter, a mockingbird often **claims a fruit-laden shrub** or a feeding spot 
 
 Year-round across most of the US, especially the South, and into Mexico. They've spread north over the last century, helped by suburban hedges and fruiting shrubs. The mockingbird is the state bird of Texas, Florida, Mississippi, Arkansas and Tennessee.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A common feeder bird in [Florida](/states/florida/), [Louisiana](/states/louisiana/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Texas](/states/texas/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A common feeder bird in [Arkansas](/states/arkansas/), [Florida](/states/florida/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

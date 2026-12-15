@@ -97,7 +97,7 @@ Two free Cornell Lab projects show what people in Alabama are actually seeing ri
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Tennessee](/states/tennessee/), [Georgia](/states/georgia/) and [Florida](/states/florida/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Mississippi](/states/mississippi/), [Tennessee](/states/tennessee/), [Georgia](/states/georgia/) and [Florida](/states/florida/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

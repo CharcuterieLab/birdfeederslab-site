@@ -49,9 +49,9 @@ If a pileated is digging in a tree in your yard, it's often a sign the tree alre
 
 Year-round in mature forests across the eastern US, southern and central Canada, and the Pacific Northwest. They've adapted to wooded suburbs and large parks where big trees remain.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A common feeder bird in [Minnesota](/states/minnesota/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A common feeder bird in [Maine](/states/maine/), [Minnesota](/states/minnesota/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [Quebec](/provinces/quebec/) and [Vermont](/states/vermont/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

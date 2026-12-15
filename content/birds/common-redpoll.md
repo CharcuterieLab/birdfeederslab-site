@@ -62,9 +62,9 @@ Like siskins, redpolls crowd onto feeders and can catch **salmonella**.
 2. Keep the ground under feeders free of piles of old seed and droppings.
 3. If you see sick birds, take feeders down for two weeks.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Illinois](/states/illinois/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New York](/states/new-york/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

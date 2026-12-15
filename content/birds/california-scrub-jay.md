@@ -51,9 +51,9 @@ In fall, a single scrub-jay may bury thousands of acorns and seeds. Research sho
 
 Year-round along the Pacific Coast from Washington through California into Baja California, in oak woodlands, scrub, parks and suburbs.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A common feeder bird in [California](/states/california/) and [Oregon](/states/oregon/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A common feeder bird in [California](/states/california/) and [Oregon](/states/oregon/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

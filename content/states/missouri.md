@@ -99,7 +99,7 @@ Two free Cornell Lab projects show what people in Missouri are actually seeing r
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Illinois](/states/illinois/), [Kentucky](/states/kentucky/), [Tennessee](/states/tennessee/) and [Oklahoma](/states/oklahoma/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Iowa](/states/iowa/), [Illinois](/states/illinois/), [Kentucky](/states/kentucky/), [Tennessee](/states/tennessee/), [Arkansas](/states/arkansas/), [Oklahoma](/states/oklahoma/), [Kansas](/states/kansas/) and [Nebraska](/states/nebraska/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

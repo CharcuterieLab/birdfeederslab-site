@@ -95,7 +95,7 @@ Two free Cornell Lab projects show what people in Louisiana are actually seeing 
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Texas](/states/texas/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Texas](/states/texas/), [Arkansas](/states/arkansas/) and [Mississippi](/states/mississippi/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

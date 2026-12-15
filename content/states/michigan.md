@@ -95,9 +95,9 @@ In southern Michigan, where bears are still uncommon, you can usually feed all y
 
 Two free Cornell Lab projects show what people in Michigan are actually seeing right now. [eBird's Michigan page](https://ebird.org/region/US-MI) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
 
-## Nearby states
+## Nearby states and provinces
 
-Feeder birds change across state lines. Compare [Wisconsin](/states/wisconsin/), [Indiana](/states/indiana/), [Ohio](/states/ohio/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across borders. Compare [Wisconsin](/states/wisconsin/), [Indiana](/states/indiana/), [Ohio](/states/ohio/), [Illinois](/states/illinois/) and [Ontario](/provinces/ontario/), or see [backyard birds in every state and province](/states/).
 
 ## Questions
 

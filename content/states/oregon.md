@@ -103,7 +103,7 @@ Two free Cornell Lab projects show what people in Oregon are actually seeing rig
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Washington](/states/washington/) and [California](/states/california/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Washington](/states/washington/), [Idaho](/states/idaho/), [Nevada](/states/nevada/) and [California](/states/california/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

@@ -52,9 +52,9 @@ Evening grosbeaks breed in coniferous forests across Canada, the northern edge o
 
 Evening grosbeaks are far less common than they were a few decades ago, especially in the East. Researchers link the drop to changes in spruce budworm outbreaks, forest loss and disease. If they visit your feeders, it's worth reporting them to [Project FeederWatch](https://feederwatch.org/) or eBird, which help track the population.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Colorado](/states/colorado/), [Indiana](/states/indiana/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [New York](/states/new-york/), [Oregon](/states/oregon/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Indiana](/states/indiana/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Oregon](/states/oregon/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [Utah](/states/utah/), [Vermont](/states/vermont/), [Washington](/states/washington/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

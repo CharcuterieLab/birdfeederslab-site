@@ -57,9 +57,9 @@ Song sparrows breed across most of Canada and the northern and western US. They 
 3. Leave some seed heads standing in the garden through winter.
 4. Offer a shallow birdbath at ground level.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A common feeder bird in [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A common feeder bird in [British Columbia](/provinces/british-columbia/), [Nova Scotia](/provinces/nova-scotia/), [Oregon](/states/oregon/), [Prince Edward Island](/provinces/prince-edward-island/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

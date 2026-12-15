@@ -95,7 +95,7 @@ Two free Cornell Lab projects show what people in Wisconsin are actually seeing 
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Minnesota](/states/minnesota/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Iowa](/states/iowa/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

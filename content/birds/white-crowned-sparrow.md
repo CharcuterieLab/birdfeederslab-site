@@ -53,9 +53,9 @@ They breed in Alaska, northern Canada and the western mountains, and along the P
 
 A clear, whistled song that ends in a buzzy trill. Researchers have studied it for decades because birds in different areas sing distinct local dialects.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

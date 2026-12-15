@@ -101,9 +101,9 @@ If you live in New York City or on Long Island, where bears are rare, you can us
 
 Two free Cornell Lab projects show what people in New York are actually seeing right now. [eBird's New York page](https://ebird.org/region/US-NY) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
 
-## Nearby states
+## Nearby states and provinces
 
-Feeder birds change across state lines. Compare [Massachusetts](/states/massachusetts/), [Connecticut](/states/connecticut/), [New Jersey](/states/new-jersey/) and [Pennsylvania](/states/pennsylvania/), or see [backyard birds in every state](/states/).
+Feeder birds change across borders. Compare [Vermont](/states/vermont/), [Massachusetts](/states/massachusetts/), [Connecticut](/states/connecticut/), [New Jersey](/states/new-jersey/), [Pennsylvania](/states/pennsylvania/), [Ontario](/provinces/ontario/) and [Quebec](/provinces/quebec/), or see [backyard birds in every state and province](/states/).
 
 ## Questions
 

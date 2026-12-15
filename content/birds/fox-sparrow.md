@@ -56,9 +56,9 @@ Like the [eastern towhee](/birds/eastern-towhee/), fox sparrows jump forward and
 
 They breed in Alaska, across northern Canada and in western mountains. In winter, red fox sparrows move to the southeastern and central US; western forms winter along the Pacific Coast. Many people in the North see them only briefly during spring and fall migration.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [New Jersey](/states/new-jersey/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [British Columbia](/provinces/british-columbia/), [New Jersey](/states/new-jersey/), [Oregon](/states/oregon/), [Rhode Island](/states/rhode-island/) and [Washington](/states/washington/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

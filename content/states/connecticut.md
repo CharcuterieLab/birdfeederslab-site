@@ -103,7 +103,7 @@ Two free Cornell Lab projects show what people in Connecticut are actually seein
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [New York](/states/new-york/) and [Massachusetts](/states/massachusetts/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [New York](/states/new-york/), [Massachusetts](/states/massachusetts/) and [Rhode Island](/states/rhode-island/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

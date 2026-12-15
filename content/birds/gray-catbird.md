@@ -52,9 +52,9 @@ An [orange cup feeder](/diy/orange-bird-feeder/) or a small dish on a platform w
 
 Catbirds breed across much of the US and southern Canada, except the Southwest. Most migrate to the **southeastern US coast, Mexico, Central America and the Caribbean** for winter, and a few stay farther north in mild areas.
 
-## Where to see it by state
+## Where to see it by state and province
 
-A winter visitor in [Florida](/states/florida/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/) and [Ohio](/states/ohio/). See [backyard birds by state](/states/) for what else visits feeders where you live.
+A winter visitor in [Florida](/states/florida/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Illinois](/states/illinois/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Rhode Island](/states/rhode-island/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
 ## Questions
 

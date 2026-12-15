@@ -103,7 +103,7 @@ Two free Cornell Lab projects show what people in Utah are actually seeing right
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Colorado](/states/colorado/) and [Arizona](/states/arizona/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Idaho](/states/idaho/), [Wyoming](/states/wyoming/), [Colorado](/states/colorado/), [Arizona](/states/arizona/), [Nevada](/states/nevada/) and [New Mexico](/states/new-mexico/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

@@ -97,7 +97,7 @@ Two free Cornell Lab projects show what people in Texas are actually seeing righ
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Oklahoma](/states/oklahoma/) and [Louisiana](/states/louisiana/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Arkansas](/states/arkansas/) and [Louisiana](/states/louisiana/), or see [backyard birds in every state](/states/).
 
 ## Questions
 

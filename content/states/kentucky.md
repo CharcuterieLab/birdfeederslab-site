@@ -94,7 +94,7 @@ Two free Cornell Lab projects show what people in Kentucky are actually seeing r
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Indiana](/states/indiana/), [Ohio](/states/ohio/), [Virginia](/states/virginia/), [Tennessee](/states/tennessee/), [Missouri](/states/missouri/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare [Indiana](/states/indiana/), [Ohio](/states/ohio/), [West Virginia](/states/west-virginia/), [Virginia](/states/virginia/), [Tennessee](/states/tennessee/), [Missouri](/states/missouri/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
 
 ## Questions
 
