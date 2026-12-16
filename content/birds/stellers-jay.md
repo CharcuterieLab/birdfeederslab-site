@@ -1,5 +1,5 @@
 ---
-title: "Steller's Jay: The Crested Blue Jay of the West and What It Eats"
+title: "Steller's Jay: The Crested Jay of the West and What It Eats"
 h1: "Steller's jay"
 card: "Steller's jay"
 description: "How to identify Steller's jays, the dark-crested jays of western forests, what they eat at feeders, how they differ from blue jays and scrub-jays, and their mimicry."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Steller's jays are large, crested jays of western conifer forests, with a sooty black head and crest and a deep blue body and wings. They eat nuts, seeds, berries, insects and sometimes eggs, and at feeders they love peanuts, sunflower seeds and suet. They're bold, noisy and clever, and can mimic hawk calls. They live year-round from Alaska to Central America in western mountains and the Pacific Northwest."
 facts: Look=Black crest, deep blue body | Top foods=Peanuts, sunflower, suet | Feeders=Platform, hopper | Range=Western forests | Known for=Mimicking hawks
 related: /birds/blue-jay/, /birds/california-scrub-jay/, /foods/peanuts/, /feeders/platform-feeders/
-sources: Cornell Lab of Ornithology: Steller's Jay|https://www.allaboutbirds.org/guide/Stellers_Jay/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Steller's Jay|https://www.allaboutbirds.org/guide/Stellers_Jay/; Audubon Guide to North American Birds: Steller's Jay|https://www.audubon.org/field-guide/bird/stellers-jay; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 In the forests of the West, the jay at your feeder isn't a blue jay; it's a Steller's jay. With its tall black crest and deep blue body, it's one of the most striking birds in the mountains.
 

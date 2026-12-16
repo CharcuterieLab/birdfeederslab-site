@@ -1,5 +1,5 @@
 ---
-title: "Northern Mockingbird: What It Eats and Why It Guards Your Berry Bushes"
+title: "Northern Mockingbird: What It Eats and Why It Guards Berries"
 h1: "Northern mockingbird"
 card: "Northern mockingbird"
 description: "How to identify northern mockingbirds, why they mimic other birds and sing at night, what they eat, and why they defend berry bushes and feeders all winter."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Northern mockingbirds are slim gray birds with long tails and bright white patches on the wings and tail. Famous mimics, they can learn the songs of dozens of other birds and often sing at night. They eat insects in summer and fruit and berries in winter, rarely eat seed, and will visit feeders for suet, mealworms and fruit. In winter, one mockingbird may defend a fruiting shrub or feeder from other birds."
 facts: Look=Gray, long tail, white wing patches | Diet=Insects, fruit, berries | Feeders=Suet, mealworms, fruit | Known for=Mimicry, night singing | Season=Year-round in most of range
 related: /birds/american-robin/, /foods/mealworms/, /birds/cedar-waxwing/, /feeders/platform-feeders/
-sources: Cornell Lab of Ornithology: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/; Audubon Guide to North American Birds: Northern Mockingbird|https://www.audubon.org/field-guide/bird/northern-mockingbird; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If a bird in your yard sings a long string of different songs, repeating each phrase a few times before switching, it's probably a northern mockingbird. They're bold, bright-eyed and full of personality.
 

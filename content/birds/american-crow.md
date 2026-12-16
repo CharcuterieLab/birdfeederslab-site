@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "American crows are large, all-black birds with a heavy bill and a squared-off tail. They're highly intelligent, recognize individual human faces, and eat almost anything: insects, grain, fruit, nuts, carrion and human food. At feeders they go for peanuts, corn, suet and scraps. They're native and protected. In winter they gather in huge evening roosts, sometimes tens of thousands strong."
 facts: Look=All black, fan-shaped tail | Diet=Omnivore | At feeders=Peanuts, corn, suet | Status=Native, protected | Known for=Intelligence, winter roosts
 related: /birds/blue-jay/, /birds/common-grackle/, /problems/hawks-at-bird-feeders/, /foods/peanuts/
-sources: Cornell Lab of Ornithology: American Crow|https://www.allaboutbirds.org/guide/American_Crow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
+sources: Cornell Lab of Ornithology: American Crow|https://www.allaboutbirds.org/guide/American_Crow/; Audubon Guide to North American Birds: American Crow|https://www.audubon.org/field-guide/bird/american-crow; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
 ---
 Crows are everywhere, from farm fields to city parking lots, and they're among the smartest birds on Earth. Some people love feeding them; others want them gone. Here's what to know.
 

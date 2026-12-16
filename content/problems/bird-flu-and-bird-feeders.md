@@ -1,5 +1,5 @@
 ---
-title: "Bird Flu and Bird Feeders: Should You Take Your Feeders Down?"
+title: "Bird Flu and Bird Feeders: Should You Take Feeders Down?"
 h1: "Bird flu and bird feeders"
 card: "Bird flu: take feeders down?"
 description: "What the current H5N1 bird flu outbreak means for backyard feeders, who should take feeders down, and how to feed songbirds safely while it continues."

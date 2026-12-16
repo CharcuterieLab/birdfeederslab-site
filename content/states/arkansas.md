@@ -52,7 +52,7 @@ Summer brings hummingbirds, buntings and orioles.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About April to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Common in summer |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Parts of Arkansas in summer |
 | Orchard oriole | Orange halves, jelly | Statewide in summer |

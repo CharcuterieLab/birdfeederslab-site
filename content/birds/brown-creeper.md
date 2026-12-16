@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "The brown creeper is a small, streaky brown bird with a white belly and a thin, down-curved bill. It climbs up tree trunks in a spiral, bracing on its stiff tail, then flies to the base of the next tree and starts again. Its bark-colored feathers make it hard to see. It eats insects and spiders from bark crevices and in winter may visit suet or peanut butter mixes smeared on tree bark."
 facts: Look=Streaky brown, white belly | Habit=Spirals up trunks | Diet=Insects from bark | Feeders=Suet, peanut butter on bark | Season=Winter visitor in much of the US
 related: /birds/white-breasted-nuthatch/, /birds/golden-crowned-kinglet/, /foods/suet/, /foods/peanut-butter-for-birds/
-sources: Cornell Lab of Ornithology: Brown Creeper|https://www.allaboutbirds.org/guide/Brown_Creeper/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/
+sources: Cornell Lab of Ornithology: Brown Creeper|https://www.allaboutbirds.org/guide/Brown_Creeper/; Audubon Guide to North American Birds: Brown Creeper|https://www.audubon.org/field-guide/bird/brown-creeper; Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
 ---
 A piece of bark that suddenly moves is often the first sign of a brown creeper. It's one of the best-camouflaged birds in North America, and once you learn its habits you'll start seeing it in winter woods and yards with big trees.
 

@@ -1,5 +1,5 @@
 ---
-title: "Why Do Birds Throw Seed Out of the Feeder? (And How to Stop It)"
+title: "Why Do Birds Throw Seed Out of the Feeder? How to Stop It"
 h1: "Why birds throw seed out of the feeder"
 card: "Why birds throw seed out"
 description: "Why birds flick seed out of feeders, which seeds get tossed, and how to cut the waste and mess with better seed, no-mess blends and seed trays."
@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Birds throw seed out because they're digging for the seeds they like best. Cheap mixes are full of milo, wheat, red millet and other fillers that most feeder birds reject, so they toss them aside. Switch to single seeds such as black oil sunflower, or no-mess blends of sunflower hearts and nuts; use a seed tray; and let ground birds like juncos and doves clean up the rest."
 facts: Main cause=Picking out favorite seeds | Most tossed=Milo, wheat, red millet | Fix=Single seeds or no-mess blends | Add=Seed tray | Ground cleanup crew=Juncos, doves, sparrows
 related: /foods/bird-seed-mixes/, /foods/sunflower-hearts/, /foods/black-oil-sunflower/, /problems/rats-under-bird-feeders/
-sources: Project FeederWatch: Common Feeder Birds and Foods|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; National Bird-Feeding Society|https://www.birdfeeding.org/
+sources: Project FeederWatch: Common Feeder Birds and Foods|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; National Bird-Feeding Society: What Bird Seeds Do Birds Like Best?|https://www.birdfeeding.org/best-backyard-bird-feeding-practices/bird-seed-and-other-bird-food/what-bird-seeds-do-birds-like-best.html
 ---
 If your feeder is empty by noon and the ground below is covered in seed, your birds aren't wasteful; they're picky. Here's what's happening and how to stop paying for seed that ends up on the lawn.
 

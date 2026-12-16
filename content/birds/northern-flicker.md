@@ -1,5 +1,5 @@
 ---
-title: "Northern Flicker: The Ground-Feeding Woodpecker and What It Eats"
+title: "Northern Flicker: The Ground-Feeding Woodpecker"
 h1: "Northern flicker"
 card: "Northern flicker"
 description: "How to identify northern flickers, why this woodpecker feeds on the ground, what it eats at feeders, and yellow-shafted vs. red-shafted birds."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Northern flickers are large brown woodpeckers that spend much of their time on the ground eating ants and beetles. At feeders they take suet, peanuts, sunflower hearts and fruit, and they're more likely to use a suet feeder with a tail prop or a platform than a small tube. Look for a barred brown back, a black bib, black spots below and a bright white rump in flight. Eastern birds flash yellow under the wings and tail; western birds flash salmon red."
 facts: Top foods=Suet, peanuts, sunflower hearts | Feeders=Suet with tail prop, platform | Diet=Mostly ants | Look=White rump, black bib | Season=Year-round in much of the US
 related: /foods/suet/, /feeders/suet-feeders/, /birds/red-bellied-woodpecker/, /foods/peanuts/
-sources: Cornell Lab of Ornithology: Northern Flicker|https://www.allaboutbirds.org/guide/Northern_Flicker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Northern Flicker|https://www.allaboutbirds.org/guide/Northern_Flicker/; Audubon Guide to North American Birds: Northern Flicker|https://www.audubon.org/field-guide/bird/northern-flicker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If you see a big brown woodpecker hopping across your lawn, it's almost certainly a northern flicker. Flickers are woodpeckers that would rather dig for ants than drill for grubs, and they're one of the most handsome birds that will visit a suet feeder.
 

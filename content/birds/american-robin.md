@@ -1,5 +1,5 @@
 ---
-title: "American Robin: What Robins Eat in Winter and How to Feed Them"
+title: "American Robin: What Robins Eat in Winter"
 h1: "American robin"
 card: "American robin"
 description: "Where robins go in winter, what they eat when the ground freezes, why they ignore seed feeders, and how to feed them with fruit, mealworms and water."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "American robins rarely eat bird seed. In spring and summer they eat earthworms and insects; in fall and winter they switch to fruit and berries such as holly, juniper, crabapple and sumac. Many robins don't migrate far: they stay through winter in flocks, often unseen in the woods. To feed them, offer chopped apples, berries, raisins and mealworms on a platform or the ground, and keep a heated birdbath open."
 facts: Top foods=Berries, fruit, mealworms | Feeder=Platform or ground | Seed=Rarely eaten | Winter=Many stay, in flocks | Water=Loves birdbaths
 related: /foods/mealworms/, /start/water-for-birds/, /feeders/platform-feeders/, /birds/eastern-bluebird/
-sources: Cornell Lab of Ornithology: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; Audubon Guide to North American Birds: American Robin|https://www.audubon.org/field-guide/bird/american-robin; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Robins are famous as a sign of spring, but plenty of them never really leave. In winter they gather in flocks, switch from worms to berries, and spend more time in woods and thickets, which is why people think they've gone.
 

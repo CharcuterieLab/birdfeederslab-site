@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "The 30th Great Backyard Bird Count runs February 12 to 15, 2027. It's free and open to anyone, anywhere in the world. Watch birds for at least 15 minutes on one or more days, count every species you see or hear, and submit your list with the eBird or Merlin Bird ID apps. It's run by the Cornell Lab of Ornithology, National Audubon Society and Birds Canada."
 facts: Dates=Feb 12 to 15, 2027 | Edition=30th | Cost=Free | Minimum time=15 minutes | Submit with=eBird or Merlin
 related: /seasons/christmas-bird-count/, /seasons/project-feederwatch/, /seasons/winter-bird-feeding/, /seasons/feeding-birds-in-january/
-sources: Great Backyard Bird Count|https://www.birdcount.org/; National Audubon Society: Great Backyard Bird Count|https://www.audubon.org/community-science/great-backyard-bird-count; Birds Canada: Great Backyard Bird Count|https://www.birdscanada.org/bird-science/great-backyard-bird-count
+sources: Great Backyard Bird Count: How to Participate|https://www.birdcount.org/participate/; National Audubon Society: Great Backyard Bird Count|https://www.audubon.org/community-science/great-backyard-bird-count; Birds Canada: Great Backyard Bird Count|https://www.birdscanada.org/bird-science/great-backyard-bird-count
 ---
 The Great Backyard Bird Count (GBBC) is the easiest bird count to join. There's no signup, no fee and no minimum skill. All you need is 15 minutes and some birds.
 

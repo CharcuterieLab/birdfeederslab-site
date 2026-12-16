@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "White-crowned sparrows are large, elegant sparrows with bold black-and-white stripes on the crown, a plain gray breast and a pink, orange or yellowish bill. They breed in the far North and western mountains and spend the winter across much of the US. At feeders they feed on the ground, eating millet, sunflower chips and cracked corn near shrubs and brushy cover."
 facts: Top foods=Millet, sunflower chips | Feeder=Ground or low platform | Look=Black-and-white striped crown | Look-alike=White-throated sparrow | Season=Winter visitor in most of the US
 related: /birds/white-throated-sparrow/, /foods/white-proso-millet/, /birds/song-sparrow/, /birds/dark-eyed-junco/
-sources: Cornell Lab of Ornithology: White-crowned Sparrow|https://www.allaboutbirds.org/guide/White-crowned_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: White-crowned Sparrow|https://www.allaboutbirds.org/guide/White-crowned_Sparrow/; Audubon Guide to North American Birds: White-crowned Sparrow|https://www.audubon.org/field-guide/bird/white-crowned-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 With its crisp black-and-white striped head, the white-crowned sparrow looks dressed up for the occasion. In winter, small flocks scratch under feeders across much of the country.
 

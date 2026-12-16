@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Common grackles are large, long-tailed blackbirds with glossy purple-blue heads, bronze or purple bodies, pale yellow eyes and long, sharp bills. They're native and protected. They eat almost anything: insects, seeds, grain, fruit and sometimes eggs and small animals. At feeders they arrive in flocks, especially in spring and fall, and favor cracked corn, millet and sunflower. Safflower and nyjer discourage them."
 facts: Look=Glossy, long tail, pale eye | Status=Native, federally protected | Diet=Omnivore | At feeders=Corn, millet, sunflower | Discourage with=Safflower, nyjer, caged feeders
 related: /problems/keep-grackles-off-bird-feeders/, /birds/red-winged-blackbird/, /birds/european-starling/, /birds/brown-headed-cowbird/
-sources: Cornell Lab of Ornithology: Common Grackle|https://www.allaboutbirds.org/guide/Common_Grackle/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Common Grackle|https://www.allaboutbirds.org/guide/Common_Grackle/; Audubon Guide to North American Birds: Common Grackle|https://www.audubon.org/field-guide/bird/common-grackle; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Up close, the common grackle is surprisingly beautiful, glossed with purple, blue and bronze. At the feeder, it's a big, bold bird that arrives in a crowd. For keeping flocks off feeders, see [how to keep grackles off bird feeders](/problems/keep-grackles-off-bird-feeders/).
 

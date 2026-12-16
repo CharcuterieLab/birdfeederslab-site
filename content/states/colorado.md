@@ -54,7 +54,7 @@ Summer hummingbirds are the stars, but CPW asks bear-country residents to attrac
 | Bird | What to offer | Notes |
 | --- | --- | --- |
 | Broad-tailed hummingbird | Sugar water, flowers | The common summer hummingbird; listen for its wing trill |
-| Rufous hummingbird | Sugar water, flowers | Passes through in July and August |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water, flowers | Passes through in July and August |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Foothills in summer |
 | Lazuli bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | Shrubby foothills |
 | Bullock's oriole | Orange halves, sugar water | Plains and river towns |

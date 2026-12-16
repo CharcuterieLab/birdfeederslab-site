@@ -30,7 +30,7 @@ These birds live in Oregon all year and visit feeders in most parts of the state
 | [California scrub-jay](/birds/california-scrub-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Willamette Valley and southern Oregon |
 | Spotted towhee | [White millet](/foods/white-proso-millet/) | Shrubby yards |
 | [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common west of the Cascades |
-| Anna's hummingbird | Sugar water, flowers | All year west of the Cascades |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year west of the Cascades |
 | Bushtit | [Suet](/foods/suet/) | Flocks west of the Cascades |
 | [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
 
@@ -53,7 +53,7 @@ Spring and summer bring rufous hummingbirds and black-headed grosbeaks.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Rufous hummingbird | Sugar water, flowers | Arrives in early spring |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water, flowers | Arrives in early spring |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Visits sunflower feeders |
 | Bullock's oriole | Orange halves, sugar water | Mostly east of the Cascades and southern valleys |
 | Lazuli bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | Shrubby areas |

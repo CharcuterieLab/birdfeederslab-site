@@ -1,5 +1,5 @@
 ---
-title: "Red-winged Blackbird: What It Eats and How to Manage Flocks at Feeders"
+title: "Red-winged Blackbird: Diet and Managing Flocks at Feeders"
 h1: "Red-winged blackbird"
 card: "Red-winged blackbird"
 description: "How to identify male and female red-winged blackbirds, what they eat at feeders, when flocks show up, and how to keep big blackbird flocks from emptying feeders."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Male red-winged blackbirds are glossy black with red and yellow shoulder patches; females are streaky brown and look like large sparrows. At feeders they eat cracked corn, millet, sunflower and mixed seed, usually on the ground or platform feeders. They're among the first migrants back in late winter, and big winter flocks can empty feeders fast. To discourage flocks, switch to nyjer, safflower or caged feeders and stop scattering corn and millet."
 facts: Top foods=Cracked corn, millet, sunflower | Feeders=Ground, platform, hopper | Male=Black with red shoulder | Female=Streaky brown | Season=Early spring migrant, winters in South
 related: /foods/cracked-corn/, /foods/safflower/, /feeders/squirrel-proof-bird-feeders/, /birds/song-sparrow/
-sources: Cornell Lab of Ornithology: Red-winged Blackbird|https://www.allaboutbirds.org/guide/Red-winged_Blackbird/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: Red-winged Blackbird|https://www.allaboutbirds.org/guide/Red-winged_Blackbird/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds: Red-winged Blackbird|https://www.audubon.org/field-guide/bird/red-winged-blackbird
 ---
 For many people in the North, the first *conk-la-reee!* of a red-winged blackbird from a cattail marsh is the first real sign of spring. At feeders, though, a big flock of redwings can clear out a tray of seed in minutes.
 

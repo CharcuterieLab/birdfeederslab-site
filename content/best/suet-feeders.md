@@ -1,5 +1,5 @@
 ---
-title: "Best Suet Feeders (2026): Tail-Prop, Upside-Down and Squirrel-Proof Picks"
+title: "Best Suet Feeders (2026): Tail-Prop and Squirrel-Proof Picks"
 h1: "The best suet feeders"
 card: "Best suet feeders"
 description: "Research-based picks for the best suet feeders: tail-prop feeders for woodpeckers, upside-down feeders that stop starlings, and a squirrel-proof option."
@@ -10,7 +10,7 @@ disclosure: yes
 answer: "For woodpeckers, get a suet feeder with a tail prop: the Kettle Moraine Cedar Suet Feeder With Tail Prop and the Birds Choice Recycled Tail-Prop Suet Feeder are the top picks, and the Birds Choice two-cake version suits pileated woodpeckers. If starlings empty your suet, switch to an upside-down suet feeder. If squirrels are the problem, the Squirrel Buster Suet closes off the cake under a squirrel's weight."
 facts: Best overall=Kettle Moraine Cedar Tail Prop | Most durable=Birds Choice Recycled Tail Prop | Big woodpeckers=Birds Choice Pileated 2-Cake | Stops starlings=Upside-down suet feeder | Stops squirrels=Squirrel Buster Suet
 related: /feeders/suet-feeders/, /foods/suet/, /diy/homemade-suet-recipe/, /problems/keep-starlings-off-bird-feeders/
-sources: Bob Vila: Best Suet Bird Feeders|https://www.bobvila.com/reviews/best-suet-bird-feeder/; Chewy: Birds Choice Single Cake Tail Prop Suet Feeder|https://www.chewy.com/birds-choice-single-cake-tail-prop/dp/620990; Walmart: Nature's Way Cedar Suet Upside-Down Feeder|https://www.walmart.com/ip/929670674; Brome Bird Care: Squirrel Buster line|https://store.bromebirdcare.com/; Project FeederWatch: Suet|https://feederwatch.org/learn/feeding-birds/
+sources: Bob Vila: Best Suet Bird Feeders|https://www.bobvila.com/reviews/best-suet-bird-feeder/; Chewy: Birds Choice Single Cake Tail Prop Suet Feeder|https://www.chewy.com/birds-choice-single-cake-tail-prop/dp/620990; Walmart: Nature's Way Cedar Suet Upside-Down Feeder|https://www.walmart.com/ip/929670674; Brome Bird Care: Squirrel Buster Suet|https://store.bromebirdcare.com/products/squirrelbuster-suet-1106; Project FeederWatch: Suet|https://feederwatch.org/learn/feeding-birds/
 ---
 Suet brings woodpeckers, nuthatches, chickadees and wrens to your yard in winter. The right feeder decides who gets to eat: woodpeckers want something to brace their tails on, and starlings and squirrels need to be kept out. For the basics, see [suet feeders](/feeders/suet-feeders/) and [suet](/foods/suet/).
 

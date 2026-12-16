@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Pine siskins are small, heavily streaked brown finches with a thin pointed bill and flashes of yellow in the wings and tail. At feeders they eat nyjer, sunflower chips and black oil sunflower, usually from tube or finch feeders. They wander with northern seed crops, so they can flood your feeders one winter and skip the next. Crowded flocks spread salmonella, so clean feeders often when siskins arrive."
 facts: Top foods=Nyjer, sunflower chips | Feeders=Finch, tube | Look=Streaky brown, yellow wing flash | Season=Erratic winter visitor | Health=Prone to salmonella
 related: /seasons/winter-finch-irruptions/, /foods/nyjer/, /feeders/finch-feeders/, /birds/american-goldfinch/
-sources: Cornell Lab of Ornithology: Pine Siskin|https://www.allaboutbirds.org/guide/Pine_Siskin/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: Pine Siskin|https://www.allaboutbirds.org/guide/Pine_Siskin/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds: Pine Siskin|https://www.audubon.org/field-guide/bird/pine-siskin
 ---
 Pine siskins are the wild cards of winter feeding. Some years you won't see one. Other years a buzzing flock of 50 drops onto your finch feeder and empties it by lunch.
 

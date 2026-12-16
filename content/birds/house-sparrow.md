@@ -1,5 +1,5 @@
 ---
-title: "House Sparrow: Identification, Habits and History in North America"
+title: "House Sparrow: Identification, Habits and History"
 h1: "House sparrow"
 card: "House sparrow"
 description: "How to identify male and female house sparrows, what they eat, how they came to North America, and how they affect bluebirds and other native nesting birds."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "House sparrows are stocky, chirpy birds introduced from Europe in the 1850s and now found in towns and farms across North America. Males have a gray crown, chestnut sides to the head, white cheeks and a black bib; females are plain buffy brown with a pale eyebrow. They eat seeds, grain and scraps, nest in cavities and nest boxes, and often compete with native birds. They're non-native and not federally protected."
 facts: Origin=Introduced 1850s, Brooklyn | Male=Gray cap, chestnut, black bib | Female=Plain buffy brown | Diet=Seeds, grain, scraps | Status=Non-native, not protected
 related: /problems/house-sparrows-at-bird-feeders/, /birds/song-sparrow/, /birds/european-starling/, /birds/eastern-bluebird/
-sources: Cornell Lab of Ornithology: House Sparrow|https://www.allaboutbirds.org/guide/House_Sparrow/; North American Bluebird Society|https://www.nabluebirdsociety.org/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: House Sparrow|https://www.allaboutbirds.org/guide/House_Sparrow/; Cornell Lab NestWatch: Managing House Sparrows and European Starlings|https://nestwatch.org/learn/all-about-birdhouses/managing-house-sparrows-and-european-starlings/; Audubon Guide to North American Birds: House Sparrow|https://www.audubon.org/field-guide/bird/house-sparrow
 ---
 The house sparrow is probably the bird people see most often in cities, parking lots and farmyards. It isn't related to native American sparrows at all. For managing them at feeders, see [house sparrows at bird feeders](/problems/house-sparrows-at-bird-feeders/).
 

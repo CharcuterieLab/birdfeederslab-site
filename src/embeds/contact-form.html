@@ -1,0 +1,16 @@
+<form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="company">
+  <input type="hidden" name="form-name" value="contact">
+  <p class="hp" hidden><label>Leave this empty <input name="company"></label></p>
+  <p><label>Your name <input type="text" name="name" autocomplete="name" required></label></p>
+  <p><label>Email <input type="email" name="email" autocomplete="email" required></label></p>
+  <p><label>Topic
+    <select name="topic">
+      <option>A question</option>
+      <option>A correction</option>
+      <option>An out-of-date product</option>
+      <option>Something else</option>
+    </select></label></p>
+  <p><label>Page it's about (optional) <input type="text" name="page" placeholder="Paste the page address"></label></p>
+  <p><label>Message <textarea name="message" rows="6" required></textarea></label></p>
+  <p><button class="btn btn-blue" type="submit">Send message</button></p>
+</form>

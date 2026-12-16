@@ -1,5 +1,5 @@
 ---
-title: "Downy Woodpecker: What It Eats and How to Tell It From a Hairy"
+title: "Downy Woodpecker: Diet and How to Tell It From a Hairy"
 h1: "Downy woodpecker"
 card: "Downy woodpecker"
 description: "What downy woodpeckers eat at feeders, the best suet setup, how to tell a downy from a hairy woodpecker and how to attract them year-round."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Downy woodpeckers eat suet, black oil sunflower, peanuts and sunflower chips at feeders, and they're year-round residents across most of the US and Canada. A suet cage hung near trees is the surest way to attract them. Tell them from the larger hairy woodpecker by the bill: a downy's bill is much shorter than its head."
 facts: Top foods=Suet, sunflower, peanuts | Feeders=Suet cage, tube, hopper | Size=Smallest North American woodpecker | Season=Year-round resident | Look-alike=Hairy woodpecker
 related: /foods/suet/, /feeders/suet-feeders/, /birds/black-capped-chickadee/, /seasons/winter-bird-feeding/
-sources: Cornell Lab of Ornithology: Downy Woodpecker|https://www.allaboutbirds.org/guide/Downy_Woodpecker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Downy Woodpecker|https://www.allaboutbirds.org/guide/Downy_Woodpecker/; Audubon Guide to North American Birds: Downy Woodpecker|https://www.audubon.org/field-guide/bird/downy-woodpecker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The downy woodpecker is the woodpecker most people see first. It's the smallest woodpecker in North America, it's comfortable in suburbs and parks, and it comes readily to suet.
 

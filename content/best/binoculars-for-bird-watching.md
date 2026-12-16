@@ -1,5 +1,5 @@
 ---
-title: "Best Binoculars for Bird Watching (2026): Backyard and Beginner Picks"
+title: "Best Binoculars for Bird Watching (2026): Beginner Picks"
 h1: "The best binoculars for bird watching"
 card: "Best binoculars for bird watching"
 description: "Research-based picks for the best birding binoculars: Vortex Diamondback HD, Nikon Monarch M5, Celestron Nature DX and Athlon Midas G2, with specs compared."

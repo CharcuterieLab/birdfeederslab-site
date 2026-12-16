@@ -1,5 +1,5 @@
 ---
-title: "Cooper's Hawk: The Hawk at Your Bird Feeder and How to Identify It"
+title: "Cooper's Hawk at Your Bird Feeder: How to Identify It"
 h1: "Cooper's hawk"
 card: "Cooper's hawk"
 description: "How to identify a Cooper's hawk and tell it from a sharp-shinned hawk, why it hunts at bird feeders, what it eats, and how to help songbirds escape."

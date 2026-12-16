@@ -1,5 +1,5 @@
 ---
-title: "California Scrub-Jay: Identification, Food and Backyard Habits"
+title: "California Scrub-Jay: Identification, Food and Habits"
 h1: "California scrub-jay"
 card: "California scrub-jay"
 description: "How to identify the California scrub-jay, the crestless blue jay of West Coast yards, what it eats, how it caches acorns, and how it differs from other scrub-jays."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "The California scrub-jay is a crestless jay with a bright blue head, wings and tail, a gray-brown back, a white throat and a blue 'necklace.' It's common in yards, parks and oak woodlands along the Pacific Coast. It eats acorns, seeds, insects and fruit, and at feeders takes peanuts, sunflower and suet. It caches thousands of acorns each fall. Inland, the similar Woodhouse's scrub-jay replaces it."
 facts: Look=Blue head and wings, gray back, no crest | Top foods=Peanuts, sunflower, acorns | Range=Pacific Coast | Look-alike=Woodhouse's scrub-jay | Known for=Caching acorns
 related: /birds/stellers-jay/, /birds/blue-jay/, /foods/peanuts/, /feeders/platform-feeders/
-sources: Cornell Lab of Ornithology: California Scrub-Jay|https://www.allaboutbirds.org/guide/California_Scrub-Jay/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: California Scrub-Jay|https://www.allaboutbirds.org/guide/California_Scrub-Jay/; Audubon Guide to North American Birds: California Scrub-Jay|https://www.audubon.org/field-guide/bird/california-scrub-jay; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If you live along the West Coast and see a blue jay with no crest, it's a California scrub-jay. They're bold, loud and very smart, and they'll quickly learn your feeder routine.
 

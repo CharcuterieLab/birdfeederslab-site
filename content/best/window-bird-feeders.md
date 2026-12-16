@@ -1,5 +1,5 @@
 ---
-title: "Best Window Bird Feeders (2026): Suction-Cup Picks for Close-Up Views"
+title: "Best Window Bird Feeders (2026): Suction-Cup Picks"
 h1: "The best window bird feeders"
 card: "Best window bird feeders"
 description: "Research-based picks for the best window bird feeders: Nature's Hangout, Nature Anywhere and a window platform, with tips to keep suction cups stuck."
@@ -70,6 +70,8 @@ An open tray is the best choice for [mealworms](/foods/mealworms/), fruit and su
 6. **Clean it every week or two**; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 Window feeders also reduce collisions, since birds leaving the feeder can't build up speed. For other windows, see [how to stop birds hitting windows](/problems/birds-hitting-windows/). Our method: [how we choose](/how-we-choose/).
+
+For more nectar feeder options, see [the best hummingbird feeders](/best/hummingbird-feeders/) and [saucer vs bottle hummingbird feeders](/hummingbirds/types-of-hummingbird-feeders/).
 
 ## Questions
 

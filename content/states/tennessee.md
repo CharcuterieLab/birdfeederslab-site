@@ -52,7 +52,7 @@ Summer brings hummingbirds, buntings and orioles.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About April to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Common in summer |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants in spring; nests in the high mountains |
 | Baltimore oriole | Orange halves, grape jelly | Mostly in migration |

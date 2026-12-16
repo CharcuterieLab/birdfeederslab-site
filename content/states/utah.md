@@ -52,9 +52,9 @@ Summer brings hummingbirds, grosbeaks and buntings. In foothill neighborhoods, f
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Black-chinned hummingbird | Sugar water, flowers | Valleys and towns |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Valleys and towns |
 | Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
-| Rufous hummingbird | Sugar water | Passes through in late summer |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Foothills and canyons |
 | Lazuli bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | Shrubby foothills |
 | Bullock's oriole | Orange halves, sugar water | Valleys |

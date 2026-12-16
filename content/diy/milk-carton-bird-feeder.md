@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Rinse and dry a half-gallon milk or juice carton. Cut a window about 2 inches wide and 3 inches tall on two opposite sides, at least 2 inches above the bottom so seed stays in. Poke a stick or dowel through below each window as a perch, punch small drainage holes in the base, and hang the carton by a hole punched through the top fold. Fill it with sunflower seed."
 facts: Time=20 minutes | Carton=Half-gallon milk or juice | Windows=About 2 x 3 inches | Must add=Drainage holes | Best seed=Black oil sunflower
 related: /diy/plastic-bottle-bird-feeder/, /diy/diy-bird-feeder-ideas/, /feeders/hopper-feeders/, /foods/black-oil-sunflower/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: How to Make a DIY Bird Feeder From Recycled Materials|https://www.audubon.org/news/how-make-diy-bird-feeder-recycled-materials
 ---
 A milk carton feeder is like a tiny [hopper feeder](/feeders/hopper-feeders/) with a built-in roof. It's a favorite school and scout project, and it really attracts birds.
 

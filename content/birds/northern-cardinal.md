@@ -1,5 +1,5 @@
 ---
-title: "Northern Cardinal: What Cardinals Eat and How to Attract Them"
+title: "Northern Cardinal: What It Eats and How to Attract It"
 h1: "Northern cardinal"
 card: "Northern cardinal"
 description: "What northern cardinals eat at feeders, the feeder they prefer, when they visit, where they live year-round and how to attract a pair to your yard."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "At feeders, cardinals eat black oil sunflower and safflower above all, and they prefer a wide, steady perch: a hopper, a platform or a tube with a seed tray. Put food within a short flight of dense shrubs, and expect them most at dawn and dusk. They live year-round across the eastern and central US and into southeastern Canada."
 facts: Top foods=Safflower, black oil sunflower | Best feeder=Hopper or platform | Visits=Often early and late in the day | Season=Year-round resident | Cover=Dense shrubs nearby
 related: /foods/safflower/, /foods/black-oil-sunflower/, /feeders/hopper-feeders/, /birds/black-capped-chickadee/
-sources: Cornell Lab of Ornithology: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/; Audubon Guide to North American Birds: Northern Cardinal|https://www.audubon.org/field-guide/bird/northern-cardinal; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Few birds make a feeder feel as worthwhile as a cardinal. The good news is that they're easy to attract if you give them the right food, the right perch and somewhere to hide.
 

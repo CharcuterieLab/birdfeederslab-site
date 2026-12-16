@@ -54,7 +54,7 @@ Spring and summer bring hummingbirds and buntings. Painted buntings nest along t
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About March to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Coastal Georgia in summer |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Spring migrants at sunflower feeders |

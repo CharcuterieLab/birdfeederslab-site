@@ -261,3 +261,9 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
 .header-actions .btn-ghost.btn-finder { display: inline-block; background: var(--orange-soft); }
 .header-actions .btn-ghost.btn-finder:hover { background: #F8DCC4; }
 #seed-finder h2, #seed-finder h3 { margin-top: 0; }
+/* contact form */
+.contact-form { max-width: 620px; margin: 22px 0; padding: 22px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); }
+.contact-form label { display: block; font-weight: 600; font-size: 15px; }
+.contact-form input, .contact-form select, .contact-form textarea { display: block; width: 100%; margin-top: 6px; font: inherit; font-weight: 400; padding: 11px 14px; border: 1px solid #C8D3E1; border-radius: 10px; background: var(--white); }
+.contact-form textarea { resize: vertical; }
+.labnote.trust { margin-top: 0; }

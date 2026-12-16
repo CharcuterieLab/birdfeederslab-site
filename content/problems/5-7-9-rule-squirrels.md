@@ -1,5 +1,5 @@
 ---
-title: "The 5-7-9 Rule for Squirrels: What It Means and the Distances That Work"
+title: "The 5-7-9 Rule for Squirrels: The Distances That Work"
 h1: "The 5-7-9 rule for squirrels"
 card: "The 5-7-9 rule"
 description: "What the 5-7-9 rule for bird feeders means, how far squirrels can really jump, and why we suggest about 10 feet from launch points."

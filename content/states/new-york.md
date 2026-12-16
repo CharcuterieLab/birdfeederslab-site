@@ -52,7 +52,7 @@ Summer brings bright migrants, but many of them need fruit, nectar or insects. I
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Roughly May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Roughly May to September |
 | Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Spring migrants visit sunflower feeders |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | The state bird; nest boxes in open areas |

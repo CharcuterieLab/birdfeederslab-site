@@ -50,7 +50,7 @@ Summer birds are best attracted with flowers, water and nest boxes.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
 | Rose-breasted grosbeak | Native shrubs | Hardwood forests |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
 | [White-throated sparrow](/birds/white-throated-sparrow/) | Native shrubs | Common nester |

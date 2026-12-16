@@ -68,6 +68,8 @@ Step-by-step: [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 - **Small birds only.** Cardinals and jays prefer a [hopper feeder](/feeders/hopper-feeders/) or platform.
 - **Wet seed in the bottom** if the feeder has a dead zone or poor drainage.
 
+For specific models, see the [best bird feeders](/best/bird-feeders/).
+
 ## Questions
 
 ### What birds eat from tube feeders?

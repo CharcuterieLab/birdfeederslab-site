@@ -1,5 +1,5 @@
 ---
-title: "Bird Seed Wreath: Easy Bundt Pan Recipe for Gifts and Your Door"
+title: "Bird Seed Wreath: Easy Bundt Pan Recipe for Gifts"
 h1: "Bird seed wreath"
 card: "Bird seed wreath"
 description: "How to make a bird seed wreath in a Bundt pan with gelatin, flour and seed: an easy holiday gift that hangs outside and feeds birds for weeks."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Mix 2 envelopes of unflavored gelatin with 1 cup of warm water, then stir in 1.5 cups of flour, 6 tablespoons of corn syrup and 8 cups of bird seed. Pack it firmly into a greased Bundt pan, let it set for several hours, then turn it out and dry it for another 24 to 48 hours. Tie on a burlap or jute bow and hang it outdoors on a fence, post or tree."
 facts: Makes=1 large wreath | Pan=Standard Bundt pan | Time=30 minutes plus 1 to 2 days drying | Lasts=1 to 3 weeks outside | Great for=Holiday gifts
 related: /diy/bird-seed-ornaments/, /diy/christmas-tree-for-birds/, /diy/homemade-suet-recipe/, /foods/bird-seed-mixes/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: Your Christmas Trees and Wreaths Can Double as Bird Habitat|https://www.allaboutbirds.org/news/your-christmas-trees-and-holiday-wreaths-can-double-as-bird-habitat/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Audubon: Help Feed the Birds With a DIY Wreath|https://www.audubon.org/news/help-feed-birds-diy-wreath
 ---
 A bird seed wreath looks beautiful on a fence or gate and feeds birds for weeks. It's also one of the best homemade gifts for anyone who watches birds.
 

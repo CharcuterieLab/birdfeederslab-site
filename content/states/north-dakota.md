@@ -51,7 +51,7 @@ Summer brings orioles and grosbeaks; hummingbirds mostly pass through.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Mostly migrants; some nest in the east |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Mostly migrants; some nest in the east |
 | Baltimore oriole | Orange halves, grape jelly | Eastern North Dakota |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Eastern North Dakota |
 | [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |

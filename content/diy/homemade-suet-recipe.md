@@ -1,5 +1,5 @@
 ---
-title: "Homemade Suet Recipe: Easy No-Melt Suet Cakes for Winter Birds"
+title: "Homemade Suet Recipe: Easy No-Melt Suet Cakes for Birds"
 h1: "Homemade suet recipe"
 card: "Homemade suet recipe"
 description: "An easy homemade suet recipe with lard, peanut butter, cornmeal and oats that sets firm, fits a standard suet cage and draws woodpeckers, nuthatches and wrens."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Melt 1 cup of lard or rendered beef suet with 1 cup of plain peanut butter, then stir in 2 cups of quick oats, 2 cups of cornmeal and 1/3 cup of flour. Add a handful of sunflower hearts, chopped peanuts or dried mealworms if you like. Press into square containers about 1.5 inches deep, chill until firm, and store extras in the freezer. Use only plain, unsalted ingredients, and never bacon grease."
 facts: Makes=About 4 standard cakes | Time=15 minutes plus chilling | Key ratio=1 part fat to about 4 parts dry | Storage=Freezer up to several months | Avoid=Bacon grease, salt, sugar
 related: /foods/suet/, /foods/no-melt-suet/, /feeders/suet-feeders/, /foods/peanut-butter-for-birds/
-sources: Project FeederWatch: Suet|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; National Audubon Society|https://www.audubon.org/
+sources: Project FeederWatch: Suet|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: About Suet, Mealworms, and Other Bird Foods|https://www.allaboutbirds.org/news/suet-mealworms-and-other-bird-foods/; Audubon: Make Your Own Suet|https://www.audubon.org/magazine/make-your-own-suet
 ---
 Homemade suet costs less than store-bought cakes, uses ingredients from your pantry, and woodpeckers love it. This no-melt version holds up in mild weather too.
 

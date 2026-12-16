@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "In December, switch to high-energy winter foods: black oil sunflower, suet, peanuts, plus white millet on the ground for newly arrived juncos and sparrows. Add open water with a heated birdbath, keep feeders full before cold snaps, and clean them every week or two. It's also Christmas Bird Count season, which runs from mid-December into early January."
 facts: Main foods=Sunflower, suet, peanuts | Ground birds=Millet for juncos | Add=Heated birdbath | Event=Christmas Bird Count | Clean feeders=Every 1 to 2 weeks
 related: /seasons/winter-bird-feeding/, /seasons/feeding-birds-in-january/, /seasons/heated-birdbaths/, /birds/dark-eyed-junco/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Audubon Christmas Bird Count|https://www.audubon.org/conservation/science/christmas-bird-count; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Audubon Christmas Bird Count|https://www.audubon.org/conservation/science/christmas-bird-count; Cornell Lab: Your Christmas Trees and Wreaths Can Double as Bird Habitat|https://www.allaboutbirds.org/news/your-christmas-trees-and-holiday-wreaths-can-double-as-bird-habitat/
 ---
 December is when backyard feeding gets busy. Winter visitors have arrived, insects are gone, and the nights are longest of the year. Here's what to do this month.
 

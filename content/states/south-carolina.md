@@ -52,7 +52,7 @@ Summer brings hummingbirds and, along the coast, painted buntings.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About March to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Coastal South Carolina in summer |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Raises several broods |

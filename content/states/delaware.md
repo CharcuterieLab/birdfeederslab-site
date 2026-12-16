@@ -51,7 +51,7 @@ Summer brings hummingbirds, orioles and bluebirds.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About late April to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to September |
 | Baltimore oriole | Orange halves, grape jelly | Northern Delaware |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |

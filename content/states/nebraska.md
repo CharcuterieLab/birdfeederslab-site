@@ -50,7 +50,7 @@ Summer brings orioles, grosbeaks and hummingbirds.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Eastern Nebraska |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern Nebraska |
 | Baltimore oriole | Orange halves, grape jelly | Eastern Nebraska |
 | Bullock's oriole | Orange halves, sugar water | Western Nebraska |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Eastern Nebraska |

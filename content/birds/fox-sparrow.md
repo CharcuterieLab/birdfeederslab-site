@@ -1,5 +1,5 @@
 ---
-title: "Fox Sparrow: The Big, Rusty Sparrow That Scratches Under Feeders"
+title: "Fox Sparrow: The Big, Rusty Sparrow Under Your Feeder"
 h1: "Fox sparrow"
 card: "Fox sparrow"
 description: "How to identify fox sparrows, the big rusty sparrows that kick through leaves under feeders, what they eat, where they winter and how their colors vary by region."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Fox sparrows are large, chunky sparrows with heavy spotting on the breast that often merges into a central blotch. Eastern birds are bright fox-red and gray; western birds range from dark sooty brown to slate gray. They feed on the ground, scratching through leaves with both feet, and eat millet, sunflower chips and cracked corn near dense cover. They winter mainly in the Southeast and along the Pacific Coast."
 facts: Top foods=Millet, sunflower chips | Feeder=Ground near cover | Look=Big, rusty, heavily spotted | Habit=Double-scratch in leaves | Season=Winter visitor in most areas
 related: /birds/song-sparrow/, /birds/eastern-towhee/, /foods/white-proso-millet/, /birds/white-throated-sparrow/
-sources: Cornell Lab of Ornithology: Fox Sparrow|https://www.allaboutbirds.org/guide/Fox_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Fox Sparrow|https://www.allaboutbirds.org/guide/Fox_Sparrow/; Audubon Guide to North American Birds: Fox Sparrow|https://www.audubon.org/field-guide/bird/fox-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If a sparrow under your feeder looks oversized, extra rusty and is kicking leaves around like a towhee, it's probably a fox sparrow. They're one of the most handsome winter sparrows and a treat in any yard.
 

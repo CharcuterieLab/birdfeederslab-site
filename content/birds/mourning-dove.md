@@ -1,5 +1,5 @@
 ---
-title: "Mourning Dove: What Doves Eat and How to Feed Them on the Ground"
+title: "Mourning Dove: What Doves Eat and How to Feed Them"
 h1: "Mourning dove"
 card: "Mourning dove"
 description: "What mourning doves eat at feeders, the best way to feed them, why they swallow seed so fast, how they nest and where they live year-round."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Mourning doves eat seeds: white millet, cracked corn, black oil sunflower chips and safflower are favorites. They feed on the ground or on wide platform feeders rather than hanging feeders. They swallow seed quickly and store it in their crop to digest later, and they live across the US, southern Canada and Mexico."
 facts: Top foods=Millet, cracked corn, safflower | Feeder=Ground or platform | Habit=Stores seed in its crop | Season=Year-round in most areas | Sound=Soft mournful coo
 related: /foods/white-proso-millet/, /foods/safflower/, /birds/dark-eyed-junco/, /start/where-to-put-a-bird-feeder/
-sources: Cornell Lab of Ornithology: Mourning Dove|https://www.allaboutbirds.org/guide/Mourning_Dove/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Mourning Dove|https://www.allaboutbirds.org/guide/Mourning_Dove/; Audubon Guide to North American Birds: Mourning Dove|https://www.audubon.org/field-guide/bird/mourning-dove; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The soft, sad-sounding coo of the mourning dove is one of the most familiar sounds in North American yards. At the feeder, doves are gentle, ground-loving birds that will clean up whatever falls below.
 

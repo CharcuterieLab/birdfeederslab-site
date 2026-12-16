@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Tufted titmice eat black oil sunflower, peanuts, suet and safflower at feeders. Like chickadees, they grab one seed, fly to a branch and hammer it open or hide it for later. They live year-round across the eastern United States and use tube, hopper and suet feeders near trees."
 facts: Top foods=Sunflower, peanuts, suet | Feeders=Tube, hopper, suet | Habit=Takes one seed and flies off | Season=Year-round resident | Nesting=Tree cavities and nest boxes
 related: /foods/black-oil-sunflower/, /foods/suet/, /birds/black-capped-chickadee/, /feeders/tube-feeders/
-sources: Cornell Lab of Ornithology: Tufted Titmouse|https://www.allaboutbirds.org/guide/Tufted_Titmouse/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Tufted Titmouse|https://www.allaboutbirds.org/guide/Tufted_Titmouse/; Audubon Guide to North American Birds: Tufted Titmouse|https://www.audubon.org/field-guide/bird/tufted-titmouse; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The tufted titmouse is the chickadee's crested cousin: small, gray, bold and almost always busy. Where you find one at a feeder, a chickadee or two is usually nearby, because the two species often travel together in winter flocks.
 

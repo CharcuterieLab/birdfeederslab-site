@@ -1,5 +1,5 @@
 ---
-title: "Carolina Wren: What It Eats and How to Help It Through Winter"
+title: "Carolina Wren: What It Eats and How to Help It in Winter"
 h1: "Carolina wren"
 card: "Carolina wren"
 description: "What Carolina wrens eat at feeders, why suet and mealworms help them survive cold winters, where they nest and how to attract this loud little songbird."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Carolina wrens mostly eat insects, so at feeders they go for suet, peanut pieces, mealworms and peanut butter rather than seed. They live year-round across the eastern US and into southern Ontario, and harsh winters hit them hard, which makes high-fat foods especially helpful. Look for rich rusty-brown feathers, a bold white eyebrow and a cocked tail."
 facts: Top foods=Suet, mealworms, peanuts | Feeders=Suet cage, dish, platform | Diet=Mostly insects | Season=Year-round resident | Song=Loud teakettle-teakettle
 related: /foods/suet/, /feeders/suet-feeders/, /seasons/winter-bird-feeding/, /birds/tufted-titmouse/
-sources: Cornell Lab of Ornithology: Carolina Wren|https://www.allaboutbirds.org/guide/Carolina_Wren/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Carolina Wren|https://www.allaboutbirds.org/guide/Carolina_Wren/; Audubon Guide to North American Birds: Carolina Wren|https://www.audubon.org/field-guide/bird/carolina-wren; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 For a small bird, the Carolina wren has an enormous voice. Its ringing *teakettle-teakettle-teakettle* carries across yards all year, and pairs often duet.
 

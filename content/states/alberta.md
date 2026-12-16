@@ -52,8 +52,8 @@ Summer brings hummingbirds and orioles. In bear country, BearSmart asks that see
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | Central and northern Alberta |
-| Rufous hummingbird | Flowers | Mountains and foothills |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Central and northern Alberta |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Mountains and foothills |
 | Baltimore oriole | Fruit trees | River valleys |
 | Rose-breasted grosbeak | Native shrubs | Aspen parkland |
 | [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |

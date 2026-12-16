@@ -52,7 +52,7 @@ Summer brings orioles, buntings and, in the east, hummingbirds.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Eastern Kansas |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern Kansas |
 | Baltimore oriole | Orange halves, grape jelly | Eastern Kansas |
 | Bullock's oriole | Orange halves, sugar water | Western Kansas |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | South-central Kansas in summer |

@@ -1,5 +1,5 @@
 ---
-title: "Black and White Birds at Your Feeder: Chickadees, Woodpeckers and More"
+title: "Black and White Birds at Your Feeder: How to Identify Them"
 h1: "Black and white birds at the feeder"
 card: "Which black and white bird is this?"
 description: "How to identify black and white birds at feeders: chickadees, downy and hairy woodpeckers, nuthatches, juncos, sapsuckers and others, with the clues that matter."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Small black-capped bird with a black bib: chickadee. Gray-backed bird with a black cap that climbs headfirst down trunks: white-breasted nuthatch. Small black-and-white woodpecker with a white back stripe: downy (short bill) or hairy (long bill). Slate-gray bird with a white belly and white tail edges: dark-eyed junco. Woodpecker with a long white wing stripe: yellow-bellied sapsucker."
 facts: Black cap and bib=Chickadee | Headfirst down trunk=White-breasted nuthatch | White back, short bill=Downy woodpecker | White back, long bill=Hairy woodpecker | Gray with white belly=Dark-eyed junco
 related: /birds/black-capped-chickadee/, /birds/downy-woodpecker/, /birds/white-breasted-nuthatch/, /birds/dark-eyed-junco/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab: Building Skills: The 4 Keys to Bird Identification|https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Project FeederWatch: Identifying Birds|https://feederwatch.org/learn/identifying-birds/
 ---
 Many favorite feeder birds come in black, white and gray. Here's how to sort them out quickly.
 

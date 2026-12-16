@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Mix 1 envelope of unflavored gelatin with 1/2 cup of warm water, then stir in 3/4 cup of flour, 3 tablespoons of corn syrup and 4 cups of bird seed. Press into greased cookie cutters on a baking sheet, poke a hole with a straw for the hanger, and let dry for at least 24 hours, flipping once. Hang them with natural twine on branches, and take down leftover twine when the seed is gone."
 facts: Makes=About 10 to 12 ornaments | Time=20 minutes plus 24-hour drying | Binder=Gelatin, flour, corn syrup | Hanger=Natural twine or raffia | Good for=Kids, gifts, Christmas trees
 related: /diy/christmas-tree-for-birds/, /diy/bird-seed-wreath/, /diy/pine-cone-bird-feeder/, /foods/black-oil-sunflower/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: About Suet, Mealworms, and Other Bird Foods|https://www.allaboutbirds.org/news/suet-mealworms-and-other-bird-foods/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Audubon: DIY Holiday Decorations That Double as Bird Treats|https://www.audubon.org/magazine/diy-outdoor-holiday-decorations-double-delectable-treats-birds
 ---
 Bird seed ornaments are one of the best winter crafts for kids: they're cheap, mess-friendly and the birds really eat them. They also make great homemade gifts for neighbors and teachers.
 

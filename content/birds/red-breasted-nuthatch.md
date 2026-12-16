@@ -1,5 +1,5 @@
 ---
-title: "Red-breasted Nuthatch: The Small Conifer Nuthatch That Irrupts in Winter"
+title: "Red-breasted Nuthatch: The Conifer Nuthatch at Your Feeder"
 h1: "Red-breasted nuthatch"
 card: "Red-breasted nuthatch"
 description: "What red-breasted nuthatches eat, how to tell them from white-breasted nuthatches, why they show up in some winters and how to attract them."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Red-breasted nuthatches eat suet, black oil sunflower, sunflower chips and peanuts at feeders. They live in conifer forests across Canada, the northern US and western mountains, and in some winters many move south when cone crops fail. Look for the black eye line, white eyebrow and rusty belly."
 facts: Top foods=Suet, sunflower, peanuts | Feeders=Suet, tube, hopper | Habitat=Conifers | Winter=Moves south in some years | Look for=Black eye line, rusty belly
 related: /birds/white-breasted-nuthatch/, /foods/suet/, /foods/black-oil-sunflower/, /seasons/winter-bird-feeding/
-sources: Cornell Lab of Ornithology: Red-breasted Nuthatch|https://www.allaboutbirds.org/guide/Red-breasted_Nuthatch/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Red-breasted Nuthatch|https://www.allaboutbirds.org/guide/Red-breasted_Nuthatch/; Audubon Guide to North American Birds: Red-breasted Nuthatch|https://www.audubon.org/field-guide/bird/red-breasted-nuthatch; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The red-breasted nuthatch is a tiny, energetic bird of the evergreens. In most yards it's an occasional winter treat; in irruption years, when northern seed crops fail, it can suddenly be at every feeder.
 

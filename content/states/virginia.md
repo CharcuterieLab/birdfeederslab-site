@@ -52,7 +52,7 @@ Summer brings hummingbirds and buntings. In bear country, DWR suggests attractin
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About April to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in the mountains; migrants elsewhere |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |

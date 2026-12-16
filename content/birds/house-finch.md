@@ -1,5 +1,5 @@
 ---
-title: "House Finch: What House Finches Eat and How to Keep Them Healthy"
+title: "House Finch: What It Eats and How to Keep It Healthy"
 h1: "House finch"
 card: "House finch"
 description: "What house finches eat at feeders, how to tell them from purple finches, why males can be red, orange or yellow, and how to prevent house finch eye disease."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "House finches eat black oil sunflower, sunflower chips, nyjer and safflower at feeders and use almost any seed feeder. Males have red, orange or occasionally yellow heads and breasts; females are plain streaky brown. They're prone to an eye disease that spreads at dirty feeders, so clean feeders every week or two."
 facts: Top foods=Sunflower, nyjer, safflower | Feeders=Tube, hopper, finch | Season=Year-round resident | Look-alike=Purple finch | Health=Watch for crusty eyes
 related: /foods/black-oil-sunflower/, /foods/nyjer/, /start/how-to-clean-a-bird-feeder/, /birds/american-goldfinch/
-sources: Cornell Lab of Ornithology: House Finch|https://www.allaboutbirds.org/guide/House_Finch/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: House Finch|https://www.allaboutbirds.org/guide/House_Finch/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds: House Finch|https://www.audubon.org/field-guide/bird/house-finch
 ---
 The house finch is one of the most common feeder birds in North America and one of the most cheerful, with a long, warbling song heard in every season.
 

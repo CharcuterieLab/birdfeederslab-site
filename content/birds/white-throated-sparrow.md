@@ -1,5 +1,5 @@
 ---
-title: "White-throated Sparrow: The Winter Ground Feeder With a Famous Song"
+title: "White-throated Sparrow: Winter Sparrow With a Famous Song"
 h1: "White-throated sparrow"
 card: "White-throated sparrow"
 description: "What white-throated sparrows eat, how to identify both color forms, when they arrive for winter and how to feed them on the ground near cover."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "White-throated sparrows feed on the ground, eating white millet, sunflower chips and cracked corn scattered under or near shrubs. They breed in Canada and the northern forests and spend winter across the eastern and southern US. Look for the white throat, striped crown and yellow spot between the eye and bill."
 facts: Top foods=White millet, sunflower chips | Feeder=Ground or low platform | Season=Winter visitor in much of the US | Look for=White throat, yellow lores | Song=Oh-sweet-Canada
 related: /foods/white-proso-millet/, /birds/dark-eyed-junco/, /start/where-to-put-a-bird-feeder/, /seasons/winter-bird-feeding/
-sources: Cornell Lab of Ornithology: White-throated Sparrow|https://www.allaboutbirds.org/guide/White-throated_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Birds Canada|https://www.birdscanada.org/
+sources: Cornell Lab of Ornithology: White-throated Sparrow|https://www.allaboutbirds.org/guide/White-throated_Sparrow/; Audubon Guide to North American Birds: White-throated Sparrow|https://www.audubon.org/field-guide/bird/white-throated-sparrow; Birds Canada: Project FeederWatch|https://www.birdscanada.org/bird-science/project-feederwatch
 ---
 White-throated sparrows are the sparrows that scratch noisily in the leaves under your shrubs all winter. In spring, their clear whistled song is one of the best-known in the north woods.
 

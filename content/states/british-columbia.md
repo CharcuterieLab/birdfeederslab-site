@@ -31,7 +31,7 @@ These birds live in much of British Columbia all year and visit feeders across t
 | [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
 | Spotted towhee | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Southern BC |
 | [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | The coast |
-| Anna's hummingbird | Sugar water | Year-round on the South Coast |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water | Year-round on the South Coast |
 | Bushtit | [Suet](/foods/suet/) | South Coast |
 
 ## Winter visitors
@@ -54,7 +54,7 @@ Summer brings rufous hummingbirds and grosbeaks; in bear country, BC asks that s
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Rufous hummingbird | Flowers, sugar water | Province-wide in summer |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers, sugar water | Province-wide in summer |
 | Calliope hummingbird | Flowers | Southern Interior |
 | Black-headed grosbeak | Native shrubs | Southern BC |
 | Bullock's oriole | Fruit trees | Southern Interior |

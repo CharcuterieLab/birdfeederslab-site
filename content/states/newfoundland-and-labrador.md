@@ -50,7 +50,7 @@ Summer birds are best attracted with flowers, water and nest boxes.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | Uncommon; mostly western Newfoundland |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Uncommon; mostly western Newfoundland |
 | [White-throated sparrow](/birds/white-throated-sparrow/) | Native shrubs | Common nester |
 | [Fox sparrow](/birds/fox-sparrow/) | Native shrubs | Nests in thickets |
 

@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Seed (2026): Black Oil Sunflower, No-Mess Blends and Specialty Picks"
+title: "Best Bird Seed (2026): Sunflower, No-Mess Blends and More"
 h1: "The best bird seed"
 card: "Best bird seed"
 description: "Research-based picks for the best bird seed: 100% black oil sunflower, a no-mess sunflower heart option, a good mix, nyjer for finches and safflower for bully birds."
@@ -10,7 +10,7 @@ disclosure: yes
 answer: "The best bird seed for most feeders is plain black oil sunflower, such as Wagner's Four Season 100% Black Oil Sunflower: it draws the widest variety of feeder birds and has no filler. For no shells under the feeder, buy sunflower hearts such as Lyric Sunflower Kernels. For finches, use nyjer; to discourage squirrels, grackles and starlings, use safflower. If you want a mix, choose one led by sunflower without milo or red millet."
 facts: Best overall=Wagner's 100% Black Oil Sunflower | No mess=Lyric Sunflower Kernels | Best mix=Wagner's Greatest Variety | Finches=Nyjer | Bully birds=Safflower
 related: /foods/black-oil-sunflower/, /foods/sunflower-hearts/, /foods/bird-seed-mixes/, /foods/how-to-store-bird-seed/
-sources: Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Chewy: Wagner's Four Season 100% Black Oil Sunflower|https://www.chewy.com/best/wild-bird-food_s122566; Bob Vila: The Best Birdseed|https://bobvila.com/articles/best-birdseed; TechGearLab: Best Bird Seed|https://techgearlab.com/topics/home/best-bird-seed; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Chewy: Wagner's Four Season 100% Black Oil Sunflower|https://www.chewy.com/best/wild-bird-food_s122566; Bob Vila: The Best Birdseed|https://bobvila.com/articles/best-birdseed; TechGearLab: Best Bird Seed|https://techgearlab.com/topics/home/best-bird-seed; National Bird-Feeding Society: What Bird Seeds Do Birds Like Best?|https://www.birdfeeding.org/best-backyard-bird-feeding-practices/bird-seed-and-other-bird-food/what-bird-seeds-do-birds-like-best.html
 ---
 The seed matters more than the feeder. Good seed brings more species and less waste; cheap mixes full of filler end up on the ground. Here's what to buy, based on what feeder birds actually eat.
 

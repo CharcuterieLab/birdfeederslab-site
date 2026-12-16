@@ -52,8 +52,8 @@ Summer brings hummingbirds, orioles and painted buntings.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Eastern and central Oklahoma |
-| Black-chinned hummingbird | Sugar water, flowers | Western Oklahoma |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern and central Oklahoma |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Western Oklahoma |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Much of Oklahoma in summer |
 | Baltimore oriole | Orange halves, grape jelly | Eastern Oklahoma |
 | Orchard oriole | Orange halves, jelly | Statewide in summer |

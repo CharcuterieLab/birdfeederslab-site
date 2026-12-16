@@ -1,5 +1,5 @@
 ---
-title: "Where to Put a Bird Feeder: Height, Distance and Window Safety"
+title: "Where to Put a Bird Feeder: Height, Distance and Windows"
 h1: "Where to put a bird feeder"
 card: "Where to put a bird feeder"
 description: "Where to hang a bird feeder so birds find it, squirrels can't reach it and birds don't hit your windows: height, distance from cover and window rules."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Hang the feeder where you can see it, about 10 feet from trees or shrubs so birds have nearby cover but squirrels and cats can't leap onto it, and about 5 feet off the ground. Keep it either within 3 feet of a window or more than 30 feet away to reduce window collisions."
 facts: Height=About 5 ft | Distance from cover=About 10 ft | Near windows=Under 3 ft or over 30 ft | Ground feeders=Near shrubs, in the open
 related: /start/how-to-start-feeding-birds/, /problems/keep-squirrels-off-bird-feeders/, /feeders/tube-feeders/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/
 ---
 The same feeder can be packed or ignored depending on where you hang it. Birds want food they can reach safely, with a quick escape route; you want to see them, keep squirrels off and avoid window strikes. These rules balance all of that.
 
@@ -49,6 +49,8 @@ In winter, the sheltered side of the house, out of the prevailing wind, gets mor
 ## Rule 6: Spread feeders out
 
 If you add more feeders, give them space. Separate stations reduce squabbling, let shy birds feed while bullies are busy, and limit the spread of disease.
+
+For nectar feeders, see [where to hang a hummingbird feeder](/hummingbirds/where-to-hang-a-hummingbird-feeder/).
 
 ## Quick checklist
 

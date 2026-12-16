@@ -59,9 +59,13 @@ This is our summary of the feeder guides from the Cornell Lab of Ornithology, Au
 | Close-up views, safely | [Window feeder](/feeders/window-feeders/) |
 | Fewer bully birds | Caged tube, upside-down suet feeder, finch feeder |
 
+For hummingbirds, see [saucer vs bottle hummingbird feeders](/hummingbirds/types-of-hummingbird-feeders/) and [the best hummingbird feeders](/best/hummingbird-feeders/).
+
 ## Match the food too
 
 The right feeder with the wrong seed still won't work. See [the bird seed chart](/foods/bird-seed-chart/) for which seed each bird prefers. For specific feeders, see [the best bird feeders](/best/bird-feeders/).
+
+For specific models of each type, see the [best bird feeders](/best/bird-feeders/).
 
 ## Questions
 

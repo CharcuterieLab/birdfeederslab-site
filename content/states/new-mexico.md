@@ -52,9 +52,9 @@ Summer brings hummingbirds, grosbeaks and orioles, but in bear country flowers a
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Black-chinned hummingbird | Sugar water, flowers | Lowlands and valleys |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Lowlands and valleys |
 | Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
-| Rufous hummingbird | Sugar water | Passes through in July and August |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in July and August |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountain canyons and towns |
 | Bullock's oriole | Orange halves, sugar water | River valleys |
 

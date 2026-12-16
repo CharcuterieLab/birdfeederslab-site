@@ -1,5 +1,5 @@
 ---
-title: "Squirrels Chewing Bird Feeders: Why They Do It and How to Stop It"
+title: "Squirrels Chewing Bird Feeders: Why and How to Stop It"
 h1: "Squirrels chewing bird feeders"
 card: "Squirrels chewing feeders"
 description: "Squirrels chewing holes in your bird feeder? Why squirrels gnaw, signs of damage, which feeders resist chewing and when to replace a chewed feeder."

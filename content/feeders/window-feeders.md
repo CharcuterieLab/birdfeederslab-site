@@ -47,6 +47,8 @@ Cornell lists small birds such as finches, chickadees, titmice, nuthatches and s
 
 Full comparison: [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 
+Hummingbirds readily use small window nectar feeders. See [the best hummingbird feeders](/best/hummingbird-feeders/).
+
 ## Best foods
 
 - **[Sunflower hearts](/foods/sunflower-hearts/):** no shells on your windowsill. Fill small amounts.

@@ -52,7 +52,7 @@ Spring migration through Illinois is excellent. These summer birds take nectar, 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About late April to early October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to early October |
 | Baltimore oriole | Orange halves, grape jelly | Arrives late April–May |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Visits sunflower feeders in migration |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges and parks |

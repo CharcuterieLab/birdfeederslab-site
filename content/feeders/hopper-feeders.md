@@ -74,6 +74,8 @@ Cornell suggests a pole or a branch, with a baffle on the pole or rope to deter 
 
 Many yards use both: a hopper for big birds and a tube for small ones.
 
+For specific models, see the [best bird feeders](/best/bird-feeders/).
+
 ## Questions
 
 ### Do cardinals like hopper feeders?

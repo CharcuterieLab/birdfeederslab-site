@@ -238,6 +238,69 @@
     ]
   },
   {
+    "slug": "hummingbirds",
+    "nav": "Hummingbirds",
+    "name": "Hummingbirds",
+    "group": "learn",
+    "title": "Feeding Hummingbirds: Nectar, Feeders and Timing",
+    "h1": "Feeding hummingbirds",
+    "intro": "Everything you need to bring hummingbirds to your yard and keep them healthy: the 1:4 nectar recipe, how often to change it, when to put feeders out and take them down, which feeder to buy and how to stop ants, bees and fights.",
+    "description": "How to feed hummingbirds: the 1:4 nectar recipe, a nectar-change chart, when to put feeders out by region, feeder picks, winter feeding and pest fixes.",
+    "clusters": [
+      {
+        "id": "nectar",
+        "name": "Nectar and cleaning"
+      },
+      {
+        "id": "timing",
+        "name": "When to feed"
+      },
+      {
+        "id": "feeders",
+        "name": "Feeders and placement"
+      },
+      {
+        "id": "problems",
+        "name": "Problems"
+      },
+      {
+        "id": "garden",
+        "name": "Attracting hummingbirds"
+      },
+      {
+        "id": "species",
+        "name": "Hummingbird species",
+        "include": [
+          "/birds/ruby-throated-hummingbird/",
+          "/birds/annas-hummingbird/",
+          "/birds/rufous-hummingbird/",
+          "/birds/black-chinned-hummingbird/"
+        ]
+      },
+      {
+        "id": "picks",
+        "name": "Best picks",
+        "include": [
+          "/best/hummingbird-feeders/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the ratio for hummingbird nectar?",
+        "a": "1 part plain white sugar to 4 parts water, such as 1/4 cup of sugar in 1 cup of water. No red dye, no honey. Audubon, the Smithsonian and Cornell Lab all recommend this mix."
+      },
+      {
+        "q": "How often should I change hummingbird nectar?",
+        "a": "By the daily high: every day at 90°F and up, every 2 days in the 80s, every 3 days in the 70s and about twice a week when it's cooler. Change it right away if it turns cloudy."
+      },
+      {
+        "q": "When should I put out a hummingbird feeder?",
+        "a": "About a week before hummingbirds usually arrive: late February on the Gulf Coast, March in the Southeast, April across most of the North and late April or May in the Rockies. On the Pacific Coast, Anna's hummingbirds stay all year."
+      }
+    ]
+  },
+  {
     "slug": "states",
     "nav": "States",
     "name": "Birds by State & Province",

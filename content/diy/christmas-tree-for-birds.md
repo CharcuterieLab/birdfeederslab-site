@@ -1,5 +1,5 @@
 ---
-title: "Christmas Tree for the Birds: Decorate an Outdoor Tree With Bird Treats"
+title: "Christmas Tree for the Birds: Decorate It With Bird Treats"
 h1: "Christmas tree for the birds"
 card: "A Christmas tree for the birds"
 description: "How to decorate an outdoor Christmas tree for the birds with seed ornaments, fruit and suet, plus how to recycle your real tree as winter bird shelter."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Pick an outdoor evergreen or shrub you can see from a window and decorate it with edible ornaments: bird seed ornaments, pine cone feeders, orange cups, apple slices, suet balls in mesh, and garlands of fresh cranberries and unsalted popcorn on natural twine. Skip tinsel, wire, glitter and anything with salt or sugar. After the holidays, set your real Christmas tree outside as shelter for birds."
 facts: Best tree=Outdoor evergreen near a window | Decorations=Seed ornaments, fruit, suet | Garlands=Cranberries, plain popcorn | Avoid=Tinsel, wire, glitter, salt | After Christmas=Recycle the tree as shelter
 related: /diy/bird-seed-ornaments/, /diy/pine-cone-bird-feeder/, /diy/orange-bird-feeder/, /seasons/feeding-birds-in-december/
-sources: National Audubon Society|https://www.audubon.org/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Audubon: DIY Holiday Decorations That Double as Bird Treats|https://www.audubon.org/magazine/diy-outdoor-holiday-decorations-double-delectable-treats-birds; Cornell Lab: Your Christmas Trees and Wreaths Can Double as Bird Habitat|https://www.allaboutbirds.org/news/your-christmas-trees-and-holiday-wreaths-can-double-as-bird-habitat/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Decorating a tree for the birds is a lovely family tradition, and it turns a December afternoon into a bird show that lasts for weeks.
 

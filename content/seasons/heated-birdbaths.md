@@ -1,5 +1,5 @@
 ---
-title: "Heated Birdbaths: Why Winter Water Matters and How to Use One Safely"
+title: "Heated Birdbaths: Winter Water and How to Use One Safely"
 h1: "Heated birdbaths"
 card: "Heated birdbaths"
 description: "Why birds need water in winter, heated birdbaths vs birdbath de-icers, where to put one, how to run it safely and what never to add to the water."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "In freezing weather, open water is as hard for birds to find as food. A heated birdbath, or a de-icer placed in an existing bath, keeps a small area ice-free so birds can drink and preen. Use a product made for birdbaths, plug it into an outdoor-rated GFCI outlet, keep the water shallow and clean, and never add antifreeze, salt or glycerin."
 facts: Options=Heated bath or de-icer | Power=Outdoor GFCI outlet | Depth=1 to 2 inches | Never add=Antifreeze, salt, glycerin | Clean=Change water every few days
 related: /seasons/winter-bird-feeding/, /birds/carolina-wren/, /start/where-to-put-a-bird-feeder/, /birds/american-goldfinch/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Audubon: Winterize Your Yard for Birds|https://www.audubon.org/news/winterize-your-yard-birds
 ---
 When everything freezes, birds still need to drink and keep their feathers clean. A heated birdbath can bring in as many birds as a feeder, including species that never eat seed, like robins and bluebirds.
 

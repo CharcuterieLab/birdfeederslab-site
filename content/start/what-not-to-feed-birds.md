@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Don't feed wild birds bread and baked goods, salty or seasoned snacks, chocolate, avocado, milk, sugary foods, moldy or spoiled seed, raw dough, fruit pits and seeds from cherries and peaches, honey water, or cheap seed fillers like milo. Many are low in nutrition, some are toxic, and spoiled food spreads disease. Stick to sunflower, suet, nyjer, millet, peanuts, fruit and mealworms."
 facts: Toxic=Chocolate, avocado, caffeine | Low value=Bread, crackers, chips | Spoiled=Moldy seed, rancid nuts | Never in nectar=Honey, sweeteners, dye | Myth=Cooked rice is fine
 related: /start/what-to-feed-backyard-birds/, /start/can-birds-eat-bread/, /problems/moldy-bird-seed/, /foods/bird-seed-mixes/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: About Suet, Mealworms, and Other Bird Foods|https://www.allaboutbirds.org/news/suet-mealworms-and-other-bird-foods/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Audubon: When It's Okay (or Not) to Feed Birds|https://www.audubon.org/magazine/when-its-okay-or-not-feed-birds
 ---
 Feeding birds kitchen leftovers feels generous, but many human foods do more harm than good. Here's what to keep out of your feeders.
 
@@ -44,6 +44,8 @@ Feeding birds kitchen leftovers feels generous, but many human foods do more har
 - **Red dye**
 
 Use only plain white table sugar and water, about 1 part sugar to 4 parts water.
+
+For the right mix, see the [hummingbird nectar recipe](/hummingbirds/hummingbird-nectar-recipe/).
 
 ## Myths you can ignore
 

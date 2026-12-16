@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Feeders With Cameras (2026): Smart Feeder Picks Without the Subscription Surprises"
+title: "Best Bird Feeders With Cameras (2026): No-Subscription Picks"
 h1: "The best bird feeders with cameras"
 card: "Best bird feeders with cameras"
 description: "Research-based picks for the best smart bird feeders with cameras, from Birdbuddy and Birdfy, with what AI bird ID really costs and the catches owners report."

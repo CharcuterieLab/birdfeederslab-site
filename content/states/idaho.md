@@ -53,8 +53,8 @@ Summer brings hummingbirds and grosbeaks, but Fish and Game asks residents to ta
 | Bird | What to offer | Notes |
 | --- | --- | --- |
 | Calliope hummingbird | Flowers | Mountains in summer |
-| Rufous hummingbird | Flowers | Passes through in summer |
-| Black-chinned hummingbird | Flowers | Southern valleys |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Passes through in summer |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Flowers | Southern valleys |
 | Black-headed grosbeak | Native shrubs | Foothills |
 | Lazuli bunting | Native plants | Shrubby foothills |
 | Bullock's oriole | Fruit trees | River valleys |

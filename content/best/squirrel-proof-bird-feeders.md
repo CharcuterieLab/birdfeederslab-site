@@ -1,5 +1,5 @@
 ---
-title: "Best Squirrel-Proof Bird Feeders (2026): Picks That Actually Keep Squirrels Out"
+title: "Best Squirrel-Proof Bird Feeders (2026) That Actually Work"
 h1: "The best squirrel-proof bird feeders"
 card: "Best squirrel-proof bird feeders"
 description: "Research-based picks for the best squirrel-proof bird feeders: Squirrel Buster, Absolute II and Yankee Flipper, with what owners say and how to set them up right."

@@ -50,7 +50,7 @@ Summer feeders are quieter, but hummingbirds and nesting birds keep things inter
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | Breeds in North and Central Florida; some winter in the south |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Breeds in North and Central Florida; some winter in the south |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes, mostly north and central |
 | [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Brings young to feeders in summer |
 

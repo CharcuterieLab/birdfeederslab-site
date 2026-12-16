@@ -1,5 +1,5 @@
 ---
-title: "Golden-crowned Kinglet: The Tiny Bird That Survives Bitter Cold"
+title: "Golden-crowned Kinglet: The Tiny Bird That Survives the Cold"
 h1: "Golden-crowned kinglet"
 card: "Golden-crowned kinglet"
 description: "How to identify the golden-crowned kinglet, one of North America's smallest songbirds, how it survives freezing nights, and how to spot it in winter flocks."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "The golden-crowned kinglet is a tiny olive-gray songbird, weighing about as much as a few paper clips, with a bold black-and-white striped face and a bright yellow crown stripe (with orange in the center on males). It eats tiny insects and insect eggs gleaned from conifer needles, and survives nights far below freezing. It rarely uses feeders but travels with chickadee flocks and may nibble suet."
 facts: Size=Smaller than a chickadee | Look=Striped face, yellow crown | Diet=Tiny insects, eggs | Feeders=Rarely; sometimes suet | Habitat=Conifers, mixed woods
 related: /birds/black-capped-chickadee/, /birds/red-breasted-nuthatch/, /birds/brown-creeper/, /foods/suet/
-sources: Cornell Lab of Ornithology: Golden-crowned Kinglet|https://www.allaboutbirds.org/guide/Golden-crowned_Kinglet/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/
+sources: Cornell Lab of Ornithology: Golden-crowned Kinglet|https://www.allaboutbirds.org/guide/Golden-crowned_Kinglet/; Audubon Guide to North American Birds: Golden-crowned Kinglet|https://www.audubon.org/field-guide/bird/golden-crowned-kinglet; Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
 ---
 Golden-crowned kinglets are among the smallest songbirds in North America, yet they spend winters in snowy northern forests where temperatures drop far below zero. Watch for them flitting through evergreens with winter chickadee flocks.
 

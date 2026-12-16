@@ -1,5 +1,5 @@
 ---
-title: "Purple Finch: What It Eats and How to Tell It From a House Finch"
+title: "Purple Finch: Diet and How to Tell It From a House Finch"
 h1: "Purple finch"
 card: "Purple finch"
 description: "How to tell purple finches from house finches, what purple finches eat at feeders, where they spend the winter and how to attract them."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Purple finches love black oil sunflower and also eat sunflower chips, nyjer and safflower from tube, hopper and platform feeders. Males look washed in raspberry red from head to rump, with no sharp brown streaks on the belly; females are brown and white with a bold white eyebrow. They breed in the North and West Coast and visit feeders elsewhere mostly in winter, more in some years than others."
 facts: Top food=Black oil sunflower | Feeders=Tube, hopper, platform | Male=Raspberry red, clean belly | Look-alike=House finch | Season=Winter visitor in most areas
 related: /birds/house-finch/, /foods/black-oil-sunflower/, /seasons/winter-finch-irruptions/, /feeders/hopper-feeders/
-sources: Cornell Lab of Ornithology: Purple Finch|https://www.allaboutbirds.org/guide/Purple_Finch/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: Purple Finch|https://www.allaboutbirds.org/guide/Purple_Finch/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds: Purple Finch|https://www.audubon.org/field-guide/bird/purple-finch
 ---
 Roger Tory Peterson described the purple finch as a sparrow dipped in raspberry juice, and it's a good picture to keep in mind. Many "purple finches" at feeders turn out to be [house finches](/birds/house-finch/), so the real thing is worth a careful look.
 

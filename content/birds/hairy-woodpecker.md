@@ -1,5 +1,5 @@
 ---
-title: "Hairy Woodpecker: How to Tell It From a Downy and What It Eats"
+title: "Hairy Woodpecker: Diet and How to Tell It From a Downy"
 h1: "Hairy woodpecker"
 card: "Hairy woodpecker"
 description: "What hairy woodpeckers eat at feeders, how to tell a hairy from a downy woodpecker, where they live and how to attract them with suet."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Hairy woodpeckers eat suet, peanuts and black oil sunflower at feeders, and a suet cage with a tail prop suits them best. They look like a larger downy woodpecker; the quickest way to tell is the bill, which on a hairy is about as long as its head. They live year-round across most of the US and Canada."
 facts: Top foods=Suet, peanuts, sunflower | Feeder=Tail-prop suet cage | Size=Robin-sized | Key mark=Bill about as long as head | Season=Year-round resident
 related: /birds/downy-woodpecker/, /foods/suet/, /feeders/suet-feeders/, /birds/red-bellied-woodpecker/
-sources: Cornell Lab of Ornithology: Hairy Woodpecker|https://www.allaboutbirds.org/guide/Hairy_Woodpecker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Hairy Woodpecker|https://www.allaboutbirds.org/guide/Hairy_Woodpecker/; Audubon Guide to North American Birds: Hairy Woodpecker|https://www.audubon.org/field-guide/bird/hairy-woodpecker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The hairy woodpecker is the downy woodpecker's larger look-alike. It's widespread but usually less common at feeders, and a little shyer, so a visit is worth celebrating.
 

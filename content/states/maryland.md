@@ -52,7 +52,7 @@ Spring brings the state bird back. Set out oranges and jelly in late April.
 | Bird | What to offer | Notes |
 | --- | --- | --- |
 | Baltimore oriole | Orange halves, grape jelly | The state bird; arrives late April–early May |
-| Ruby-throated hummingbird | Sugar water, flowers | About late April to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to September |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
 | [Gray catbird](/birds/gray-catbird/) | Fruit, jelly | Shrubby yards |

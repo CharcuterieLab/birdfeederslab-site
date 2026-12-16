@@ -1,5 +1,5 @@
 ---
-title: "Moldy Bird Seed: How to Spot It, Why It's Dangerous and How to Prevent It"
+title: "Moldy Bird Seed: How to Spot It and Why It's Dangerous"
 h1: "Moldy bird seed"
 card: "Moldy bird seed"
 description: "How to tell if bird seed is moldy or spoiled, why mold and aflatoxins are dangerous to birds, what to do with wet seed and how to keep feeders and seed dry."
@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Moldy seed is clumped, discolored, fuzzy, or smells musty or sour. Mold can make birds sick with aspergillosis, a respiratory infection, and some molds on peanuts and corn produce aflatoxins, which damage the liver. Throw out any wet or moldy seed, clean and dry the feeder, fill feeders with only a few days' worth of seed, use feeders with drainage and weather guards, and store seed in a cool, dry, sealed container."
 facts: Signs=Clumps, fuzz, musty smell | Risks=Aspergillosis, aflatoxins | Riskiest foods=Peanuts, corn, nyjer | Fill=Only a few days' worth | Storage=Cool, dry, sealed
 related: /foods/how-to-store-bird-seed/, /start/how-to-clean-a-bird-feeder/, /problems/sick-birds-at-feeder/, /problems/bugs-in-bird-seed/
-sources: Project FeederWatch: Sick Birds and Bird Diseases|https://feederwatch.org/learn/sick-birds-and-bird-diseases/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; USGS National Wildlife Health Center|https://www.usgs.gov/centers/nwhc
+sources: Project FeederWatch: Sick Birds and Bird Diseases|https://feederwatch.org/learn/sick-birds-and-bird-diseases/; Project FeederWatch: Safe Feeding Environment|https://feederwatch.org/learn/feeding-birds/safe-feeding-environment/; USGS National Wildlife Health Center|https://www.usgs.gov/centers/nwhc
 ---
 Rain, snow, fog and wet weather can turn the seed in your feeder into a moldy brick within days. Moldy food is one of the easiest feeder health problems to prevent.
 

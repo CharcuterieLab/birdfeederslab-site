@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Tie natural twine around the top of a large, open pine cone. Mix plain peanut butter with cornmeal (about 1 part peanut butter to 1 part cornmeal), or use homemade suet, and spread it into the cone's scales. Roll the cone in bird seed, press the seed in, and hang it from a branch near cover. Chickadees, nuthatches, titmice and woodpeckers will find it within days."
 facts: Time=15 minutes | Spread=Peanut butter plus cornmeal, or suet | Seed=Sunflower hearts, millet | Hanger=Natural twine | Birds=Chickadees, nuthatches, woodpeckers
 related: /diy/bird-seed-ornaments/, /foods/peanut-butter-for-birds/, /diy/homemade-suet-recipe/, /diy/christmas-tree-for-birds/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: About Suet, Mealworms, and Other Bird Foods|https://www.allaboutbirds.org/news/suet-mealworms-and-other-bird-foods/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Audubon: Four Do-It-Yourself Birdfeeders|https://www.audubon.org/news/four-do-it-yourself-birdfeeders
 ---
 The pine cone feeder is the classic first bird project for kids, and it really works. A few small tweaks make it better for the birds.
 

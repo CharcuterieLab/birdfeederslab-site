@@ -1,5 +1,5 @@
 ---
-title: "Squirrel Deterrents That Don't Work (and a Few That Harm Birds)"
+title: "Squirrel Deterrents That Don't Work (and Some Harm Birds)"
 h1: "Squirrel deterrents that don't work"
 card: "Deterrents that don't work"
 description: "Vaseline, ultrasonic repellers, mothballs, fake owls: which squirrel deterrents fail, which harm birds, and what to use instead."

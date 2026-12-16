@@ -1,5 +1,5 @@
 ---
-title: "Homemade Squirrel Baffle: How to Make a Stovepipe Baffle That Works"
+title: "Homemade Squirrel Baffle: How to Make a Stovepipe Baffle"
 h1: "How to make a homemade squirrel baffle"
 card: "Homemade squirrel baffle"
 description: "Make a squirrel and raccoon baffle from stovepipe: the materials, the size that works, step-by-step instructions and the mistakes that let squirrels past."

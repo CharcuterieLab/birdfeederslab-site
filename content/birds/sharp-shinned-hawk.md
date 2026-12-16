@@ -1,5 +1,5 @@
 ---
-title: "Sharp-shinned Hawk: The Small Hawk That Hunts Feeder Birds in Winter"
+title: "Sharp-shinned Hawk: The Small Hawk That Hunts Feeder Birds"
 h1: "Sharp-shinned hawk"
 card: "Sharp-shinned hawk"
 description: "How to identify the sharp-shinned hawk, the smallest North American hawk, how to tell it from a Cooper's hawk, and why it shows up at feeders in winter."

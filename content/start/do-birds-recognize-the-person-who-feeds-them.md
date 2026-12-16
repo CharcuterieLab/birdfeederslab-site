@@ -1,5 +1,5 @@
 ---
-title: "Do Birds Recognize the Person Who Feeds Them? What the Research Shows"
+title: "Do Birds Recognize the Person Who Feeds Them? The Research"
 h1: "Do birds recognize the person who feeds them?"
 card: "Do birds recognize you?"
 description: "Can birds recognize individual people? What studies of crows, mockingbirds and pigeons show, why feeder birds learn your routine, and how to build their trust."

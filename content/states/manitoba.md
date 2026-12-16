@@ -49,7 +49,7 @@ The province suggests birdhouses, birdbaths and bird-friendly plants in summer i
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | Southern Manitoba |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Southern Manitoba |
 | Baltimore oriole | Fruit trees | Southern Manitoba |
 | Rose-breasted grosbeak | Native shrubs | Southern Manitoba |
 | [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |

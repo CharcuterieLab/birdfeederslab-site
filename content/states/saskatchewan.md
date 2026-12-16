@@ -49,7 +49,7 @@ Summer brings orioles and hummingbirds. Where bears live, the ministry asks peop
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | Parkland and forest |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Parkland and forest |
 | Baltimore oriole | Fruit trees | River valleys |
 | Rose-breasted grosbeak | Native shrubs | Parkland |
 | [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |

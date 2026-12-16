@@ -1,5 +1,5 @@
 ---
-title: "Carolina Chickadee: The Southern Chickadee and How It Differs From Black-capped"
+title: "Carolina Chickadee: How It Differs From Black-capped"
 h1: "Carolina chickadee"
 card: "Carolina chickadee"
 description: "What Carolina chickadees eat, how to tell them from black-capped chickadees, where each one lives, and how to attract them with feeders and nest boxes."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Carolina chickadees eat black oil sunflower, suet, peanuts and mealworms at feeders, just like black-capped chickadees. They live across the southeastern United States, south of the black-capped chickadee's range. The surest way to tell them apart is where you live and the song: Carolinas usually sing four notes, black-cappeds two."
 facts: Top foods=Sunflower, suet, peanuts | Feeders=Tube, hopper, suet | Range=Southeastern US | Song=Four whistled notes | Nesting=Nest boxes
 related: /birds/black-capped-chickadee/, /birds/tufted-titmouse/, /foods/black-oil-sunflower/, /feeders/tube-feeders/
-sources: Cornell Lab of Ornithology: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; Audubon Guide to North American Birds: Carolina Chickadee|https://www.audubon.org/field-guide/bird/carolina-chickadee; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If you live in the Southeast and see a chickadee, it's almost certainly a Carolina chickadee. It looks and acts so much like the black-capped chickadee that even experienced birders lean on range and song to tell them apart.
 

@@ -1,5 +1,5 @@
 ---
-title: "Do Bird Feeders Attract Snakes? Why It Happens and How to Prevent It"
+title: "Do Bird Feeders Attract Snakes? Why and How to Prevent It"
 h1: "Do bird feeders attract snakes?"
 card: "Do bird feeders attract snakes?"
 description: "Do bird feeders attract snakes? Why snakes follow the rodents that eat spilled seed, which snakes to expect, and how to keep them away."

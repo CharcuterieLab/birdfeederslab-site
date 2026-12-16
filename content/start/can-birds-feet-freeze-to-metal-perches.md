@@ -1,5 +1,5 @@
 ---
-title: "Can Birds' Feet Freeze to Metal Perches? The Winter Feeder Myth, Explained"
+title: "Can Birds' Feet Freeze to Metal Perches? The Myth, Explained"
 h1: "Can birds' feet freeze to metal perches?"
 card: "Do birds' feet freeze to metal?"
 description: "Will birds' feet stick to metal feeder perches in winter? Why the myth is almost always false, the rare exception, and what to do if a bird ever gets stuck."

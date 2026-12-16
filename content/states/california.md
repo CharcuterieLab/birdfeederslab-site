@@ -24,7 +24,7 @@ These birds live in much of California all year and are regulars at feeders in t
 | [California scrub-jay](/birds/california-scrub-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Coast and foothills; hides acorns and peanuts |
 | California towhee | [White millet](/foods/white-proso-millet/) | Found almost only in California; feeds on the ground |
 | [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground and platform feeder |
-| Anna's hummingbird | Sugar water, flowers | Stays all year |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | Stays all year |
 | Oak titmouse | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Oak woodlands; uses nest boxes |
 | Chestnut-backed chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Coastal forests and the Bay Area |
 | Bushtit | [Suet](/foods/suet/) | Moves in busy flocks; loves suet |

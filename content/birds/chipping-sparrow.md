@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Chipping sparrows are small, slim sparrows with a bright rusty cap, a white eyebrow and a crisp black line through the eye in breeding season. In winter the cap turns dull brown and streaky. They eat small seeds such as millet and sunflower chips on the ground or a low platform. They breed across most of North America and winter in the southern US and Mexico."
 facts: Top foods=Millet, sunflower chips | Feeder=Ground, low platform | Summer look=Rusty cap, black eye line | Winter=Southern US and Mexico | Song=Dry, rapid trill
 related: /birds/american-tree-sparrow/, /foods/white-proso-millet/, /birds/song-sparrow/, /birds/dark-eyed-junco/
-sources: Cornell Lab of Ornithology: Chipping Sparrow|https://www.allaboutbirds.org/guide/Chipping_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Chipping Sparrow|https://www.allaboutbirds.org/guide/Chipping_Sparrow/; Audubon Guide to North American Birds: Chipping Sparrow|https://www.audubon.org/field-guide/bird/chipping-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The chipping sparrow is one of the easiest sparrows to learn: a neat little bird with a bright rusty cap, often hopping on lawns and under feeders.
 

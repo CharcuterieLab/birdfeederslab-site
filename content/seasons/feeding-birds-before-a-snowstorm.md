@@ -1,5 +1,5 @@
 ---
-title: "Feeding Birds Before a Snowstorm: What to Do Before, During and After"
+title: "Feeding Birds Before a Snowstorm: Before, During and After"
 h1: "Feeding birds before a snowstorm"
 card: "Feeding birds before a snowstorm"
 description: "How to help birds through a snowstorm: fill feeders beforehand, offer high-fat foods, protect a feeding spot from snow, clear ground afterward and keep water open."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Birds often feed heavily just before a storm, so fill every feeder the day before, add extra suet and high-fat seed, and make sure at least one feeder or platform is sheltered from snow. After the storm, brush snow off feeders and platforms, clear a patch of ground and scatter seed for juncos and sparrows, and check that water is open."
 facts: Before=Fill all feeders, add suet | During=Keep one feeder sheltered | After=Clear snow, scatter seed | Best foods=Suet, sunflower, peanuts | Don't forget=Open water
 related: /seasons/winter-bird-feeding/, /foods/suet/, /seasons/heated-birdbaths/, /birds/dark-eyed-junco/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How Birds Survive the Cold|https://www.allaboutbirds.org/news/how-birds-survive-the-cold-feathers-food-warmth/
 ---
 Many feeder watchers notice a rush of birds in the hours before snow arrives. Birds seem to sense falling air pressure and stock up while they can. A little preparation helps them ride out the storm.
 
@@ -38,6 +38,8 @@ Many feeder watchers notice a rush of birds in the hours before snow arrives. Bi
 ## Shelter matters as much as food
 
 A brush pile, a stand of evergreens or a [roosting box](/seasons/roosting-boxes/) gives birds somewhere to wait out wind and snow. Put feeders within a short flight of that shelter.
+
+For a normal week, see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/).
 
 ## Questions
 

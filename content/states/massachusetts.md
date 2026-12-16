@@ -52,7 +52,7 @@ Summer birds like orioles, catbirds and hummingbirds are better attracted with p
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
 | Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants at sunflower feeders |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |

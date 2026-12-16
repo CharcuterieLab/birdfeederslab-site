@@ -1,5 +1,5 @@
 ---
-title: "Bears and Bird Feeders: When to Take Feeders Down in Bear Country"
+title: "Bears and Bird Feeders: When to Take Feeders Down"
 h1: "Bears and bird feeders"
 card: "Bears and bird feeders"
 description: "Why bird feeders attract black bears, when to take feeders down in bear country, what to do if a bear visits, and safer ways to keep feeding birds."
@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Bird seed and suet are packed with calories, and bird feeders are one of the most common things that draw black bears into yards. In bear country, wildlife agencies recommend feeding birds only in winter, when bears are hibernating: take feeders down from early spring (usually March or April) until late fall (November or December), clean up spilled seed and store seed indoors."
 facts: Risk=Feeders draw bears to homes | Safe season=Winter, while bears hibernate | Take down=Early spring to late fall | Bear visited=Remove feeders right away | Seed storage=Indoors, sealed
 related: /problems/keep-raccoons-out-of-bird-feeders/, /foods/how-to-store-bird-seed/, /seasons/winter-bird-feeding/, /start/how-to-start-feeding-birds/
-sources: BearWise|https://bearwise.org/; U.S. Forest Service: Be Bear Aware|https://www.fs.usda.gov/visit/know-before-you-go/bears; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: BearWise: Remove Bird Feeders When Bears Are Active|https://bearwise.org/six-bearwise-basics/remove-birdfeeders/; U.S. Forest Service: Be Bear Aware|https://www.fs.usda.gov/visit/know-before-you-go/bears; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 A single bird feeder can hold more calories than a bear finds in hours of foraging. Once a bear learns that yards mean food, it keeps coming back, which can end badly for the bear. If you live in black bear country, a few simple rules keep both birds and bears safe.
 
@@ -26,6 +26,8 @@ State wildlife agencies set their own timing. See the rules for [New York](/stat
 - **Take feeders down** in early spring, usually **March or April**, when bears wake up, or earlier in a warm year.
 - **Put feeders back up** in late fall, usually **November or December**, after bears den.
 - Southern bears may stay active longer or all winter, so check with your **state or provincial wildlife agency** for local timing.
+
+Nectar feeders draw bears too. See [when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/) for spring timing by region.
 
 ## If a bear visits your feeder
 

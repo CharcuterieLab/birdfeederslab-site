@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Cut an orange in half, scoop out most of the fruit, and poke three or four holes evenly around the rim. Thread natural twine through the holes, knot the ends above the cup, and fill it with sunflower hearts, millet or a homemade suet mix. Hang it from a branch near cover. In spring, leave some fruit inside or fill it with grape jelly to attract orioles."
 facts: Time=10 minutes | Fill in winter=Sunflower hearts, suet mix | Fill in spring=Fruit, grape jelly for orioles | Hanger=Natural twine | Replace=Every few days
 related: /diy/pine-cone-bird-feeder/, /diy/bird-seed-ornaments/, /foods/sunflower-hearts/, /diy/diy-bird-feeder-ideas/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: About Suet, Mealworms, and Other Bird Foods|https://www.allaboutbirds.org/news/suet-mealworms-and-other-bird-foods/; Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Audubon: Four Do-It-Yourself Birdfeeders|https://www.audubon.org/news/four-do-it-yourself-birdfeeders
 ---
 An orange cup feeder is the quickest bird feeder you can make: one orange, some string and a scoop of seed. It's perfect for small kids and looks great hanging on a winter branch.
 
@@ -34,6 +34,8 @@ An orange cup feeder is the quickest bird feeder you can make: one orange, some 
 
 - **Winter:** sunflower hearts, millet and a little suet mix for chickadees, titmice, finches and nuthatches.
 - **Spring:** leave some orange pulp inside, add **orange slices**, or fill with **grape jelly** for **Baltimore and orchard orioles**, which arrive in April and May in much of the East. Catbirds and red-bellied woodpeckers like fruit too.
+
+Hummingbirds need their own nectar feeder; see the [hummingbird nectar recipe](/hummingbirds/hummingbird-nectar-recipe/).
 
 ## Tips
 

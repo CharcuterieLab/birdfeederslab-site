@@ -31,7 +31,7 @@ These birds live in the low and middle deserts all year, including Phoenix and T
 | [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Desert washes and older neighborhoods |
 | Pyrrhuloxia | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Desert cousin of the cardinal |
 | Verdin | Sugar water, insects | Tiny; often visits hummingbird feeders |
-| Anna's hummingbird | Sugar water, flowers | All year |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year |
 | Costa's hummingbird | Sugar water, flowers | Desert specialist |
 
 ## Winter visitors
@@ -52,9 +52,9 @@ Spring and summer bring hummingbirds and orioles. Southeast Arizona's mountains 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Black-chinned hummingbird | Sugar water, flowers | The common summer hummingbird in much of the state |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | The common summer hummingbird in much of the state |
 | Broad-tailed hummingbird | Sugar water, flowers | Mountains in summer |
-| Rufous hummingbird | Sugar water | Passes through in late summer |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
 | Hooded oriole | Sugar water, orange halves | Desert towns with palms |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountain canyons and towns |
 

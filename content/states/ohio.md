@@ -51,7 +51,7 @@ Summer brings hummingbirds, orioles and fruit eaters. The Ohio DNR recommends me
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About late April to early October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to early October |
 | Baltimore oriole | Orange halves, grape jelly | Arrives in late April–May |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants at sunflower feeders |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open yards |

@@ -1,5 +1,5 @@
 ---
-title: "Best Heated Birdbaths (2026): Deck, Pedestal and De-Icer Picks"
+title: "Best Heated Birdbaths (2026): Deck, Pedestal and De-Icers"
 h1: "The best heated birdbaths"
 card: "Best heated birdbaths"
 description: "Research-based picks for the best heated birdbaths and birdbath de-icers: API deck-mount baths, Farm Innovators 3-in-1 and a de-icer for the bath you own."
@@ -10,7 +10,7 @@ disclosure: yes
 answer: "For most yards, the API Heated Birdbath with EZ-Tilt Deck Mount is the best pick: a 20-inch, 2-inch-deep thermostatic bath that clamps to a deck rail and tilts to dump and clean. For a smaller or cheaper bath with three ways to mount it, choose the Farm Innovators 75-watt 3-in-1. If you already own a birdbath, a thermostatic de-icer keeps it open for far less. Every heated bath needs an outdoor GFCI outlet nearby."
 facts: Best overall=API Heated Birdbath with EZ-Tilt Deck Mount | Best value=Farm Innovators 3-in-1 (75 W) | Best de-icer=Thermostatic birdbath de-icer | Ideal depth=1 to 2 inches | Power=Outdoor GFCI outlet
 related: /seasons/heated-birdbaths/, /start/water-for-birds/, /seasons/winter-bird-feeding/, /gifts/gifts-for-bird-lovers/
-sources: Allied Precision Industries: heated birdbath specifications|https://manualmachine.com/alliedprecisionindustries/xap1063/24709804-specifications; Greenhouse Megastore: API EZ-Tilt heated birdbath specs|https://www.greenhousemegastore.com/products/heated-bird-bath-with-ez-tilt-to-clean-deck-mount; JCS Wildlife: API Model 650|https://jcswildlife.com/products/allied-precision-heated-birdbath-heated-w-ez-tilt-to-clean-deck-mount-model-650-20; Walmart: Farm Innovators 3-in-1 heated birdbath|https://www.walmart.com/ip/23625726; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Allied Precision Industries: heated birdbath specifications|https://manualmachine.com/alliedprecisionindustries/xap1063/24709804-specifications; Greenhouse Megastore: API EZ-Tilt heated birdbath specs|https://www.greenhousemegastore.com/products/heated-bird-bath-with-ez-tilt-to-clean-deck-mount; JCS Wildlife: API Model 650|https://jcswildlife.com/products/allied-precision-heated-birdbath-heated-w-ez-tilt-to-clean-deck-mount-model-650-20; Walmart: Farm Innovators 3-in-1 heated birdbath|https://www.walmart.com/ip/23625726; Audubon: Winterize Your Yard for Birds|https://www.audubon.org/news/winterize-your-yard-birds
 ---
 In freezing weather, open water can draw more birds than a feeder. A heated birdbath holds a small, thermostat-controlled heater that switches on only when the water nears freezing. For how to set one up safely, see our [heated birdbath guide](/seasons/heated-birdbaths/).
 

@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Chipmunks fill their cheek pouches with fallen seed and climb low feeders, then cache the food in underground burrows. To keep them off, mount feeders on a pole with a baffle at least 4 feet up and away from jump-off points, use seed trays and no-mess food, clean up spilled seed, and try safflower or hot pepper-treated seed, which chipmunks like less."
 facts: Main draw=Spilled seed | Feeder fix=Pole and baffle | Foods they like less=Safflower, hot pepper seed | Season=Spring through fall | Burrows=Near patios, walls, foundations
 related: /problems/keep-squirrels-off-bird-feeders/, /feeders/bird-feeder-baffles/, /foods/safflower/, /problems/rats-under-bird-feeders/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Humane Society of the United States: Chipmunks|https://www.humanesociety.org/resources/chipmunks; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Project FeederWatch: Other Feeder Visitors|https://feederwatch.org/learn/feeding-birds/other-feeder-visitors/; Humane Society of the United States: Chipmunks|https://www.humanesociety.org/resources/chipmunks; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Chipmunks are cute, until one carries off a pound of seed a day and starts tunneling under your patio. They're small members of the squirrel family, and a busy feeder is their favorite grocery store.
 

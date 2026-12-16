@@ -26,7 +26,7 @@ Each product gets a score for each criterion, weighted for what matters most in 
 
 ## Keeping picks current
 
-Products change and go out of stock. Buying guides show the date they were last checked, and we update them when better options appear. If you spot something out of date, tell us through [The Feeder Report](/newsletter/).
+Products change and go out of stock. Buying guides show the date they were last checked, and we update them when better options appear. If you spot something out of date, [tell us](/contact/).
 
 ## Sources for bird facts
 

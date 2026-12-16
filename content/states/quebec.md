@@ -51,7 +51,7 @@ Summer brings hummingbirds and orioles. Where bears are active, use flowers, wat
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
 | Baltimore oriole | Orange halves, grape jelly | Southern Quebec |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Southern Quebec |
 | [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Forests and towns |

@@ -1,5 +1,5 @@
 ---
-title: "Evening Grosbeak: What It Eats and Why It's a Winter Treat at Feeders"
+title: "Evening Grosbeak: What It Eats and When It Visits Feeders"
 h1: "Evening grosbeak"
 card: "Evening grosbeak"
 description: "How to identify evening grosbeaks, what they eat at feeders, why flocks appear only in some winters, and how to feed a big flock without going broke."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Evening grosbeaks are big, chunky finches with huge pale bills. Males are yellow and dark brown with a black and white wing and a bright yellow eyebrow; females are soft gray with gold highlights. They travel in noisy flocks and love black oil sunflower seed, ideally on a platform or large hopper feeder. They breed in northern and western conifer forests and move south only in some winters, when northern food runs short."
 facts: Top food=Black oil sunflower | Feeders=Platform, large hopper | Look=Yellow, black, huge pale bill | Season=Irregular winter visitor | Status=Declining
 related: /seasons/winter-finch-irruptions/, /foods/black-oil-sunflower/, /feeders/platform-feeders/, /birds/purple-finch/
-sources: Cornell Lab of Ornithology: Evening Grosbeak|https://www.allaboutbirds.org/guide/Evening_Grosbeak/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Birds Canada|https://www.birdscanada.org/
+sources: Cornell Lab of Ornithology: Evening Grosbeak|https://www.allaboutbirds.org/guide/Evening_Grosbeak/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon: What Is a Bird Irruption?|https://www.audubon.org/magazine/what-is-a-bird-irruption
 ---
 An evening grosbeak flock is one of the great winter surprises. A dozen big yellow, black and white finches drop onto a platform feeder, crack sunflower seed with their oversized bills, chatter nonstop, and may be gone a week later.
 

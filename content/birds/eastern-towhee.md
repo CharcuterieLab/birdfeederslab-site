@@ -1,5 +1,5 @@
 ---
-title: "Eastern Towhee: The Leaf-Scratching Sparrow and How to Feed It"
+title: "Eastern Towhee: The Leaf-Scratcher and How to Feed It"
 h1: "Eastern towhee"
 card: "Eastern towhee"
 description: "How to identify eastern towhees, why they scratch noisily in leaves, what they eat at feeders and how to attract them with ground food and brushy cover."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Eastern towhees are big, colorful sparrows: males are black above with rufous sides and a white belly; females are the same pattern in warm brown. They feed on the ground by hopping and scratching backward through leaf litter. At feeders they pick up millet, sunflower chips and cracked corn scattered on the ground near shrubs. Many live year-round in the Southeast, while northern birds migrate."
 facts: Top foods=Millet, sunflower chips, cracked corn | Feeder=Ground near cover | Look=Black, rufous, white | Habit=Double-scratch in leaves | Call=Chewink
 related: /birds/song-sparrow/, /birds/dark-eyed-junco/, /foods/white-proso-millet/, /feeders/platform-feeders/
-sources: Cornell Lab of Ornithology: Eastern Towhee|https://www.allaboutbirds.org/guide/Eastern_Towhee/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: Eastern Towhee|https://www.allaboutbirds.org/guide/Eastern_Towhee/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds: Eastern Towhee|https://www.audubon.org/field-guide/bird/eastern-towhee
 ---
 Hear a loud rustling in the dry leaves under your shrubs, like something much bigger than a bird? It's probably an eastern towhee, kicking up leaves with both feet in search of seeds and insects.
 

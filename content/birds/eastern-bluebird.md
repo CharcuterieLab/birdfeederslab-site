@@ -1,5 +1,5 @@
 ---
-title: "Eastern Bluebird: What Bluebirds Eat in Winter and How to Attract Them"
+title: "Eastern Bluebird: What Bluebirds Eat and How to Attract Them"
 h1: "Eastern bluebird"
 card: "Eastern bluebird"
 description: "What eastern bluebirds eat at feeders, why mealworms and berries matter in winter, how they roost to stay warm and how to attract bluebirds with nest boxes."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Eastern bluebirds eat insects most of the year and switch to berries and fruit in winter. They rarely eat seed; at feeders they come for mealworms, suet nuggets and chopped fruit in an open dish or platform. Males are deep royal blue above with a rusty orange throat and breast. Many stay year-round in the central and southern US, and they nest readily in boxes placed in open grassy areas."
 facts: Top foods=Mealworms, suet nuggets, berries | Feeders=Dish, platform, bluebird feeder | Diet=Insects and fruit | Season=Year-round in much of range | Nesting=Uses nest boxes
 related: /feeders/platform-feeders/, /seasons/roosting-boxes/, /seasons/heated-birdbaths/, /birds/carolina-wren/
-sources: Cornell Lab of Ornithology: Eastern Bluebird|https://www.allaboutbirds.org/guide/Eastern_Bluebird/; North American Bluebird Society|https://www.nabluebirdsociety.org/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: Eastern Bluebird|https://www.allaboutbirds.org/guide/Eastern_Bluebird/; North American Bluebird Society: Nestbox Recommendations (PDF)|https://nysbs.org/wp-content/uploads/2025/10/NABS-factsheet-Nestbox-Recs-Jan2018.pdf; Audubon Guide to North American Birds: Eastern Bluebird|https://www.audubon.org/field-guide/bird/eastern-bluebird
 ---
 A flash of eastern bluebird blue on a gray winter day is one of the best rewards of backyard bird feeding. Bluebirds won't touch most seed, but with the right food and a little open space they'll become regulars.
 

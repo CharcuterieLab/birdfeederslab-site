@@ -1,5 +1,5 @@
 ---
-title: "Red-bellied Woodpecker: What It Eats and Why Its Belly Isn't Red"
+title: "Red-bellied Woodpecker: Diet and Why Its Belly Isn't Red"
 h1: "Red-bellied woodpecker"
 card: "Red-bellied woodpecker"
 description: "What red-bellied woodpeckers eat at feeders, how to tell males from females, why the name is confusing, and how to attract them with suet and peanuts."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Red-bellied woodpeckers eat suet, peanuts, black oil sunflower and fruit at feeders. Look for a black-and-white barred back and a red cap: males are red from the bill to the nape, females only on the nape. The faint reddish wash on the belly is hard to see, which makes the name confusing."
 facts: Top foods=Suet, peanuts, sunflower | Feeders=Suet, hopper, platform | Look for=Barred back, red cap | Season=Year-round resident | Range=Eastern US, expanding north
 related: /foods/suet/, /birds/downy-woodpecker/, /birds/hairy-woodpecker/, /feeders/suet-feeders/
-sources: Cornell Lab of Ornithology: Red-bellied Woodpecker|https://www.allaboutbirds.org/guide/Red-bellied_Woodpecker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Red-bellied Woodpecker|https://www.allaboutbirds.org/guide/Red-bellied_Woodpecker/; Audubon Guide to North American Birds: Red-bellied Woodpecker|https://www.audubon.org/field-guide/bird/red-bellied-woodpecker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The red-bellied woodpecker is a medium-sized, noisy woodpecker that's common in eastern yards, and one of the most frequently misnamed. Many people call it a red-headed woodpecker; that's a different bird with a fully red head.
 

@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Buy one hopper or tube feeder, fill it with black oil sunflower seed, and hang it about 10 feet from shrubs or trees where you can see it from a window. Add a suet feeder in winter and a birdbath year-round. Most yards get their first visitors within a few days to a couple of weeks."
 facts: First feeder=Hopper or tube | First seed=Black oil sunflower | Best season to start=Fall or winter | Budget=$40 to $80 to start
 related: /start/where-to-put-a-bird-feeder/, /foods/black-oil-sunflower/, /feeders/hopper-feeders/, /start/how-to-clean-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/
 ---
 Feeding birds is one of the easiest hobbies to start and one of the easiest to get wrong. The good news: a beginner setup that works costs less than most people expect, and you only need to get three things right: the feeder, the food and the spot.
 
@@ -77,6 +77,8 @@ See [the best bird feeders](/best/bird-feeders/) and [the best bird seed](/best/
 | Simple birdbath | $20 and up |
 
 Prices vary by region and store; buying seed in larger bags usually costs less per pound.
+
+Once birds find you, see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/) and our [best bird feeders by type](/best/bird-feeders/).
 
 ## Questions
 

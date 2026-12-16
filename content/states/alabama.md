@@ -44,7 +44,7 @@ From about November to March, northern birds join the residents.
 | Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
 | Yellow-rumped warbler | [Suet](/foods/suet/) | Common winter visitor |
 | [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/) | Mostly northern Alabama |
-| Rufous hummingbird | Sugar water | Some winter along the Gulf Coast |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Some winter along the Gulf Coast |
 
 ## Spring and summer birds
 
@@ -52,7 +52,7 @@ Summer brings ruby-throated hummingbirds and buntings.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About March to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | Orchard oriole | Orange halves, jelly | Statewide in summer |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Spring migrants |

@@ -1,5 +1,5 @@
 ---
-title: "Hawk at Your Bird Feeder? What to Do and How to Protect Songbirds"
+title: "Hawk at Your Bird Feeder? What to Do and How to Help"
 h1: "Hawks at bird feeders"
 card: "Hawk at your feeder? What to do"
 description: "Why Cooper's and sharp-shinned hawks hunt at bird feeders, whether you should do anything, and simple ways to give songbirds a better chance to escape."

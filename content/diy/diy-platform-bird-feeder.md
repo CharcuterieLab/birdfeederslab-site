@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Build a square frame from four pieces of untreated cedar 1x3 board, about 16 inches on each side, and staple or screw stainless or aluminum window screen or hardware cloth across the bottom for drainage. Add small corner blocks for strength, sand the edges, and mount it on a post, set it on legs a foot off the ground, or hang it with chains. It feeds cardinals, doves, juncos, jays and bluebirds."
 facts: Wood=Untreated cedar | Size=About 16 x 16 inches | Bottom=Screen or hardware cloth | Time=About 1 hour | Mount=Post, short legs or chains
 related: /feeders/platform-feeders/, /diy/diy-bird-feeder-ideas/, /feeders/bird-feeder-poles/, /foods/white-proso-millet/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: The Audubon Guide to Winter Bird Feeding|https://www.audubon.org/magazine/audubon-guide-winter-bird-feeding
 ---
 A [platform feeder](/feeders/platform-feeders/) is the easiest real feeder to build, and it attracts the widest range of birds, including ones that won't use hanging feeders. This version has a screen bottom so rain drains through.
 

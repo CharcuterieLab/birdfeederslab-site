@@ -1,5 +1,5 @@
 ---
-title: "Christmas Bird Count 2026: Dates, How to Join and Count From Your Feeder"
+title: "Christmas Bird Count 2026: Dates and How to Join"
 h1: "Christmas Bird Count"
 card: "Christmas Bird Count"
 description: "The 127th Audubon Christmas Bird Count runs December 14, 2026 to January 5, 2027. How it works, how to join a count circle, and how to count from your feeder."

@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Water attracts birds that never eat seed, so a birdbath is one of the best ways to bring more birds to your yard. Choose a shallow bath, 1 to 2 inches deep with sloped sides and a rough bottom, placed near shrubs but in the open. Change the water every day or two, scrub the bath weekly, and use a heated birdbath or a de-icer to keep water open in freezing weather."
 facts: Depth=1 to 2 inches | Placement=Near cover, about 10 feet away | Change water=Every 1 to 2 days | Scrub=Weekly | Winter=Heated bath or de-icer
 related: /seasons/heated-birdbaths/, /start/how-to-attract-birds-to-your-yard/, /start/how-to-clean-a-bird-feeder/, /problems/sick-birds-at-feeder/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Water for Birds|https://feederwatch.org/learn/feeding-birds/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: The Best Ways to Attract More Songbirds|https://www.allaboutbirds.org/news/the-best-ways-to-attract-more-songbirds-to-your-property/; Project FeederWatch: Water for Birds|https://feederwatch.org/learn/feeding-birds/; Audubon: How to Make a Birdbath|https://www.audubon.org/news/how-make-birdbath
 ---
 Birds need water every day to drink and to bathe, which keeps their feathers clean and working. A birdbath draws [robins](/birds/american-robin/), bluebirds, warblers, [waxwings](/birds/cedar-waxwing/) and other birds that rarely visit seed feeders.
 
@@ -33,6 +33,8 @@ Pedestal baths, ground-level dishes and hanging baths all work. Ground birds lik
 ## Add movement
 
 Birds notice moving water from a distance. A **dripper**, **bubbler** or small solar fountain makes a bath more attractive and slows mosquito breeding.
+
+Hummingbirds especially like a fine mist. See [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 
 ## Keep it clean
 

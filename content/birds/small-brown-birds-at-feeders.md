@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Most small brown birds at feeders are one of a few species. Plain brown with a gray chest and a big flock: house sparrow (female). Streaky breast with a central spot: song sparrow. Streaky with a thick, curved bill: female house finch. Streaky with a sharp bill and yellow wing flashes: pine siskin. Rusty brown with a white eyebrow and cocked tail: Carolina wren. Look at the bill, breast and face pattern first."
 facts: Plain, gray chest, flocks=House sparrow | Streaky, central breast spot=Song sparrow | Streaky, thick curved bill=Female house finch | Streaky, yellow wing flash=Pine siskin | Rusty, white eyebrow=Carolina wren
 related: /start/how-to-identify-backyard-birds/, /birds/song-sparrow/, /birds/house-sparrow/, /birds/house-finch/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab: Building Skills: The 4 Keys to Bird Identification|https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Project FeederWatch: Identifying Birds|https://feederwatch.org/learn/identifying-birds/
 ---
 "Little brown jobs" frustrate every new bird watcher. But most small brown birds at feeders belong to a short list, and three clues sort them out: **the bill, the breast and the face**.
 

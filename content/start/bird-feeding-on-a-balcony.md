@@ -1,5 +1,5 @@
 ---
-title: "Bird Feeding on a Balcony or in an Apartment: A Small-Space Guide"
+title: "Bird Feeding on a Balcony or Apartment: A Small-Space Guide"
 h1: "Bird feeding on a balcony"
 card: "Feeding birds on a balcony"
 description: "How to feed birds from a balcony, apartment or condo: window and railing feeders, no-mess foods, keeping neighbors happy, and which birds will visit high up."
@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "You can feed birds from a balcony or apartment with a window feeder or a railing-mounted feeder. Use no-mess foods such as sunflower hearts, safflower or a no-melt suet cake so shells don't drop on neighbors below, add a seed tray, and include a small dish of water and a few potted plants for cover. Check building or HOA rules first. Chickadees, finches, sparrows and cardinals visit even upper floors."
 facts: Best feeders=Window, railing | Best food=Sunflower hearts, safflower | Must-have=Seed tray, no-mess food | Check first=Lease or HOA rules | Add=Water dish, potted plants
 related: /feeders/window-feeders/, /foods/sunflower-hearts/, /start/where-to-put-a-bird-feeder/, /problems/birds-hitting-windows/
-sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; American Bird Conservancy: Glass Collisions|https://abcbirds.org/glass-collisions/
+sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/; American Bird Conservancy: Glass Collisions|https://abcbirds.org/glass-collisions/
 ---
 You don't need a backyard to feed birds. A balcony, deck or even one window can bring chickadees, finches and cardinals within a few feet of you. Small spaces just need a little more care about mess and neighbors.
 

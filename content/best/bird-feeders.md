@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Feeders (2026): Top Picks by Type, From Tube to Platform"
+title: "Best Bird Feeders (2026): Top Picks by Type"
 h1: "The best bird feeders"
 card: "Best bird feeders"
 description: "Research-based picks for the best bird feeders by type: squirrel-proof, tube, hopper, platform, finch, suet, window and camera feeders, with who each is for."

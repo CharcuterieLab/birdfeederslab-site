@@ -1,5 +1,5 @@
 ---
-title: "Blue Jay: What Blue Jays Eat and How to Feed Them (Without Losing All Your Seed)"
+title: "Blue Jay: What Blue Jays Eat and How to Feed Them"
 h1: "Blue jay"
 card: "Blue jay"
 description: "What blue jays eat at feeders, their favorite foods, why they grab so much seed, how they plant oak trees and how to feed jays without them hogging feeders."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Blue jays love peanuts (especially in the shell), black oil sunflower, cracked corn and acorns, and they prefer platform and hopper feeders. They carry off lots of food at once to hide for later. To keep them from emptying small-bird feeders, give them their own tray of peanuts and use tube feeders for smaller birds."
 facts: Top foods=Peanuts, sunflower, corn | Feeders=Platform, hopper | Habit=Caches food for later | Season=Year-round; some migrate | Range=Eastern and central North America
 related: /foods/black-oil-sunflower/, /feeders/hopper-feeders/, /birds/northern-cardinal/, /problems/no-birds-at-feeder/
-sources: Cornell Lab of Ornithology: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/; Audubon Guide to North American Birds: Blue Jay|https://www.audubon.org/field-guide/bird/blue-jay; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Blue jays are loud, clever and impossible to ignore. They're also some of the most useful birds in the forest: the acorns they bury and forget help plant new oaks.
 

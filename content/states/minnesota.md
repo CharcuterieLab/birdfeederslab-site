@@ -51,7 +51,7 @@ Summer brings orioles, grosbeaks and hummingbirds, but in bear country the DNR s
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
 | Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in Minnesota; visits sunflower feeders |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |

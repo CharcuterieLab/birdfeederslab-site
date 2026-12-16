@@ -1,5 +1,5 @@
 ---
-title: "European Starling: Identification, Diet and History in North America"
+title: "European Starling: Identification, Diet and History"
 h1: "European starling"
 card: "European starling"
 description: "How to identify European starlings in every season, what they eat, how they came to North America, how they affect native birds, and their famous murmurations."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "European starlings are stocky, short-tailed blackbirds introduced to North America in New York City in 1890. In winter they're glossy black covered in white spots with a dark bill; in spring and summer they shine purple-green with a yellow bill. They eat insects, fruit, seeds and suet, travel in big noisy flocks and compete with native birds for nest holes. They're non-native and not protected by federal law."
 facts: Origin=Introduced in 1890, NYC | Look=Glossy, spotted, short tail | Diet=Insects, fruit, suet, grain | Status=Non-native, not protected | Known for=Mimicry, murmurations
 related: /problems/keep-starlings-off-bird-feeders/, /birds/house-sparrow/, /birds/common-grackle/, /birds/red-winged-blackbird/
-sources: Cornell Lab of Ornithology: European Starling|https://www.allaboutbirds.org/guide/European_Starling/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
+sources: Cornell Lab of Ornithology: European Starling|https://www.allaboutbirds.org/guide/European_Starling/; Audubon Guide to North American Birds: European Starling|https://www.audubon.org/field-guide/bird/european-starling; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
 ---
 Love them or not, European starlings are among the most common birds in North America. Here's how to recognize them and what to know about them. For keeping them off feeders, see [how to keep starlings off bird feeders](/problems/keep-starlings-off-bird-feeders/).
 

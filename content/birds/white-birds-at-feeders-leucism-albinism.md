@@ -1,5 +1,5 @@
 ---
-title: "White or Patchy Birds at Your Feeder: Leucism vs. Albinism Explained"
+title: "White or Patchy Birds at Your Feeder: Leucism vs. Albinism"
 h1: "White birds at the feeder: leucism vs. albinism"
 card: "White or patchy birds"
 description: "Seeing a white or patchy bird at your feeder? How to tell leucism from albinism, how rare they are, other odd colors and how to report them."

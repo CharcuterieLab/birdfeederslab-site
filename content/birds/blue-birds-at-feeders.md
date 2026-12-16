@@ -1,5 +1,5 @@
 ---
-title: "Blue Birds at Your Feeder: Jays, Bluebirds, Buntings and More"
+title: "Blue Birds at Your Feeder: Jays, Bluebirds and Buntings"
 h1: "Blue birds at the feeder"
 card: "Which blue bird is this?"
 description: "How to identify blue birds at feeders: blue jay, Steller's jay, scrub-jays, eastern bluebird, indigo bunting and others, with range and the key field marks."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "A large, crested blue bird with white and black markings is a blue jay in the East; a crested jay with a black head in the West is a Steller's jay. A crestless blue and gray jay in the West or Florida is a scrub-jay. A smaller blue bird with a rusty orange breast is an eastern bluebird. A small, all-blue finch-like bird in spring and summer is an indigo bunting."
 facts: Big, crested, East=Blue jay | Crested, black head, West=Steller's jay | No crest, West=Scrub-jay | Orange breast=Eastern bluebird | Small, all blue=Indigo bunting
 related: /birds/blue-jay/, /birds/eastern-bluebird/, /birds/stellers-jay/, /birds/california-scrub-jay/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab: Building Skills: The 4 Keys to Bird Identification|https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/; Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/feeding-birds/; Project FeederWatch: Identifying Birds|https://feederwatch.org/learn/identifying-birds/
 ---
 Few birds are truly blue, and several that visit feeders are easy to tell apart once you check size, crest and where you live.
 

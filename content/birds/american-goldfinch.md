@@ -1,5 +1,5 @@
 ---
-title: "American Goldfinch: What Goldfinches Eat and Why They Turn Drab in Winter"
+title: "American Goldfinch: What It Eats and Why It Turns Drab"
 h1: "American goldfinch"
 card: "American goldfinch"
 description: "What American goldfinches eat, the best feeders for them, why they change color twice a year, when they nest and how to attract them year-round."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "American goldfinches eat almost only seeds: nyjer and sunflower chips at feeders, plus thistle, coneflower and sunflower seed heads in gardens. Use a finch feeder with small ports. They molt twice a year, so the bright yellow males of summer turn dull olive-brown in winter, and they nest late, in July and August."
 facts: Top foods=Nyjer, sunflower chips | Feeder=Finch tube or mesh sock | Winter look=Dull olive-brown | Nesting=Late summer | Season=Year-round in much of the US
 related: /foods/nyjer/, /foods/black-oil-sunflower/, /birds/house-finch/, /feeders/tube-feeders/
-sources: Cornell Lab of Ornithology: American Goldfinch|https://www.allaboutbirds.org/guide/American_Goldfinch/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: American Goldfinch|https://www.allaboutbirds.org/guide/American_Goldfinch/; Audubon Guide to North American Birds: American Goldfinch|https://www.audubon.org/field-guide/bird/american-goldfinch; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Goldfinches are the bird many people put up their first finch feeder for. In summer the males are brilliant yellow; in winter you may not recognize them at all.
 

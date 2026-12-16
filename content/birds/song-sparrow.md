@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Song sparrows are streaky brown sparrows with a dark central spot on the breast. They feed on or near the ground and eat white millet, cracked corn, sunflower chips and mixed seed scattered on the ground or on a low platform near shrubs. They live year-round across much of the US, and males sing their bright, varied song even on mild winter days."
 facts: Top foods=Millet, sunflower chips, cracked corn | Feeder=Ground or low platform | Look=Streaky, central breast spot | Season=Year-round in much of the US | Habitat=Shrubs and brushy edges
 related: /foods/white-proso-millet/, /feeders/platform-feeders/, /birds/white-throated-sparrow/, /birds/dark-eyed-junco/
-sources: Cornell Lab of Ornithology: Song Sparrow|https://www.allaboutbirds.org/guide/Song_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Song Sparrow|https://www.allaboutbirds.org/guide/Song_Sparrow/; Audubon Guide to North American Birds: Song Sparrow|https://www.audubon.org/field-guide/bird/song-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The song sparrow is the streaky brown sparrow that seems to be everywhere: hedges, marsh edges, backyard brush piles and the ground under your feeders. It's also one of the easiest sparrows to learn, once you know to look for the spot.
 

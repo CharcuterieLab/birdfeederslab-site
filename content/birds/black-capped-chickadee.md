@@ -1,5 +1,5 @@
 ---
-title: "Black-capped Chickadee: What Chickadees Eat and How to Attract Them"
+title: "Black-capped Chickadee: What It Eats and How to Attract It"
 h1: "Black-capped chickadee"
 card: "Black-capped chickadee"
 description: "What black-capped chickadees eat, the feeders they use, why they grab one seed and fly, how they survive winter and how to tell them from Carolina chickadees."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Black-capped chickadees eat black oil sunflower, sunflower chips, suet, peanuts and mealworms at feeders. They use almost any feeder, take one seed at a time and fly off to eat or hide it. They live year-round across the northern US, Canada and Alaska and are often the first birds to find a new feeder."
 facts: Top foods=Sunflower, suet, peanuts | Feeders=Tube, hopper, suet, window | Habit=Takes one seed and flies off | Season=Year-round resident | Nesting=Uses nest boxes
 related: /foods/black-oil-sunflower/, /foods/suet/, /feeders/tube-feeders/, /birds/downy-woodpecker/
-sources: Cornell Lab of Ornithology: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; Audubon Guide to North American Birds: Black-capped Chickadee|https://www.audubon.org/field-guide/bird/black-capped-chickadee; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Chickadees are the welcome committee of the feeder world: curious, bold and usually the first birds to discover a new feeder. Once they find it, other species often follow.
 

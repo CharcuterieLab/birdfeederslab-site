@@ -1,5 +1,5 @@
 ---
-title: "American Tree Sparrow: The Rusty-Capped Winter Sparrow at Your Feeder"
+title: "American Tree Sparrow: The Rusty-Capped Winter Sparrow"
 h1: "American tree sparrow"
 card: "American tree sparrow"
 description: "How to identify the American tree sparrow by its rusty cap, two-toned bill and breast spot, what it eats under feeders, and why it only visits in winter."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "American tree sparrows are small winter sparrows with a rusty cap, a rusty line behind the eye, a plain gray breast with a dark central spot, and a two-toned bill: dark on top, yellow below. They breed on the Arctic tundra and spend winter across the northern and central US and southern Canada. At feeders they eat millet and small seeds on the ground, often with juncos."
 facts: Top foods=Millet, small seeds | Feeder=Ground, low platform | Look=Rusty cap, two-toned bill | Season=Winter only | Breeds=Arctic tundra
 related: /birds/dark-eyed-junco/, /foods/white-proso-millet/, /birds/song-sparrow/, /birds/white-crowned-sparrow/
-sources: Cornell Lab of Ornithology: American Tree Sparrow|https://www.allaboutbirds.org/guide/American_Tree_Sparrow/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: American Tree Sparrow|https://www.allaboutbirds.org/guide/American_Tree_Sparrow/; Audubon Guide to North American Birds: American Tree Sparrow|https://www.audubon.org/field-guide/bird/american-tree-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Despite its name, the American tree sparrow spends little time in trees. It nests on the ground at the edge of the Arctic tundra and arrives in fields and backyards only when the snow flies. Early settlers named it after the Eurasian tree sparrow, which it resembles.
 

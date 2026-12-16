@@ -54,7 +54,7 @@ Summer brings hummingbirds and grosbeaks. Game and Fish asks that hummingbird fe
 | --- | --- | --- |
 | Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
 | Calliope hummingbird | Sugar water, flowers | Western mountains |
-| Rufous hummingbird | Sugar water | Passes through in late summer |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
 | Black-headed grosbeak | Native shrubs | Foothills |
 | Lazuli bunting | Native plants | Shrubby areas |
 | Bullock's oriole | Fruit trees | River valleys |

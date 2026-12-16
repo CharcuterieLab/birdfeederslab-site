@@ -1,5 +1,5 @@
 ---
-title: "Pileated Woodpecker: How to Attract North America's Biggest Woodpecker"
+title: "Pileated Woodpecker: How to Attract the Biggest Woodpecker"
 h1: "Pileated woodpecker"
 card: "Pileated woodpecker"
 description: "How to identify the crow-sized pileated woodpecker, what its rectangular holes mean, what it eats, and how to attract one to a suet feeder in your yard."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "The pileated woodpecker is the largest common woodpecker in North America, nearly crow-sized, mostly black with a flaming red crest and white stripes on the face and neck. It digs large rectangular holes in dead wood to reach carpenter ants. It lives year-round in mature forests across the East, Canada and the Pacific Northwest, and will visit suet feeders, especially a large suet feeder with a tail prop near big trees."
 facts: Size=Nearly crow-sized | Top food=Carpenter ants | Feeder=Suet with tail prop | Clue=Rectangular holes in dead wood | Season=Year-round resident
 related: /foods/suet/, /feeders/suet-feeders/, /birds/northern-flicker/, /birds/red-bellied-woodpecker/
-sources: Cornell Lab of Ornithology: Pileated Woodpecker|https://www.allaboutbirds.org/guide/Pileated_Woodpecker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Pileated Woodpecker|https://www.allaboutbirds.org/guide/Pileated_Woodpecker/; Audubon Guide to North American Birds: Pileated Woodpecker|https://www.audubon.org/field-guide/bird/pileated-woodpecker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Seeing a pileated woodpecker land on your suet feeder is unforgettable. It's a huge, prehistoric-looking bird with a wild red crest and a call that rings through the woods.
 

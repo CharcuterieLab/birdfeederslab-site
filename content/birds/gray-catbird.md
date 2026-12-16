@@ -1,5 +1,5 @@
 ---
-title: "Gray Catbird: The Bird That Mews Like a Cat, and What It Eats"
+title: "Gray Catbird: Why It Mews Like a Cat and What It Eats"
 h1: "Gray catbird"
 card: "Gray catbird"
 description: "How to identify gray catbirds by their slate color, black cap and rusty undertail, why they mew like a cat, what they eat and how to attract them with fruit."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Gray catbirds are slim, slate-gray birds with a black cap, a long dark tail and a rusty patch under the tail. They're named for their cat-like mew call, and like mockingbirds they mimic other sounds. They eat insects and berries, rarely eat seed, and come to feeders for fruit, grape jelly, mealworms and suet. They breed across much of North America and winter in the Southeast and tropics."
 facts: Look=Slate gray, black cap, rusty undertail | Call=Cat-like mew | Diet=Insects, berries | Feeders=Fruit, jelly, mealworms, suet | Habitat=Dense shrubs
 related: /birds/northern-mockingbird/, /diy/orange-bird-feeder/, /foods/mealworms/, /birds/american-robin/
-sources: Cornell Lab of Ornithology: Gray Catbird|https://www.allaboutbirds.org/guide/Gray_Catbird/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Gray Catbird|https://www.allaboutbirds.org/guide/Gray_Catbird/; Audubon Guide to North American Birds: Gray Catbird|https://www.audubon.org/field-guide/bird/gray-catbird; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Hear a cat mewing from deep in a hedge? Look closer: it's probably a gray catbird, a sleek, curious songbird that lives in thickets and garden shrubs.
 

@@ -27,7 +27,7 @@ Which of these you see depends on whether you're in the southern desert or the w
 | [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/) | Statewide |
 | Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Common in towns |
 | Verdin | Sugar water, insects | Southern Nevada |
-| Anna's hummingbird | Sugar water, flowers | All year in Las Vegas; increasing in Reno |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year in Las Vegas; increasing in Reno |
 | Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Reno, Tahoe and the mountains |
 | [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Tahoe and the Sierra foothills |
 | Woodhouse's scrub-jay | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Foothills and pinyon-juniper |
@@ -52,9 +52,9 @@ Summer brings hummingbirds and grosbeaks, especially in the north.
 | Bird | What to offer | Notes |
 | --- | --- | --- |
 | Costa's hummingbird | Sugar water, flowers | Southern Nevada, mostly spring |
-| Black-chinned hummingbird | Sugar water, flowers | Southern Nevada and valleys |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Southern Nevada and valleys |
 | Calliope hummingbird | Sugar water, flowers | Western Nevada mountains |
-| Rufous hummingbird | Sugar water | Passes through in late summer |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Western Nevada |
 | Bullock's oriole | Orange halves, sugar water | Valleys statewide |
 

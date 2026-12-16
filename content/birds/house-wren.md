@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "House wrens are small, plain brown wrens with a cocked tail and a bubbling, energetic song. They eat insects and spiders, so they rarely visit seed feeders, but they readily nest in boxes with a 1 1/8-inch entrance hole. They breed across most of the US and southern Canada and winter in the southern US and Mexico. Males stuff several boxes with twigs, and they sometimes damage other birds' nests."
 facts: Diet=Insects and spiders | Feeders=Rarely; mealworms sometimes | Nest box hole=1 1/8 inches | Season=Spring and summer in the North | Look=Plain brown, cocked tail
 related: /birds/carolina-wren/, /foods/mealworms/, /start/how-to-attract-birds-to-your-yard/, /birds/eastern-bluebird/
-sources: Cornell Lab of Ornithology: House Wren|https://www.allaboutbirds.org/guide/House_Wren/; NestWatch: Nest Box Plans|https://nestwatch.org/learn/all-about-birdhouses/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide
+sources: Cornell Lab of Ornithology: House Wren|https://www.allaboutbirds.org/guide/House_Wren/; NestWatch: Nest Box Plans|https://nestwatch.org/learn/all-about-birdhouses/; Audubon Guide to North American Birds: House Wren|https://www.audubon.org/field-guide/bird/house-wren
 ---
 Small, brown and loud, the house wren is one of the most common backyard nesting birds in North America. Once one claims your yard, you'll hear its bubbling song from dawn to dusk.
 

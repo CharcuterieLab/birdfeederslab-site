@@ -1,5 +1,5 @@
 ---
-title: "Brown-headed Cowbird: The Bird That Lays Its Eggs in Other Nests"
+title: "Brown-headed Cowbird: The Bird That Lays Eggs in Other Nests"
 h1: "Brown-headed cowbird"
 card: "Brown-headed cowbird"
 description: "How to identify brown-headed cowbirds, how their nest parasitism works, what they eat at feeders, and what the law says about cowbird eggs in other birds' nests."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Brown-headed cowbirds are small blackbirds with a stubby, finch-like bill. Males are glossy black with a brown head; females are plain gray-brown. They're brood parasites: females lay their eggs in other birds' nests, and the host parents raise the cowbird chick. They're native and federally protected, so it's illegal to remove their eggs without a permit. At feeders they eat millet, cracked corn and sunflower."
 facts: Male=Black with brown head | Female=Plain gray-brown | Breeding=Lays eggs in other birds' nests | Status=Native, protected | At feeders=Millet, corn, sunflower
 related: /birds/common-grackle/, /problems/keep-grackles-off-bird-feeders/, /birds/red-winged-blackbird/, /foods/safflower/
-sources: Cornell Lab of Ornithology: Brown-headed Cowbird|https://www.allaboutbirds.org/guide/Brown-headed_Cowbird/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
+sources: Cornell Lab of Ornithology: Brown-headed Cowbird|https://www.allaboutbirds.org/guide/Brown-headed_Cowbird/; Audubon Guide to North American Birds: Brown-headed Cowbird|https://www.audubon.org/field-guide/bird/brown-headed-cowbird; U.S. Fish and Wildlife Service: Migratory Bird Treaty Act|https://www.fws.gov/law/migratory-bird-treaty-act-1918
 ---
 The brown-headed cowbird never builds a nest or raises its own young. Instead, it leaves that job to other birds, one of nature's oddest strategies.
 

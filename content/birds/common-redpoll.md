@@ -1,5 +1,5 @@
 ---
-title: "Common Redpoll: The Tiny Arctic Finch That Visits Feeders in Winter"
+title: "Common Redpoll: The Tiny Arctic Finch at Winter Feeders"
 h1: "Common redpoll"
 card: "Common redpoll"
 description: "How to identify common redpolls, what they eat at feeders, how these tiny finches survive bitter cold, and why they show up only in some winters."
@@ -9,7 +9,7 @@ updated: 2026-12-05
 answer: "Common redpolls are tiny, streaky gray-brown finches with a bright red cap and a small black chin patch; males also have a pink wash on the breast. They breed in the Arctic and move south into the northern US and southern Canada in some winters. At feeders they eat nyjer and sunflower chips from finch and tube feeders, often in busy flocks. Like siskins, crowded redpolls can spread salmonella, so keep feeders clean."
 facts: Top foods=Nyjer, sunflower chips | Feeders=Finch, tube | Look=Red cap, black chin | Season=Irregular winter visitor | Range=Breeds in the Arctic
 related: /seasons/winter-finch-irruptions/, /birds/pine-siskin/, /foods/nyjer/, /feeders/finch-feeders/
-sources: Cornell Lab of Ornithology: Common Redpoll|https://www.allaboutbirds.org/guide/Common_Redpoll/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Birds Canada|https://www.birdscanada.org/
+sources: Cornell Lab of Ornithology: Redpoll|https://www.allaboutbirds.org/guide/Common_Redpoll/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Audubon: What Is a Bird Irruption?|https://www.audubon.org/magazine/what-is-a-bird-irruption
 ---
 Redpolls are the toughest little birds you're likely to see at a feeder. They weigh about as much as a few pennies, breed on the edge of the Arctic tundra, and seem perfectly happy in a snowstorm at 20 below.
 

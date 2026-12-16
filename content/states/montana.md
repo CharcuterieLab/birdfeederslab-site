@@ -55,8 +55,8 @@ Summer brings hummingbirds and grosbeaks, but FWP asks bear-country residents to
 | Bird | What to offer | Notes |
 | --- | --- | --- |
 | Calliope hummingbird | Flowers | Western mountains |
-| Rufous hummingbird | Flowers | Passes through in summer |
-| Black-chinned hummingbird | Flowers | Southwestern valleys |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Passes through in summer |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Flowers | Southwestern valleys |
 | Black-headed grosbeak | Native shrubs | Western valleys |
 | Lazuli bunting | Native plants | Shrubby foothills |
 | Bullock's oriole | Fruit trees | River valleys |

@@ -30,7 +30,7 @@ These birds live in Washington all year and visit feeders in most parts of the s
 | [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common west of the Cascades |
 | [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
 | [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Red-shafted form; loves suet |
-| Anna's hummingbird | Sugar water, flowers | All year west of the Cascades |
+| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year west of the Cascades |
 | Bushtit | [Suet](/foods/suet/) | Flocks west of the Cascades |
 
 ## Winter visitors
@@ -52,7 +52,7 @@ Summer brings migrant hummingbirds and grosbeaks. In bear country, WDFW asks peo
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Rufous hummingbird | Sugar water, flowers | Arrives in early spring |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water, flowers | Arrives in early spring |
 | Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Visits sunflower feeders |
 | [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/) | Brings young to feeders |
 

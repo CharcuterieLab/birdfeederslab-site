@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "To identify a backyard bird, look at its size and shape first, then its color pattern, behavior and where it's feeding, and listen to its song or call. Compare it with birds that are common in your area and season. The free Merlin Bird ID app from the Cornell Lab can identify birds from a photo, a sound recording or a few simple questions. A regional field guide and binoculars help a lot."
 facts: Start with=Size and shape | Then=Color pattern, behavior | Free app=Merlin Bird ID | Helpful gear=Binoculars, field guide | Tip=Learn your common birds first
 related: /start/how-to-start-feeding-birds/, /seasons/project-feederwatch/, /birds/house-finch/, /birds/purple-finch/
-sources: Cornell Lab of Ornithology: Merlin Bird ID|https://merlin.allaboutbirds.org/; Cornell Lab of Ornithology: Building Skills|https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/; Project FeederWatch|https://feederwatch.org/
+sources: Cornell Lab: Get More From Merlin Bird ID|https://www.allaboutbirds.org/news/get-more-from-merlin-bird-id-with-these-powerful-features/; Cornell Lab of Ornithology: Building Skills|https://www.allaboutbirds.org/news/building-skills-the-4-keys-to-bird-identification/; Project FeederWatch: Identifying Birds|https://feederwatch.org/learn/identifying-birds/
 ---
 At first every small brown bird looks the same. With a simple method and a little practice, you'll know your feeder regulars at a glance.
 

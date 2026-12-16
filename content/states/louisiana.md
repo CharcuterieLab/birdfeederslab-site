@@ -43,7 +43,7 @@ Winter is peak season. Louisiana is one of the best states for wintering humming
 | [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
 | Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
 | Yellow-rumped warbler | [Suet](/foods/suet/) | Very common |
-| Rufous hummingbird | Sugar water | The most frequent wintering hummingbird |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | The most frequent wintering hummingbird |
 | [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular, mostly north Louisiana |
 
 ## Spring and summer birds
@@ -52,7 +52,7 @@ Summer brings ruby-throated hummingbirds, buntings and orioles.
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About March to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Southwest and coastal Louisiana in summer |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | Orchard oriole | Orange halves, jelly | Statewide in summer |

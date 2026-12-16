@@ -1,5 +1,5 @@
 ---
-title: "How to Stop Squirrels Climbing a Bird Feeder Pole (Without Grease)"
+title: "How to Stop Squirrels Climbing a Feeder Pole (No Grease)"
 h1: "How to stop squirrels climbing a bird feeder pole"
 card: "Squirrels climbing the pole"
 description: "Squirrels climbing your bird feeder pole? Why they get past, the baffle setup that stops them, fixes for hooks and wood posts, and why grease is a bad idea."

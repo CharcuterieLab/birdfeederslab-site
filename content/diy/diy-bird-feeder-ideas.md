@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "Easy DIY bird feeders include pine cones spread with peanut butter and seed, orange cup feeders, bird seed ornaments and wreaths, plastic bottle and milk carton feeders, teacup feeders, log suet feeders and a simple wooden platform. Keep any homemade feeder safe: use natural twine instead of thin string or wire, add drainage, use bird-safe ingredients, and clean or replace it every week or two."
 facts: Easiest=Pine cone, orange cup | Kids=Ornaments, bottle, carton | Gifts=Wreath, teacup, ornaments | To build=Wooden platform | Safety=Natural twine, drainage, cleaning
 related: /diy/pine-cone-bird-feeder/, /diy/homemade-suet-recipe/, /diy/diy-platform-bird-feeder/, /start/best-bird-feeder-for-beginners/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; National Audubon Society|https://www.audubon.org/
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: Four Do-It-Yourself Birdfeeders|https://www.audubon.org/news/four-do-it-yourself-birdfeeders
 ---
 Homemade feeders are fun, cheap and a great way to get kids interested in birds. Here are twelve ideas, from 5-minute crafts to a weekend build.
 

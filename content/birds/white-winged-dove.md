@@ -1,5 +1,5 @@
 ---
-title: "White-winged Dove: Identification, Range Expansion and Feeding"
+title: "White-winged Dove: Identification, Range and Feeding"
 h1: "White-winged dove"
 card: "White-winged dove"
 description: "How to identify white-winged doves and tell them from mourning doves, what they eat at feeders, their spreading range across the South, and their distinctive call."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "White-winged doves are stocky, pale brown doves with a bold white stripe along the edge of the folded wing, a squared tail, a blue patch of skin around a red-orange eye and a small black mark on the cheek. They eat seeds, grain and fruit, and at feeders they take millet, sunflower, cracked corn and safflower on platforms and the ground. Once mostly in the Southwest, they've spread across the Gulf Coast and Southeast."
 facts: Look=White wing stripe, blue eye-ring | Tail=Squared, white corners | Top foods=Millet, sunflower, corn | Feeder=Platform, ground | Call=Who-cooks-for-you
 related: /birds/mourning-dove/, /foods/white-proso-millet/, /feeders/platform-feeders/, /foods/cracked-corn/
-sources: Cornell Lab of Ornithology: White-winged Dove|https://www.allaboutbirds.org/guide/White-winged_Dove/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: White-winged Dove|https://www.allaboutbirds.org/guide/White-winged_Dove/; Audubon Guide to North American Birds: White-winged Dove|https://www.audubon.org/field-guide/bird/white-winged-dove; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If the doves at your feeder have bright white bars on their wings, they're white-winged doves. Once birds of desert cactus country, they've moved into towns across the southern US in recent decades.
 

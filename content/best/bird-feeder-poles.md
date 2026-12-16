@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Feeder Poles and Pole Systems (2026): Picks for Every Yard"
+title: "Best Bird Feeder Poles (2026): Picks for Every Yard"
 h1: "The best bird feeder poles"
 card: "Best bird feeder poles"
 description: "Research-based picks for the best bird feeder poles: a squirrel-proof pole system, a budget feeding station, a heavy-duty pole and a deck-rail hook."

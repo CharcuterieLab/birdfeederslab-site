@@ -50,7 +50,7 @@ With no bears, PEI feeders can stay up in summer. Keep them clean in warm weathe
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Hardwood edges |
 | [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/) | Common nester |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |

@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Birds need four things: food, water, shelter and places to nest. Offer black oil sunflower and suet, add a birdbath, plant native trees, shrubs and flowers, leave a brush pile and some leaf litter, and put up nest boxes. Place feeders near cover, keep them clean, keep cats indoors and make windows safe. A yard with all four needs draws far more species than feeders alone."
 facts: Birds need=Food, water, shelter, nest sites | Top food=Black oil sunflower | Biggest boost=Water | Plant=Native shrubs and trees | Protect from=Cats, windows
 related: /start/how-to-start-feeding-birds/, /start/water-for-birds/, /start/where-to-put-a-bird-feeder/, /problems/no-birds-at-feeder/
-sources: National Audubon Society: Native Plants|https://www.audubon.org/native-plants; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: National Audubon Society: Native Plants|https://www.audubon.org/native-plants; Cornell Lab: The Best Ways to Attract More Songbirds|https://www.allaboutbirds.org/news/the-best-ways-to-attract-more-songbirds-to-your-property/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 A feeder alone brings some birds. A yard that gives birds everything they need brings many more, including species that never touch seed. Here are ten steps, roughly in order of impact.
 
@@ -37,6 +37,8 @@ Native trees, shrubs and flowers support the insects that most songbirds feed th
 - **Flowers:** coneflowers, black-eyed Susans, sunflowers, asters
 
 Audubon's online **native plant database** shows the best plants for your ZIP code.
+
+For hummingbirds in particular, see [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 
 ## 6. Leave some mess
 

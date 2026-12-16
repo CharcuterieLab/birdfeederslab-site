@@ -19,4 +19,6 @@ We use [Statcounter](https://statcounter.com/) to count visits and see which pag
 
 ## Contact
 
-Questions about privacy can be sent by replying to any newsletter issue.
+Questions about privacy can be sent through our [contact page](/contact/) or by replying to any newsletter issue.
+
+If you use the contact form, your name, email address and message are stored by our website host (Netlify) so we can read and answer it. We don't add you to the newsletter or share your details.

@@ -174,6 +174,36 @@ function findImage(base) {
   return '';
 }
 
+// Read pixel size from the image header so <img> gets width/height (stops layout shift).
+const _dims = new Map();
+function imgAttrs(url) {
+  if (!url) return '';
+  if (_dims.has(url)) return _dims.get(url);
+  let out = '';
+  try {
+    const b = fs.readFileSync(path.join(ROOT, 'public', url));
+    let w = 0, h = 0;
+    if (b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const t = b.toString('ascii', 12, 16);
+      if (t === 'VP8 ') { w = b.readUInt16LE(26) & 0x3fff; h = b.readUInt16LE(28) & 0x3fff; }
+      else if (t === 'VP8L') { const v = b.readUInt32LE(21); w = (v & 0x3fff) + 1; h = ((v >> 14) & 0x3fff) + 1; }
+      else if (t === 'VP8X') { w = 1 + b.readUIntLE(24, 3); h = 1 + b.readUIntLE(27, 3); }
+    } else if (b.readUInt32BE(0) === 0x89504e47) { w = b.readUInt32BE(16); h = b.readUInt32BE(20); }
+    else if (b[0] === 0xff && b[1] === 0xd8) {
+      let i = 2;
+      while (i < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1], len = b.readUInt16BE(i + 2);
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) { h = b.readUInt16BE(i + 5); w = b.readUInt16BE(i + 7); break; }
+        i += 2 + len;
+      }
+    }
+    if (w && h) out = ` width="${w}" height="${h}"`;
+  } catch (e) { out = ''; }
+  _dims.set(url, out);
+  return out;
+}
+
 // ---------- load content ----------
 const pages = [];
 for (const hub of hubs) {
@@ -197,11 +227,14 @@ if (fs.existsSync(sdir)) {
 }
 const byUrl = new Map(pages.map((p) => [p.url, p]));
 const builtHubs = hubs.filter((h) => pages.some((p) => p.hub.slug === h.slug));
-const NAV_ORDER = ['birds', 'foods', 'feeders', 'nest-boxes', 'problems', 'seasons', 'best', 'lab', 'states', 'diy', 'products', 'vs', 'tools', 'gifts'];
+const NAV_ORDER = ['birds', 'foods', 'feeders', 'nest-boxes', 'hummingbirds', 'problems', 'seasons', 'best', 'lab', 'states', 'diy', 'products', 'vs', 'tools', 'gifts'];
 const navHubs = NAV_ORDER.map((s) => builtHubs.find((h) => h.slug === s)).filter(Boolean);
 
 // ---------- layout ----------
 const LOGO = `<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect x="1" y="1" width="32" height="32" rx="9" fill="#1D4F91"/><path d="M10 13h14M12 13v11h10V13M17 8v5M14 19h6" stroke="#E8833A" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+
+const DEFAULT_OG = findImage('home/hero'); // site-wide share image when a page has none
+const TRUST_BOX = `<aside class="labnote trust"><strong>Why trust this list</strong><p>We don't test products hands-on, and we never say we did. Each pick is checked against the specifications bird experts recommend (Cornell Lab, Audubon, Project FeederWatch and bird societies), the maker's listed specs and patterns in owner complaints. Commissions don't change the order, and there are no made-up ratings. <a href="/how-we-choose/">How we choose</a>.</p></aside>`;
 
 function layout({ title, description, url, body, schema = [], current = '', ogType = 'website', image = '' }) {
   const fullTitle = url === '/' ? title : `${title} | ${site.name}`;
@@ -220,7 +253,7 @@ function layout({ title, description, url, body, schema = [], current = '', ogTy
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${abs(url)}">
 <meta property="og:site_name" content="${esc(site.name)}">
-${image ? `<meta property="og:image" content="${abs(image)}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
+${(image || DEFAULT_OG) ? `<meta property="og:image" content="${abs(image || DEFAULT_OG)}">\n<meta name="twitter:card" content="summary_large_image">` : '<meta name="twitter:card" content="summary">'}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -250,7 +283,7 @@ ${body}
       <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
       <p>${esc(site.tagline)} Researched, sourced, straight answers.</p>
     </div>
-    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a></nav>
+    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
@@ -286,7 +319,7 @@ function newsletterBox(compact = false) {
 }
 
 const pageTitle = (p) => p.fm.h1 || p.fm.title;
-const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : ''}<strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
+const card = (p) => `<a class="card${p.image ? ' has-img' : ''}" href="${p.url}" data-cluster="${esc(p.fm.cluster || '')}" data-search="${esc((pageTitle(p) + ' ' + (p.fm.description || '')).toLowerCase())}">${p.image ? `<img src="${p.image}"${imgAttrs(p.image)} alt="" loading="lazy">` : ''}<strong>${esc(p.fm.card || pageTitle(p))}</strong><span>${esc(p.fm.description || '')}</span></a>`;
 
 // ---------- article ----------
 function renderArticle(p) {
@@ -318,12 +351,13 @@ function renderArticle(p) {
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
-  ${p.image ? `<figure class="hero-img"><img src="${p.image}" alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
+  ${p.image ? `<figure class="hero-img"><img src="${p.image}"${imgAttrs(p.image)} alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
 </div>
 <div class="wrap article-grid">
   ${headings.length > 2 ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong>${headings.map((h) => `<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
   <article class="prose">
+    ${p.hub.slug === 'best' ? TRUST_BOX : ''}
     ${html}
     ${fm.labnote ? `<aside class="labnote"><strong>${esc(site.author)}\'s note</strong><p>${inline(fm.labnote)}</p></aside>` : ''}
     ${newsletterBox(true)}
@@ -338,7 +372,8 @@ function renderArticle(p) {
 // ---------- hub ----------
 function renderHub(hub) {
   const hp = pages.filter((p) => p.hub === hub);
-  const clusters = hub.clusters.filter((c) => hp.some((p) => p.fm.cluster === c.id));
+  const inc = (c) => (c.include || []).map((u) => byUrl.get(u)).filter(Boolean);
+  const clusters = hub.clusters.filter((c) => hp.some((p) => p.fm.cluster === c.id) || inc(c).length);
   const loose = hp.filter((p) => !hub.clusters.some((c) => c.id === p.fm.cluster));
   const url = `/${hub.slug}/`;
   const hubImg = findImage(`hubs/${hub.slug}`);
@@ -350,14 +385,14 @@ function renderHub(hub) {
   ${crumbHtml(items)}
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
-  ${hubImg ? `<figure class="hub-img"><img src="${hubImg}" alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
+  ${hubImg ? `<figure class="hub-img"><img src="${hubImg}"${imgAttrs(hubImg)} alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
   <div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
     ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}
   </div>
 </section>
 <section class="wrap hub-body" data-finder>
-  ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${hp.filter((p) => p.fm.cluster === c.id).map(card).join('')}</div></div>`).join('')}
+  ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${[...hp.filter((p) => p.fm.cluster === c.id), ...inc(c)].map(card).join('')}</div></div>`).join('')}
   ${loose.length ? `<div class="cluster" data-cluster-group=""><h2>More guides</h2><div class="cards">${loose.map(card).join('')}</div></div>` : ''}
   <p class="empty" hidden data-finder-empty>No guides match that search yet.</p>
 </section>
@@ -414,7 +449,7 @@ function renderHome() {
 <section class="wrap section">
   <h2 class="section-title">Start with your question</h2>
   <div class="hub-grid">
-    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? `<img src="${findImage(`hubs/${h.slug}`)}" alt="" loading="lazy">` : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
+    ${builtHubs.map((h) => `<a class="hub-card" href="/${h.slug}/">${findImage(`hubs/${h.slug}`) ? `<img src="${findImage(`hubs/${h.slug}`)}"${imgAttrs(findImage(`hubs/${h.slug}`))} alt="" loading="lazy">` : ''}<strong>${esc(h.name)}</strong><span>${esc(h.intro)}</span></a>`).join('')}
   </div>
 </section>
 ${featured.length ? `<section class="wrap section"><h2 class="section-title">Most useful right now</h2><div class="cards cards-3">${featured.map(card).join('')}</div></section>` : ''}
@@ -439,7 +474,7 @@ ${featured.length ? `<section class="wrap section"><h2 class="section-title">Mos
   </div>
 </section>
 <div class="wrap">${newsletterBox()}</div>`;
-  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body: homeImg ? body.replace('<div class="hero-panel">', `<div class="hero-panel has-img"><img class="panel-img" src="${homeImg}" alt="Illustration: backyard birds at a feeder in winter">`) : body, schema, image: homeImg });
+  return layout({ title: `${site.name}: ${site.tagline}`, description: site.description, url: '/', body: homeImg ? body.replace('<div class="hero-panel">', `<div class="hero-panel has-img"><img class="panel-img" src="${homeImg}"${imgAttrs(homeImg)} alt="Illustration: backyard birds at a feeder in winter">`) : body, schema, image: homeImg });
 }
 
 function renderStatic(s) {

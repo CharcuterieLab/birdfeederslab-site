@@ -1,5 +1,5 @@
 ---
-title: "Should You Feed Squirrels to Keep Them Off Bird Feeders? Diversion Feeders Explained"
+title: "Should You Feed Squirrels to Keep Them Off Bird Feeders?"
 h1: "Feeding squirrels to keep them off bird feeders"
 card: "Feeding squirrels separately"
 description: "Can a separate squirrel feeder keep squirrels off your bird feeders? When diversion feeders work, what to put in them, where to put them and the downsides."

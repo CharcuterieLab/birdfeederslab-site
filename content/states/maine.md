@@ -51,7 +51,7 @@ Summer birds are best attracted with plants, water and nest boxes, since Maine I
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
 | Baltimore oriole | Flowering and fruiting trees | Arrives in May |
 | Rose-breasted grosbeak | Native shrubs | Nests in Maine |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |

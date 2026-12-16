@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Raccoons raid feeders at night, emptying them, pulling them down and even bending poles. The most reliable fixes are a pole-mounted feeder with a long cylinder baffle (at least 24 inches) placed 10 feet from anything they can jump from, bringing feeders and suet in at night, cleaning up spilled seed, and storing seed in metal cans with locking lids."
 facts: Active=Mostly at night | Best fix=Cylinder baffle on a pole | Baffle length=At least 24 inches | Quick fix=Bring feeders in at night | Seed storage=Metal can, locking lid
 related: /feeders/bird-feeder-baffles/, /feeders/bird-feeder-poles/, /foods/how-to-store-bird-seed/, /problems/keep-squirrels-off-bird-feeders/
-sources: Humane Society of the United States: Raccoons|https://www.humanesociety.org/resources/what-do-about-raccoons; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Humane Society of the United States: Raccoons|https://www.humanesociety.org/resources/what-do-about-raccoons; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How to Deal With Unwanted Yard Visitors|https://www.allaboutbirds.org/news/how-to-deal-with-unwanted-yard-visitors-squirrels-cats-rats-insects-hawks-starlings-and-more/
 ---
 If your feeder is empty in the morning, knocked down or pried open, and squirrels are asleep at night, the culprit is probably a raccoon. Raccoons are strong, clever climbers with nimble hands, so stopping them takes more than a flimsy baffle.
 

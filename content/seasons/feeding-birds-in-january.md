@@ -1,5 +1,5 @@
 ---
-title: "Feeding Birds in January: Getting Birds Through the Coldest Month"
+title: "Feeding Birds in January: Getting Through the Coldest Month"
 h1: "Feeding birds in January"
 card: "Feeding birds in January"
 description: "A January bird feeding guide: high-energy foods for the coldest weeks, storm prep, recycling your Christmas tree as bird shelter, and planning for spring."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "January is usually the coldest month, so keep suet, black oil sunflower and peanuts stocked, refill before storms and late in the day, and keep a heated birdbath running. Turn your old Christmas tree into a brush pile near the feeders for shelter. It's also the time to clean nest boxes and plan for the Great Backyard Bird Count in February."
 facts: Main foods=Suet, sunflower, peanuts | Shelter=Christmas tree brush pile | Water=Heated birdbath | Plan=Nest boxes before spring | Next event=Great Backyard Bird Count, February
 related: /seasons/winter-bird-feeding/, /seasons/feeding-birds-in-december/, /seasons/feeding-birds-before-a-snowstorm/, /seasons/roosting-boxes/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Great Backyard Bird Count|https://www.birdcount.org/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Great Backyard Bird Count: How to Participate|https://www.birdcount.org/participate/; Cornell Lab: How Birds Survive the Cold|https://www.allaboutbirds.org/news/how-birds-survive-the-cold-feathers-food-warmth/
 ---
 January tests backyard birds more than any other month. Days are still short, the cold is deepest, and natural seeds have been picked over since fall. Your feeders matter most now.
 

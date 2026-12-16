@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "House sparrows are non-native birds that crowd feeders and take over nest boxes. They love millet, cracked corn, milo and bread. To discourage them, switch to safflower, nyjer, sunflower hearts in tube feeders and suet in upside-down feeders; stop ground and platform feeding; and use nest boxes and placement that favor bluebirds and chickadees."
 facts: Status=Non-native, not protected | Love=Millet, corn, bread | Foods they like less=Safflower, nyjer | Feeders=Tube with short perches | Nest boxes=Monitor and use the right hole size
 related: /problems/keep-starlings-off-bird-feeders/, /foods/safflower/, /foods/white-proso-millet/, /birds/song-sparrow/
-sources: Cornell Lab of Ornithology: House Sparrow|https://www.allaboutbirds.org/guide/House_Sparrow/; North American Bluebird Society|https://www.nabluebirdsociety.org/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: House Sparrow|https://www.allaboutbirds.org/guide/House_Sparrow/; Cornell Lab NestWatch: Managing House Sparrows and European Starlings|https://nestwatch.org/learn/all-about-birdhouses/managing-house-sparrows-and-european-starlings/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 House sparrows are among the most common birds in towns and cities, and a flock of 20 or 30 can dominate a feeder. They're not true sparrows at all but Old World weaver finches, brought to North America in the 1850s.
 

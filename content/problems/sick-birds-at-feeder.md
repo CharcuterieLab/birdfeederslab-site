@@ -1,5 +1,5 @@
 ---
-title: "Sick Birds at Your Feeder: Signs, Common Diseases and What to Do"
+title: "Sick Birds at Your Feeder: Signs, Diseases and What to Do"
 h1: "Sick birds at your feeder"
 card: "Sick birds at your feeder"
 description: "How to recognize sick birds at feeders, the common diseases (salmonella, house finch eye disease, avian pox, trichomonosis) and what to do to stop the spread."

@@ -1,5 +1,5 @@
 ---
-title: "Winter Finch Irruptions: Pine Siskins, Redpolls and Other Surprise Visitors"
+title: "Winter Finch Irruptions: Pine Siskins, Redpolls and More"
 h1: "Winter finch irruptions"
 card: "Winter finch irruptions"
 description: "Why pine siskins, redpolls, evening grosbeaks and red-breasted nuthatches suddenly appear at feeders in some winters, what to feed them and how to keep them healthy."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "An irruption is a winter when northern birds such as pine siskins, common redpolls, evening grosbeaks, purple finches and red-breasted nuthatches move far south of their usual range, usually because seed and cone crops failed in the boreal forest. Feed them nyjer, sunflower chips and black oil sunflower, and clean feeders often: crowded siskins are prone to salmonella outbreaks."
 facts: Who=Siskins, redpolls, grosbeaks | Why=Northern seed crops fail | Foods=Nyjer, sunflower chips | Health=Clean feeders often | Forecast=Published each fall
 related: /birds/red-breasted-nuthatch/, /foods/nyjer/, /foods/sunflower-hearts/, /start/how-to-clean-a-bird-feeder/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch|https://feederwatch.org/; Birds Canada|https://www.birdscanada.org/
+sources: Cornell Lab: Winter Finch Forecast 2026|https://www.allaboutbirds.org/news/redpolls-grosbeaks-finches-forecast-winter-2026/; Audubon: What Is a Bird Irruption?|https://www.audubon.org/magazine/what-is-a-bird-irruption
 ---
 Some winters, your feeders fill with birds you've never seen before: streaky little pine siskins by the dozen, red-capped redpolls, or chunky yellow evening grosbeaks. That's an irruption.
 

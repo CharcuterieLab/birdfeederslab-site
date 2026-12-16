@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "A roosting box is a winter shelter where small birds sleep out of the wind and cold, often several together to share warmth. Unlike a nest box, its entrance is near the bottom so warm air stays trapped above, and it has perches inside. Mount it on a pole or tree facing away from prevailing winds, ideally by late fall."
 facts: Purpose=Winter night shelter | Entrance=Near the bottom | Inside=Staggered perches | Users=Bluebirds, chickadees, wrens | Face it=Away from prevailing wind
 related: /seasons/winter-bird-feeding/, /birds/carolina-wren/, /birds/black-capped-chickadee/, /seasons/feeding-birds-in-january/
-sources: Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Cornell Lab NestWatch|https://nestwatch.org/
+sources: Cornell Lab: How Birds Survive the Cold|https://www.allaboutbirds.org/news/how-birds-survive-the-cold-feathers-food-warmth/; Cornell Lab NestWatch: Features of a Good Birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/
 ---
 Small birds lose heat fast on long winter nights. Many shelter in tree cavities, dense evergreens or old nest boxes. A roosting box gives them one more safe, draft-free place to sleep.
 

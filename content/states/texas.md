@@ -50,8 +50,8 @@ Spring migration through Texas is famous, and summer brings colorful birds that 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | The usual hummingbird in the east |
-| Black-chinned hummingbird | Sugar water, flowers | The usual hummingbird in the west |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | The usual hummingbird in the east |
+| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | The usual hummingbird in the west |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Breeds across much of Texas; loves white millet |
 | Indigo bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | East and central parts in summer |
 | [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | The state bird; rarely eats seed |

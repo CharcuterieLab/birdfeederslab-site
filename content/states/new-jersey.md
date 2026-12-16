@@ -52,7 +52,7 @@ Spring and fall migration through New Jersey is outstanding, especially at Cape 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About late April to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to September |
 | Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
 | [Gray catbird](/birds/gray-catbird/) | Fruit, jelly | Very common in shrubby yards |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |

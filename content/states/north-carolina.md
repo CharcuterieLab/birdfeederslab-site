@@ -52,7 +52,7 @@ Spring and summer bring hummingbirds and buntings. Rose-breasted grosbeaks nest 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About April to October |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in the mountains; migrants elsewhere |
 | Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
 | Painted bunting | [White millet](/foods/white-proso-millet/) | Southern coast in summer |

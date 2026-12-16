@@ -48,7 +48,7 @@ Summer feeders are off-limits in bear country. Rufous hummingbirds can be attrac
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Rufous hummingbird | Flowers | Southeast and Southcentral Alaska |
+| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Southeast and Southcentral Alaska |
 | Varied thrush | Native shrubs | Nests in forests |
 | [Dark-eyed junco](/birds/dark-eyed-junco/) | Native plants | Nests statewide |
 

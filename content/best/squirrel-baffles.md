@@ -1,5 +1,5 @@
 ---
-title: "Best Squirrel Baffles (2026): Wrap-Around, Torpedo and Hanging Dome Picks"
+title: "Best Squirrel Baffles (2026): Wrap-Around, Torpedo and Dome"
 h1: "The best squirrel baffles"
 card: "Best squirrel baffles"
 description: "Research-based picks for the best squirrel baffles: wrap-around cones, torpedo baffles for poles, wide baffles for big squirrels and domes for hanging feeders."

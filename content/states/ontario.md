@@ -53,7 +53,7 @@ Summer brings hummingbirds and orioles. In bear country, use flowers, water and 
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Sugar water, flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
 | Baltimore oriole | Orange halves, grape jelly | Southern Ontario |
 | Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Southern and central Ontario |
 | [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |

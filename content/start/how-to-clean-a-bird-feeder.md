@@ -28,6 +28,8 @@ Project FeederWatch's guidance:
 
 If you see sick birds (fluffed up, lethargic, crusty eyes), clean more often and consider taking feeders down for a week or two so birds disperse.
 
+Hummingbird feeders need a clean every time you change the nectar. See [how to clean a hummingbird feeder](/hummingbirds/how-to-clean-a-hummingbird-feeder/) and the [nectar-change chart](/hummingbirds/how-often-to-change-hummingbird-nectar/).
+
 ## What you need
 
 - A long-handled bottle brush and a small detail brush for ports

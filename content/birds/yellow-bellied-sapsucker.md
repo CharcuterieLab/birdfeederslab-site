@@ -1,5 +1,5 @@
 ---
-title: "Yellow-bellied Sapsucker: Identification, Sap Wells and Feeders"
+title: "Yellow-bellied Sapsucker: ID, Sap Wells and Feeders"
 h1: "Yellow-bellied sapsucker"
 card: "Yellow-bellied sapsucker"
 description: "How to identify the yellow-bellied sapsucker, what its rows of holes in trees mean, whether it hurts trees, and how to attract it with suet."
@@ -9,7 +9,7 @@ updated: 2026-12-07
 answer: "The yellow-bellied sapsucker is a medium-sized woodpecker that drills neat rows of small holes in tree bark, then returns to drink the sap and eat insects caught in it. Look for a red forehead, a black-and-white striped face, a long white wing stripe and a pale yellow wash on the belly; males also have a red throat. It breeds in the North and winters in the Southeast. It occasionally visits suet feeders."
 facts: Diet=Tree sap, insects, fruit | Feeders=Occasionally suet | Clue=Rows of small holes in bark | Look=Red forehead, white wing stripe | Season=Breeds North, winters Southeast
 related: /birds/downy-woodpecker/, /birds/red-bellied-woodpecker/, /foods/suet/, /birds/hairy-woodpecker/
-sources: Cornell Lab of Ornithology: Yellow-bellied Sapsucker|https://www.allaboutbirds.org/guide/Yellow-bellied_Sapsucker/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Yellow-bellied Sapsucker|https://www.allaboutbirds.org/guide/Yellow-bellied_Sapsucker/; Audubon Guide to North American Birds: Yellow-bellied Sapsucker|https://www.audubon.org/field-guide/bird/yellow-bellied-sapsucker; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Ever noticed tidy rows of small holes ringing a tree trunk? That's the work of a sapsucker. These woodpeckers drill "sap wells," then patrol them for sap and the insects it traps.
 

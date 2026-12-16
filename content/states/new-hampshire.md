@@ -51,7 +51,7 @@ Summer birds are best attracted with plants, water and nest boxes, since feeders
 
 | Bird | What to offer | Notes |
 | --- | --- | --- |
-| Ruby-throated hummingbird | Flowers | About May to September |
+| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
 | Baltimore oriole | Flowering and fruiting trees | Arrives in May |
 | Rose-breasted grosbeak | Native shrubs | Nests in New Hampshire |
 | [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |

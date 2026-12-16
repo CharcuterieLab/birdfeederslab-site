@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "Dark-eyed juncos feed on the ground and eat small seeds such as white proso millet, sunflower chips and cracked corn. Scatter seed or use a low platform near shrubs. Across much of the US they arrive in fall and leave in spring, which is why many people call them snowbirds."
 facts: Top foods=White millet, sunflower chips | Feeder=Ground or low platform | Season=Winter visitor in much of the US | Look for=White outer tail feathers | Cover=Shrubs and brush piles
 related: /foods/white-proso-millet/, /start/where-to-put-a-bird-feeder/, /seasons/winter-bird-feeding/
-sources: Cornell Lab of Ornithology: Dark-eyed Junco|https://www.allaboutbirds.org/guide/Dark-eyed_Junco/; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: Dark-eyed Junco|https://www.allaboutbirds.org/guide/Dark-eyed_Junco/; Audubon Guide to North American Birds: Dark-eyed Junco|https://www.audubon.org/field-guide/bird/dark-eyed-junco; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 When juncos appear under the feeders, winter has arrived. These tidy little sparrows breed in northern and mountain forests and spread across most of the US for the cold months, earning them the nickname "snowbird."
 

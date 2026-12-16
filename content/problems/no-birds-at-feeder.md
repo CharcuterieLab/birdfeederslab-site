@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "The usual reasons are that the feeder is new and birds haven't found it, it's too far from cover, the seed is stale, moldy or the wrong kind, a hawk or cat is nearby, or it's late summer or early fall when natural food is everywhere. Fix placement and seed first, then give it two to three weeks."
 facts: New feeder=Allow up to 2 to 3 weeks | Most common fix=Move it nearer cover | Check the seed=Fresh, dry, no filler | Seasonal lulls=Late summer and early fall | Watch for=Hawks and cats
 related: /start/where-to-put-a-bird-feeder/, /start/how-to-start-feeding-birds/, /foods/black-oil-sunflower/, /start/how-to-clean-a-bird-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/
 ---
 An empty feeder is frustrating, but there's almost always a reason, and most are easy to fix. Work down this list in order.
 

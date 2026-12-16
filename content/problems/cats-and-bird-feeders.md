@@ -1,5 +1,5 @@
 ---
-title: "Cats and Bird Feeders: How to Keep Feeder Birds Safe From Cats"
+title: "Cats and Bird Feeders: How to Keep Feeder Birds Safe"
 h1: "Cats and bird feeders"
 card: "Keep cats away from bird feeders"
 description: "How outdoor cats threaten birds at feeders and simple, humane ways to protect them: feeder placement, ground feeding, deterrents and keeping cats indoors."
@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "Outdoor cats are one of the biggest threats to backyard birds, and feeders can make birds easier to ambush. Keep your own cats indoors, place feeders where cats can't hide close by, raise feeders at least 5 feet off the ground, avoid scattering seed on the ground if cats roam, and use humane deterrents such as motion-activated sprinklers or prickly mats under shrubs."
 facts: Top fix=Keep cats indoors | Feeder height=At least 5 feet | Hiding cover=Keep 10 feet clear around ground feeding | Deterrents=Motion sprinklers, prickly mats | Avoid=Ground feeding where cats roam
 related: /problems/hawks-at-bird-feeders/, /start/where-to-put-a-bird-feeder/, /feeders/bird-feeder-poles/, /problems/no-birds-at-feeder/
-sources: American Bird Conservancy: Cats Indoors|https://abcbirds.org/program/cats-indoors/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: American Bird Conservancy: Cats Indoors|https://abcbirds.org/program/cats-indoors/; Cornell Lab: FAQ: Outdoor Cats and Their Effects on Birds|https://www.allaboutbirds.org/news/faq-outdoor-cats-and-their-effects-on-birds/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Outdoor cats, both pets and strays, are among the leading human-caused threats to birds in North America. Studies estimate that free-roaming cats kill billions of birds each year in the US alone. A busy feeder can turn into an ambush spot unless you set it up carefully.
 

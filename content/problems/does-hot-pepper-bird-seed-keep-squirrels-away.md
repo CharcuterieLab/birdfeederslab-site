@@ -1,5 +1,5 @@
 ---
-title: "Does Hot Pepper Bird Seed Keep Squirrels Away? What New Research Shows"
+title: "Does Hot Pepper Bird Seed Keep Squirrels Away? New Research"
 h1: "Does hot pepper bird seed keep squirrels away?"
 card: "Hot pepper bird seed"
 description: "Does hot pepper (capsaicin) bird seed stop squirrels? Why birds can eat it, what a 2025 feeder study found, and when it's worth buying."

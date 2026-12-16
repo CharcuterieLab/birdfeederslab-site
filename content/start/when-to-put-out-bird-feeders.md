@@ -9,7 +9,7 @@ updated: 2026-12-06
 answer: "You can put out bird feeders any time of year. Fall, from September through November, is the easiest time to start, because migrants are arriving and natural food is getting scarce. Winter is when feeders help birds most. Feeding year-round is fine if you keep feeders clean. Take feeders down from spring to fall in bear country, and for two weeks whenever you see sick birds."
 facts: Best time to start=Fall | Most helpful=Winter | Year-round=Fine with regular cleaning | Bear country=Winter feeding only | Hummingbird feeders=Spring through fall
 related: /start/how-to-start-feeding-birds/, /seasons/winter-bird-feeding/, /problems/bears-and-bird-feeders/, /problems/sick-birds-at-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab of Ornithology: All About Birds|https://www.allaboutbirds.org/; BearWise|https://bearwise.org/
+sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Why Do We Feed Birds, and Should We?|https://www.allaboutbirds.org/news/why-do-we-feed-birds-and-should-we-a-qa-with-the-experts/; BearWise: Remove Bird Feeders When Bears Are Active|https://bearwise.org/six-bearwise-basics/remove-birdfeeders/
 ---
 There's no wrong month to start feeding birds. But each season brings different birds and a few things to watch for.
 
@@ -24,6 +24,8 @@ Short days, cold nights and frozen ground make winter the hardest season for bir
 ## Spring: keep feeding
 
 Early spring can be lean, before insects and seeds return. Migrants pass through, and many birds bring fledglings to feeders in late spring. Spring is also when to put up hummingbird feeders in much of the US, a week or two before the first hummers usually arrive.
+
+For hummingbirds, see [when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/) for dates by region.
 
 ## Summer: optional
 

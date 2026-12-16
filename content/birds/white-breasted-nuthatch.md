@@ -1,5 +1,5 @@
 ---
-title: "White-breasted Nuthatch: What It Eats and Why It Walks Upside Down"
+title: "White-breasted Nuthatch: Diet and Why It Walks Upside Down"
 h1: "White-breasted nuthatch"
 card: "White-breasted nuthatch"
 description: "What white-breasted nuthatches eat at feeders, why they climb head-first down trees, where they live and how to attract them with suet and sunflower."
@@ -9,7 +9,7 @@ updated: 2026-12-01
 answer: "White-breasted nuthatches eat black oil sunflower, peanuts and suet at feeders. They often wedge a seed into bark and hack it open, and they climb head-first down tree trunks. They live year-round across most of the US and southern Canada wherever there are mature trees."
 facts: Top foods=Sunflower, peanuts, suet | Feeders=Tube, hopper, suet | Habit=Climbs head-first down trunks | Season=Year-round resident | Call=Nasal yank-yank
 related: /foods/suet/, /foods/black-oil-sunflower/, /birds/red-breasted-nuthatch/, /feeders/suet-feeders/
-sources: Cornell Lab of Ornithology: White-breasted Nuthatch|https://www.allaboutbirds.org/guide/White-breasted_Nuthatch/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; Audubon Guide to North American Birds|https://www.audubon.org/bird-guide; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Cornell Lab of Ornithology: White-breasted Nuthatch|https://www.allaboutbirds.org/guide/White-breasted_Nuthatch/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; Audubon Guide to North American Birds: White-breasted Nuthatch|https://www.audubon.org/field-guide/bird/white-breasted-nuthatch; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 The white-breasted nuthatch is the bird that seems to defy gravity. It creeps head-first down tree trunks, pauses with its head raised at a right angle, then darts to the feeder for a seed.
 
