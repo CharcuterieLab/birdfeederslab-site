@@ -21,4 +21,4 @@ I use AI tools to help research and draft pages. Every page is checked against n
 
 Some links go to Amazon and other retailers; if you buy, the site may earn a small commission at no extra cost to you. I also sell a few books and printables. Picks are ranked by our criteria, never by commission. Read the full [disclosure](/disclosure/).
 
-Got a question or a feeder problem you'd like answered? Join [The Feeder Report](/newsletter/) and reply to any issue.
+Got a question or a feeder problem you'd like answered? Send it through the [contact page](/contact/).

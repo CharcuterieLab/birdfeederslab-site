@@ -3,10 +3,40 @@
 // Static pages: content/pages/<slug>.md  ->  /<slug>/
 // No dependencies: Node 20+ only.
 import fs from 'node:fs';
+import vm from 'node:vm';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// Seed Finder: render its first screen at build time so the page doesn't jump when the script runs.
+// Runs public/assets/seed-finder.js against a tiny fake DOM; the live script then re-renders the same markup.
+let seedFinderHtml = null;
+function prerenderSeedFinder(embed) {
+  if (seedFinderHtml === null) {
+    try {
+      const code = fs.readFileSync(path.join(ROOT, 'public/assets/seed-finder.js'), 'utf8');
+      const node = () => ({ innerHTML: '', textContent: '', hidden: false, dataset: {}, setAttribute() {}, addEventListener() {}, scrollIntoView() {} });
+      const out = node(), jump = node();
+      const root = { ...node(), querySelector: (q) => (q === '[data-out]' ? out : q === '.sf-jump' ? jump : null), querySelectorAll: () => [], contains: () => false };
+      const sandbox = {
+        document: { getElementById: (id) => (id === 'seed-finder' ? root : null), createElement: () => node() },
+        window: { innerWidth: 1200, addEventListener() {} },
+        location: { search: '', pathname: '/seed-finder/', href: '' },
+        history: { replaceState() {} }, navigator: {}, URLSearchParams,
+      };
+      vm.runInNewContext(code, sandbox, { filename: 'seed-finder.js' });
+      seedFinderHtml = root.innerHTML
+        .replace('<div data-out></div>', `<div data-out>${out.innerHTML}</div>`);
+      if (!seedFinderHtml.includes('sf-grid')) throw new Error('unexpected markup');
+    } catch (e) {
+      console.warn('Seed Finder prerender skipped:', e.message);
+      seedFinderHtml = '';
+    }
+  }
+  if (!seedFinderHtml) return embed;
+  return embed.replace(/(<div id="seed-finder" class="seed-finder">)/, `$1${seedFinderHtml}`);
+}
 const DIST = path.join(ROOT, 'dist');
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/site.json'), 'utf8'));
 const hubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/hubs.json'), 'utf8'));
@@ -83,7 +113,7 @@ function markdown(src) {
     if (em) {
       flush();
       const f = path.join(ROOT, 'src/embeds', em[1] + '.html');
-      out.push(fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : `<!-- missing embed ${em[1]} -->`);
+      out.push(fs.existsSync(f) ? (em[1] === 'seed-finder' ? prerenderSeedFinder(fs.readFileSync(f, 'utf8')) : fs.readFileSync(f, 'utf8')) : `<!-- missing embed ${em[1]} -->`);
       continue;
     }
     const dg = line.match(/^::diagram\s+(.*)$/);
@@ -217,11 +247,15 @@ for (const hub of hubs) {
     pages.push({ hub, slug, url: `/${folder}/${slug}/`, fm, body, faqs: extractFaqs(body), image: findImage(`${hub.slug}/${slug}`) });
   }
 }
+// Newsletter switch: set "newsletterEnabled": true in src/data/site.json to bring back every signup box,
+// the header button, the footer link and the /newsletter/ page.
+const NL_ON = site.newsletterEnabled !== false;
 const statics = [];
 const sdir = path.join(ROOT, 'content/pages');
 if (fs.existsSync(sdir)) {
   for (const f of fs.readdirSync(sdir).filter((x) => x.endsWith('.md'))) {
     const { fm, body } = parseFile(path.join(sdir, f));
+    if (!NL_ON && f === 'newsletter.md') continue;
     statics.push({ slug: f.replace(/\.md$/, ''), url: `/${f.replace(/\.md$/, '')}/`, fm, body });
   }
 }
@@ -259,6 +293,7 @@ ${(image || DEFAULT_OG) ? `<meta property="og:image" content="${abs(image || DEF
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
 ${ld}
 </head>
 <body>
@@ -266,11 +301,13 @@ ${ld}
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="logo" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
-    <nav class="main-nav" aria-label="Main">${nav}</nav>
-    <div class="header-actions">
-      <a class="btn btn-ghost btn-finder" href="/seed-finder/">Seed Finder</a>
-      <a class="btn btn-ghost" href="/start/">Start Here</a>
-      <a class="btn btn-blue" href="/newsletter/">Get ${esc(site.newsletterName)}</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
+    <div class="site-menu" id="site-menu">
+      <nav class="main-nav" aria-label="Main">${nav}</nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-finder" href="/seed-finder/">Seed Finder</a>
+        <a class="btn btn-ghost" href="/start/">Start Here</a>
+${NL_ON ? `        <a class="btn btn-blue" href="/newsletter/">Get ${esc(site.newsletterName)}</a>\n` : ''}      </div>
     </div>
   </div>
 </header>
@@ -283,7 +320,7 @@ ${body}
       <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
       <p>${esc(site.tagline)} Researched, sourced, straight answers.</p>
     </div>
-    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a><a href="/newsletter/">Newsletter</a><a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a>${NL_ON ? '<a href="/newsletter/">Newsletter</a>' : ''}<a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
@@ -312,8 +349,9 @@ const faqSchema = (faqs) => ({
 const crumbHtml = (items) => `<nav class="crumbs" aria-label="Breadcrumb">${items.map((it, i) => i < items.length - 1 ? `<a href="${it.url}">${esc(it.name)}</a>` : `<span aria-current="page">${esc(it.name)}</span>`).join(' <span aria-hidden="true">›</span> ')}</nav>`;
 
 function newsletterBox(compact = false) {
+  if (!NL_ON) return '';
   const form = site.newsletterFormAction
-    ? `<form class="nl-form" action="${esc(site.newsletterFormAction)}" method="post" target="_blank"><label><span>Email address</span><input type="email" name="email" required placeholder="you@example.com"></label><button class="btn btn-orange" type="submit">Send me Mondays</button></form>`
+    ? `<form class="nl-form" action="${esc(site.newsletterFormAction)}" method="post" data-nl-form><p class="hp" hidden><label>Leave this empty <input name="company" tabindex="-1" autocomplete="off"></label></p><label><span>Email address</span><input type="email" name="email" autocomplete="email" required placeholder="you@example.com"></label><button class="btn btn-orange" type="submit">Send me Mondays</button><p class="nl-status" role="status" aria-live="polite" data-nl-status></p></form>`
     : `<a class="btn btn-orange" href="/newsletter/">Get the free Seed Cheat Sheet</a>`;
   return `<aside class="nl${compact ? ' nl-compact' : ''}" aria-label="Newsletter"><div><h2>${esc(site.newsletterName)}</h2><p>Every Monday: what's arriving at feeders in your region, one Lab result and one DIY. Join and get the free Seed Cheat Sheet.</p></div>${form}</aside>`;
 }
@@ -487,7 +525,7 @@ function renderStatic(s) {
     const tbody = `<div class="wrap article-head tool-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1>${s.fm.lead ? `<p class="lead">${inline(s.fm.lead)}</p>` : ''}</div><div class="wrap tool-page">${html}</div><div class="wrap">${newsletterBox()}</div>`;
     return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body: tbody, schema, image: s.fm.image || '' });
   }
-  const body = `<div class="wrap article-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1></div><div class="wrap narrow"><article class="prose">${html}${s.slug === 'newsletter' ? newsletterBox() : ''}</article></div>`;
+  const body = `<div class="wrap article-head">${crumbHtml(items)}<h1>${esc(s.fm.h1 || s.fm.title)}</h1></div><div class="wrap narrow"><article class="prose">${html}${s.slug === 'newsletter' ? `<div id="signup">${newsletterBox()}</div>` : ''}</article></div>`;
   return layout({ title: s.fm.title, description: s.fm.description, url: s.url, body, schema: [crumbs(items)] });
 }
 

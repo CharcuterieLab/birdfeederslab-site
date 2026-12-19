@@ -6,7 +6,8 @@
   "author": "Chris",
   "authorBio": "Chris runs Bird Feeders Lab, pulling bird science, citizen-science data and product research into clear, sourced answers.",
   "newsletterName": "The Feeder Report",
-  "newsletterFormAction": "",
+  "newsletterEnabled": false,
+  "newsletterFormAction": "/api/subscribe",
   "amazonDisclosure": "As an Amazon Associate we earn from qualifying purchases.",
   "lang": "en",
   "amazonTag": ""

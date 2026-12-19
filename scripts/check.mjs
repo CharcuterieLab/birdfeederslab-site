@@ -68,7 +68,7 @@ for (const f of files) {
     try { JSON.parse(m[1]); } catch { errors.push(`${url}: invalid JSON-LD`); }
   }
   if (html.includes('"@type":"Article"')) {
-    const text = (html.match(/<article class="prose">([\s\S]*?)<aside class="nl/)?.[1] || '').replace(/<[^>]+>/g, ' ');
+    const text = (html.match(/<article class="prose">([\s\S]*?)(?:<aside class="nl|<\/article>)/)?.[1] || '').replace(/<[^>]+>/g, ' ');
     const words = text.split(/\s+/).filter(Boolean).length;
     if (words < 300) warnings.push(`${url}: only ${words} words`);
     if (!html.includes('class="labnote"')) noLab.push(url);

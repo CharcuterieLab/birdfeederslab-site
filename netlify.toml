@@ -11,6 +11,12 @@
   status = 301
   force = true
 
+# Newsletter is switched off for now (site.json newsletterEnabled: false). Remove this when it's back.
+[[redirects]]
+  from = "/newsletter/*"
+  to = "/"
+  status = 302
+
 [[headers]]
   for = "/assets/*"
   [headers.values]
