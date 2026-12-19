@@ -18,11 +18,11 @@ Before buying anything, read [how to keep squirrels off bird feeders](/problems/
 
 ## Quick picks
 
-::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=5.1 lb capacity, 6 ports, cardinal ring and an adjustable weight setting
-::pick name=Brome Squirrel Buster Standard; badge=Best compact; asin=TBD; for=The same weight-activated shroud in a smaller 1.3 lb feeder
-::pick name=Brome Squirrel Buster Mini; badge=Best budget; asin=TBD; for=A small, low-cost Squirrel Buster for small yards and balconies
-::pick name=Woodlink Absolute II; badge=Best big-capacity hopper; asin=TBD; for=12 lb steel hopper with adjustable perches for busy yards
-::pick name=Droll Yankees Yankee Flipper; badge=Most entertaining; asin=TBD; for=A motorized perch that spins squirrels off
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=B0007LQ3RQ; for=5.1 lb capacity, 6 ports, cardinal ring and an adjustable weight setting
+::pick name=Brome Squirrel Buster Standard; badge=Best compact; asin=B00ABGSX4S; for=The same weight-activated shroud in a smaller 1.3 lb feeder
+::pick name=Brome Squirrel Buster Mini; badge=Best budget; asin=B001FK81PU; for=A small, low-cost Squirrel Buster for small yards and balconies
+::pick name=Woodlink Absolute II; badge=Best big-capacity hopper; asin=B0057QN478; for=12 lb steel hopper with adjustable perches for busy yards
+::pick name=Droll Yankees Yankee Flipper; badge=Most entertaining; asin=B00004ZB4U; for=A motorized perch that spins squirrels off
 
 ## How they compare
 

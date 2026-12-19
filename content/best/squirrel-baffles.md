@@ -17,7 +17,7 @@ A baffle is the single best squirrel defense for a pole-mounted feeder, and it's
 ## Quick picks
 
 ::pick name=Woodlink Audubon 18-inch Wrap-Around Squirrel Baffle; badge=Best overall; asin=TBD; for=Wraps around an existing pole with no disassembly
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Best torpedo; asin=TBD; for=A slick steel cylinder for poles, which also slows raccoons
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Best torpedo; asin=B003ZUIXHE; for=A slick steel cylinder for poles, which also slows raccoons
 ::pick name=Erva 24-inch Wrap-Around Squirrel Baffle; badge=For big squirrels; asin=TBD; for=Extra width for fox squirrels and determined jumpers
 ::pick name=Audubon Clear Squirrel Baffle (hanging dome); badge=For hanging feeders; asin=TBD; for=Hangs above a feeder so squirrels can't climb down to it
 

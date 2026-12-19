@@ -36,7 +36,7 @@ A good pair of 8x42 binoculars is the gift birders keep for decades. Full guide:
 
 For anyone who complains about squirrels, this is the gift they'll thank you for every day. Full guide: [best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
 
-::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shroud, 5.1 lb capacity and a cardinal ring
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=B0007LQ3RQ; for=Weight-activated shroud, 5.1 lb capacity and a cardinal ring
 
 ### A heated birdbath
 

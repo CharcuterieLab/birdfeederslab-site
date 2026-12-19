@@ -16,10 +16,10 @@ In freezing weather, open water can draw more birds than a feeder. A heated bird
 
 ## Quick picks
 
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Best overall; asin=TBD; for=A shallow 20-inch bath that clamps to a deck rail and tilts to clean
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Best overall; asin=B0006HRQN6; for=A shallow 20-inch bath that clamps to a deck rail and tilts to clean
 ::pick name=API Heated Birdbath with Pedestal (20 inch, 150 W); badge=Best freestanding; asin=TBD; for=The same bath on its own pedestal for the middle of a garden
-::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Best value; asin=TBD; for=A 14-inch bath that mounts on a deck post, clamps to a rail or stands on legs
-::pick name=K&H Super Ice Eliminator (80 W); badge=Best de-icer; asin=TBD; for=Drop it into the birdbath you already own
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Best value; asin=B00596ULQS; for=A 14-inch bath that mounts on a deck post, clamps to a rail or stands on legs
+::pick name=K&H Super Ice Eliminator (80 W); badge=Best de-icer; asin=B000CLYXAK; for=Drop it into the birdbath you already own
 
 ## How they compare
 

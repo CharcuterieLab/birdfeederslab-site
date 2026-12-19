@@ -16,11 +16,11 @@ There's no single perfect feeder, because different birds eat in different ways.
 
 ## Quick picks
 
-::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Squirrel-proof, 5.1 lb capacity and a cardinal ring for bigger birds
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=B0007LQ3RQ; for=Squirrel-proof, 5.1 lb capacity and a cardinal ring for bigger birds
 ::pick name=Droll Yankees Classic Tube Feeder with Ring Pull; badge=Best tube; asin=TBD; for=Six ports and a base that pulls off for cleaning without tools
-::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Best hopper; asin=TBD; for=A large-capacity hopper with weight-sensitive perches
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Best seed-and-suet combo; asin=TBD; for=Seed hopper and two suet cages in one feeder
-::pick name=Stokes Select Finch Feeder; badge=Best finch feeder; asin=TBD; for=Tiny ports for nyjer and goldfinches
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Best hopper; asin=B0006HGP7O; for=A large-capacity hopper with weight-sensitive perches
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Best seed-and-suet combo; asin=B003HN81E4; for=Seed hopper and two suet cages in one feeder
+::pick name=Stokes Select Finch Feeder; badge=Best finch feeder; asin=B001TH655C; for=Tiny ports for nyjer and goldfinches
 
 ## The best feeder by type
 

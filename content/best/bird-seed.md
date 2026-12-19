@@ -16,11 +16,11 @@ The seed matters more than the feeder. Good seed brings more species and less wa
 
 ## Quick picks
 
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best overall; asin=TBD; for=Pure black oil sunflower, the seed most feeder birds prefer
-::pick name=Lyric Sunflower Kernels; badge=Best no-mess; asin=TBD; for=Hulled sunflower hearts: no shells, almost no waste
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Best mix; asin=TBD; for=A sunflower-heavy blend for many species at one feeder
-::pick name=Lyric Nyjer Seed; badge=For finches; asin=TBD; for=Tiny, oily seed for goldfinches, siskins and redpolls
-::pick name=Wagner's Safflower Seed; badge=For bully birds and squirrels; asin=TBD; for=Loved by cardinals, mostly ignored by grackles, starlings and many squirrels
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best overall; asin=B0031020WC; for=Pure black oil sunflower, the seed most feeder birds prefer
+::pick name=Lyric Sunflower Kernels; badge=Best no-mess; asin=B001D0WDC4; for=Hulled sunflower hearts: no shells, almost no waste
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Best mix; asin=B004477ASK; for=A sunflower-heavy blend for many species at one feeder
+::pick name=Lyric Nyjer Seed; badge=For finches; asin=B000BPNN3U; for=Tiny, oily seed for goldfinches, siskins and redpolls
+::pick name=Wagner's Safflower Seed; badge=For bully birds and squirrels; asin=B004477AOO; for=Loved by cardinals, mostly ignored by grackles, starlings and many squirrels
 
 ## How they compare
 
