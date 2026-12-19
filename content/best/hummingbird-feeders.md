@@ -16,10 +16,10 @@ A hummingbird feeder gets cleaned every few days all summer, so the best one is 
 
 ## Quick picks
 
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=A saucer that comes apart in seconds, with a built-in ant moat and Nectar-Guard tips against bees and wasps
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Best budget; asin=TBD; for=A classic glass bottle with a wide mouth, four ports, bee guards and an ant moat
-::pick name=First Nature 32 oz Hummingbird Feeder; badge=Best for busy yards; asin=TBD; for=Ten ports and a wide-mouth jar with a two-part base that comes apart for cleaning
-::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Best window feeder; asin=TBD; for=Suction-cup mount, hinged lid and a detachable ant moat for close-up viewing
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=B000CSH7VA; for=A saucer that comes apart in seconds, with a built-in ant moat and Nectar-Guard tips against bees and wasps
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Best budget; asin=B00GSQ6HXO; for=A classic glass bottle with a wide mouth, four ports, bee guards and an ant moat
+::pick name=First Nature 32 oz Hummingbird Feeder; badge=Best for busy yards; asin=B003R2SKIC; for=Ten ports and a wide-mouth jar with a two-part base that comes apart for cleaning
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Best window feeder; asin=B003E5X9GK; for=Suction-cup mount, hinged lid and a detachable ant moat for close-up viewing
 ::pick name=Songbird Essentials Ant Moat (9 oz); badge=Best add-on ant moat; asin=TBD; for=Hangs above any feeder; fill with water to stop ants
 
 ## How they compare

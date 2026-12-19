@@ -16,8 +16,8 @@ Suet brings woodpeckers, nuthatches, chickadees and wrens to your yard in winter
 
 ## Quick picks
 
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=A cedar tail prop that lets woodpeckers feed the way they do on a tree
-::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled plastic lumber that won't rot, crack or peel
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=B00677LZ1S; for=A cedar tail prop that lets woodpeckers feed the way they do on a tree
+::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=B001QEUEYG; for=Recycled plastic lumber that won't rot, crack or peel
 ::pick name=Birds Choice Pileated Two-Cake Tail-Prop Suet Feeder; badge=For big woodpeckers; asin=TBD; for=Two cakes and a long tail prop for pileated woodpeckers and flickers
 ::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Birds must cling underneath, which starlings and grackles avoid
 ::pick name=Brome Squirrel Buster Suet; badge=Stops squirrels; asin=TBD; for=A weight-activated cage that closes off the suet

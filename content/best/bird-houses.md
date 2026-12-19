@@ -16,9 +16,9 @@ Most birdhouses for sale are decorations. A nest box that birds will actually ra
 
 ## Quick picks
 
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Best value for bluebirds; asin=TBD; for=Cedar box with a front clean-out door and both 1 1/2-in and 1 9/16-in hole guards
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Best value for bluebirds; asin=B01N7G02XH; for=Cedar box with a front clean-out door and both 1 1/2-in and 1 9/16-in hole guards
 ::pick name=Coveside Basic Eastern Bluebird Trail Box; badge=Best made in USA; asin=TBD; for=Thick 3/4-in eastern white pine with an overhanging roof and a 1 1/2-in hole
-::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Best for western and mountain bluebirds; asin=TBD; for=The larger hole western and mountain bluebirds need, on a 5 x 5 in floor
+::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Best for western and mountain bluebirds; asin=B000HI7M4M; for=The larger hole western and mountain bluebirds need, on a 5 x 5 in floor
 ::pick name=Songbird Essentials Red Cedar Chickadee House; badge=Best for chickadees; asin=TBD; for=A 1 1/8-in hole that keeps house sparrows out, with a side clean-out
 ::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Best recycled plastic; asin=TBD; for=Won't rot or split; one side for viewing, one for cleaning
 ::pick name=PMCA Adjustable Pole Guard A; badge=Best predator guard; asin=TBD; for=A 2-ft, 8-in aluminum stovepipe-style guard for the pole

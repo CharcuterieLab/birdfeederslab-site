@@ -16,10 +16,10 @@ A camera feeder turns your phone into a window on the feeder: a notification whe
 
 ## Quick picks
 
-::pick name=Birdbuddy Home; badge=Best overall; asin=TBD; for=The most polished app, dual solar panels and the biggest Birdbuddy seed hopper
-::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=Best with no subscription; asin=TBD; for=A second portrait lens and AI bird ID included for life on this version
-::pick name=Birdfy Feeder 2 Duo; badge=Best premium; asin=TBD; for=Two camera units covering three angles, for people who want everything
-::pick name=Birdbuddy Nook (Solar); badge=Best budget; asin=TBD; for=The same 2K camera in a smaller, cheaper feeder
+::pick name=Birdbuddy Home; badge=Best overall; asin=B0G2GKJD5H; for=The most polished app, dual solar panels and the biggest Birdbuddy seed hopper
+::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=Best with no subscription; asin=B0FKHB6646; for=A second portrait lens and AI bird ID included for life on this version
+::pick name=Birdfy Feeder 2 Duo; badge=Best premium; asin=B0DJ6RQZGH; for=Two camera units covering three angles, for people who want everything
+::pick name=Birdbuddy Nook (Solar); badge=Best budget; asin=B0GXZN4WT1; for=The same 2K camera in a smaller, cheaper feeder
 ::pick name=Wasserstein Bird Feeder Camera Case; badge=Use your own camera; asin=TBD; for=Turns a Ring or Blink camera you already own into a feeder cam, with no AI
 
 ## How they compare
