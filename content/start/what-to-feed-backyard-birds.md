@@ -62,6 +62,14 @@ That setup feeds most of the birds in the chart above.
 
 Full list: [what not to feed birds](/start/what-not-to-feed-birds/).
 
+## What to buy
+
+Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=No-mess; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Questions
 
 ### What is the best food to attract the most birds?

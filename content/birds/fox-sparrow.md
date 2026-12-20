@@ -60,6 +60,13 @@ They breed in Alaska, across northern Canada and in western mountains. In winter
 
 A winter visitor in [British Columbia](/provinces/british-columbia/), [New Jersey](/states/new-jersey/), [Oregon](/states/oregon/), [Rhode Island](/states/rhode-island/) and [Washington](/states/washington/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### When do fox sparrows come to feeders?

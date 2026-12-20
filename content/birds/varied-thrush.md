@@ -55,6 +55,14 @@ They breed in mature, damp conifer forests from Alaska through British Columbia 
 
 A winter visitor in [Alaska](/states/alaska/), [British Columbia](/provinces/british-columbia/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### Is the orange and black bird under my feeder a robin?

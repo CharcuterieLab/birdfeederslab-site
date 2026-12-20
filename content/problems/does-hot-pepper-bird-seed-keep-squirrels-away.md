@@ -53,6 +53,13 @@ Hot pepper products make the most sense as **one layer** of a setup:
 - **Wear gloves** when handling coated seed, and wash your hands before touching your face.
 - **Watch your birds.** If visits drop after switching, the product may be too hot for your flock.
 
+## What to buy
+
+Alternatives to hot pepper seed, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Is hot pepper bird seed cruel to squirrels?

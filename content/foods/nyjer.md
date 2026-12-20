@@ -78,6 +78,13 @@ Fill a finch feeder **partway** so seed doesn't sit for weeks. Socks hold moistu
 - Keep it **sealed, cool and dry**. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 - Throw out seed that smells musty or looks dull and dusty.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Questions
 
 ### Will nyjer seed grow in my yard?

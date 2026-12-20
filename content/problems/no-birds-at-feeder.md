@@ -66,6 +66,13 @@ See [how to attract birds to your yard](/start/how-to-attract-birds-to-your-yard
 
 Look at your yard from a bird's point of view. Yards with native plants, shrubs, trees and water draw more birds than bare lawns. A birdbath alone can bring in birds that later find the feeder.
 
+## What to buy
+
+A simple setup that brings birds back, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed most birds eat; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### How long does it take birds to find a new feeder?

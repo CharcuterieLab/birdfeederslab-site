@@ -54,6 +54,13 @@ Flickers excavate nest holes in dead or soft trees, and they'll use a **nest box
 
 A common feeder bird in [Alabama](/states/alabama/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Mexico](/states/new-mexico/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Why is a woodpecker feeding on my lawn?

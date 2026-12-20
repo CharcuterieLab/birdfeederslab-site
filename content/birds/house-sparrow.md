@@ -55,6 +55,13 @@ See [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/) fo
 
 A common feeder bird in [Alberta](/provinces/alberta/), [Hawaii](/states/hawaii/), [Manitoba](/provinces/manitoba/), [Oklahoma](/states/oklahoma/), [Saskatchewan](/provinces/saskatchewan/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Questions
 
 ### Are house sparrows real sparrows?

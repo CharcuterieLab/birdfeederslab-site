@@ -77,6 +77,13 @@ When those aren't problems, black oil sunflower attracts more species.
 
 Store it like any seed: **sealed, cool and dry**, in a metal can. Throw out anything musty or clumped. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper for it; asin=TBD; for=Weight-activated perch bar on a classic hopper
+
 ## Questions
 
 ### Do goldfinches eat safflower?

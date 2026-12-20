@@ -48,6 +48,12 @@ They breed in shrubby areas at the edge of the tundra across Alaska and northern
 
 A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### When do American tree sparrows arrive?

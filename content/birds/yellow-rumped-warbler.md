@@ -56,6 +56,13 @@ They breed in conifer forests across Canada, Alaska, the northern US and western
 
 A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [Nevada](/states/nevada/), [New Jersey](/states/new-jersey/), [New Mexico](/states/new-mexico/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Do warblers come to bird feeders?

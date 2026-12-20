@@ -65,6 +65,13 @@ For the rest of the checklist, see [what makes a good birdhouse](/nest-boxes/how
 
 Habitat matters as much as the hole: a bluebird box in the woods will draw wrens, not bluebirds. See [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/).
 
+## What to buy
+
+Bluebird boxes with the right hole size. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=1 1/2-inch hole; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=1 9/16-inch hole; asin=TBD; for=Cedar box with a 1 9/16-inch hole for western and mountain bluebirds
+
 ## Questions
 
 ### What size hole is best for a birdhouse?

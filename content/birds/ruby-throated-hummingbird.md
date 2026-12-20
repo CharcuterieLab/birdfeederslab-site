@@ -70,6 +70,13 @@ Females build a tiny cup of plant down bound with spider silk on a small branch,
 
 A spring and summer visitor in [Alabama](/states/alabama/), [Alberta](/provinces/alberta/), [Arkansas](/states/arkansas/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Carolina](/states/south-carolina/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### Is it a male or female ruby-throated hummingbird?

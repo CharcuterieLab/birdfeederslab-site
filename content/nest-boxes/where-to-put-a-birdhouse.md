@@ -61,6 +61,13 @@ A useful trick: tree swallows and bluebirds will nest near each other while driv
 - **Avoid areas treated with pesticides or herbicides,** NestWatch advises; nestlings are raised on insects.
 - **Avoid brush piles** right next to the box, which give snakes and cats cover.
 
+## What to buy
+
+Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### How high should a birdhouse be?

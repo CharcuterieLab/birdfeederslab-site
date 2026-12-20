@@ -63,6 +63,14 @@ Wondering about metal in winter? Bird feet don't stick to cold metal; see [can b
 
 Squirrels aren't the only raiders. For bigger animals, see [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) and [bears](/problems/bears-and-bird-feeders/). The full plan: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
+## What to buy
+
+Our research-based squirrel-proof picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
+::pick name=Droll Yankees Yankee Flipper; badge=Spinning perch; asin=TBD; for=Motorized perch ring spins squirrels off
+
 ## Questions
 
 ### Do squirrel-proof feeders really work?

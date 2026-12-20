@@ -54,6 +54,12 @@ They breed across most of the US and southern Canada and winter in the southern 
 
 A spring and summer visitor in [Alberta](/provinces/alberta/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Manitoba](/provinces/manitoba/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/) and [Saskatchewan](/provinces/saskatchewan/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### Do house wrens eat bird seed?

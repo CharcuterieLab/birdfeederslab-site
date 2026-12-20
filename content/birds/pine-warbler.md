@@ -54,6 +54,14 @@ Year-round in pine forests across the Southeast, from Texas to Virginia and Flor
 
 A winter visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/) and [South Carolina](/states/south-carolina/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Do warblers eat bird seed?

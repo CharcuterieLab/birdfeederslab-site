@@ -71,6 +71,14 @@ Wet seed sprouts and molds on a solid tray within days. Full steps: [how to clea
 
 A platform draws more species; a [hopper](/feeders/hopper-feeders/) keeps seed drier and needs less cleaning. Many yards use a hopper for daily feeding and a small tray for treats.
 
+## What to buy
+
+Our research-based picks for tray feeding. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Tray mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window tray; asin=TBD; for=Suction-cup window feeder for close views
+
 ## Questions
 
 ### What birds use platform feeders?

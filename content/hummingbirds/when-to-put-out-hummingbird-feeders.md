@@ -65,6 +65,13 @@ Putting a feeder out too early doesn't hurt anything except a little sugar. The 
 4. **Plant early bloomers.** Red columbine and trumpet honeysuckle flower early. See [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 5. **Bear country:** in places where bears wake up in spring, check your state's rules first; some ask you to bring nectar feeders in at night or wait. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
+## What to buy
+
+Have a feeder ready before they arrive. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### What month should I put out my hummingbird feeder?

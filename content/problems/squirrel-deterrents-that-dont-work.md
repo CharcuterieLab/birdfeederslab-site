@@ -58,6 +58,14 @@ Nebraska Extension notes that hungry squirrels find ways into feeders designed t
 
 The full plan: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/) and [the 5-7-9 rule](/problems/5-7-9-rule-squirrels/).
 
+## What to buy
+
+What does work, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Questions
 
 ### Is Vaseline on a bird feeder pole safe?

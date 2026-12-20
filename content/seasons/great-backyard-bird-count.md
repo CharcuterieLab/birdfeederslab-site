@@ -44,6 +44,13 @@ If you already use eBird or Merlin, any lists you submit during the four days co
 
 Use January to learn your regular visitors so counting is easy. See [feeding birds in January](/seasons/feeding-birds-in-january/) for what to put out.
 
+## What to buy
+
+Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
+::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+
 ## Questions
 
 ### Do I need to register for the GBBC?

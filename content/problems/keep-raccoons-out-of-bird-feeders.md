@@ -43,6 +43,13 @@ A stovepipe baffle stops raccoons too: [homemade squirrel baffle](/diy/homemade-
 
 Raccoons can carry rabies and roundworm. Never hand-feed or corner one, and wear gloves when cleaning up droppings.
 
+## What to buy
+
+Gear that keeps raccoons off the pole, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Will a squirrel baffle stop raccoons?

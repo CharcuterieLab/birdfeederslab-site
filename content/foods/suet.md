@@ -80,6 +80,13 @@ Homemade suet is easy and cheap; see the [homemade suet recipe](/diy/homemade-su
 
 **Never use bacon grease.** Cornell says bacon contains nitrosamines, which form at high frying temperatures and can cause cancer, and the risk outweighs the fact that birds will eat it.
 
+## What to buy
+
+Our research-based suet feeder picks. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+
 ## Questions
 
 ### When should I put out suet?

@@ -50,6 +50,14 @@ FeederWatch recommends replacing birdbath water every couple of days and scrubbi
 
 Drinking and bathing in winter: [American goldfinches](/birds/american-goldfinch/), house finches, chickadees, [cardinals](/birds/northern-cardinal/), jays, [robins](/birds/american-robin/), bluebirds, starlings and [Carolina wrens](/birds/carolina-wren/).
 
+## What to buy
+
+Our research-based heated birdbath picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Best overall; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Best value; asin=TBD; for=Heated birdbath that mounts three ways
+::pick name=K&H Super Ice Eliminator (80 W); badge=De-icer; asin=TBD; for=Drop-in de-icer for a birdbath you already own
+
 ## Questions
 
 ### Do birds really need water in winter?

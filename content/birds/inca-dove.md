@@ -53,6 +53,12 @@ Year-round in towns, farms and parks of southern Arizona, southern New Mexico, T
 
 A common feeder bird in [Arizona](/states/arizona/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### What bird says no hope?

@@ -56,6 +56,14 @@ Red-breasted nuthatches excavate nest holes in soft dead wood and smear sticky *
 
 A common feeder bird in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Oregon](/states/oregon/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/), [Washington](/states/washington/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). A winter visitor in [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [Utah](/states/utah/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### What's the difference between red-breasted and white-breasted nuthatches?

@@ -48,6 +48,13 @@ const slugify = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a
 const abs = (p) => site.url + p;
 // Amazon: links and buttons only render once site.amazonTag is set AND the product has a real ASIN.
 const ASIN_RE = /^[A-Z0-9]{10}$/;
+// One ASIN per product name: a ::pick with asin=TBD takes the ASIN given for the same product on any other page.
+const ASIN_BY_NAME = (() => {
+  const m = new Map();
+  const walk = (d) => { for (const f of fs.readdirSync(d, { withFileTypes: true })) { const fp = path.join(d, f.name); if (f.isDirectory()) walk(fp); else if (f.name.endsWith('.md')) for (const [, n, a] of fs.readFileSync(fp, 'utf8').matchAll(/^::pick\s+name=([^;]+);.*?asin=([A-Z0-9]{10})\b/gm)) if (!m.has(n.trim())) m.set(n.trim(), a); } };
+  walk(path.join(ROOT, 'content'));
+  return m;
+})();
 const amazonUrl = (asin) => (site.amazonTag && ASIN_RE.test(asin || '') ? `https://www.amazon.com/dp/${asin}?tag=${encodeURIComponent(site.amazonTag)}` : '');
 const fmtDate = (d) => {
   if (!d) return '';
@@ -153,6 +160,7 @@ function markdown(src) {
         const k = part.indexOf('=');
         if (k > 0) o[part.slice(0, k).trim()] = part.slice(k + 1).trim();
       }
+      if (!ASIN_RE.test(o.asin || '') && ASIN_BY_NAME.has(o.name || '')) o.asin = ASIN_BY_NAME.get(o.name);
       const u = amazonUrl(o.asin);
       out.push(`<div class="pick"${ASIN_RE.test(o.asin || '') ? '' : ' data-asin-missing="1"'}>${o.badge ? `<span class="pick-badge">${esc(o.badge)}</span>` : ''}<div class="pick-main"><strong class="pick-name">${esc(o.name || '')}</strong>${o.for ? `<span class="pick-for">${inline(o.for)}</span>` : ''}</div>${u ? `<a class="btn btn-orange pick-btn" href="${u}" rel="sponsored nofollow noopener" target="_blank">Check price on Amazon</a>` : ''}</div>`);
       continue;

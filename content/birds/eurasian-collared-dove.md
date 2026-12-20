@@ -53,6 +53,13 @@ They're native to Asia and spread across Europe in the 1900s. A few dozen escape
 
 A common feeder bird in [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Louisiana](/states/louisiana/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [North Dakota](/states/north-dakota/), [Oklahoma](/states/oklahoma/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Safflower Seed; badge=If doves take over; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Brome Squirrel Buster Plus; badge=Tube that limits doves; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### How can I tell a collared-dove from a mourning dove?

@@ -50,6 +50,13 @@ They breed on alpine tundra, cliffs and snowfields in the western mountains, Ala
 
 A winter visitor in [Colorado](/states/colorado/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### What are the pink-and-brown finches at my mountain feeder?

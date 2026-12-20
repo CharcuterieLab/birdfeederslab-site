@@ -70,6 +70,12 @@ Cornell advises against millet if **cowbirds, blackbirds or house sparrows** are
 
 Millet keeps well **sealed, cool and dry**. Watch for insects such as [Indian meal moths](/problems/bugs-in-bird-seed/), which like grain, and see [how to store bird seed](/foods/how-to-store-bird-seed/).
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet-based mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### Do cardinals eat millet?

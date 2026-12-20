@@ -65,6 +65,13 @@ See [the best hummingbird feeders](/best/hummingbird-feeders/) for options that 
 
 Empty and rinse any [ant moat](/hummingbirds/ants-and-bees-at-hummingbird-feeders/) when you clean the feeder, so it doesn't turn into a mosquito nursery.
 
+## What to buy
+
+Feeders that are easy to clean, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Easiest to clean; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Glass bottle; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### Can I put a hummingbird feeder in the dishwasher?

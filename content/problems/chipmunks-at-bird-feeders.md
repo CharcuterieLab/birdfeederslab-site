@@ -42,6 +42,13 @@ Chipmunks and mice can draw snakes too; see [do bird feeders attract snakes?](/p
 
 Live-trapping and relocating chipmunks is stressful for them, often illegal without a permit and rarely helps because others move in. Removing the food source works better.
 
+## What to buy
+
+Less spilled seed means fewer chipmunks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### Do chipmunks eat bird seed?

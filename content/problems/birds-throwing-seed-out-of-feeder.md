@@ -34,6 +34,13 @@ If your feeder is empty by noon and the ground below is covered in seed, your bi
 
 Some spilled seed isn't all bad. [Juncos](/birds/dark-eyed-junco/), [mourning doves](/birds/mourning-dove/), [song sparrows](/birds/song-sparrow/) and towhees prefer to feed on the ground and will clean up millet and sunflower bits. Just keep the area clean so seed doesn't pile up and attract [rats](/problems/rats-under-bird-feeders/) or mold.
 
+## What to buy
+
+Seed birds don't toss, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### Do birds waste a lot of seed?

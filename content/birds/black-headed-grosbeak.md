@@ -55,6 +55,13 @@ They breed from southern British Columbia across the western US to the western G
 
 A spring and summer visitor in [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### When do black-headed grosbeaks arrive?

@@ -55,6 +55,14 @@ Year-round in California, Arizona, New Mexico, Texas and much of Mexico. They al
 
 A common feeder bird in [Arizona](/states/arizona/), [California](/states/california/), [Idaho](/states/idaho/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders](/best/bird-feeders/).
+
+::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### What's the difference between lesser and American goldfinches?

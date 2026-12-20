@@ -54,6 +54,13 @@ Year-round across most of the US, especially the South, and into Mexico. They've
 
 A common feeder bird in [Arkansas](/states/arkansas/), [Florida](/states/florida/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+
 ## Questions
 
 ### Why does a mockingbird sing at night?

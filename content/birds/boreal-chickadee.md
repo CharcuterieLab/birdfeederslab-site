@@ -50,6 +50,14 @@ Year-round across the boreal forest of Alaska and Canada, and in the far norther
 
 A common feeder bird in [Alaska](/states/alaska/) and [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### What chickadee has a brown cap?

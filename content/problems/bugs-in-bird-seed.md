@@ -44,6 +44,13 @@ See [how to store bird seed](/foods/how-to-store-bird-seed/) for more.
 - Use **pheromone moth traps** to catch the adult males and monitor the problem.
 - Store pantry foods in sealed containers.
 
+## What to buy
+
+Seed without cheap filler, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Why are there moths in my bird seed?

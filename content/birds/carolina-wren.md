@@ -63,6 +63,13 @@ A box with a 1 1/2-inch hole suits them; see the [birdhouse hole size chart](/ne
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Do Carolina wrens eat bird seed?

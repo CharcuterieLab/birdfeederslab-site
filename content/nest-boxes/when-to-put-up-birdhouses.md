@@ -46,6 +46,13 @@ Usually not. Bluebirds can raise up to three broods a year in the South, and Cle
 
 Yes. Boxes for year-round birds can stay up through winter, Purdue Extension says, and chickadees, bluebirds and wrens may [roost in them on cold nights](/seasons/roosting-boxes/). Alabama Extension even suggests leaving the last brood's nesting material in bluebird boxes over winter for insulation, then cleaning and repairing the boxes in February.
 
+## What to buy
+
+Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
+
 ## Questions
 
 ### What month should I put up a birdhouse?

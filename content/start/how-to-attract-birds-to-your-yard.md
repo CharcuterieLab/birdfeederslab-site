@@ -66,6 +66,14 @@ Start with the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [whe
 
 [Clean feeders](/start/how-to-clean-a-bird-feeder/) every week or two and keep them filled. Birds learn reliable food sources.
 
+## What to buy
+
+A simple setup, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+
 ## Questions
 
 ### How long does it take to attract birds?

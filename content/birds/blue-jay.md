@@ -58,6 +58,13 @@ Across eastern and central North America, from southern Canada to the Gulf Coast
 
 A common feeder bird in [Alabama](/states/alabama/), [Alberta](/provinces/alberta/), [Arkansas](/states/arkansas/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Carolina](/states/south-carolina/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders](/best/bird-feeders/).
+
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### Are blue jays bad for other birds?

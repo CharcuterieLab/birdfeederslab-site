@@ -53,6 +53,13 @@ Year-round in open conifer forests of the Rocky Mountains, Great Basin ranges, S
 
 A common feeder bird in [Montana](/states/montana/) and [Wyoming](/states/wyoming/). A winter visitor in [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### How can I tell a Cassin's finch from a house finch?

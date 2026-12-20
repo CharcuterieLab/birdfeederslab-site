@@ -52,6 +52,13 @@ Pole baffles stop animals **climbing up**. Flying squirrels **glide in from abov
 
 Many feeder owners decide the seed is a fair price. Flying squirrels are gentle, rarely seen and fun to watch. A light on the feeder and a dark room give you a nightly show.
 
+## What to buy
+
+Feeders that close on heavier animals, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### Are flying squirrels rare?

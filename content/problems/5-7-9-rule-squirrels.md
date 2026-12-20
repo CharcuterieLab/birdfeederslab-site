@@ -68,6 +68,13 @@ Few yards have a perfect spot. If you can't get the distance:
 
 More options: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Does the 5-7-9 rule work?

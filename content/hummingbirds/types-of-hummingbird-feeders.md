@@ -65,6 +65,14 @@ Cornell Lab recommends feeders your hummingbirds empty every day or two, and say
 
 See [the best hummingbird feeders](/best/hummingbird-feeders/) for specific picks.
 
+## What to buy
+
+Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Glass bottle; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window; asin=TBD; for=Window-mount hummingbird feeder
+
 ## Questions
 
 ### Are saucer or bottle hummingbird feeders better?

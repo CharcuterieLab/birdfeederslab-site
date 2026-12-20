@@ -45,6 +45,13 @@ Year-round feeding is fine for birds, as long as feeders stay clean. Studies of 
 - **Persistent hawk or rats:** a short break of one to two weeks helps.
 - **If you keep poultry:** see [bird flu and bird feeders](/problems/bird-flu-and-bird-feeders/).
 
+## What to buy
+
+A simple starter setup. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### Is it too late to put out a bird feeder in winter?

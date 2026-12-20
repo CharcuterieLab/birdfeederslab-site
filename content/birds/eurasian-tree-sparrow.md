@@ -48,6 +48,13 @@ Native to Europe and Asia. In North America, they live year-round mainly in **ea
 
 A common feeder bird in [Missouri](/states/missouri/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Questions
 
 ### Why do Eurasian tree sparrows live only around St. Louis?

@@ -54,6 +54,13 @@ Grackles are **native** and protected under the Migratory Bird Treaty Act. Thoug
 
 A common feeder bird in [Florida](/states/florida/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Questions
 
 ### Are grackles bad birds?

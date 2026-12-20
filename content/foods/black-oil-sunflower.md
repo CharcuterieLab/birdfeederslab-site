@@ -91,6 +91,13 @@ Fill feeders with what your birds empty in a few days. In-shell seed stays fresh
 - **Using salted or roasted snack seeds.** Offer only raw, unsalted seed.
 - **Putting it out with no squirrel plan.** It disappears fast.
 
+## What to buy
+
+Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Brome Squirrel Buster Plus; badge=Feeder for it; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Is black oil sunflower better than a seed mix?

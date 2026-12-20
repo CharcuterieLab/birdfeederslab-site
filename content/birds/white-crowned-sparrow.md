@@ -57,6 +57,13 @@ A clear, whistled song that ends in a buzzy trill. Researchers have studied it f
 
 A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### Do white-crowned sparrows come to feeders?

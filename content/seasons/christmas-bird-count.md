@@ -46,6 +46,13 @@ If your home is **inside a count circle**, you may be able to be a **feeder coun
 
 Get ready by stocking feeders with [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) and millet for ground birds a few days before. See [feeding birds in December](/seasons/feeding-birds-in-december/).
 
+## What to buy
+
+Gear for count day. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
+::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=8x42 binoculars with a wide, bright view
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+
 ## Questions
 
 ### Do I need to be an expert birder?

@@ -54,6 +54,13 @@ They breed in forests across Canada, the northeastern US and the Appalachians, a
 
 A winter visitor in [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/) and [Virginia](/states/virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## Questions
 
 ### What makes rows of holes in my tree?

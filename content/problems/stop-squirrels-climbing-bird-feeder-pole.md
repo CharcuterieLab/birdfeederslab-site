@@ -53,6 +53,13 @@ Petroleum jelly, cooking oil, WD-40 and axle grease do make squirrels slide, at 
 
 The fix is a baffle, which works permanently and harms nothing. More myths: [squirrel deterrents that don't work](/problems/squirrel-deterrents-that-dont-work/).
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Can squirrels climb a metal pole?

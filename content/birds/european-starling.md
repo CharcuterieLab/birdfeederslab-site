@@ -51,6 +51,14 @@ In fall and winter, starlings gather in huge roosts. At dusk, thousands may swir
 
 A common feeder bird in [Prince Edward Island](/provinces/prince-edward-island/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Why do starlings have white spots in winter?

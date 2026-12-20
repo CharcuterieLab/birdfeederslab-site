@@ -67,6 +67,14 @@ Bluebirds start looking in February and March. Have boxes up by February in the 
 - **Offer [mealworms](/foods/mealworms/)** in a dish near the box, especially in cold snaps.
 - **Add a water source** nearby.
 
+## What to buy
+
+Our research-based bluebird house picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Eastern bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Western and mountain; asin=TBD; for=Cedar box with a 1 9/16-inch hole for western and mountain bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### What size hole does a bluebird house need?

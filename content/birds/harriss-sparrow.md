@@ -53,6 +53,13 @@ They breed only in northern Canada along the edge of the tundra. In winter they 
 
 A winter visitor in [Arkansas](/states/arkansas/), [Kansas](/states/kansas/), [Nebraska](/states/nebraska/), [Oklahoma](/states/oklahoma/) and [South Dakota](/states/south-dakota/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### What is the big sparrow with a black bib and pink bill?

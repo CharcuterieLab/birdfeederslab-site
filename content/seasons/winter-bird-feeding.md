@@ -63,6 +63,14 @@ Cold snaps empty feeders fast; see [how often to fill bird feeders](/start/how-o
 
 On the Pacific Coast, in the desert Southwest and along the Gulf Coast, hummingbirds can visit all winter. See [hummingbirds in winter](/hummingbirds/hummingbirds-in-winter/).
 
+## What to buy
+
+Our research-based winter picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### Is it bad to stop feeding birds in winter?

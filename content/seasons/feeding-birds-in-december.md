@@ -49,6 +49,13 @@ Audubon's **Christmas Bird Count** runs each year from mid-December to early Jan
 
 [Project FeederWatch](/seasons/project-feederwatch/), run by the Cornell Lab and Birds Canada, also runs through winter if you'd like to count birds at your own feeders.
 
+## What to buy
+
+Our research-based winter picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### Is December too late to start feeding birds?

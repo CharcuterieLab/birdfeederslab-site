@@ -60,6 +60,13 @@ For hole sizes, placement, tree swallows and [house sparrows](/birds/house-sparr
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Indiana](/states/indiana/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [Vermont](/states/vermont/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### Do bluebirds eat bird seed?

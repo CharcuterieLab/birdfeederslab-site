@@ -46,6 +46,14 @@ Natural, unfinished wood is the simplest choice. If you want the outside painted
 
 A perfect box on a fence post or tree is easy prey. NestWatch recommends mounting small nest boxes on a metal pole with a baffle, away from trees cats can leap from. See [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/) and [keeping predators out](/nest-boxes/keep-predators-out-of-birdhouses/).
 
+## What to buy
+
+Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### Should a birdhouse have a perch?

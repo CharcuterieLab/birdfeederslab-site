@@ -59,6 +59,13 @@ Hulls and spilled seed pile up under feeders and turn moldy, drawing [rodents](/
 - There's visible mold, or droppings on the perches
 - Nectar is cloudy or has black specks
 
+## What to buy
+
+Feeders that come apart for cleaning. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Easy to clean; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## Questions
 
 ### Can I use vinegar instead of bleach?

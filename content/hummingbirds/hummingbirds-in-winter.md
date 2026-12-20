@@ -52,6 +52,13 @@ Where hummingbirds winter regularly, yes: Audubon says year-round feeding is fin
 
 If you start feeding a wintering bird, try to keep going until spring, especially through cold snaps.
 
+## What to buy
+
+A small feeder is easy to swap when it freezes. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Small glass feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## Questions
 
 ### Should I leave my hummingbird feeder up in winter?

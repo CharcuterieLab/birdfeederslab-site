@@ -45,6 +45,13 @@ Peanuts, corn and nyjer are especially prone to mold. [Nyjer](/foods/nyjer/) in 
 - **Store seed** in a cool, dry, sealed metal or plastic container and use it within a few months. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 - Buy **smaller bags** if you don't use seed quickly.
 
+## What to buy
+
+Fresh seed and feeders that drain, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Fresh sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Brome Squirrel Buster Plus; badge=Easy-clean feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Questions
 
 ### Can birds eat seed that got a little wet?

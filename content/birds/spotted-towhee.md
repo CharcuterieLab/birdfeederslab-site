@@ -54,6 +54,13 @@ They live year-round along the Pacific Coast and in much of the Southwest and Gr
 
 A common feeder bird in [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [Utah](/states/utah/) and [Washington](/states/washington/). A winter visitor in [Kansas](/states/kansas/) and [Oklahoma](/states/oklahoma/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### What's the difference between spotted and eastern towhees?

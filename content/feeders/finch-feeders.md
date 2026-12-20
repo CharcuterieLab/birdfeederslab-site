@@ -63,6 +63,14 @@ Stale or wet seed is the main reason finches abandon a feeder.
 - **A base that comes off** for cleaning.
 - **A cheap sock** for trying nyjer before buying a tube.
 
+## What to buy
+
+Our research-based finch feeder picks. See every option in [the best bird feeders](/best/bird-feeders/).
+
+::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Why aren't goldfinches using my finch feeder?

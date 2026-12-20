@@ -54,6 +54,13 @@ Open water is scarce when everything freezes, and birds will flock to it.
 
 Don't use concrete or ceramic baths in freezing weather unless they're rated for it; ice can crack them.
 
+## What to buy
+
+Our research-based birdbath picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Three-way birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+::pick name=K&H Super Ice Eliminator (80 W); badge=De-icer; asin=TBD; for=Drop-in de-icer for a birdbath you already own
+
 ## Questions
 
 ### Do birds use birdbaths in winter?

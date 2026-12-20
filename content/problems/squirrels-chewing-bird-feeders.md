@@ -57,6 +57,14 @@ Replace it, or at least the chewed parts, if:
 
 Many brands sell replacement metal ports, perches and lids, which is cheaper than a new feeder.
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Chew-proof metal feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget metal feeder; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### Can squirrels chew through metal feeders?

@@ -51,6 +51,12 @@ Year-round from southern British Columbia and Washington south through Californi
 
 A common feeder bird in [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### What are the tiny gray birds that arrive in a flock?

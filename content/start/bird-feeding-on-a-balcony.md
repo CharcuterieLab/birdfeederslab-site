@@ -51,6 +51,13 @@ Avoid cheap mixes, millet and cracked corn, which attract pigeons and [house spa
 
 Most common: house finches, goldfinches, chickadees, sparrows, cardinals and nuthatches. Lower floors near trees get the most variety. On high floors, expect fewer species. Pigeons can become a problem; switching to safflower and a small caged feeder helps.
 
+## What to buy
+
+Picks that fit a balcony. See every option in [the best window bird feeders](/best/window-bird-feeders/).
+
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
+::pick name=Lyric Sunflower Kernels; badge=No-mess seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Will birds come to a high-rise balcony?

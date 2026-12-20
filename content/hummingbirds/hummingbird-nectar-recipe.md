@@ -62,6 +62,13 @@ Plain, clear, ready-to-use nectar is fine if you'd rather not mix it. Skip red-c
 
 Orioles, house finches, [downy woodpeckers](/birds/downy-woodpecker/) and even some warblers will drink sugar water if they can perch. That's normal. Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
 
+## What to buy
+
+Feeders for your nectar, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### Can I use tap water for hummingbird nectar?

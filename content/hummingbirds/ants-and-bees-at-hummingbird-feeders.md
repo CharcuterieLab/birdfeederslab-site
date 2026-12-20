@@ -60,6 +60,13 @@ Sticky ports and spilled nectar bring insects back. See [how to clean a hummingb
 
 Orioles, woodpeckers and house finches drinking from the feeder are welcome. So are the occasional moths at night. Bears are a different problem; in bear country, bring nectar feeders in at night or as your state wildlife agency advises. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
+## What to buy
+
+Feeders with built-in pest protection. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Built-in ant moat; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=For orioles too; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+
 ## Questions
 
 ### How do I keep ants out of my hummingbird feeder?

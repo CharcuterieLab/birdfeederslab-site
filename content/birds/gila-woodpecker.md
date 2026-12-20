@@ -57,6 +57,13 @@ Year-round in the Sonoran Desert of southern Arizona, southeastern California, a
 
 A common feeder bird in [Arizona](/states/arizona/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable suet feeder; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
+
 ## Questions
 
 ### Why is a woodpecker drinking from my hummingbird feeder?

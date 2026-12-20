@@ -76,6 +76,12 @@ Some people give squirrels their own peanuts; see [feeding squirrels away from b
 - **Cost:** $$ to $$$ per pound.
 - **Waste:** low, but in-shell peanuts leave shells, and jays carry many away to bury.
 
+## What to buy
+
+A feeder for peanut-eating birds. See every option in [the best bird feeders](/best/bird-feeders/).
+
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+
 ## Questions
 
 ### Are roasted peanuts OK for birds?

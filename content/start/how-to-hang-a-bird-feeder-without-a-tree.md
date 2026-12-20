@@ -61,6 +61,13 @@ A ready-made pole system with a base, several arms, a seed tray and sometimes a 
 
 Wherever you hang it, follow [where to put a bird feeder](/start/where-to-put-a-bird-feeder/): about 5 feet up, about 10 feet from shrubs and jump-off points, and either within 3 feet or more than 30 feet from windows.
 
+## What to buy
+
+Our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
+
 ## Questions
 
 ### How do I keep squirrels off a feeder pole?

@@ -45,6 +45,13 @@ Rodenticides don't stop at rats. Hawks, owls, foxes, cats and dogs that eat pois
 
 Rodent droppings can carry diseases. Wear gloves when cleaning under feeders, wet down droppings before sweeping, and wash your hands well.
 
+## What to buy
+
+Less spilled seed means fewer rats. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### Do bird feeders attract rats?

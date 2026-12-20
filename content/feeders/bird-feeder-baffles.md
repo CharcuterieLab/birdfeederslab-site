@@ -58,6 +58,12 @@ A baffle only stops climbing. If a squirrel can jump to the feeder from a tree, 
 
 Still losing? See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/) and [the best squirrel baffles](/best/squirrel-baffles/).
 
+## What to buy
+
+Our research-based baffle pick. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### What is the best squirrel baffle?

@@ -51,6 +51,12 @@ Creepers build a hammock-shaped nest **behind a loose flap of bark** on a dead o
 
 They breed in mature forests across Canada, the northern US and western mountains, and spread across most of the US in winter, wherever there are large trees.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### Why is it so hard to see a brown creeper?

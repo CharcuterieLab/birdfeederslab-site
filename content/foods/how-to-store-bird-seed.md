@@ -74,6 +74,13 @@ The most common seed pest is the **Indian meal moth**, a small moth with copper-
 
 Clean feeders matter as much as clean seed: see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
+## What to buy
+
+Seed that keeps well. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Questions
 
 ### Can I store bird seed in the garage?

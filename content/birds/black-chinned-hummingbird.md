@@ -70,6 +70,13 @@ The nest is a small cup of plant down bound with spider and insect silk that str
 
 A spring and summer visitor in [Arizona](/states/arizona/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Texas](/states/texas/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### How do you tell a black-chinned from a ruby-throated hummingbird?

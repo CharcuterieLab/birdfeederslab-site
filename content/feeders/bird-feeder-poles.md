@@ -57,6 +57,12 @@ More placement tips: [where to put a bird feeder](/start/where-to-put-a-bird-fee
 5. **Add a seed tray** to catch spills and keep the ground cleaner.
 6. **Watch for a few days** to see whether squirrels find a route, then adjust.
 
+## What to buy
+
+Add a baffle to any pole. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Questions
 
 ### How tall should a bird feeder pole be?

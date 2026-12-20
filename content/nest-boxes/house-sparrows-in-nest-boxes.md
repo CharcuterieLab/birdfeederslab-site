@@ -42,6 +42,13 @@ NestWatch admits a completely sparrow-proof nest box doesn't exist. What works b
 
 Starlings are bigger, so hole size does almost all the work. Purdue Extension says holes 1 1/2 inches or smaller keep starlings out. The 1 9/16-inch hole used for western and mountain bluebirds excludes almost all of them. If squirrels or woodpeckers chew the hole bigger, fix it with a metal hole guard.
 
+## What to buy
+
+A box with a guard, from our research-based picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### How do I stop house sparrows from using my birdhouse?

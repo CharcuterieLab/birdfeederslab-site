@@ -60,6 +60,12 @@ Don't put boxes next to brush piles, NestWatch advises, and keep tall grass and 
 
 If a predator raids a box, it will likely come back. Add a baffle or Noel guard before the next nesting, or move the box. Clean out the box once you're sure the nest is no longer active.
 
+## What to buy
+
+Our research-based predator guard pick. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Questions
 
 ### How do I keep raccoons out of my birdhouse?

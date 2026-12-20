@@ -78,6 +78,13 @@ Offer only what birds will eat in **a day or two**, Cornell recommends. Without 
 - **Using hearts to fix a house sparrow problem.** Sparrows love them.
 - **Buying "no-mess" blends** without checking for millet and corn fillers.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Brome Squirrel Buster Mini; badge=Feeder for it; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+
 ## Questions
 
 ### Are sunflower hearts worth the extra cost?

@@ -56,6 +56,13 @@ Cornell cautions that homemade cakes with corn and peanuts can grow harmful bact
 
 Look for cakes labeled no-melt or dough, with **rendered beef suet** high on the ingredient list. Plug and nugget forms are easy to serve in small amounts.
 
+## What to buy
+
+Our research-based suet feeder picks. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
+
 ## Questions
 
 ### Does no-melt suet really not melt?

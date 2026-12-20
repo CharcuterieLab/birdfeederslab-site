@@ -80,6 +80,14 @@ For mixes, see [bird seed mixes](/foods/bird-seed-mixes/), and for brands, [the 
 
 The core study was done in Maryland, and the authors expected preferences to be similar nationwide. One known exception: in the West, Cornell found [Steller's jays](/birds/stellers-jay/), [curve-billed thrashers](/birds/curve-billed-thrasher/) and [Gambel's quail](/birds/gambels-quail/) preferred milo to sunflower. Western feeders may get more use from milo than eastern ones.
 
+## What to buy
+
+Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+
 ## Questions
 
 ### What bird seed attracts the most birds?

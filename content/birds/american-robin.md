@@ -57,6 +57,13 @@ See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting she
 
 A common feeder bird in [Delaware](/states/delaware/). A winter visitor in [Texas](/states/texas/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Michigan](/states/michigan/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+
 ## Questions
 
 ### Do robins eat bird seed?

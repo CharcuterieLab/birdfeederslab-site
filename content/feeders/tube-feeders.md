@@ -70,6 +70,14 @@ Step-by-step: [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 For specific models, see the [best bird feeders](/best/bird-feeders/).
 
+## What to buy
+
+Our research-based tube feeder picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget tube; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Stokes Select Finch Feeder; badge=For finches; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Questions
 
 ### What birds eat from tube feeders?

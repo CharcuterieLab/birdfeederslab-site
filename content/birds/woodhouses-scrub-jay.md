@@ -53,6 +53,13 @@ Year-round from southeastern Oregon, Idaho and Wyoming south through Nevada, Uta
 
 A common feeder bird in [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders](/best/bird-feeders/).
+
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### What's the blue jay without a crest in the Southwest?

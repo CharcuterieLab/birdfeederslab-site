@@ -50,6 +50,13 @@ They breed in the Sonoran and Mojave deserts of Southern California, southern Ne
 
 A common feeder bird in [Arizona](/states/arizona/). A spring and summer visitor in [Nevada](/states/nevada/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### What hummingbird has a purple head?

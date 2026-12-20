@@ -67,6 +67,14 @@ The right feeder with the wrong seed still won't work. See [the bird seed chart]
 
 For specific models of each type, see the [best bird feeders](/best/bird-feeders/).
 
+## What to buy
+
+One feeder of each main type, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### What feeder attracts the most birds?

@@ -71,6 +71,13 @@ Anna's hummingbirds nest early, often in winter and early spring. The female bui
 
 A common feeder bird in [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Nevada](/states/nevada/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### Do Anna's hummingbirds migrate?

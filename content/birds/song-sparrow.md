@@ -61,6 +61,13 @@ Song sparrows breed across most of Canada and the northern and western US. They 
 
 A common feeder bird in [British Columbia](/provinces/british-columbia/), [Nova Scotia](/provinces/nova-scotia/), [Oregon](/states/oregon/), [Prince Edward Island](/provinces/prince-edward-island/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### Do song sparrows sing in winter?

@@ -53,6 +53,13 @@ Southern Arizona, New Mexico and west Texas have the most species. Audubon lists
 
 Females and young birds are hard to tell apart, even for experts. Location and season narrow it down a lot. The Merlin app and your [state or province page](/states/) help too.
 
+## What to buy
+
+Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### What hummingbird is most common in the US?

@@ -70,6 +70,13 @@ Want to watch from closer still? See [bird feeders with cameras](/best/bird-feed
 
 Mount the feeder well away from ledges, railings and gutters squirrels can jump from. If they still reach it, see [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
+## What to buy
+
+Our research-based window feeder picks. See every option in [the best window bird feeders](/best/window-bird-feeders/).
+
+::pick name=Nature's Hangout Window Bird Feeder; badge=Best window feeder; asin=TBD; for=Suction-cup window feeder for close views
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=For hummingbirds; asin=TBD; for=Window-mount hummingbird feeder
+
 ## Questions
 
 ### Do window feeders cause birds to hit windows?

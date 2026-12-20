@@ -41,6 +41,14 @@ A brush pile, a stand of evergreens or a [roosting box](/seasons/roosting-boxes/
 
 For a normal week, see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/).
 
+## What to buy
+
+Stock up before the storm. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+
 ## Questions
 
 ### Do birds really eat more before a storm?

@@ -55,6 +55,12 @@ Year-round in the deserts of Arizona, southern Nevada, southern Utah, southeaste
 
 A common feeder bird in [Arizona](/states/arizona/), [Nevada](/states/nevada/) and [New Mexico](/states/new-mexico/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### Why do quail walk instead of fly?

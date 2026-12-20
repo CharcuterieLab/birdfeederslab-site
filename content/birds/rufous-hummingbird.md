@@ -68,6 +68,13 @@ Nectar from flowers such as currants, penstemons, paintbrush and columbines, sug
 
 A winter visitor in [Alabama](/states/alabama/), [Louisiana](/states/louisiana/) and [Mississippi](/states/mississippi/). A spring and summer visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Questions
 
 ### Is an orange hummingbird a rufous?

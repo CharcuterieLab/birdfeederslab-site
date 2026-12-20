@@ -51,6 +51,12 @@ Year-round in desert scrub and towns from southern Arizona and New Mexico to wes
 
 A common feeder bird in [Arizona](/states/arizona/) and [New Mexico](/states/new-mexico/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### What bird makes a wolf-whistle sound in the desert?

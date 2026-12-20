@@ -57,6 +57,13 @@ The song is a fast, dry, **mechanical trill** on one pitch, easy to confuse with
 
 A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Arkansas](/states/arkansas/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/) and [Virginia](/states/virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Questions
 
 ### Do chipping sparrows come to feeders?

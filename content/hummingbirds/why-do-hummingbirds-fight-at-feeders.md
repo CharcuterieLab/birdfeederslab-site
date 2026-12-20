@@ -58,6 +58,13 @@ Small feeders are also easier to keep fresh. See [how often to change nectar](/h
 
 Mostly not. Chases, dives and chattering are the norm, and the birds rarely make contact. The chasing bird spends a lot of energy guarding, and the others usually sneak sips when it's distracted.
 
+## What to buy
+
+Add a second or bigger feeder. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Second feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=First Nature 32 oz Hummingbird Feeder; badge=Big capacity; asin=TBD; for=Big-capacity feeder for busy summer yards
+
 ## Questions
 
 ### Why does one hummingbird keep chasing the others away?

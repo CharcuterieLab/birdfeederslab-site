@@ -59,6 +59,14 @@ Or make your own: see [DIY bird feeder ideas](/diy/diy-bird-feeder-ideas/).
 
 Ready to buy? See our research-based [best bird feeders](/best/bird-feeders/).
 
+## What to buy
+
+Our research-based beginner picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Questions
 
 ### What's the easiest bird feeder to clean?

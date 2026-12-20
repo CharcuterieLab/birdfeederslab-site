@@ -48,6 +48,12 @@ Kinglets often travel in mixed flocks with [chickadees](/birds/black-capped-chic
 
 They breed in northern and mountain conifer forests across Canada, the northeastern US, the Appalachians and the West. In winter they spread across much of the US, wherever there are evergreens.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Questions
 
 ### How small is a golden-crowned kinglet?

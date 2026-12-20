@@ -62,6 +62,13 @@ They breed across the eastern US and southern Canada west to the Great Plains, i
 
 A spring and summer visitor in [Alberta](/provinces/alberta/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Vermont](/states/vermont/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
+
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
+
 ## Questions
 
 ### When should I put out oriole feeders?

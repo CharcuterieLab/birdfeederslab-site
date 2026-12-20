@@ -48,6 +48,13 @@ Seed feeders bring squirrels, bigger birds and spilled seed. Hummingbirds do bet
 - **Window mount** with suction cups: safest for windows and the best view
 - **Tree branch** with an S-hook: add an [ant moat](/hummingbirds/ants-and-bees-at-hummingbird-feeders/) if ants find it
 
+## What to buy
+
+Feeders for any spot, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window feeder; asin=TBD; for=Window-mount hummingbird feeder
+
 ## Questions
 
 ### How high should a hummingbird feeder be?
