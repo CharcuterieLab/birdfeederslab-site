@@ -38,14 +38,14 @@ Winter is Nova Scotia's feeding season.
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
 
 ## Spring and summer birds
 
 Summer birds are best attracted with flowers, water and nest boxes.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 ::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ native shrubs ¦ Common nester
 

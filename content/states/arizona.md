@@ -18,19 +18,19 @@ Arizona feeders look nothing like feeders back East. In Phoenix and Tucson you g
 These birds live in the low and middle deserts all year, including Phoenix and Tucson.
 
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ The most common feeder bird in many yards
-::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Tiny and green-backed; loves nyjer
-::bird  ¦  ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ Ground feeder; comes in coveys
+::bird lesser-goldfinch ¦ /birds/lesser-goldfinch/ ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Tiny and green-backed; loves nyjer
+::bird gambels-quail ¦ /birds/gambels-quail/ ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ Ground feeder; comes in coveys
 ::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Most common in summer; also eats saguaro fruit
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Ground feeder
-::bird  ¦  ¦ Inca dove ¦ [white millet](/foods/white-proso-millet/) ¦ Small, scaly-looking dove in towns
-::bird  ¦  ¦ Gila woodpecker ¦ [suet](/foods/suet/), fruit ¦ Common in desert neighborhoods
-::bird  ¦  ¦ Curve-billed thrasher ¦ [white millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) ¦ Ground feeder with a loud whit-wheet call
-::bird  ¦  ¦ Cactus wren ¦ [mealworms](/foods/mealworms/), fruit ¦ The state bird; rarely eats seed
+::bird inca-dove ¦ /birds/inca-dove/ ¦ Inca dove ¦ [white millet](/foods/white-proso-millet/) ¦ Small, scaly-looking dove in towns
+::bird gila-woodpecker ¦ /birds/gila-woodpecker/ ¦ Gila woodpecker ¦ [suet](/foods/suet/), fruit ¦ Common in desert neighborhoods
+::bird curve-billed-thrasher ¦ /birds/curve-billed-thrasher/ ¦ Curve-billed thrasher ¦ [white millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) ¦ Ground feeder with a loud whit-wheet call
+::bird cactus-wren ¦ /birds/cactus-wren/ ¦ Cactus wren ¦ [mealworms](/foods/mealworms/), fruit ¦ The state bird; rarely eats seed
 ::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Desert washes and older neighborhoods
-::bird  ¦  ¦ Pyrrhuloxia ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Desert cousin of the cardinal
-::bird  ¦  ¦ Verdin ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), insects ¦ Tiny; often visits hummingbird feeders
+::bird pyrrhuloxia ¦ /birds/pyrrhuloxia/ ¦ Pyrrhuloxia ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Desert cousin of the cardinal
+::bird verdin ¦ /birds/verdin/ ¦ Verdin ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), insects ¦ Tiny; often visits hummingbird feeders
 ::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ All year
-::bird  ¦  ¦ Costa's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Desert specialist
+::bird costas-hummingbird ¦ /birds/costas-hummingbird/ ¦ Costa's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Desert specialist
 
 ## Winter visitors
 
@@ -39,7 +39,7 @@ Winter is the best season at desert feeders, when sparrows and other birds arriv
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks in the deserts
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter in the deserts; all year in the mountains
 ::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Winter flocks
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/) ¦ Some winters, with lesser goldfinches
 
 ## Spring and summer birds
@@ -47,10 +47,10 @@ Winter is the best season at desert feeders, when sparrows and other birds arriv
 Spring and summer bring hummingbirds and orioles. Southeast Arizona's mountains have more hummingbird species than almost anywhere in the US.
 
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The common summer hummingbird in much of the state
-::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains in summer
+::bird broad-tailed-hummingbird ¦ /birds/broad-tailed-hummingbird/ ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains in summer
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in late summer
-::bird  ¦  ¦ Hooded oriole ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), orange halves ¦ Desert towns with palms
-::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain canyons and towns
+::bird hooded-oriole ¦ /birds/hooded-oriole/ ¦ Hooded oriole ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), orange halves ¦ Desert towns with palms
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain canyons and towns
 
 ## What to feed in Arizona
 

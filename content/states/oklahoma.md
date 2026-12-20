@@ -20,12 +20,12 @@ These birds live in Oklahoma all year and visit feeders in most parts of the sta
 ::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
 ::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
 ::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Eastern and central Oklahoma
-::bird  ¦  ¦ Black-crested titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southwest Oklahoma
+::bird black-crested-titmouse ¦ /birds/black-crested-titmouse/ ¦ Black-crested titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southwest Oklahoma
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
 ::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
-::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Common in towns
+::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Common in towns
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns and farms
@@ -34,13 +34,13 @@ These birds live in Oklahoma all year and visit feeders in most parts of the sta
 
 Winter is the best time at Oklahoma feeders, when sparrows and finches arrive from the north.
 
-::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ A Great Plains specialty; feeds on the ground
+::bird harriss-sparrow ¦ /birds/harriss-sparrow/ ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ A Great Plains specialty; feeds on the ground
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Western and central Oklahoma
 ::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Eastern Oklahoma
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly a winter visitor
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
-::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Brushy areas
+::bird spotted-towhee ¦ /birds/spotted-towhee/ ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Brushy areas
 
 ## Spring and summer birds
 
@@ -48,9 +48,9 @@ Summer brings hummingbirds, orioles and painted buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern and central Oklahoma
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western Oklahoma
-::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Much of Oklahoma in summer
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern Oklahoma
-::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
+::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Much of Oklahoma in summer
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern Oklahoma
+::bird orchard-oriole ¦ /birds/orchard-oriole/ ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
 
 ## What to feed in Oklahoma
 

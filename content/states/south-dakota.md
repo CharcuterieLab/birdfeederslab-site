@@ -26,9 +26,9 @@ These birds live in South Dakota all year and visit feeders in most parts of the
 ::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Eastern South Dakota
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
-::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
-::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Western South Dakota
+::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Western South Dakota
 
 ## Winter visitors
 
@@ -36,21 +36,21 @@ Winter is the main season. Sparrows arrive from the north in October and Novembe
 
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
 ::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide
-::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Eastern South Dakota, mostly in migration
+::bird harriss-sparrow ¦ /birds/harriss-sparrow/ ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Eastern South Dakota, mostly in migration
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ A common winter visitor in the east
-::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Some winters
+::bird bohemian-waxwing ¦ /birds/bohemian-waxwing/ ¦ Bohemian waxwing ¦ fruit ¦ Some winters
 
 ## Spring and summer birds
 
 Summer brings orioles, grosbeaks and migrant hummingbirds.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mostly migrants in the east
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern South Dakota
-::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western South Dakota
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern South Dakota
-::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Black Hills
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern South Dakota
+::bird bullocks-oriole ¦ /birds/bullocks-oriole/ ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western South Dakota
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern South Dakota
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Black Hills
 
 ## What to feed in South Dakota
 

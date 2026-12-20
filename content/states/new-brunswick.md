@@ -38,16 +38,16 @@ Winter is the main feeding season.
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
-::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern forests
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird canada-jay ¦ /birds/canada-jay/ ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern forests
 
 ## Spring and summer birds
 
 Summer birds are best attracted with flowers, water and nest boxes.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
-::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Saint John River valley
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Saint John River valley
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 
 ## What to feed in New Brunswick

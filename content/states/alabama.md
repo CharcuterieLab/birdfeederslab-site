@@ -21,7 +21,7 @@ These birds live in Alabama all year and visit feeders in most parts of the stat
 ::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
 ::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
-::bird  ¦  ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods statewide
+::bird brown-headed-nuthatch ¦ /birds/brown-headed-nuthatch/ ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods statewide
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ The state bird; often feeds on the ground
@@ -37,8 +37,8 @@ From about November to March, northern birds join the residents.
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters
 ::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
 ::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
-::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
+::bird pine-warbler ¦ /birds/pine-warbler/ ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/) ¦ Mostly northern Alabama
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Some winter along the Gulf Coast
 
@@ -47,9 +47,9 @@ From about November to March, northern birds join the residents.
 Summer brings ruby-throated hummingbirds and buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
-::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
-::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spring migrants
+::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird orchard-oriole ¦ /birds/orchard-oriole/ ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spring migrants
 
 ## What to feed in Alabama
 

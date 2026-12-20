@@ -37,7 +37,7 @@ Cooler months bring the biggest variety. Finches and sparrows arrive from the no
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly in the north and west
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds under feeders, often in small flocks
 ::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks in the east and central parts
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Comes to suet and peanut butter
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Comes to suet and peanut butter
 ::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, mealworms ¦ Flocks roam for berries; rarely eats seed
 
 ## Spring and summer birds
@@ -46,8 +46,8 @@ Spring migration through Texas is famous, and summer brings colorful birds that 
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The usual hummingbird in the east
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The usual hummingbird in the west
-::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Breeds across much of Texas; loves white millet
-::bird  ¦  ¦ Indigo bunting ¦ [white millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) ¦ East and central parts in summer
+::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Breeds across much of Texas; loves white millet
+::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [white millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) ¦ East and central parts in summer
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 
 ## What to feed in Texas

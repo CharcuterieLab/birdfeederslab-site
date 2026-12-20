@@ -18,17 +18,17 @@ Idaho is bear country almost everywhere outside the big valleys, and Idaho Fish 
 These birds live in Idaho all year and visit feeders in most parts of the state.
 
 ::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
-::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird mountain-chickadee ¦ /birds/mountain-chickadee/ ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
-::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southwest Idaho (Boise)
+::bird lesser-goldfinch ¦ /birds/lesser-goldfinch/ ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southwest Idaho (Boise)
 ::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
 ::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Red-shafted form
-::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Idaho
-::bird  ¦  ¦ California quail ¦ [white millet](/foods/white-proso-millet/) ¦ Boise and southwest valleys
-::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Idaho
+::bird california-quail ¦ /birds/california-quail/ ¦ California quail ¦ [white millet](/foods/white-proso-millet/) ¦ Boise and southwest valleys
+::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Northern Idaho and the mountains
 
 ## Winter visitors
@@ -39,19 +39,19 @@ Winter is Idaho's feeding season.
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive; prone to salmonellosis
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Southern valleys
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Northern Idaho
-::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird cassins-finch ¦ /birds/cassins-finch/ ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/) ¦ Northern Idaho in irruption years
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and grosbeaks, but Fish and Game asks residents to take feeders down; birdbaths and flowers work instead.
 
-::bird  ¦  ¦ Calliope hummingbird ¦ flowers ¦ Mountains in summer
+::bird calliope-hummingbird ¦ /birds/calliope-hummingbird/ ¦ Calliope hummingbird ¦ flowers ¦ Mountains in summer
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Passes through in summer
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ flowers ¦ Southern valleys
-::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Foothills
-::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Shrubby foothills
-::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ River valleys
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ native shrubs ¦ Foothills
+::bird lazuli-bunting ¦ /birds/lazuli-bunting/ ¦ Lazuli bunting ¦ native plants ¦ Shrubby foothills
+::bird bullocks-oriole ¦ /birds/bullocks-oriole/ ¦ Bullock's oriole ¦ fruit trees ¦ River valleys
 
 ## What to feed in Idaho
 

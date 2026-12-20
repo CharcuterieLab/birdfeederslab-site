@@ -39,15 +39,15 @@ Winter is Vermont's feeding season.
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
 
 ## Spring and summer birds
 
 Summer birds are best attracted with plants, water and nest boxes.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in May
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Nests in Vermont
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in May
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Nests in Vermont
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 
 ## What to feed in Vermont

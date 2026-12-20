@@ -47,8 +47,8 @@ Winter is when West Virginia feeders are busiest, and the WVDNR's guidance point
 The WVDNR says birds don't need to be fed in summer, so attract summer birds with plants and water.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About April to September
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Nests in the mountains
-::bird  ¦  ¦ Indigo bunting ¦ native plants ¦ Field edges
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Nests in the mountains
+::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ native plants ¦ Field edges
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 

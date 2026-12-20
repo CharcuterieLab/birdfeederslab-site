@@ -47,8 +47,8 @@ Winter is the main feeding season in Massachusetts. Juncos and sparrows arrive i
 Summer birds like orioles, catbirds and hummingbirds are better attracted with plants, water and nest boxes, especially in bear country.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 

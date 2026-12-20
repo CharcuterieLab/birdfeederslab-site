@@ -18,16 +18,16 @@ New Mexico feeders are a mix of desert, grassland and mountain birds. In Albuque
 These birds live in New Mexico all year and visit feeders in most parts of the state.
 
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Statewide in towns
-::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
-::bird  ¦  ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and pinyon-juniper
-::bird  ¦  ¦ Curve-billed thrasher ¦ [white millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) ¦ Desert neighborhoods
-::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
+::bird lesser-goldfinch ¦ /birds/lesser-goldfinch/ ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
+::bird woodhouses-scrub-jay ¦ /birds/woodhouses-scrub-jay/ ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and pinyon-juniper
+::bird curve-billed-thrasher ¦ /birds/curve-billed-thrasher/ ¦ Curve-billed thrasher ¦ [white millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) ¦ Desert neighborhoods
+::bird spotted-towhee ¦ /birds/spotted-towhee/ ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
 ::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern and central New Mexico
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide
-::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
-::bird  ¦  ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/) ¦ Southern New Mexico
-::bird  ¦  ¦ Scaled quail ¦ [white millet](/foods/white-proso-millet/) ¦ Grasslands and desert edges
-::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird gambels-quail ¦ /birds/gambels-quail/ ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/) ¦ Southern New Mexico
+::bird scaled-quail ¦ /birds/scaled-quail/ ¦ Scaled quail ¦ [white millet](/foods/white-proso-millet/) ¦ Grasslands and desert edges
+::bird mountain-chickadee ¦ /birds/mountain-chickadee/ ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Towns with trees
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
@@ -39,18 +39,18 @@ Winter is peak season, when sparrows, juncos and finches move into towns.
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Several color forms; very common
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
-::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
+::bird cassins-finch ¦ /birds/cassins-finch/ ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, grosbeaks and orioles, but in bear country flowers are safer than feeders.
 
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Lowlands and valleys
-::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains and foothills
+::bird broad-tailed-hummingbird ¦ /birds/broad-tailed-hummingbird/ ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains and foothills
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in July and August
-::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain canyons and towns
-::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ River valleys
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain canyons and towns
+::bird bullocks-oriole ¦ /birds/bullocks-oriole/ ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ River valleys
 
 ## What to feed in New Mexico
 

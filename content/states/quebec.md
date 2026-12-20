@@ -38,16 +38,16 @@ Winter is the main feeding season.
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
-::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Boreal forest
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird canada-jay ¦ /birds/canada-jay/ ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Boreal forest
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and orioles. Where bears are active, use flowers, water and nest boxes.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Southern Quebec
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Southern Quebec
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Forests and towns
 
 ## What to feed in Quebec

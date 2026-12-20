@@ -18,24 +18,24 @@ California has one of the longest bird lists of any state, and its feeders look 
 These birds live in much of California all year and are regulars at feeders in towns and suburbs.
 
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ The most common feeder bird in many yards
-::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Tiny and green-backed; loves nyjer
+::bird lesser-goldfinch ¦ /birds/lesser-goldfinch/ ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Tiny and green-backed; loves nyjer
 ::bird california-scrub-jay ¦ /birds/california-scrub-jay/ ¦ California scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Coast and foothills; hides acorns and peanuts
-::bird  ¦  ¦ California towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Found almost only in California; feeds on the ground
+::bird california-towhee ¦ /birds/california-towhee/ ¦ California towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Found almost only in California; feeds on the ground
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground and platform feeder
 ::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Stays all year
-::bird  ¦  ¦ Oak titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Oak woodlands; uses nest boxes
-::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Coastal forests and the Bay Area
-::bird  ¦  ¦ Bushtit ¦ [suet](/foods/suet/) ¦ Moves in busy flocks; loves suet
-::bird  ¦  ¦ Nuttall's woodpecker ¦ [suet](/foods/suet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Oak and river woodlands
+::bird oak-titmouse ¦ /birds/oak-titmouse/ ¦ Oak titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Oak woodlands; uses nest boxes
+::bird chestnut-backed-chickadee ¦ /birds/chestnut-backed-chickadee/ ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Coastal forests and the Bay Area
+::bird bushtit ¦ /birds/bushtit/ ¦ Bushtit ¦ [suet](/foods/suet/) ¦ Moves in busy flocks; loves suet
+::bird nuttalls-woodpecker ¦ /birds/nuttalls-woodpecker/ ¦ Nuttall's woodpecker ¦ [suet](/foods/suet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Oak and river woodlands
 
 ## Winter visitors
 
 Fall brings a wave of sparrows and finches from the north and the mountains. Winter is the busiest time at most California feeders.
 
 ::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks under feeders
-::bird  ¦  ¦ Golden-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often mixed in with white-crowned sparrows
+::bird golden-crowned-sparrow ¦ /birds/golden-crowned-sparrow/ ¦ Golden-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often mixed in with white-crowned sparrows
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter visitor in the south and central valleys; all year on the coast and in the mountains
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common across much of the state in winter
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common across much of the state in winter
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Joins lesser goldfinches at nyjer feeders
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irregular; some winters bring big flocks
 ::bird cedar-waxwing ¦ /birds/cedar-waxwing/ ¦ Cedar waxwing ¦ fruit ¦ Comes for toyon and other berries, not seed
@@ -44,9 +44,9 @@ Fall brings a wave of sparrows and finches from the north and the mountains. Win
 
 Spring brings migrant hummingbirds, orioles and grosbeaks. Many need nectar or fruit rather than seed.
 
-::bird  ¦  ¦ Allen's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Coastal California from early spring
-::bird  ¦  ¦ Hooded oriole ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), orange halves ¦ Southern and central California
-::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders in spring and summer
+::bird allens-hummingbird ¦ /birds/allens-hummingbird/ ¦ Allen's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Coastal California from early spring
+::bird hooded-oriole ¦ /birds/hooded-oriole/ ¦ Hooded oriole ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), orange halves ¦ Southern and central California
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders in spring and summer
 ::bird california-scrub-jay ¦ /birds/california-scrub-jay/ ¦ California scrub-jay ¦ [peanuts](/foods/peanuts/) ¦ Brings young to feeders in summer
 
 ## What to feed in California

@@ -17,31 +17,31 @@ Hawaii is different from every other state on this list. The birds you see in ba
 
 These introduced birds are the ones most often seen in Hawaii yards, parks and lanais.
 
-::bird  ¦  ¦ Zebra dove ¦ seed (discouraged) ¦ Introduced; extremely common
-::bird  ¦  ¦ Spotted dove ¦ seed (discouraged) ¦ Introduced
+::bird zebra-dove ¦ /birds/zebra-dove/ ¦ Zebra dove ¦ seed (discouraged) ¦ Introduced; extremely common
+::bird spotted-dove ¦ /birds/spotted-dove/ ¦ Spotted dove ¦ seed (discouraged) ¦ Introduced
 ::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ seed (discouraged) ¦ Introduced
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ seed (discouraged) ¦ Introduced; often reddish-orange in Hawaii
-::bird  ¦  ¦ Java sparrow ¦ seed (discouraged) ¦ Introduced; pink bill, white cheeks
-::bird  ¦  ¦ Red-crested cardinal ¦ seed (discouraged) ¦ Introduced; red head, gray back
+::bird java-sparrow ¦ /birds/java-sparrow/ ¦ Java sparrow ¦ seed (discouraged) ¦ Introduced; pink bill, white cheeks
+::bird red-crested-cardinal ¦ /birds/red-crested-cardinal/ ¦ Red-crested cardinal ¦ seed (discouraged) ¦ Introduced; red head, gray back
 ::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ seed (discouraged) ¦ Introduced
-::bird  ¦  ¦ Warbling white-eye ¦ fruit, [nectar](/hummingbirds/hummingbird-nectar-recipe/) ¦ Introduced; small green bird with a white eye-ring
-::bird  ¦  ¦ Common myna ¦ anything ¦ Introduced; competes with native birds
-::bird  ¦  ¦ Saffron finch ¦ seed (discouraged) ¦ Introduced; mostly Hawaii Island and Oahu
-::bird  ¦  ¦ Yellow-fronted canary ¦ seed (discouraged) ¦ Introduced
+::bird warbling-white-eye ¦ /birds/warbling-white-eye/ ¦ Warbling white-eye ¦ fruit, [nectar](/hummingbirds/hummingbird-nectar-recipe/) ¦ Introduced; small green bird with a white eye-ring
+::bird common-myna ¦ /birds/common-myna/ ¦ Common myna ¦ anything ¦ Introduced; competes with native birds
+::bird saffron-finch ¦ /birds/saffron-finch/ ¦ Saffron finch ¦ seed (discouraged) ¦ Introduced; mostly Hawaii Island and Oahu
+::bird yellow-fronted-canary ¦ /birds/yellow-fronted-canary/ ¦ Yellow-fronted canary ¦ seed (discouraged) ¦ Introduced
 
 ## Winter visitors: the kōlea
 
 Hawaii's best-known winter visitor isn't a feeder bird. It's the kōlea, which flies thousands of miles from Alaska each fall and spends the winter on lawns, parks and golf courses.
 
-::bird  ¦  ¦ Pacific golden-plover (kōlea) ¦ insects on lawns ¦ August to April; never feed it
+::bird pacific-golden-plover ¦ /birds/pacific-golden-plover/ ¦ Pacific golden-plover (kōlea) ¦ insects on lawns ¦ August to April; never feed it
 
 ## Native birds to protect, not feed
 
 These native birds may be seen near homes, especially in upland areas. DLNR asks people to give them space and never feed them.
 
-::bird  ¦  ¦ Nēnē (Hawaiian goose) ¦ never feed ¦ The state bird; feeding it is illegal
-::bird  ¦  ¦ ʻApapane ¦ native flowers (ʻōhiʻa) ¦ Upland forests
-::bird  ¦  ¦ Hawaiʻi ʻamakihi ¦ native flowers ¦ Upland forests and some lowland yards
+::bird nene ¦ /birds/nene/ ¦ Nēnē (Hawaiian goose) ¦ never feed ¦ The state bird; feeding it is illegal
+::bird apapane ¦ /birds/apapane/ ¦ ʻApapane ¦ native flowers (ʻōhiʻa) ¦ Upland forests
+::bird hawaii-amakihi ¦ /birds/hawaii-amakihi/ ¦ Hawaiʻi ʻamakihi ¦ native flowers ¦ Upland forests and some lowland yards
 
 ## Should you feed birds in Hawaii?
 

@@ -33,11 +33,11 @@ These birds live in Florida all year and visit feeders in most parts of the stat
 From about November to March, Florida gets a wave of finches, sparrows and warblers from farther north. This is the best time to feed.
 
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter only; often in drab winter plumage
-::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Winters in Central and South Florida; the star of Florida feeders
+::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Winters in Central and South Florida; the star of Florida feeders
 ::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Small flocks under feeders
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit, mealworms ¦ Common in winter shrubbery
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Very common; comes to suet and peanut butter
-::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods; one of the few warblers that eats seed
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Very common; comes to suet and peanut butter
+::bird pine-warbler ¦ /birds/pine-warbler/ ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods; one of the few warblers that eats seed
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Mostly North Florida
 
 ## Spring and summer birds

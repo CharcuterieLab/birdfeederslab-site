@@ -38,14 +38,14 @@ Winter brings sparrows and juncos, and the coast gets a wide variety of winterin
 ::bird fox-sparrow ¦ /birds/fox-sparrow/ ¦ Fox sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Late fall and early spring
 ::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irruptive
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common near the coast
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common near the coast
 
 ## Spring and summer birds
 
 Summer birds are best attracted with plants, water and nest boxes.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in May
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in May
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Very common
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 

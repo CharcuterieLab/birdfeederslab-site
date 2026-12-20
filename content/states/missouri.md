@@ -29,7 +29,7 @@ These birds live in Missouri all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ The state bird; nest boxes in open areas
-::bird  ¦  ¦ Eurasian tree sparrow ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ St. Louis area and nearby Illinois
+::bird eurasian-tree-sparrow ¦ /birds/eurasian-tree-sparrow/ ¦ Eurasian tree sparrow ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ St. Louis area and nearby Illinois
 
 ## Winter visitors
 
@@ -47,9 +47,9 @@ Juncos, sparrows and sometimes northern finches arrive in late fall.
 Summer brings hummingbirds, orioles and buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About mid-April to October
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in late April
-::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in late April
+::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
 
 ## What to feed in Missouri
 

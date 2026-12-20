@@ -18,15 +18,15 @@ Alaska bird feeding is a winter sport. From October to April, feeders in Anchora
 These birds live in much of Alaska all year and keep feeders busy through the winter.
 
 ::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southcentral and Interior
-::bird  ¦  ¦ Boreal chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Spruce forests
-::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southeast and the coast
+::bird boreal-chickadee ¦ /birds/boreal-chickadee/ ¦ Boreal chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Spruce forests
+::bird chestnut-backed-chickadee ¦ /birds/chestnut-backed-chickadee/ ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southeast and the coast
 ::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Southcentral and Interior
 ::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide in forests
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide; some winter in Southcentral and Southeast
-::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southcentral and the Interior
+::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southcentral and the Interior
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southeast and Southcentral
-::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Spruce forests
+::bird canada-jay ¦ /birds/canada-jay/ ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Spruce forests
 
 ## Winter visitors
 
@@ -34,16 +34,16 @@ Winter brings the finches.
 
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often the most abundant winter feeder bird
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Common some winters
-::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Big flocks in towns with mountain-ash
-::bird  ¦  ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Southeast and Southcentral, some winters
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Common some winters
+::bird bohemian-waxwing ¦ /birds/bohemian-waxwing/ ¦ Bohemian waxwing ¦ fruit ¦ Big flocks in towns with mountain-ash
+::bird varied-thrush ¦ /birds/varied-thrush/ ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Southeast and Southcentral, some winters
 
 ## Spring and summer birds
 
 Summer feeders are off-limits in bear country. Rufous hummingbirds can be attracted with flowers instead.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Southeast and Southcentral Alaska
-::bird  ¦  ¦ Varied thrush ¦ native shrubs ¦ Nests in forests
+::bird varied-thrush ¦ /birds/varied-thrush/ ¦ Varied thrush ¦ native shrubs ¦ Nests in forests
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ native plants ¦ Nests statewide
 
 ## What to feed in Alaska

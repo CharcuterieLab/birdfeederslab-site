@@ -40,14 +40,14 @@ Juncos and sparrows arrive from the north in October and November, and coastal N
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 ::bird fox-sparrow ¦ /birds/fox-sparrow/ ¦ Fox sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Scratches under feeders, mostly in late fall and early spring
-::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common along the coast
+::bird yellow-rumped-warbler ¦ /birds/yellow-rumped-warbler/ ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common along the coast
 
 ## Spring and summer birds
 
 Spring and fall migration through New Jersey is outstanding, especially at Cape May. These summer birds need nectar, fruit or mealworms more than seed.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to September
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit, jelly ¦ Very common in shrubby yards
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 ::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes

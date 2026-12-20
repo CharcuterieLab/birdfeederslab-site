@@ -19,18 +19,18 @@ British Columbia has some of Canada's most varied feeders. On the mild South Coa
 These birds live in much of British Columbia all year and visit feeders across the populated south.
 
 ::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide
-::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The coast
-::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The Interior
+::bird chestnut-backed-chickadee ¦ /birds/chestnut-backed-chickadee/ ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The coast
+::bird mountain-chickadee ¦ /birds/mountain-chickadee/ ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The Interior
 ::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide in conifers
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
 ::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Province-wide
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ The provincial bird
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
-::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southern BC
+::bird spotted-towhee ¦ /birds/spotted-towhee/ ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southern BC
 ::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ The coast
 ::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Year-round on the South Coast
-::bird  ¦  ¦ Bushtit ¦ [suet](/foods/suet/) ¦ South Coast
+::bird bushtit ¦ /birds/bushtit/ ¦ Bushtit ¦ [suet](/foods/suet/) ¦ South Coast
 
 ## Winter visitors
 
@@ -38,21 +38,21 @@ Winter is BC's feeding season.
 
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
 ::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
-::bird  ¦  ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Coast and southern Interior
+::bird varied-thrush ¦ /birds/varied-thrush/ ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Coast and southern Interior
 ::bird fox-sparrow ¦ /birds/fox-sparrow/ ¦ Fox sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ The coast
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ The Interior
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ The north and Interior
-::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Interior and northern towns
+::bird bohemian-waxwing ¦ /birds/bohemian-waxwing/ ¦ Bohemian waxwing ¦ fruit ¦ Interior and northern towns
 
 ## Spring and summer birds
 
 Summer brings rufous hummingbirds and grosbeaks; in bear country, BC asks that seed feeders stay down.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Province-wide in summer
-::bird  ¦  ¦ Calliope hummingbird ¦ flowers ¦ Southern Interior
-::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Southern BC
-::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ Southern Interior
-::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Southern Interior
+::bird calliope-hummingbird ¦ /birds/calliope-hummingbird/ ¦ Calliope hummingbird ¦ flowers ¦ Southern Interior
+::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ native shrubs ¦ Southern BC
+::bird bullocks-oriole ¦ /birds/bullocks-oriole/ ¦ Bullock's oriole ¦ fruit trees ¦ Southern Interior
+::bird lazuli-bunting ¦ /birds/lazuli-bunting/ ¦ Lazuli bunting ¦ native plants ¦ Southern Interior
 
 ## What to feed in British Columbia
 

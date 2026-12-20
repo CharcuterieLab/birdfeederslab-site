@@ -46,9 +46,9 @@ Winter is the main event, especially in irruption years when northern finches mo
 Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American robin, eats worms, insects and fruit.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in Wisconsin; visits sunflower feeders
-::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in Wisconsin; visits sunflower feeders
+::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
 ::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ mealworms, fruit ¦ The state bird
 
 ## What to feed in Wisconsin

@@ -92,6 +92,10 @@
         "name": "Bluebirds, thrushes and wrens"
       },
       {
+        "id": "warblers",
+        "name": "Warblers and white-eyes"
+      },
+      {
         "id": "doves-ground",
         "name": "Doves and ground birds"
       },
@@ -274,7 +278,11 @@
           "/birds/ruby-throated-hummingbird/",
           "/birds/annas-hummingbird/",
           "/birds/rufous-hummingbird/",
-          "/birds/black-chinned-hummingbird/"
+          "/birds/black-chinned-hummingbird/",
+          "/birds/allens-hummingbird/",
+          "/birds/costas-hummingbird/",
+          "/birds/broad-tailed-hummingbird/",
+          "/birds/calliope-hummingbird/"
         ]
       },
       {

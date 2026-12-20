@@ -46,7 +46,7 @@ Winter is Connecticut's feeding season, from December to mid-March.
 Summer birds like orioles, catbirds and hummingbirds are best attracted with native plants and water in Connecticut, since DEEP asks for all feeders, including hummingbird feeders, to come down.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
-::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in early May
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in early May
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 ::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, worms ¦ The state bird

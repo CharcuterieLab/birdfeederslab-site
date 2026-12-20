@@ -24,7 +24,7 @@ These birds live in much of Manitoba all year and visit feeders in towns and yar
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
 ::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
 ::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Province-wide
-::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Manitoba
+::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Manitoba
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Winnipeg and towns
 ::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
 
@@ -33,10 +33,10 @@ These birds live in much of Manitoba all year and visit feeders in towns and yar
 Winter brings northern finches and waxwings.
 
 ::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often abundant
-::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird pine-grosbeak ¦ /birds/pine-grosbeak/ ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
 ::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
-::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Flocks in Winnipeg and towns
-::bird  ¦  ¦ Snow bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Rural yards
+::bird bohemian-waxwing ¦ /birds/bohemian-waxwing/ ¦ Bohemian waxwing ¦ fruit ¦ Flocks in Winnipeg and towns
+::bird snow-bunting ¦ /birds/snow-bunting/ ¦ Snow bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Rural yards
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Migration
 
 ## Spring and summer birds
@@ -44,8 +44,8 @@ Winter brings northern finches and waxwings.
 The province suggests birdhouses, birdbaths and bird-friendly plants in summer instead of feeders.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ Southern Manitoba
-::bird  ¦  ¦ Baltimore oriole ¦ fruit trees ¦ Southern Manitoba
-::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Southern Manitoba
+::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ fruit trees ¦ Southern Manitoba
+::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Southern Manitoba
 ::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ native flowers ¦ Spring to fall
 
