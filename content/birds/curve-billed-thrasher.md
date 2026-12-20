@@ -56,6 +56,7 @@ A common feeder bird in [Arizona](/states/arizona/) and [New Mexico](/states/new
 Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

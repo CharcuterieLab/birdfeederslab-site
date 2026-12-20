@@ -75,11 +75,11 @@ Sort by color: [red](/birds/red-birds-at-feeders/), [yellow](/birds/yellow-birds
 
 ## What to buy
 
-Gear that helps with ID, from our research-based picks. See every option in [gifts for bird lovers](/gifts/gifts-for-bird-lovers/).
+Gear that helps with ID, from our research-based picks. See every option in [the best bird field guides](/best/bird-field-guides/).
 
-::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+::pick name=Kaufman Field Guide to Birds of North America; badge=Beginner field guide; asin=TBD; for=Beginner-friendly field guide with photos
+::pick name=The Sibley Guide to Birds (2nd edition); badge=Complete field guide; asin=TBD; for=The most complete illustrated field guide
 ::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
-::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=Camera feeder; asin=TBD; for=Camera feeder with bird ID and no subscription
 
 ## Questions
 

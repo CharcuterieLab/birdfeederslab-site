@@ -57,10 +57,11 @@ A spring and summer visitor in [Arizona](/states/arizona/), [British Columbia](/
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders](/best/bird-feeders/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

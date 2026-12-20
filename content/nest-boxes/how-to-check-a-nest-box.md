@@ -41,6 +41,12 @@ Write down the date, species, number of eggs and young, and anything unusual. Yo
 
 Looking is fine. Removing eggs, young or an active nest of a native bird isn't, without a permit. Cornell Lab notes even swapping a wet nest for a dry one is technically illegal. The exceptions in the US are house sparrows and [European starlings](/birds/european-starling/); see [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
 
+## What to buy
+
+Watch the nest without opening the box. See every option in [the best nest box cameras](/best/nest-box-cameras/).
+
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
+
 ## Questions
 
 ### Will birds abandon a nest if I touch it?

@@ -47,6 +47,13 @@ What doesn't work well: a single hawk silhouette or a few scattered stickers. Bi
 4. Check after **one to two hours**. Take the box outside and open it. If the bird flies off, great.
 5. If it can't fly or seems injured, contact a **licensed wildlife rehabilitator**.
 
+## What to buy
+
+Window markings that bird groups recommend. See every option in [the best window decals and tape to stop bird strikes](/best/window-bird-collision-decals/).
+
+::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Dot tape; asin=TBD; for=Leaves a 2-by-2-inch grid of dots on the outside of the glass
+::pick name=ABC BirdTape; badge=Bird tape; asin=TBD; for=Translucent tape from American Bird Conservancy
+
 ## Questions
 
 ### Why does a bird keep attacking my window?

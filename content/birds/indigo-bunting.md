@@ -58,11 +58,11 @@ A spring and summer visitor in [Alabama](/states/alabama/), [Arkansas](/states/a
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best bird feeders](/best/bird-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
 
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
 ::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

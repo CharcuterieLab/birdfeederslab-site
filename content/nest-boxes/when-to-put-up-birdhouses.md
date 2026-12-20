@@ -52,6 +52,7 @@ Our research-based birdhouse picks. See every option in [the best birdhouses and
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
 ::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
 
 ## Questions
 

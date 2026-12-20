@@ -73,11 +73,11 @@ A platform draws more species; a [hopper](/feeders/hopper-feeders/) keeps seed d
 
 ## What to buy
 
-Our research-based picks for tray feeding. See every option in [the best bird seed](/best/bird-seed/).
+Our research-based platform feeder picks. See every option in [the best platform feeders](/best/platform-feeders/).
 
+::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=TBD; for=Recycled-plastic tray with a draining screen floor
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground feeding; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 ::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Tray mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Nature's Hangout Window Bird Feeder; badge=Window tray; asin=TBD; for=Suction-cup window feeder for close views
 
 ## Questions
 

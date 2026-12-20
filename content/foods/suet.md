@@ -82,9 +82,10 @@ Homemade suet is easy and cheap; see the [homemade suet recipe](/diy/homemade-su
 
 ## What to buy
 
-Our research-based suet feeder picks. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based suet picks. See every option in [the best suet cakes](/best/suet-cakes/).
 
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 
 ## Questions

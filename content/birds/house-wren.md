@@ -59,6 +59,7 @@ A spring and summer visitor in [Alberta](/provinces/alberta/), [Illinois](/state
 Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
 
 ::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
 
 ## Questions
 

@@ -63,7 +63,7 @@ A common feeder bird in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/
 Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable suet feeder; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 

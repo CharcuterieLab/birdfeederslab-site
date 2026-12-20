@@ -47,7 +47,7 @@ Big flocks crowding feeders spread disease. Pine siskins in particular have suff
 
 ## What to buy
 
-Be ready for finches, from our research-based picks. See every option in [the best bird feeders](/best/bird-feeders/).
+Be ready for finches, from our research-based picks. See every option in [the best finch feeders](/best/finch-feeders/).
 
 ::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 ::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls

@@ -58,10 +58,10 @@ Look for cakes labeled no-melt or dough, with **rendered beef suet** high on the
 
 ## What to buy
 
-Our research-based suet feeder picks. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based picks. See every option in [the best suet cakes](/best/suet-cakes/).
 
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
+::pick name=Pine Tree Farms Never Melt Suet Insect Cake (12 pack); badge=No-melt suet; asin=TBD; for=No-melt suet cakes for warm weather
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 
