@@ -382,3 +382,31 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
   .toc strong { flex: none; font-size: 13px; color: var(--muted); }
   .toc a { flex: none; white-space: nowrap; background: var(--tint); border-radius: 999px; padding: 6px 12px; font-size: 13.5px; }
 }
+
+/* ---------- Short answer (structured) + Right now box (Dec 20) ---------- */
+.answer { font-size: 17px; }
+.answer-label { display: block; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); margin-bottom: 6px; }
+.answer-lead { margin: 0; font-weight: 600; line-height: 1.5; }
+.answer-birds { list-style: none; padding: 0; margin: 10px 0 4px; display: flex; flex-wrap: wrap; gap: 6px; }
+.answer-birds li { background: var(--tint); color: var(--ink-2); border-radius: 999px; padding: 4px 12px; font-size: 15px; line-height: 1.4; }
+.answer-extra { margin: 10px 0 0; font-size: 16px; }
+.answer-points { margin: 10px 0 0; padding-left: 20px; font-size: 16px; line-height: 1.5; }
+.answer-points li + li { margin-top: 4px; }
+.now { margin: 18px 0 0; max-width: 860px; background: var(--orange-soft); border-left: 6px solid var(--orange); border-radius: 12px; padding: 14px 18px; }
+.now[hidden] { display: none; }
+.now-title { margin: 0 0 6px; font-family: var(--display); font-weight: 700; font-size: 20px; }
+.now-title span { color: var(--muted); font-weight: 600; }
+.now-item[hidden] { display: none; }
+.now-item:not([hidden]) ~ .now-item:not([hidden]) { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #E8C9AE; }
+.now-when { display: block; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #A5532A; }
+.now-item p { margin: 4px 0 0; font-size: 16px; line-height: 1.5; }
+.now-more { display: inline-block; margin-top: 8px; font-size: 14.5px; font-weight: 600; }
+@media (max-width: 700px) {
+  .answer { padding: 14px 16px; font-size: 16px; }
+  .answer-birds li { font-size: 14px; padding: 3px 10px; }
+  .answer-points, .answer-extra, .now-item p { font-size: 15px; }
+  .now { padding: 12px 14px; }
+  .now-title { font-size: 18px; }
+}
+.answer-point { margin: 10px 0 0; font-size: 16px; line-height: 1.5; }
+@media (max-width: 700px) { .answer-point { font-size: 15px; } }

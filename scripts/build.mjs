@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 // Bird Feeders Lab static site builder.
 // Content: content/<hub>/<slug>.md  ->  /<hub>/<slug>/
 // Static pages: content/pages/<slug>.md  ->  /<slug>/
@@ -6,6 +7,7 @@ import fs from 'node:fs';
 import vm from 'node:vm';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { answerHtml, nowHtml, NOW_SCRIPT } from './answer.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -38,6 +40,8 @@ function prerenderSeedFinder(embed) {
   return embed.replace(/(<div id="seed-finder" class="seed-finder">)/, `$1${seedFinderHtml}`);
 }
 const DIST = path.join(ROOT, 'dist');
+const ASSET_V = (f) => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public/assets', f))).digest('hex').slice(0, 8);
+const CSS_V = ASSET_V('site.css'), JS_V = ASSET_V('site.js');
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/site.json'), 'utf8'));
 const hubs = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/hubs.json'), 'utf8'));
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -348,7 +352,7 @@ ${(image || DEFAULT_OG) ? `<meta property="og:image" content="${abs(image || DEF
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=${CSS_V}">
 <script>document.documentElement.classList.add('js')</script>
 ${ld}
 </head>
@@ -380,7 +384,7 @@ ${body}
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=${JS_V}" defer></script>
 <!-- Default Statcounter code for Bird Feeders Lab http://birdfeederslab.com -->
 <script type="text/javascript">
 var sc_project=13375920;
@@ -421,6 +425,8 @@ function renderArticle(p) {
   const { html: rawHtml, headings } = markdown(p.body);
   const html = rawHtml.replace(/%%PAGEURL%%/g, encodeURIComponent(abs(p.url))).replace(/%%ABS:([^%]+)%%/g, (m, u) => encodeURIComponent(abs(u)));
   const diagramImg = (p.body.match(/^::diagram\s+.*?src=([^;\s]+)/m) || [])[1] || '';
+  const yearH = headings.find((h) => /^A year at /.test(h.text));
+  const nowBox = p.hub.slug === 'states' ? nowHtml(p.body, { name: fm.card || pageTitle(p), inline, esc, anchor: yearH && yearH.id, buildMonth: +BUILD_DATE.slice(5, 7) }) : '';
   const facts = (fm.facts || '').split('|').map((x) => x.split('=').map((s) => s.trim())).filter((x) => x.length === 2 && x[0]);
   const related = (fm.related || '').split(',').map((s) => s.trim()).filter(Boolean).map((u) => byUrl.get(u)).filter(Boolean);
   const siblings = pages.filter((q) => q !== p && q.hub === p.hub && q.fm.cluster === fm.cluster && !related.includes(q)).slice(0, 3);
@@ -444,9 +450,10 @@ function renderArticle(p) {
   <h1>${esc(pageTitle(p))}</h1>
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
-  ${fm.answer ? `<div class="answer"><strong>Short answer:</strong> ${inline(fm.answer)}</div>` : ''}
+  ${fm.answer ? answerHtml(fm.answer, { inline, esc, region: p.hub.slug === 'states' }) : ''}
   ${p.image ? `<figure class="hero-img"><img src="${p.image}"${imgAttrs(p.image)} alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+  ${nowBox}${nowBox ? NOW_SCRIPT : ''}
 </div>
 <div class="wrap article-grid">
   ${headings.length > 2 ? `<nav class="toc" aria-label="On this page"><strong>On this page</strong>${headings.map((h) => `<a href="#${h.id}">${esc(h.text)}</a>`).join('')}</nav>` : ''}
