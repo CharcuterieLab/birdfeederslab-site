@@ -53,6 +53,8 @@ So it's fine to go on vacation or stop feeding in summer.
 5. Plant native plants so birds have natural food too.
 6. Take feeders down when you see sick birds or bears.
 
+See also: [if you stop feeding birds in winter, will they die?](/seasons/should-you-stop-feeding-birds-in-winter/).
+
 ## Questions
 
 ### Will birds starve if I stop feeding them?

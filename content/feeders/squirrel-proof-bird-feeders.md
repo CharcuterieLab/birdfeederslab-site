@@ -65,7 +65,7 @@ Squirrels aren't the only raiders. For bigger animals, see [raccoons](/problems/
 
 ## What to buy
 
-Our research-based squirrel-proof picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Our research-based squirrel-proof picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches

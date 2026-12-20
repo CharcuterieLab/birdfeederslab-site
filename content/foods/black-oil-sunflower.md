@@ -91,6 +91,8 @@ Fill feeders with what your birds empty in a few days. In-shell seed stays fresh
 - **Using salted or roasted snack seeds.** Offer only raw, unsalted seed.
 - **Putting it out with no squirrel plan.** It disappears fast.
 
+See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/) and [black oil vs striped sunflower](/foods/black-oil-vs-striped-sunflower/).
+
 ## What to buy
 
 Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).

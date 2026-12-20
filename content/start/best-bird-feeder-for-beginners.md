@@ -61,7 +61,7 @@ Ready to buy? See our research-based [best bird feeders](/best/bird-feeders/).
 
 ## What to buy
 
-Our research-based beginner picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Our research-based beginner picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Brome Squirrel Buster Mini; badge=Budget; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower

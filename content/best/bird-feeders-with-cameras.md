@@ -123,6 +123,8 @@ If you already own a Ring or Blink outdoor camera, this plastic feeder case lets
 
 See [how we choose](/how-we-choose/) for our method.
 
+See also: [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/).
+
 ## Questions
 
 ### Do camera bird feeders need a subscription?

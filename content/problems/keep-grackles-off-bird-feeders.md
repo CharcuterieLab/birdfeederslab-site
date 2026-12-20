@@ -37,7 +37,7 @@ Flocks peak in **early spring**, as blackbirds migrate north and gather before n
 
 ## What to buy
 
-Feeders and seed grackles struggle with, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Feeders and seed grackles struggle with, from our research-based picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it

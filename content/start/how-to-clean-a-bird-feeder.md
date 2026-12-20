@@ -61,7 +61,7 @@ Hulls and spilled seed pile up under feeders and turn moldy, drawing [rodents](/
 
 ## What to buy
 
-Feeders that come apart for cleaning. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Feeders that come apart for cleaning. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Easy to clean; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat

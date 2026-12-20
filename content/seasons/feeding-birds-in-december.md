@@ -51,7 +51,7 @@ Audubon's **Christmas Bird Count** runs each year from mid-December to early Jan
 
 ## What to buy
 
-Our research-based winter picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
 
 ::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers

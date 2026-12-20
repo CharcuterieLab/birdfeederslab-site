@@ -68,7 +68,7 @@ Start with the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [whe
 
 ## What to buy
 
-A simple setup, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+A simple setup, from our research-based picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat

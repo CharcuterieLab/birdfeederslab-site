@@ -44,6 +44,8 @@ If you already use eBird or Merlin, any lists you submit during the four days co
 
 Use January to learn your regular visitors so counting is easy. See [feeding birds in January](/seasons/feeding-birds-in-january/) for what to put out.
 
+See also: [feeding birds in February](/seasons/feeding-birds-in-february/).
+
 ## What to buy
 
 Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).

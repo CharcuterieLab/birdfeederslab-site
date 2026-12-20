@@ -44,9 +44,11 @@ Lay your real [Christmas tree](/diy/christmas-tree-for-birds/) (all tinsel and h
 - **Order seed in bulk** if prices are good, but only what you can store well; see [how to store bird seed](/foods/how-to-store-bird-seed/).
 - **Mark the [Great Backyard Bird Count](/seasons/great-backyard-bird-count/)** in February on your calendar. It's a free four-day count you can do from your own yard. February is also National Bird-Feeding Month in the US.
 
+See also: [feeding birds in February](/seasons/feeding-birds-in-february/).
+
 ## What to buy
 
-Our research-based winter picks. See every option in [the best heated birdbaths](/best/heated-birdbaths/).
+Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
 
 ::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers

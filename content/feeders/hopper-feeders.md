@@ -76,6 +76,8 @@ Many yards use both: a hopper for big birds and a tube for small ones.
 
 For specific models, see the [best bird feeders](/best/bird-feeders/).
 
+See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
+
 ## What to buy
 
 Our research-based hopper feeder picks. See every option in [the best bird feeders](/best/bird-feeders/).

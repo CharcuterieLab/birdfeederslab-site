@@ -106,6 +106,8 @@ And no, metal perches won't freeze to birds' feet in winter; see [the metal perc
 
 Want to understand the mechanisms first? See [squirrel-proof bird feeders explained](/feeders/squirrel-proof-bird-feeders/). Our method is on [how we choose](/how-we-choose/).
 
+See also: [Squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
+
 ## Questions
 
 ### Is any bird feeder 100% squirrel-proof?

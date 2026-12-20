@@ -77,6 +77,8 @@ When those aren't problems, black oil sunflower attracts more species.
 
 Store it like any seed: **sealed, cool and dry**, in a metal can. Throw out anything musty or clumped. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 
+See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/).
+
 ## What to buy
 
 Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).

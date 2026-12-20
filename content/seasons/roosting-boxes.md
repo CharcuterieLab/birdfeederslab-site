@@ -49,6 +49,8 @@ Birds may also roost in **nest boxes** left up over winter. Some people plug the
 
 Check and clean the box in early spring, removing droppings and old material, so it's ready for the next winter or can be swapped for a nest box.
 
+See also: [how birds survive cold nights](/seasons/how-birds-survive-cold-nights/).
+
 ## Questions
 
 ### Do birds really use roosting boxes?

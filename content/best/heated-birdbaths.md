@@ -79,6 +79,8 @@ A **thermostatic de-icer** sits in your existing bath and keeps a patch of water
 
 See [how we choose](/how-we-choose/) for our method.
 
+See also: [heated birdbath vs de-icer](/best/heated-birdbath-vs-de-icer/).
+
 ## Questions
 
 ### Do heated birdbaths hurt birds in winter?
