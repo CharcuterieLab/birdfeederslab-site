@@ -44,11 +44,11 @@ Bluebird and other nest boxes with an entrance hole of **1.5 inches or smaller**
 
 ## What to buy
 
-Feeders and seed starlings struggle with, from our research-based picks. See every option in [the best suet feeders](/best/suet-feeders/).
+Feeders and seed starlings struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
 
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
 ::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 ::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

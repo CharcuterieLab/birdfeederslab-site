@@ -78,9 +78,10 @@ Some people give squirrels their own peanuts; see [feeding squirrels away from b
 
 ## What to buy
 
-A feeder for peanut-eating birds. See every option in [the best bird feeders](/best/bird-feeders/).
+Our research-based peanut feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Brome Squirrel Buster Peanut; badge=Shelled peanuts; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanuts in the shell; asin=TBD; for=Wreath that jays pull whole peanuts from
 
 ## Questions
 

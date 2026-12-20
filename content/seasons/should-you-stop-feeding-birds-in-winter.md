@@ -39,7 +39,7 @@ A big feeder, like a hopper or a large tube, can hold several days of seed. Add 
 
 ## What to buy
 
-Feeders that hold enough for a few days away. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+Feeders that hold enough for a few days away. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Woodlink Absolute II; badge=Big-capacity hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers

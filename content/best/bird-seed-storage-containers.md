@@ -1,0 +1,61 @@
+---
+title: "Best Bird Seed Storage Containers (2026)"
+h1: "The best bird seed storage containers"
+card: "Best seed storage containers"
+description: "Research-based bird seed storage picks: a galvanized steel can mice and squirrels can't chew, a large watertight seed can, and an airtight bin for indoors."
+imageAlt: "Illustration: a galvanized steel seed can with a locking lid next to a bag of bird seed in a garage"
+cluster: food
+updated: 2026-12-20
+disclosure: yes
+answer: "The best bird seed container for most people is a galvanized steel can with a locking lid, like the Behrens 6-gallon can: mice, rats and squirrels can't chew through steel, and the lid clamps shut. For a full 40- or 50-pound bag, the Birds Choice 10-gallon galvanized seed can. For airtight storage indoors, the Gamma2 Vittles Vault, which has a screw-on gasket lid but is plastic, so keep it away from critters."
+facts: Best overall=Behrens galvanized steel can, 6 gal | Best large=Birds Choice 10-gal galvanized seed can (about 50 lb) | Best airtight=Gamma2 Vittles Vault (35 lb) | Steel stops=Mice, rats, squirrels | Keep seed=Cool, dry, used within a few months
+related: /foods/how-to-store-bird-seed/, /problems/moldy-bird-seed/, /problems/bugs-in-bird-seed/, /best/bird-seed/
+sources: Walmart: Behrens galvanized steel locking lid can, 6 gal|https://www.walmart.com/ip/1111796571; Chewy: Behrens galvanized steel locking-lid container (owner reviews)|https://www.chewy.com/behrens-galvanized-steel-locking-lid/dp/139692; Target: Birds Choice 10 gal galvanized seed can|https://www.target.com/p/-/A-91152667; Chewy: Gamma2 Vittles Vault Outback Bird Food Storage|https://www.chewy.com/gamma2-vittles-vault-outback-bird/dp/259441; Tractor Supply: Gamma2 Vittles Vault bird seed container|https://www.tractorsupply.com/tsc/product/gamma2-bird-seed-container-804538; Farmstand: Best reinforced feed bins|https://www.farmstandapp.com/233611/7-best-reinforced-feed-bins-for-wild-birds-that-prevent-common-issues/
+---
+Seed left in its bag draws mice, rats, squirrels and moths, and it soaks up moisture that leads to mold. A good container fixes all of that. The two choices are **steel** (chew-proof) and **airtight plastic** (keeps seed freshest, but can be chewed). Picks are based on makers' and retailers' listings plus owner reviews, not hands-on tests.
+
+## Quick picks
+
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Best overall; asin=TBD; for=Chew-proof steel with a clamp-down locking lid
+::pick name=Birds Choice Galvanized Steel Seed Can (10 gal); badge=Best large; asin=TBD; for=Holds about 50 lb of seed; watertight, wind-resistant lid
+::pick name=Gamma2 Vittles Vault Outback (35 lb); badge=Best airtight; asin=TBD; for=Screw-on gasket lid keeps seed fresh indoors
+
+## Behrens galvanized steel can: best overall
+
+Walmart's listing shows a **6-gallon** galvanized steel can about **13.5 inches wide and 12.5 inches tall** with a locking lid. Chewy owners say it keeps out squirrels, mice and voles, and one notes squirrels had chewed through their old plastic container. A 10-gallon size is also sold.
+
+**Trade-offs:** not airtight. In damp places, keep the seed in its bag inside the can.
+
+## Birds Choice 10-gallon seed can: best large
+
+Target's listing describes it as **watertight** with a **wind-resistant** lid, galvanized steel, holding about **50 pounds** of seed: a full bag.
+
+**Trade-offs:** big and heavy when full.
+
+## Gamma2 Vittles Vault: best airtight
+
+Its **threaded, screw-on lid** with a gasket makes a true airtight seal. Chewy and Tractor Supply list a **35-pound** bird seed size. One Chewy reviewer warns it's best kept **inside**, where critters can't chew the plastic.
+
+**Trade-offs:** plastic; mice and squirrels can chew it in a shed or garage.
+
+## How to store bird seed
+
+- Buy only what birds will eat in **2 to 3 months**
+- Keep it **cool and dry**; heat speeds spoilage
+- **Never** mix old seed with new; empty and wipe the container between bags
+- Throw out seed that's **clumped, moldy or musty**, or that has webbing from moths
+- More tips in [how to store bird seed](/foods/how-to-store-bird-seed/)
+
+## Questions
+
+### What's the best container to keep mice out of bird seed?
+
+A galvanized steel can with a locking lid.
+
+### Can I store bird seed in the garage?
+
+Yes, in a steel can, away from heat. Avoid plastic bins in garages where mice live.
+
+### How long does bird seed last?
+
+Several months if stored cool and dry. Nyjer goes stale faster; see [moldy bird seed](/problems/moldy-bird-seed/).

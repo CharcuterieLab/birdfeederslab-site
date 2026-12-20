@@ -59,8 +59,9 @@ More placement tips: [where to put a bird feeder](/start/where-to-put-a-bird-fee
 
 ## What to buy
 
-Add a baffle to any pole. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+Our research-based pole picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
 
+::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Heavy-duty pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
 ::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions

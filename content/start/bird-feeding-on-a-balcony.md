@@ -53,8 +53,9 @@ Most common: house finches, goldfinches, chickadees, sparrows, cardinals and nut
 
 ## What to buy
 
-Picks that fit a balcony. See every option in [the best window bird feeders](/best/window-bird-feeders/).
+Picks that fit a balcony. See every option in [the best bird feeders for balconies and apartments](/best/bird-feeders-for-balconies/).
 
+::pick name=Urban Deco 3-Tier Deck Railing Bird Feeder; badge=Railing feeder; asin=TBD; for=Railing clamp feeder with two seed trays and a bath
 ::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
 ::pick name=Lyric Sunflower Kernels; badge=No-mess seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
 

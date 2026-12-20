@@ -56,7 +56,7 @@ A winter visitor in [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), 
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat

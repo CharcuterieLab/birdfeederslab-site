@@ -56,8 +56,9 @@ A common feeder bird in [Florida](/states/florida/). See [backyard birds by stat
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
+Our research-based picks for feeding this bird. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
 
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
 ::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 

@@ -74,7 +74,7 @@ See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
 
 ## What to buy
 
-Our research-based tube feeder picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
+Our research-based tube feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Best tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Brome Squirrel Buster Mini; badge=Budget tube; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower

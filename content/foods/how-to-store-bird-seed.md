@@ -76,10 +76,10 @@ Clean feeders matter as much as clean seed: see [how to clean a bird feeder](/st
 
 ## What to buy
 
-Seed that keeps well. See every option in [the best bird seed](/best/bird-seed/).
+Our research-based storage pick. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
 
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

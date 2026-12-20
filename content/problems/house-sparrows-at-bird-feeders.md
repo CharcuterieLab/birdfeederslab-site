@@ -51,7 +51,7 @@ More in [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/
 
 ## What to buy
 
-Seed and feeders house sparrows like less, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Seed and feeders house sparrows like less, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches

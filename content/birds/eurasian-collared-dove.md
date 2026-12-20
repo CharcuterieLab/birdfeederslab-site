@@ -55,7 +55,7 @@ A common feeder bird in [Colorado](/states/colorado/), [Idaho](/states/idaho/), 
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Wagner's Safflower Seed; badge=If doves take over; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Brome Squirrel Buster Plus; badge=Tube that limits doves; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed

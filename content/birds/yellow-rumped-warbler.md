@@ -58,7 +58,7 @@ A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [C
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder

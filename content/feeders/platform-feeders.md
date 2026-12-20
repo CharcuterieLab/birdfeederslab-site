@@ -73,7 +73,7 @@ A platform draws more species; a [hopper](/feeders/hopper-feeders/) keeps seed d
 
 ## What to buy
 
-Our research-based platform feeder picks. See every option in [the best platform feeders](/best/platform-feeders/).
+Our research-based platform feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=TBD; for=Recycled-plastic tray with a draining screen floor
 ::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground feeding; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs

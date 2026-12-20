@@ -69,7 +69,7 @@ For specific models of each type, see the [best bird feeders](/best/bird-feeders
 
 ## What to buy
 
-One feeder of each main type, from our research-based picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
+One feeder of each main type, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper

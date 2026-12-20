@@ -2,7 +2,7 @@
 title: "Feeding Birds in February: Late-Winter Guide"
 h1: "Feeding birds in February"
 card: "Feeding birds in February"
-description: "A February bird feeding guide: why late winter is the hungriest time, what to keep stocked, the Great Backyard Bird Count, early nesters and getting ready for spring."
+description: "A February bird feeding guide: why late winter is the hungriest time, what to stock, the Great Backyard Bird Count and getting nest boxes ready for spring."
 imageAlt: "Illustration: a singing cardinal above a snowy feeder with chickadees and a nest box in the background"
 cluster: months
 updated: 2026-12-20
@@ -48,7 +48,7 @@ The **Great Backyard Bird Count** runs **February 12 to 15, 2027**. Count birds 
 
 ## What to buy
 
-Our research-based late-winter picks. See every option in [the best suet cakes](/best/suet-cakes/).
+Our research-based late-winter picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat

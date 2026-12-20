@@ -82,7 +82,7 @@ Once birds find you, see [how often to fill bird feeders](/start/how-often-to-fi
 
 ## What to buy
 
-A simple starter setup, from our research-based picks. See every option in [squirrel Buster Plus vs Yankee Flipper](/best/squirrel-buster-plus-vs-yankee-flipper/).
+A simple starter setup, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Starter feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Starter seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat

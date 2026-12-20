@@ -56,7 +56,7 @@ A common feeder bird in [Arkansas](/states/arkansas/), [Florida](/states/florida
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways

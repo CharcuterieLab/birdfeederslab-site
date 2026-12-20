@@ -50,7 +50,7 @@ A common feeder bird in [Missouri](/states/missouri/). See [backyard birds by st
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches

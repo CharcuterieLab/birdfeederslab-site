@@ -53,7 +53,7 @@ A roost out of the wind can make the difference between life and death:
 
 ## What to buy
 
-High-fat food for cold nights, from our research-based picks. See every option in [the best suet cakes](/best/suet-cakes/).
+High-fat food for cold nights, from our research-based picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers

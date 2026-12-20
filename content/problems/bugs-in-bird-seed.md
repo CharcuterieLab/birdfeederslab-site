@@ -46,10 +46,10 @@ See [how to store bird seed](/foods/how-to-store-bird-seed/) for more.
 
 ## What to buy
 
-Seed without cheap filler, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Sealed storage and clean seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
 
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

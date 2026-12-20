@@ -56,9 +56,10 @@ Don't use concrete or ceramic baths in freezing weather unless they're rated for
 
 ## What to buy
 
-Our research-based birdbath picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
+Our research-based birdbath picks. See every option in [the best bird baths](/best/bird-baths/).
 
-::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Three-way birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Shallow bird bath with a solar fountain
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Heated birdbath; asin=TBD; for=Heated birdbath that mounts three ways
 ::pick name=K&H Super Ice Eliminator (80 W); badge=De-icer; asin=TBD; for=Drop-in de-icer for a birdbath you already own
 
 ## Questions

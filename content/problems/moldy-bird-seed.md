@@ -47,10 +47,10 @@ Peanuts, corn and nyjer are especially prone to mold. [Nyjer](/foods/nyjer/) in 
 
 ## What to buy
 
-Fresh seed and feeders that drain, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Dry storage and fresh seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
 
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Fresh sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Brome Squirrel Buster Plus; badge=Easy-clean feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

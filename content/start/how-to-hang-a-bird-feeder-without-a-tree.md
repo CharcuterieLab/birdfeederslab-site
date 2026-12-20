@@ -63,8 +63,9 @@ Wherever you hang it, follow [where to put a bird feeder](/start/where-to-put-a-
 
 ## What to buy
 
-Our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+Our research-based picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
 
+::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Feeder pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
 ::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 ::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
 

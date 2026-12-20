@@ -73,7 +73,7 @@ Want specific models? See [the best suet feeders](/best/suet-feeders/).
 
 ## What to buy
 
-Our research-based suet feeder picks. See every option in [the best suet feeders](/best/suet-feeders/).
+Our research-based suet feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years

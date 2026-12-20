@@ -55,7 +55,7 @@ Hot pepper products make the most sense as **one layer** of a setup:
 
 ## What to buy
 
-Alternatives to hot pepper seed, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Alternatives to hot pepper seed, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed

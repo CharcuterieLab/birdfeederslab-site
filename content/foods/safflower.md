@@ -81,7 +81,7 @@ See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/).
 
 ## What to buy
 
-Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper for it; asin=TBD; for=Weight-activated perch bar on a classic hopper

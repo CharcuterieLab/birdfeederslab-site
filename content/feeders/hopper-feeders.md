@@ -80,7 +80,7 @@ See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
 
 ## What to buy
 
-Our research-based hopper feeder picks. See every option in [the best bird feeders](/best/bird-feeders/).
+Our research-based hopper feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
 
 ::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Best hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper
 ::pick name=Woodlink Absolute II; badge=Big capacity; asin=TBD; for=Big-capacity hopper with weight-set perches
