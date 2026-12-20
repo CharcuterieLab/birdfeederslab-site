@@ -22,7 +22,7 @@ A flock of cedar waxwings is a wonderful surprise: dozens of silky, masked birds
 - **Red, waxy tips** on the wing feathers, which give the bird its name
 - High, thin, buzzy *sreee* calls, usually from the whole flock
 
-The **Bohemian waxwing**, found in the far North and West, is larger and grayer, with rusty under the tail.
+The **[Bohemian waxwing](/birds/bohemian-waxwing/)**, found in the far North and West, is larger and grayer, with rusty under the tail.
 
 ## What cedar waxwings eat
 

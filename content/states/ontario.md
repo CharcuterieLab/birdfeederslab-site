@@ -12,7 +12,7 @@ facts: Provincial bird=Common loon (not a feeder bird) | Top feeder birds=Chicka
 related: /provinces/quebec/, /provinces/manitoba/, /states/michigan/, /problems/bears-and-bird-feeders/
 sources: Ontario government and OPP: Be Bear Wise as black bears come out of hibernation (via The Review)|https://thereview.ca/?p=249877; Ontario Bear Wise reminder: bears wake mid-March to late April (via Gananoque Now)|https://www.gananoquenow.ca/?p=76797; Sarnia News Today: Residents reminded to remain bear wise (April 2026)|https://sarnianewstoday.ca/midwestern/news/2026/04/03/residents-reminded-to-remain-bear-wise-as-hibernation-ends; City of Greater Sudbury: Prevent bear encounters|https://www.greatersudbury.ca/live/animal-services-and-wildlife/wildlife/bears/prevent-bear-encounters/; Cornell Lab: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/
 ---
-Ontario stretches from Carolinian woods on Lake Erie to boreal forest on Hudson Bay, so a feeder in Windsor and a feeder in Thunder Bay see different birds. In the south, cardinals and Carolina wrens visit all year. In the north and in cottage country, winter brings grosbeaks and redpolls, and spring brings black bears, which is why Ontario's Bear Wise program asks people to put feeders away once bears wake up.
+Ontario stretches from Carolinian woods on Lake Erie to boreal forest on Hudson Bay, so a feeder in Windsor and a feeder in Thunder Bay see different birds. In the south, cardinals and [Carolina wrens](/birds/carolina-wren/) visit all year. In the north and in cottage country, winter brings grosbeaks and redpolls, and spring brings black bears, which is why Ontario's Bear Wise program asks people to put feeders away once bears wake up.
 
 ## Most common backyard birds in Ontario
 
@@ -77,12 +77,24 @@ How many of the 24 birds on this page eat each food:
 [Open the Ontario Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,housefinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Ontario's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Ontario matters
 
 ::box tiles
-- **Southwestern Ontario and the Golden Horseshoe (Windsor, London, Toronto, Hamilton):** cardinals, red-bellied woodpeckers and Carolina wrens; bears are rare, so many people feed all year.
+- **Southwestern Ontario and the Golden Horseshoe (Windsor, London, Toronto, Hamilton):** cardinals, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) and Carolina wrens; bears are rare, so many people feed all year.
 - **Eastern Ontario and Ottawa:** chickadees, nuthatches, jays and big winter finch flocks; bears in the Canadian Shield areas.
-- **Cottage country (Muskoka, Haliburton, Algonquin):** Canada jays, evening grosbeaks and plenty of black bears.
+- **Cottage country (Muskoka, Haliburton, Algonquin):** [Canada jays](/birds/canada-jay/), [evening grosbeaks](/birds/evening-grosbeak/) and plenty of black bears.
 - **Northern Ontario (Sudbury, North Bay, Thunder Bay):** boreal birds and redpolls in winter; bears raid feeders every spring.
 ::endbox
 

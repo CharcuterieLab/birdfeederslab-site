@@ -8,7 +8,7 @@ cluster: orioles-tanagers
 updated: 2026-12-20
 answer: "Baltimore orioles are bright orange and black songbirds of eastern North America. They arrive from late April to mid-May and stay until late summer. They are not seed eaters: put out orange halves, a small dish of grape jelly and an oriole nectar feeder by late April. Males are flame orange with a black head; females are yellow-orange with gray-brown wings."
 facts: Top foods=Oranges, grape jelly, nectar | Feeder=Orange or jelly feeder, oriole nectar feeder | Look=Flame orange and black | Season=Late April to August | Nest=Hanging woven pouch
-related: /diy/orange-bird-feeder/, /birds/bullocks-oriole/, /birds/orchard-oriole/, /hummingbirds/hummingbird-nectar-recipe/
+related: /birds/how-to-attract-orioles/, /best/oriole-feeders/, /diy/orange-bird-feeder/, /birds/bullocks-oriole/
 sources: Cornell Lab of Ornithology: Baltimore Oriole|https://www.allaboutbirds.org/guide/Baltimore_Oriole/; Audubon Guide to North American Birds: Baltimore Oriole|https://www.audubon.org/field-guide/bird/baltimore-oriole; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Baltimore orioles are one of the few feeder birds that ignore seed completely. Get fruit, jelly or nectar out before they arrive and you can have them in the yard all summer.
@@ -52,6 +52,8 @@ Offer jelly in small amounts. Orioles feed big helpings to their young, and pure
 
 The nest is a hanging woven pouch high in a tree. Leave out short (4 to 6 inch) pieces of natural fiber yarn or pet hair in spring, and you may see it woven in.
 
+More tips in [how to attract orioles](/birds/how-to-attract-orioles/), and feeder picks in [the best oriole feeders](/best/oriole-feeders/).
+
 ## Where Baltimore orioles live
 
 They breed across the eastern US and southern Canada west to the Great Plains, in open woods, riverbanks, parks and shady neighborhoods. Most leave in August and early September for Mexico, Central America and northern South America. A few winter in Florida and the Southeast and will visit jelly feeders there.
@@ -64,7 +66,7 @@ A spring and summer visitor in [Alberta](/provinces/alberta/), [Connecticut](/st
 
 ### When should I put out oriole feeders?
 
-By mid-April in the South and the last week of April farther north. Orioles arrive about the same time as the first ruby-throated hummingbirds.
+By mid-April in the South and the last week of April farther north. Orioles arrive about the same time as the first [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/).
 
 ### Why did the orioles stop eating my jelly?
 

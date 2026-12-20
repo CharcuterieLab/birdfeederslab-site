@@ -15,7 +15,7 @@ There's no wrong month to start feeding birds. But each season brings different 
 
 ## Fall: the easiest time to start
 
-**September through November** is a great time to put up a new feeder. Winter birds like juncos, white-throated sparrows and northern finches are arriving and looking for reliable food. Birds that find your feeder in fall will often stay all winter.
+**September through November** is a great time to put up a new feeder. Winter birds like juncos, [white-throated sparrows](/birds/white-throated-sparrow/) and northern finches are arriving and looking for reliable food. Birds that find your feeder in fall will often stay all winter.
 
 ## Winter: when feeders matter most
 

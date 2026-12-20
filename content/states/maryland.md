@@ -11,7 +11,7 @@ facts: State bird=Baltimore oriole | Top feeder birds=Cardinal, Carolina chickad
 related: /states/virginia/, /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/carolina-chickadee/
 sources: Maryland DNR: Black bears emerging from winter dens; Marylanders advised to remove backyard bear attractants (April 2026)|https://news.maryland.gov/dnr/2026/04/06/black-bears-emerging-from-winter-dens-in-search-of-food-marylanders-advised-to-remove-backyard-bear-attractants/; Maryland DNR: Maryland black bear activity increasing in fall months|https://news.maryland.gov/dnr/?p=34596; Maryland DNR: Black bears emerging from winter dens (2021)|https://news.maryland.gov/dnr/2021/04/13/black-bears-emerging-from-winter-dens-3/; Cornell Lab: Baltimore Oriole|https://www.allaboutbirds.org/guide/Baltimore_Oriole/
 ---
-Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, Carolina chickadees, titmice and Carolina wrens. The state bird, the Baltimore oriole, is a spring and summer visitor that comes for oranges and jelly, not seed.
+Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). The state bird, the [Baltimore oriole](/birds/baltimore-oriole/), is a spring and summer visitor that comes for oranges and jelly, not seed.
 
 ## Most common backyard birds in Maryland
 
@@ -75,10 +75,22 @@ How many of the 23 birds on this page eat each food:
 [Open the Maryland Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Maryland's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Maryland matters
 
 ::box tiles
-- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with black-capped chickadees at the highest elevations of Garrett County and colder, snowier winters.
+- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with [black-capped chickadees](/birds/black-capped-chickadee/) at the highest elevations of Garrett County and colder, snowier winters.
 - **Central Maryland (Baltimore, the DC suburbs):** the classic mix. Young bears sometimes wander east in spring and summer.
 - **Eastern Shore and Southern Maryland:** milder winters, brown-headed nuthatches in the pines and big winter flocks of sparrows.
 ::endbox

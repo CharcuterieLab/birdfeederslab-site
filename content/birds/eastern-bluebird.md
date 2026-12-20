@@ -54,7 +54,7 @@ Bluebirds nest in cavities and happily use nest boxes. For the best chance:
 2. Mount it **4–6 feet high** on a pole with a predator guard, facing an **open, grassy area**.
 3. Put boxes up by **late winter**; bluebirds start choosing sites early.
 
-For hole sizes, placement, tree swallows and house sparrows, see our [bluebird house guide](/nest-boxes/bluebird-houses/).
+For hole sizes, placement, tree swallows and [house sparrows](/birds/house-sparrow/), see our [bluebird house guide](/nest-boxes/bluebird-houses/).
 
 ## Where to see it by state and province
 

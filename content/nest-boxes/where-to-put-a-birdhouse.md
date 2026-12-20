@@ -21,7 +21,7 @@ Each species looks for a certain kind of place. NestWatch's advice is to match t
 
 - **Bluebirds and tree swallows:** open lawns, fields, pastures, parks and golf courses with scattered trees.
 - **Chickadees, titmice and nuthatches:** wooded yards and forest edges.
-- **House wrens and Carolina wrens:** shrubby edges and gardens.
+- **[House wrens](/birds/house-wren/) and [Carolina wrens](/birds/carolina-wren/):** shrubby edges and gardens.
 - **Prothonotary warblers:** wooded wetlands, with the box over or near water.
 
 If you don't want house wrens in a bluebird box, NestWatch suggests placing boxes far from shrubs or woods; Sialis recommends at least 50 feet, and preferably 200 to 300 feet, from brushy, heavily wooded areas.
@@ -57,7 +57,7 @@ A useful trick: tree swallows and bluebirds will nest near each other while driv
 
 ## 6. Keep it away from feeders and chemicals
 
-- **Feeders draw crowds,** including house sparrows, squirrels and hawks. Put nest boxes well away from busy feeding stations.
+- **Feeders draw crowds,** including [house sparrows](/birds/house-sparrow/), squirrels and hawks. Put nest boxes well away from busy feeding stations.
 - **Avoid areas treated with pesticides or herbicides,** NestWatch advises; nestlings are raised on insects.
 - **Avoid brush piles** right next to the box, which give snakes and cats cover.
 

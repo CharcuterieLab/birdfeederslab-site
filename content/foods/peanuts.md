@@ -44,7 +44,7 @@ Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
 In the US Fish and Wildlife Service study by Aelred Geis:
 
-- **Peanut kernels** were the **most attractive food** for blue jays and tufted titmice, and very attractive to chickadees and white-throated sparrows.
+- **Peanut kernels** were the **most attractive food** for blue jays and tufted titmice, and very attractive to chickadees and [white-throated sparrows](/birds/white-throated-sparrow/).
 - **Peanut hearts** showed a striking attraction for **starlings**, and the report advised against using them as bird food.
 - Want fewer jays? The report suggests leaving out peanut kernels.
 

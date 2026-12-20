@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chicka
 related: /states/north-carolina/, /states/maryland/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
 sources: Virginia DWR: Living with Black Bears|https://dwr.virginia.gov/wildlife/bear/living-with-black-bears/; Virginia DWR: Becoming Bear Aware|https://dwr.virginia.gov/wildlife/bear/becoming-bear-aware/; Virginia DWR: Safe Bird Feeding|https://dwr.virginia.gov/wildlife/safe-bird-feeding/; Virginia DWR: Should I Feed the Deer?|https://dwr.virginia.gov/wildlife/deer/feeding-deer/; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/
 ---
-Virginia runs from the Appalachian ridges to the Chesapeake Bay and the Atlantic, and its feeders are among the busiest in the East in winter. The state bird, the northern cardinal, is at feeders everywhere. Bears are the big local issue: the Virginia Department of Wildlife Resources (DWR) says they now live in nearly every county.
+Virginia runs from the Appalachian ridges to the Chesapeake Bay and the Atlantic, and its feeders are among the busiest in the East in winter. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders everywhere. Bears are the big local issue: the Virginia Department of Wildlife Resources (DWR) says they now live in nearly every county.
 
 ## Most common backyard birds in Virginia
 
@@ -75,10 +75,21 @@ How many of the 23 birds on this page eat each food:
 [Open the Virginia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Virginia's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Virginia matters
 
 ::box tiles
-- **Western mountains and the Shenandoah Valley:** the most bears, juncos all year at high elevations, and rose-breasted grosbeaks in summer.
+- **Western mountains and the Shenandoah Valley:** the most bears, juncos all year at high elevations, and [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) in summer.
 - **Piedmont and Northern Virginia:** the classic mix. Bears increasingly wander into suburbs, and many Northern Virginia counties ban feeding deer all year.
 - **Tidewater and the Eastern Shore:** milder winters, brown-headed nuthatches in the pines and big flocks of wintering sparrows and goldfinches. Bears live around the Great Dismal Swamp.
 ::endbox

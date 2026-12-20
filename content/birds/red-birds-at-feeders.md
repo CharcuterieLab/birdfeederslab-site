@@ -36,7 +36,7 @@ The most common mix-up at feeders.
 
 ## Small bird with just a red cap
 
-A tiny, streaky gray-brown finch with a **red forehead** and **black chin** is a [common redpoll](/birds/common-redpoll/), a winter visitor in the North. Male house sparrows and chipping sparrows have rusty, not red, caps.
+A tiny, streaky gray-brown finch with a **red forehead** and **black chin** is a [common redpoll](/birds/common-redpoll/), a winter visitor in the North. Male [house sparrows](/birds/house-sparrow/) and [chipping sparrows](/birds/chipping-sparrow/) have rusty, not red, caps.
 
 ## Woodpeckers with red
 

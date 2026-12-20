@@ -11,7 +11,7 @@ facts: State bird=Purple finch | Top feeder birds=Chickadee, titmouse, nuthatche
 related: /states/maine/, /states/vermont/, /birds/purple-finch/, /problems/bears-and-bird-feeders/
 sources: NH Fish and Game: Black Bears in New Hampshire|https://www.wildlife.nh.gov/wildlife-and-habitat/black-bears-new-hampshire; NH Fish and Game: Be responsible with bear attractants this spring (March 2025)|https://nhfishgame.com/2025/03/27/be-responsible-with-bear-attractants-this-spring/; AP via WHDH: Time to take down bird feeders in New Hampshire|https://whdh.com/news/time-to-take-down-bird-feeders-in-new-hampshire/; NHPR: Taking down bird feeders will keep bears out of the yard|https://www.nhpr.org/post/its-time-again-officials-say-taking-down-bird-feeders-will-keep-bears-out-yard; AP via Washington Times: Bird feeders should be down April 1 (2016)|https://www.washingtontimes.com/news/2016/apr/2/officials-say-bird-feeders-should-be-down-april-1-/
 ---
-New Hampshire's state bird is a feeder bird: the purple finch, a raspberry-colored finch that loves black oil sunflower. Winter feeders here are full of chickadees, titmice, nuthatches and jays, and some years bring redpolls and evening grosbeaks down from the north. With more than 6,000 black bears, New Hampshire is also one of the states where "bird feeders become bear feeders" every spring.
+New Hampshire's state bird is a feeder bird: the [purple finch](/birds/purple-finch/), a raspberry-colored finch that loves black oil sunflower. Winter feeders here are full of chickadees, titmice, nuthatches and jays, and some years bring redpolls and [evening grosbeaks](/birds/evening-grosbeak/) down from the north. With more than 6,000 black bears, New Hampshire is also one of the states where "bird feeders become bear feeders" every spring.
 
 ## Most common backyard birds in New Hampshire
 
@@ -76,12 +76,24 @@ Feed from about December 1 through March.
 [Open the New Hampshire Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,bluejay,goldfinch,purplefinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for New Hampshire's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in New Hampshire matters
 
 ::box tiles
-- **Southern New Hampshire (Nashua, Manchester, the Seacoast):** cardinals, titmice and red-bellied woodpeckers; bears wake earlier here, so Fish and Game suggests feeders down by March 15 or the first spring-like weather.
+- **Southern New Hampshire (Nashua, Manchester, the Seacoast):** cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/); bears wake earlier here, so Fish and Game suggests feeders down by March 15 or the first spring-like weather.
 - **Lakes Region and central NH:** classic north-woods-edge feeders and plenty of bears.
-- **The White Mountains and the North Country:** boreal birds, Canada jays, redpolls and grosbeaks in irruption years; feeders down by April 1.
+- **The White Mountains and the North Country:** boreal birds, [Canada jays](/birds/canada-jay/), redpolls and grosbeaks in irruption years; feeders down by April 1.
 ::endbox
 
 ## When to take down bird feeders in New Hampshire
@@ -133,7 +145,7 @@ By April 1, according to NH Fish and Game, or by March 15 south of the White Mou
 
 ### What is New Hampshire's state bird?
 
-The purple finch. It visits sunflower feeders, especially in winter, and is easy to confuse with the house finch.
+The purple finch. It visits sunflower feeders, especially in winter, and is easy to confuse with the [house finch](/birds/house-finch/).
 
 ### Is it illegal to feed bears in New Hampshire?
 

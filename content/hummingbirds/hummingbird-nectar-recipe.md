@@ -39,7 +39,7 @@ No. Hot tap water dissolves the sugar fine. Cornell Lab suggests boiling only wh
 
 The 1:4 mix is roughly as sweet as the flower nectar hummingbirds drink, and it's the ratio Audubon, the Smithsonian's National Zoo and Cornell Lab of Ornithology all recommend.
 
-- **Stronger mixes** (1:3) are sometimes suggested for cold, wet weather. Cornell Lab and Journey North both allow 1:3 then. Birds Connect Seattle, which deals with Anna's hummingbirds through freezing winters, says to keep it at 1:4.
+- **Stronger mixes** (1:3) are sometimes suggested for cold, wet weather. Cornell Lab and Journey North both allow 1:3 then. Birds Connect Seattle, which deals with [Anna's hummingbirds](/birds/annas-hummingbird/) through freezing winters, says to keep it at 1:4.
 - **Weaker mixes** (1:5) give birds less energy per sip. Journey North allows 1:5 in hot, dry weather; there's no reason to go weaker than that.
 
 If you're not sure, use 1:4 all year.
@@ -60,7 +60,7 @@ Plain, clear, ready-to-use nectar is fine if you'd rather not mix it. Skip red-c
 
 ## Other birds that drink nectar
 
-Orioles, house finches, downy woodpeckers and even some warblers will drink sugar water if they can perch. That's normal. Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
+Orioles, house finches, [downy woodpeckers](/birds/downy-woodpecker/) and even some warblers will drink sugar water if they can perch. That's normal. Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
 
 ## Questions
 

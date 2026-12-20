@@ -11,7 +11,7 @@ facts: State bird=Blue Hen chicken | Top feeder birds=Cardinal, Carolina chickad
 related: /states/maryland/, /states/new-jersey/, /states/pennsylvania/, /birds/carolina-chickadee/
 sources: DNREC: Lifting advisory on bird feeders and baths as songbird mortality decreases (2021)|https://news.delaware.gov/?p=165580; University of Delaware Cooperative Extension: Winterizing your garden (2024)|https://udel.edu/academics/colleges/canr/news/2024/october/winterizing-your-garden; Delaware Cooperative Extension (Master Gardeners): Feeding the birds in winter|https://delawaremastergardener.blogspot.com/2011/12/feeding-birds-in-winter.html; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
 ---
-Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small state, and its feeders get the Mid-Atlantic mix: cardinals, Carolina chickadees, titmice and Carolina wrens all year, plus juncos and sparrows in winter. The state bird is the Blue Hen, a chicken, and Delaware has no bear rules to worry about.
+Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small state, and its feeders get the Mid-Atlantic mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) all year, plus juncos and sparrows in winter. The state bird is the Blue Hen, a chicken, and Delaware has no bear rules to worry about.
 
 ## Most common backyard birds in Delaware
 
@@ -75,10 +75,22 @@ How many of the 23 birds on this page eat each food:
 [Open the Delaware Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Delaware's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Delaware matters
 
 ::box tiles
-- **New Castle County (Wilmington and the Piedmont):** woodland birds, Baltimore orioles and the most variety.
+- **New Castle County (Wilmington and the Piedmont):** woodland birds, [Baltimore orioles](/birds/baltimore-oriole/) and the most variety.
 - **Kent County (Dover):** farmland and bayshore birds; big winter sparrow flocks.
 - **Sussex County and the beaches:** pine woods with brown-headed nuthatches in the south, coastal wintering birds and milder winters.
 ::endbox
@@ -132,7 +144,7 @@ Not for bears. Take them down only if DNREC issues a songbird illness advisory o
 
 ### Does Delaware have black-capped or Carolina chickadees?
 
-Carolina chickadees. Black-capped chickadees live farther north.
+Carolina chickadees. [Black-capped chickadees](/birds/black-capped-chickadee/) live farther north.
 
 ### What is the best bird seed in Delaware?
 

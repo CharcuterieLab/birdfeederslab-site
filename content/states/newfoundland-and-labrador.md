@@ -12,7 +12,7 @@ facts: Provincial bird=Atlantic puffin (a seabird) | Top feeder birds=Chickadees
 related: /provinces/nova-scotia/, /provinces/quebec/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Government of Newfoundland and Labrador: Black bears|https://www.gov.nl.ca/fal/wildlife/all-species/bear; NL Wildlife Division: Living with black bears (PDF)|https://www.gov.nl.ca/ffa/files/publications-wildlife-2d06453ad01.pdf; Government of Newfoundland and Labrador: Black bears population|https://www.gov.nl.ca/fal/?p=3790; Government of Newfoundland and Labrador: Take precautions to avoid black bears (2024)|https://www.gov.nl.ca/releases/2024/ffa-en/0919n07/
 ---
-Newfoundland and Labrador feeders are boreal: chickadees, nuthatches, juncos and finches, with pine grosbeaks, redpolls and white-winged crossbills when the cone crop fails. The provincial bird, the Atlantic puffin, lives at sea, not at feeders. Black bears are found across the province, though they're rarely seen on the Avalon Peninsula, and the Wildlife Division gives clear dates for feeders.
+Newfoundland and Labrador feeders are boreal: chickadees, nuthatches, juncos and finches, with [pine grosbeaks](/birds/pine-grosbeak/), redpolls and [white-winged crossbills](/birds/white-winged-crossbill/) when the cone crop fails. The provincial bird, the Atlantic puffin, lives at sea, not at feeders. Black bears are found across the province, though they're rarely seen on the Avalon Peninsula, and the Wildlife Division gives clear dates for feeders.
 
 ## Most common backyard birds in Newfoundland and Labrador
 
@@ -70,12 +70,23 @@ How many of the 19 birds on this page eat each food:
 [Open the Newfoundland and Labrador Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,goldfinch,purplefinch,siskin,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Newfoundland and Labrador's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Newfoundland and Labrador matters
 
 ::box tiles
 - **St. John's and the Avalon:** the mildest winters and the most feeder variety; bears are rarely seen here.
 - **Central and western Newfoundland (Gander, Corner Brook):** boreal birds and grosbeaks; bear sightings in Corner Brook, Pasadena and Hampden in recent years.
-- **Labrador (Happy Valley-Goose Bay, Labrador City):** chickadees, Canada jays, redpolls and pine grosbeaks; black bears around towns.
+- **Labrador (Happy Valley-Goose Bay, Labrador City):** chickadees, [Canada jays](/birds/canada-jay/), redpolls and pine grosbeaks; black bears around towns.
 ::endbox
 
 ## When to take down bird feeders in Newfoundland and Labrador
@@ -135,4 +146,4 @@ The Atlantic puffin, a seabird that nests on offshore islands.
 
 ### Which chickadees visit feeders in Newfoundland?
 
-Black-capped chickadees and, in spruce forests, boreal chickadees.
+[Black-capped chickadees](/birds/black-capped-chickadee/) and, in spruce forests, [boreal chickadees](/birds/boreal-chickadee/).

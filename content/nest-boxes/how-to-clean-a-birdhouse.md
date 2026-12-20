@@ -15,7 +15,7 @@ Cleaning a nest box is a five-minute job once or twice a year. It clears out par
 
 ## When to clean a birdhouse
 
-- **After the young fledge,** if you're monitoring the box. Bluebird experts clean right away so the pair can start a second brood in a fresh box; Sialis notes bluebirds don't clean out old nests themselves, unlike house wrens.
+- **After the young fledge,** if you're monitoring the box. Bluebird experts clean right away so the pair can start a second brood in a fresh box; Sialis notes bluebirds don't clean out old nests themselves, unlike [house wrens](/birds/house-wren/).
 - **At the end of the season** if you don't check boxes during the summer. NestWatch suggests cleaning at the end of the breeding season and says waiting until fall is perfectly fine.
 - **In late winter, before nesting starts,** to remove any mice or roosting debris. Maryland DNR says to check and clean any box left up over winter before nesting season begins.
 
@@ -38,7 +38,7 @@ In the United States, the Migratory Bird Treaty Act protects nearly all native b
 
 In Canada, the Migratory Birds Regulations, 2022 protect most migratory bird nests when they contain a live bird or a viable egg.
 
-House sparrows and European starlings are non-native and not protected by the MBTA, so their nests can be removed at any time. Be sure of your identification first; see [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
+[House sparrows](/birds/house-sparrow/) and [European starlings](/birds/european-starling/) are non-native and not protected by the MBTA, so their nests can be removed at any time. Be sure of your identification first; see [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
 
 ## What about mice, wasps and ants?
 

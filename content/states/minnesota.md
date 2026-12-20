@@ -75,12 +75,24 @@ How many of the 23 birds on this page eat each food:
 [Open the Minnesota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,siskin,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Minnesota's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Minnesota matters
 
 ::box tiles
-- **Twin Cities and southern Minnesota:** cardinals, red-bellied woodpeckers and the occasional tufted titmouse. The DNR's bear biologist says bears are now seen around the outer-ring suburbs, and a small population lives in the bluff country near Rochester.
+- **Twin Cities and southern Minnesota:** cardinals, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) and the occasional [tufted titmouse](/birds/tufted-titmouse/). The DNR's bear biologist says bears are now seen around the outer-ring suburbs, and a small population lives in the bluff country near Rochester.
 - **Central Minnesota:** a mix of southern and northern birds, with bears in the wooded lake country.
-- **The north woods and the North Shore (Duluth, the Arrowhead):** boreal birds, evening and pine grosbeaks, redpolls and Canada jays in winter, fewer cardinals and plenty of bears.
+- **The north woods and the North Shore (Duluth, the Arrowhead):** boreal birds, evening and [pine grosbeaks](/birds/pine-grosbeak/), redpolls and [Canada jays](/birds/canada-jay/) in winter, fewer cardinals and plenty of bears.
 ::endbox
 
 ## When to take down bird feeders in Minnesota
@@ -138,7 +150,7 @@ The common loon, a lake bird that doesn't visit feeders.
 
 ### What are the small red-capped finches at my Minnesota feeder in winter?
 
-Probably common redpolls. They come south from the Arctic in irruption years and love nyjer and sunflower hearts.
+Probably [common redpolls](/birds/common-redpoll/). They come south from the Arctic in irruption years and love nyjer and sunflower hearts.
 
 ### Are there bears in the Twin Cities?
 

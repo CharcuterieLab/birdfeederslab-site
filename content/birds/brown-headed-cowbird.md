@@ -34,7 +34,7 @@ Cowbirds are smaller than [grackles](/birds/common-grackle/) and [red-winged bla
 
 A single female can lay **dozens of eggs** in a season. Cowbird eggs have been found in the nests of **more than 200 species**, though only some species raise them successfully.
 
-Some hosts fight back: yellow warblers may build a new nest floor over the cowbird egg, and gray catbirds and American robins push cowbird eggs out.
+Some hosts fight back: yellow warblers may build a new nest floor over the cowbird egg, and [gray catbirds](/birds/gray-catbird/) and [American robins](/birds/american-robin/) push cowbird eggs out.
 
 ## Why they're called cowbirds
 

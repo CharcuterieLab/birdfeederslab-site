@@ -11,7 +11,7 @@ facts: State bird=Nēnē (Hawaiian goose; illegal to feed) | Top feeder birds=Ze
 related: /states/california/, /start/is-feeding-birds-good-or-bad/, /start/water-for-birds/, /states/alaska/
 sources: Hawaii DLNR: Protect Hawaiian species: don't feed wild animals|https://dlnr.hawaii.gov/wildlife/feeding/; Hawaii DLNR: Protect Hawaiian Species flyer (PDF)|https://dlnr.hawaii.gov/wildlife/files/2023/12/Protect-Hawaiian-Species-Dont-Feed-Wild-Animals.pdf; Hawaii DLNR: Protect native animals by keeping them wild (2023)|https://dlnr.hawaii.gov/?p=28340; Hawaii Legislature: HB619 (2013), feral birds; common nuisance (Act 269)|https://www.legiscan.com/HI/text/HB619/id/696353; Hawaii Administrative Rules 13-124 Exhibit 4: Introduced wild birds established in the wild|https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-tit-13-subtit-5-pt-2-ch-124-exh-4
 ---
-Hawaii is different from every other state on this list. The birds you see in backyards and at feeders, from zebra doves to red-crested cardinals, were almost all brought to the islands by people. Hawaii's native birds evolved nowhere else on Earth, many are endangered, and most live in upland forests far from feeders. That's why Hawaii's wildlife agency asks residents not to feed wild animals at all, and why this page is more about watching and protecting birds than feeding them.
+Hawaii is different from every other state on this list. The birds you see in backyards and at feeders, from [zebra doves](/birds/zebra-dove/) to [red-crested cardinals](/birds/red-crested-cardinal/), were almost all brought to the islands by people. Hawaii's native birds evolved nowhere else on Earth, many are endangered, and most live in upland forests far from feeders. That's why Hawaii's wildlife agency asks residents not to feed wild animals at all, and why this page is more about watching and protecting birds than feeding them.
 
 ## Most common backyard birds in Hawaii
 
@@ -57,7 +57,7 @@ Better ways to enjoy birds in Hawaii:
 ## Where you live in Hawaii matters
 
 ::box tiles
-- **Oahu (Honolulu):** almost entirely introduced birds in town: zebra doves, mynas, red-crested cardinals, Java sparrows and white-eyes. Native forest birds survive in the mountains.
+- **Oahu (Honolulu):** almost entirely introduced birds in town: zebra doves, mynas, red-crested cardinals, [Java sparrows](/birds/java-sparrow/) and white-eyes. Native forest birds survive in the mountains.
 - **Hawaii Island:** saffron finches and yellow-fronted canaries in Kona; native honeycreepers in upland forests around Hawaii Volcanoes National Park.
 - **Maui and Kauai:** nēnē in some upland and coastal areas, and native forest birds at high elevations.
 ::endbox
@@ -100,7 +100,7 @@ Probably a red-crested cardinal, a South American bird introduced to Hawaii. It 
 
 ### Are there hummingbirds in Hawaii?
 
-No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the ʻapapane drink nectar from native flowers instead.
+No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the [ʻapapane](/birds/apapane/) drink nectar from native flowers instead.
 
 ### What is Hawaii's state bird?
 

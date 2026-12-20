@@ -11,7 +11,7 @@ facts: State bird=Carolina wren | Top feeder birds=Cardinal, Carolina chickadee,
 related: /states/north-carolina/, /states/georgia/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
 sources: SCDNR: Take down bird feeders, secure trash to co-exist with black bears (April 2024)|https://dnr.sc.gov/news/2024/Apr/apr15-blackbear.php; SCDNR: Learn to cope with bears as encounters increase|https://www.dnr.sc.gov/wildlife/bear/encounters.html; SCDNR: Black bear problems in residential areas|https://www.dnr.sc.gov/wildlife/bear/residential.html; SCDNR: Bear sightings increase in northern coastal counties (2019)|https://dnr.sc.gov/news/2019/may/may13_bears.php; South Carolina Code 50-11-440: Black bears; feeding or enticing with food|https://law.justia.com/codes/south-carolina/2020/title-50/chapter-11/section-50-11-440/; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/
 ---
-South Carolina's state bird, the Carolina wren, is one of its most common feeder birds, and it's loud enough that you'll hear it before you see it. Feeders here are busy all year, winter brings goldfinches and sparrows, and the coast has painted buntings in summer. Bears live in the Upstate mountains and, increasingly, the fast-growing northern coast.
+South Carolina's state bird, the [Carolina wren](/birds/carolina-wren/), is one of its most common feeder birds, and it's loud enough that you'll hear it before you see it. Feeders here are busy all year, winter brings goldfinches and sparrows, and the coast has [painted buntings](/birds/painted-bunting/) in summer. Bears live in the Upstate mountains and, increasingly, the fast-growing northern coast.
 
 ## Most common backyard birds in South Carolina
 
@@ -63,7 +63,7 @@ How many of the 22 birds on this page eat each food:
 ::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 22 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every feeder bird.
-- **[Suet](/foods/suet/)** for wrens, woodpeckers, nuthatches and pine warblers; use no-melt suet in warm weather.
+- **[Suet](/foods/suet/)** for wrens, woodpeckers, nuthatches and [pine warblers](/birds/pine-warbler/); use no-melt suet in warm weather.
 - **[Nyjer](/foods/nyjer/)** from November to April for goldfinches.
 - **[White millet](/foods/white-proso-millet/)** in a small, caged feeder for painted buntings on the coast.
 - **[Mealworms](/foods/mealworms/)** for Carolina wrens and bluebirds.
@@ -73,6 +73,16 @@ How many of the 22 birds on this page eat each food:
 **Plan your feeders in one minute.** The Seed Finder already has South Carolina's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the South Carolina Seed Finder](/seed-finder/?birds=wren,cardinal,chickadee,titmouse,nuthatch,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for South Carolina's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
 ::endbox
 
 ## Where you live in South Carolina matters

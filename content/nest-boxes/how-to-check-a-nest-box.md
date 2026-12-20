@@ -11,7 +11,7 @@ facts: How often=Every 3 to 4 days | Time of day=Late morning or afternoon | How
 related: /nest-boxes/how-to-clean-a-birdhouse/, /nest-boxes/bluebird-houses/, /nest-boxes/keep-predators-out-of-birdhouses/, /seasons/project-feederwatch/
 sources: Cornell Lab NestWatch: Code of conduct|https://nestwatch.org/learn/how-to-nestwatch/code-of-conduct/; Cornell Lab All About Birds: Is it legal? The Migratory Bird Treaty Act clarified|https://www.allaboutbirds.org/nesting-birds-is-it-legal-to-move-a-nest-or-raise-nestlings/; Sialis: Cleaning nestboxes|https://www.sialis.org/?p=2624; Clemson Extension: Providing for bluebirds|https://hgic.clemson.edu/factsheet/providing-for-bluebirds-guidance-for-bluebird-nest-box-establishment-in-south-carolina/; Tennessee Wildlife Resources Agency: House wren nest box|https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/house-wren-nest-box.html
 ---
-Checking your nest box is how you find out what moved in, catch house sparrows and predators early, and know when it's safe to clean. Done carefully, it doesn't drive birds away. These guidelines follow Cornell Lab's NestWatch code of conduct.
+Checking your nest box is how you find out what moved in, catch [house sparrows](/birds/house-sparrow/) and predators early, and know when it's safe to clean. Done carefully, it doesn't drive birds away. These guidelines follow Cornell Lab's NestWatch code of conduct.
 
 ## How often to check
 
@@ -39,7 +39,7 @@ Write down the date, species, number of eggs and young, and anything unusual. Yo
 
 ## What you're allowed to do
 
-Looking is fine. Removing eggs, young or an active nest of a native bird isn't, without a permit. Cornell Lab notes even swapping a wet nest for a dry one is technically illegal. The exceptions in the US are house sparrows and European starlings; see [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
+Looking is fine. Removing eggs, young or an active nest of a native bird isn't, without a permit. Cornell Lab notes even swapping a wet nest for a dry one is technically illegal. The exceptions in the US are house sparrows and [European starlings](/birds/european-starling/); see [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
 
 ## Questions
 

@@ -21,7 +21,7 @@ Canada jays are famous for showing up the moment anyone opens a lunch in a north
 - A **short black bill** and dark eyes
 - Young birds in early summer are **sooty gray** all over
 
-They're about the size of a [blue jay](/birds/blue-jay/) but have no crest and no blue. Northern mockingbirds and shrikes are slimmer, with white in the wings.
+They're about the size of a [blue jay](/birds/blue-jay/) but have no crest and no blue. [Northern mockingbirds](/birds/northern-mockingbird/) and shrikes are slimmer, with white in the wings.
 
 ### Calls
 

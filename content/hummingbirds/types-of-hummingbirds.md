@@ -17,13 +17,13 @@ More than a dozen hummingbird species nest in the US and Canada, but most yards 
 
 **[Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/).** It's the only hummingbird that breeds in eastern North America, and Cornell Lab notes it has the largest breeding range of any North American hummingbird. If you're in the East in summer, this is your bird. Males have a red throat that can look black in shade; females have a white throat.
 
-**Fall and winter surprises:** western hummingbirds stray east every fall. Project FeederWatch says a hummingbird in the Southeast in winter is more likely a [rufous](/birds/rufous-hummingbird/) than a ruby-throat. Black-chinned and calliope hummingbirds also turn up. Cornell Lab calls the rufous the western hummingbird most often found in the East.
+**Fall and winter surprises:** western hummingbirds stray east every fall. Project FeederWatch says a hummingbird in the Southeast in winter is more likely a [rufous](/birds/rufous-hummingbird/) than a ruby-throat. Black-chinned and [calliope hummingbirds](/birds/calliope-hummingbird/) also turn up. Cornell Lab calls the rufous the western hummingbird most often found in the East.
 
 ## Pacific Coast (California to British Columbia)
 
 - **[Anna's hummingbird](/birds/annas-hummingbird/):** year-round and common, including through winter in the Pacific Northwest.
 - **[Rufous hummingbird](/birds/rufous-hummingbird/):** spring migrant up the coast and summer nester in the Northwest.
-- **Allen's hummingbird:** a close look-alike of the rufous, year-round on the coast of Southern California and a summer bird farther north.
+- **[Allen's hummingbird](/birds/allens-hummingbird/):** a close look-alike of the rufous, year-round on the coast of Southern California and a summer bird farther north.
 - **Black-chinned and calliope:** less common, mostly east of the Cascades and Sierra.
 
 Birds Connect Seattle lists four species in Washington (Anna's, rufous, calliope and black-chinned) and says only Anna's stays in winter. Oregon State University Extension covers the same set for Pacific Northwest gardens.
@@ -32,7 +32,7 @@ Birds Connect Seattle lists four species in Washington (Anna's, rufous, calliope
 
 Audubon groups three summer hummingbirds here, which arrive as the first flowers bloom:
 
-- **Broad-tailed hummingbird:** males make a loud metallic wing trill in flight
+- **[Broad-tailed hummingbird](/birds/broad-tailed-hummingbird/):** males make a loud metallic wing trill in flight
 - **[Black-chinned hummingbird](/birds/black-chinned-hummingbird/)**
 - **Calliope hummingbird:** the smallest bird in the US and Canada
 

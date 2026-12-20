@@ -45,7 +45,7 @@ The University of Florida notes that seed mixes often contain more unwanted seed
 
 - **Birds sort.** Sunflower lovers flick filler out of the feeder to reach the seeds they want. See [birds throwing seed out of the feeder](/problems/birds-throwing-seed-out-of-feeder/).
 - **Waste rots.** Cornell warns uneaten seed becomes a breeding ground for bacteria and fungus, contaminating fresh seed faster.
-- **It feeds the wrong visitors.** Spilled grain draws house sparrows, cowbirds, starlings and rodents.
+- **It feeds the wrong visitors.** Spilled grain draws [house sparrows](/birds/house-sparrow/), cowbirds, starlings and rodents.
 - **Cheaper per pound, pricier per bird.** Geis recommended buying white millet and black oil sunflower separately because they deliver more bird visits for the money.
 
 ## How to read the bag
@@ -84,4 +84,4 @@ One led by black oil sunflower and white millet, with no milo, wheat or red mill
 
 ### Do birds eat milo?
 
-Some western birds do, such as Steller's jays and quail. Most eastern feeder birds don't.
+Some western birds do, such as [Steller's jays](/birds/stellers-jay/) and quail. Most eastern feeder birds don't.

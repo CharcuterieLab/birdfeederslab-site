@@ -15,7 +15,7 @@ A blaze of orange at the feeder that chases off everything else is probably a ru
 
 ## How to identify a rufous hummingbird
 
-Cornell Lab gives its size as 2.8 to 3.5 inches long and 0.1 to 0.2 ounces, about the same as a ruby-throated hummingbird.
+Cornell Lab gives its size as 2.8 to 3.5 inches long and 0.1 to 0.2 ounces, about the same as a [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/).
 
 **Adult male:**
 - **Bright orange** back, sides and tail
@@ -28,7 +28,7 @@ Cornell Lab gives its size as 2.8 to 3.5 inches long and 0.1 to 0.2 ounces, abou
 - **Rusty-orange wash on the sides** and orange at the base of the tail
 - Often a small orange or red spot in the middle of the throat
 
-**Look-alike:** Allen's hummingbird, on the coast of California and southern Oregon, is nearly identical. Cornell Lab notes that females and young are separated only by the shape of the tail feathers, usually in the hand. In most places, an orange hummingbird away from the California coast is a rufous.
+**Look-alike:** [Allen's hummingbird](/birds/allens-hummingbird/), on the coast of California and southern Oregon, is nearly identical. Cornell Lab notes that females and young are separated only by the shape of the tail feathers, usually in the hand. In most places, an orange hummingbird away from the California coast is a rufous.
 
 ## The longest migration for its size
 

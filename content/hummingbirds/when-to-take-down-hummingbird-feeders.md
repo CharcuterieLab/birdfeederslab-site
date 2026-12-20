@@ -21,7 +21,7 @@ No. Cornell Lab of Ornithology says keeping feeders up has no influence on when 
 
 **At least two weeks after the last hummingbird you see.** Cornell Lab suggests leaving feeders up for several weeks after your last bird, in case a straggler needs extra energy for its long flight. Audubon says feeders can stay up into early winter for late migrants.
 
-Rough timing for ruby-throated hummingbirds in a typical year:
+Rough timing for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) in a typical year:
 
 - **Males leave first.** Cornell Lab notes males may start migrating in early August.
 - **Females and young follow** through September.
@@ -37,7 +37,7 @@ Late-fall hummingbirds are often not your summer birds. In the East, a hummingbi
 
 - **Gulf Coast and Florida:** wintering hummingbirds are regular, and FeederWatch says not to take feeders down too early in the Southeast.
 - **Southern Arizona and the desert Southwest:** several species stay all year.
-- **Pacific Coast, California to British Columbia:** Anna's hummingbirds are year-round residents.
+- **Pacific Coast, California to British Columbia:** [Anna's hummingbirds](/birds/annas-hummingbird/) are year-round residents.
 
 Winter feeding takes a little extra care. See [hummingbirds in winter](/hummingbirds/hummingbirds-in-winter/) for keeping nectar from freezing.
 

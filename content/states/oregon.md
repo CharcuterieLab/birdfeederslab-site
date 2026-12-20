@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chic
 related: /states/washington/, /states/california/, /birds/california-scrub-jay/, /problems/bears-and-bird-feeders/
 sources: ODFW: Garbage bear problems in Hood River; against the law to feed wildlife (2022)|https://dfw.state.or.us/news/2022/06_June/062422c.asp; ODFW: Help keep bears wild|https://myodfw.com/articles/help-keep-bears-wild; ODFW and Ashland Police: be BearWise (April 2025)|https://dfw.state.or.us/news/2025/04_Apr/043025b.asp; ODFW: Cottage Grove bear killed after being fed (April 2024)|https://www.dfw.state.or.us/news/2024/04_Apr/040424.asp; ODFW: Feeding bears is against state law (2019)|https://dfw.state.or.us/news/2019/08_Aug/082219b.asp; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/
 ---
-Oregon has two feeder worlds. West of the Cascades, mild wet winters bring chickadees, juncos, towhees, scrub-jays and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies and mountain chickadees. Bears live in much of the state, including the edges of towns like Ashland and Hood River, and Oregon law treats attracting them seriously.
+Oregon has two feeder worlds. West of the Cascades, mild wet winters bring chickadees, juncos, towhees, scrub-jays and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies and [mountain chickadees](/birds/mountain-chickadee/). Bears live in much of the state, including the edges of towns like Ashland and Hood River, and Oregon law treats attracting them seriously.
 
 ## Most common backyard birds in Oregon
 
@@ -45,7 +45,7 @@ Winter brings sparrows from the north and thrushes and finches down from the mou
 
 ## Spring and summer birds
 
-Spring and summer bring rufous hummingbirds and black-headed grosbeaks.
+Spring and summer bring [rufous hummingbirds](/birds/rufous-hummingbird/) and [black-headed grosbeaks](/birds/black-headed-grosbeak/).
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Arrives in early spring
 ::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders
@@ -66,14 +66,26 @@ How many of the 24 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches, finches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser and American goldfinches and siskins. Clean these feeders often.
 - **[White millet](/foods/white-proso-millet/)** on a raised tray for juncos, towhees and sparrows.
-- **[Suet](/foods/suet/)** in winter for bushtits, woodpeckers and nuthatches; bears love it, so take it in when they're active.
-- **[Peanuts](/foods/peanuts/)** for Steller's jays and scrub-jays.
+- **[Suet](/foods/suet/)** in winter for [bushtits](/birds/bushtit/), woodpeckers and nuthatches; bears love it, so take it in when they're active.
+- **[Peanuts](/foods/peanuts/)** for [Steller's jays](/birds/stellers-jay/) and scrub-jays.
 - **Sugar water** all year west of the Cascades; keep it from freezing in cold snaps.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Oregon's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Oregon Seed Finder](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,songsparrow,downy)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Oregon's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Oregon matters

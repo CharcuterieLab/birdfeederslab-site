@@ -34,7 +34,7 @@ Cornell and Audubon list:
 - **[Pine siskins](/birds/pine-siskin/)**, especially in irruption winters
 - **[Common redpolls](/birds/common-redpoll/)** in the North
 - **[House finches](/birds/house-finch/)** and **[purple finches](/birds/purple-finch/)**
-- **Indigo buntings**
+- **[Indigo buntings](/birds/indigo-bunting/)**
 
 Squirrels aren't very interested in nyjer, so even flimsy plastic nyjer feeders usually survive, Cornell notes. Larger birds mostly ignore them too. Full comparison: [which birds use which feeder](/feeders/which-birds-use-which-feeder/).
 

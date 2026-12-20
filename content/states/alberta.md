@@ -12,7 +12,7 @@ facts: Provincial bird=Great horned owl (not a feeder bird) | Top feeder birds=C
 related: /provinces/british-columbia/, /provinces/saskatchewan/, /states/montana/, /problems/bears-and-bird-feeders/
 sources: Government of Alberta: Bears and residents|https://www.alberta.ca/bears-and-residents; Alberta BearSmart: At-home checklist (PDF)|https://open.alberta.ca/dataset/cebf09f5-f030-456e-b166-9daeaec26c6e/resource/8c885b5c-5165-439e-83c9-62db92b2500e/download/2011-bearsmart-athomechecklist.pdf; Alberta BearSmart: Fruit trees and bears (PDF)|https://open.alberta.ca/dataset/0e215ec4-9add-496d-860e-7275127ccfed/resource/bef0e5a0-dd52-4df6-9df3-66b625437ded/download/bearsmart-fruittreesbears-nov2017.pdf; Government of Alberta: Human-wildlife conflict|https://www.alberta.ca/human-wildlife-conflict
 ---
-Alberta feeders work hardest in the deep cold, when chickadees, nuthatches and woodpeckers are joined by redpolls, pine grosbeaks and huge flocks of Bohemian waxwings in Calgary and Edmonton. Black bears live across most of the province and grizzlies roam the Rockies and Foothills, so Alberta's BearSmart program treats feeding birds as a winter-only activity in bear country.
+Alberta feeders work hardest in the deep cold, when chickadees, nuthatches and woodpeckers are joined by redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and huge flocks of [Bohemian waxwings](/birds/bohemian-waxwing/) in Calgary and Edmonton. Black bears live across most of the province and grizzlies roam the Rockies and Foothills, so Alberta's BearSmart program treats feeding birds as a winter-only activity in bear country.
 
 ## Most common backyard birds in Alberta
 
@@ -76,12 +76,24 @@ How many of the 23 birds on this page eat each food:
 [Open the Alberta Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco,grosbeak)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Alberta's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Alberta matters
 
 ::box tiles
-- **Calgary and southern Alberta:** magpies, mountain chickadees in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
-- **Edmonton and central Alberta:** blue jays, redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
-- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, Canada jays and grosbeaks; black bears are a common sight in Wood Buffalo.
+- **Calgary and southern Alberta:** magpies, [mountain chickadees](/birds/mountain-chickadee/) in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
+- **Edmonton and central Alberta:** [blue jays](/birds/blue-jay/), redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
+- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, [Canada jays](/birds/canada-jay/) and grosbeaks; black bears are a common sight in Wood Buffalo.
 ::endbox
 
 ## When to take down bird feeders in Alberta

@@ -44,7 +44,7 @@ Winter brings sparrows, juncos and finches down from the north and from the moun
 
 ## Spring and summer birds
 
-Spring and summer bring hummingbirds and buntings. Rose-breasted grosbeaks nest in the mountains.
+Spring and summer bring hummingbirds and buntings. [Rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) nest in the mountains.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About April to October
 ::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in the mountains; migrants elsewhere
@@ -64,9 +64,9 @@ How many of the 24 birds on this page eat each food:
 ::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper for nearly every feeder bird.
-- **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches, chickadees and pine warblers.
+- **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches, chickadees and [pine warblers](/birds/pine-warbler/).
 - **[Nyjer](/foods/nyjer/)** for goldfinches.
-- **[White millet](/foods/white-proso-millet/)** on the ground for juncos and sparrows; in a small feeder for painted buntings near the coast.
+- **[White millet](/foods/white-proso-millet/)** on the ground for juncos and sparrows; in a small feeder for [painted buntings](/birds/painted-bunting/) near the coast.
 - **[Safflower](/foods/safflower/)** if squirrels or grackles take over.
 - **Native plants.** NC Wildlife encourages native plants as a natural alternative to feeders, especially where bears are a problem.
 
@@ -74,6 +74,17 @@ How many of the 24 birds on this page eat each food:
 **Plan your feeders in one minute.** The Seed Finder already has North Carolina's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the North Carolina Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for North Carolina's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in North Carolina matters
@@ -129,7 +140,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is North Carolina's state bird?
 
-The northern cardinal. It visits feeders across the state all year.
+The [northern cardinal](/birds/northern-cardinal/). It visits feeders across the state all year.
 
 ### Should I take my bird feeder down because of bears in North Carolina?
 

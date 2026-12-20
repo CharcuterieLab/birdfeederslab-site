@@ -42,7 +42,7 @@ Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over
 
 **Standout features**
 - **Cedar** with **rust-free hardware**
-- **Two hole guards**: 1 1/2 inches for eastern bluebirds and 1 9/16 inches for western bluebirds, which also protect the hole from chewing
+- **Two hole guards**: 1 1/2 inches for [eastern bluebirds](/birds/eastern-bluebird/) and 1 9/16 inches for western bluebirds, which also protect the hole from chewing
 - **Fledgling grooves** inside so young can climb out
 - **Clean-out door** for checking and cleaning
 - A **5-year warranty**, according to True Value's listing
@@ -75,7 +75,7 @@ Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over
 
 ## Songbird Essentials Red Cedar Chickadee House: best for chickadees
 
-**Who it's for:** wooded or shrubby yards, and anyone with house sparrow trouble.
+**Who it's for:** wooded or shrubby yards, and anyone with [house sparrow](/birds/house-sparrow/) trouble.
 
 **Standout features**
 - A **1 1/8-inch hole**, which keeps house sparrows out
@@ -83,7 +83,7 @@ Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over
 - Meant to be **post-mounted 6 to 10 feet up**, and comes with a pack of wood chips that makes a 1-inch layer on the floor
 - **Made in Missouri**
 
-**Watch for:** house wrens use 1 1/8-inch holes too. Mount it away from brush if you want chickadees rather than wrens.
+**Watch for:** [house wrens](/birds/house-wren/) use 1 1/8-inch holes too. Mount it away from brush if you want chickadees rather than wrens.
 
 ## Birds Choice Ultimate Bluebird House: best recycled plastic
 

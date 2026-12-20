@@ -30,7 +30,7 @@ Cornell Lab gives its size as 2.8 to 3.5 inches long and 0.1 to 0.2 ounces, abou
 
 **Young males** look like females but may show a few red throat feathers by late summer.
 
-**Look-alikes:** the black-chinned hummingbird of the West and Texas is the same size. Males differ by throat color; females are very hard to separate. In fall and winter in the East, any hummingbird with orange on its sides may be a [rufous](/birds/rufous-hummingbird/).
+**Look-alikes:** the [black-chinned hummingbird](/birds/black-chinned-hummingbird/) of the West and Texas is the same size. Males differ by throat color; females are very hard to separate. In fall and winter in the East, any hummingbird with orange on its sides may be a [rufous](/birds/rufous-hummingbird/).
 
 ## What ruby-throated hummingbirds eat
 

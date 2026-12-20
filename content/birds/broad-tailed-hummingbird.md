@@ -25,7 +25,7 @@ In mountain towns from Montana to New Mexico, the first sound of spring is often
 - **Buffy-cinnamon sides** and small green spots on the throat
 - **Rufous** at the base of the outer tail feathers
 
-The ruby-throated hummingbird of the East looks similar but has a redder throat and a forked tail. Female [rufous hummingbirds](/birds/rufous-hummingbird/) have more orange. See [types of hummingbirds](/hummingbirds/types-of-hummingbirds/).
+The [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) of the East looks similar but has a redder throat and a forked tail. Female [rufous hummingbirds](/birds/rufous-hummingbird/) have more orange. See [types of hummingbirds](/hummingbirds/types-of-hummingbirds/).
 
 ## What broad-tailed hummingbirds eat
 

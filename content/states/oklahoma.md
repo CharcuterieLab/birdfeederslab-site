@@ -11,7 +11,7 @@ facts: State bird=Scissor-tailed flycatcher (not a feeder bird) | Top feeder bir
 related: /states/texas/, /states/missouri/, /states/colorado/, /problems/bears-and-bird-feeders/
 sources: ODWC: Bear encounters more likely in spring, summer|https://www.wildlifedepartment.com/outdoor-news/bear-encounters-more-likely-spring-summer; ODWC: Oklahoma black bears more active in spring, summer|https://content.govdelivery.com/accounts/OKDWC/bulletins/1ebe6c4; ODWC: Bear Wise fact sheet (PDF)|https://www.wildlifedepartment.com/sites/default/files/2021-07/Bear%20Wise%20Fact%20Sheet.pdf; Outdoor Oklahoma (ODWC), May/June 2022: bear sightings closer to the Oklahoma City metro|https://wildlifedepartment.com/magazine/2022MayJune/files/basic-html/page13.html; Oklahoma State University Extension: What do eastern Oklahomans think of black bears?|https://extension.okstate.edu/fact-sheets/what-do-eastern-oklahomans-think-of-black-bears; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/
 ---
-Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, Carolina chickadees and Carolina wrens are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the Harris's sparrow. Bears have returned to the eastern hills and mountains.
+Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/) are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the [Harris's sparrow](/birds/harriss-sparrow/). Bears have returned to the eastern hills and mountains.
 
 ## Most common backyard birds in Oklahoma
 
@@ -44,7 +44,7 @@ Winter is the best time at Oklahoma feeders, when sparrows and finches arrive fr
 
 ## Spring and summer birds
 
-Summer brings hummingbirds, orioles and painted buntings.
+Summer brings hummingbirds, orioles and [painted buntings](/birds/painted-bunting/).
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern and central Oklahoma
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western Oklahoma
@@ -67,13 +67,25 @@ How many of the 24 birds on this page eat each food:
 - **[White millet](/foods/white-proso-millet/)** on a tray or the ground for Harris's sparrows, juncos and doves, and for painted buntings in summer.
 - **[Suet](/foods/suet/)** in winter for woodpeckers and wrens.
 - **[Nyjer](/foods/nyjer/)** from November to April for goldfinches.
-- **[Safflower](/foods/safflower/)** if house sparrows, grackles or doves take over.
+- **[Safflower](/foods/safflower/)** if [house sparrows](/birds/house-sparrow/), grackles or doves take over.
 - **Water.** A birdbath matters in Oklahoma's summer heat and drought.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Oklahoma's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Oklahoma Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,housefinch,dove,junco,goldfinch)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Oklahoma's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Oklahoma matters

@@ -15,7 +15,7 @@ The black-chinned hummingbird is the western counterpart of the ruby-throat: a s
 
 ## How to identify a black-chinned hummingbird
 
-Cornell Lab gives its length as about 3.5 inches and weight as 0.1 to 0.2 ounces, about the size of a ruby-throated hummingbird.
+Cornell Lab gives its length as about 3.5 inches and weight as 0.1 to 0.2 ounces, about the size of a [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/).
 
 **Adult male:**
 - Dull black head and **velvety black throat**
@@ -37,7 +37,7 @@ Cornell Lab gives its length as about 3.5 inches and weight as 0.1 to 0.2 ounces
 
 Audubon calls it widespread across much of the West at low elevations. It nests in semi-open lowlands: streamsides, towns, brushy areas and canyons with oaks. In the Southwest it avoids open desert but uses dense washes and desert rivers, and after nesting some move up into the mountains.
 
-**Spring:** Audubon says black-chinned, broad-tailed and calliope hummingbirds arrive as the first flowers bloom, from early March near the Mexican border to early or mid-May in the northern Rockies. See [when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/).
+**Spring:** Audubon says black-chinned, broad-tailed and [calliope hummingbirds](/birds/calliope-hummingbird/) arrive as the first flowers bloom, from early March near the Mexican border to early or mid-May in the northern Rockies. See [when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/).
 
 **Winter:** almost all go to Mexico. A few stray east in fall, and FeederWatch notes some winter around Phoenix and along the Gulf Coast.
 

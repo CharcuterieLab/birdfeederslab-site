@@ -12,7 +12,7 @@ facts: Provincial bird=Sharp-tailed grouse (not a feeder bird) | Top feeder bird
 related: /provinces/alberta/, /provinces/manitoba/, /states/north-dakota/, /problems/bears-and-bird-feeders/
 sources: Government of Saskatchewan: Be bear aware (May 2024)|https://saskatchewan.ca/government/news-and-media/2024/may/16/be-bear-aware; Government of Saskatchewan: Bear-proofing your yard (PDF)|https://www.saskatchewan.ca/-/media/news-release-backgrounders/2020/may/bear-proofing-your-yard.pdf; Government of Saskatchewan: Be bear aware (May 2022)|https://saskatchewan.ca/government/news-and-media/2022/may/17/be-bear-aware; CKOM: Bears emerging; illegal to feed bears and large predators|https://www.ckom.com/?p=1053832
 ---
-Saskatchewan feeders are a winter lifeline. Chickadees, nuthatches and woodpeckers hold on through deep cold, and flocks of redpolls, pine grosbeaks and Bohemian waxwings move in from the north. Black bears live in the northern forest and south into the aspen parkland and river valleys, so the province asks people to keep feeding to the months when bears are asleep.
+Saskatchewan feeders are a winter lifeline. Chickadees, nuthatches and woodpeckers hold on through deep cold, and flocks of redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and [Bohemian waxwings](/birds/bohemian-waxwing/) move in from the north. Black bears live in the northern forest and south into the aspen parkland and river valleys, so the province asks people to keep feeding to the months when bears are asleep.
 
 ## Most common backyard birds in Saskatchewan
 
@@ -62,7 +62,7 @@ How many of the 19 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for chickadees, nuthatches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for redpolls.
 - **[Suet](/foods/suet/)** in the cold for woodpeckers and nuthatches.
-- **[White millet](/foods/white-proso-millet/)** on a tray for snow buntings and sparrows.
+- **[White millet](/foods/white-proso-millet/)** on a tray for [snow buntings](/birds/snow-bunting/) and sparrows.
 - **A windbreak** near feeders and a [heated birdbath](/best/heated-birdbaths/).
 
 ::box cta
@@ -71,11 +71,23 @@ How many of the 19 birds on this page eat each food:
 [Open the Saskatchewan Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,grosbeak)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Saskatchewan's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Saskatchewan matters
 
 ::box tiles
 - **Regina and the southern prairie:** magpies, house finches and snow buntings; bears are rare but do live in the Qu'Appelle Valley.
-- **Saskatoon and the parkland:** blue jays, chickadees and nuthatches; bears in the South Saskatchewan River Valley and Touchwood Hills.
+- **Saskatoon and the parkland:** [blue jays](/birds/blue-jay/), chickadees and nuthatches; bears in the South Saskatchewan River Valley and Touchwood Hills.
 - **Prince Albert and the north:** boreal birds and black bears throughout the forest.
 ::endbox
 
@@ -132,4 +144,4 @@ The sharp-tailed grouse, a prairie bird that doesn't use feeders.
 
 ### What birds come to Saskatchewan feeders in winter?
 
-Chickadees, nuthatches, downy and hairy woodpeckers, magpies, blue jays, redpolls, pine grosbeaks and, in rural yards, snow buntings.
+Chickadees, nuthatches, downy and [hairy woodpeckers](/birds/hairy-woodpecker/), magpies, blue jays, redpolls, pine grosbeaks and, in rural yards, snow buntings.

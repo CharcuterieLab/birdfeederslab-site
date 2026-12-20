@@ -11,7 +11,7 @@ facts: State bird=Eastern bluebird | Top feeder birds=Cardinal, Carolina chickad
 related: /states/illinois/, /states/tennessee/, /birds/eastern-bluebird/, /problems/bears-and-bird-feeders/
 sources: Missouri Department of Conservation: MDC reminds people to be BearWise about black bears (Sept 2025)|https://mdc.mo.gov/newsroom/mdc-reminds-people-be-bearwise-about-black-bears; Missouri Department of Conservation: MDC encourages people to Be Bear Aware this spring|https://mdc.mo.gov/newsroom/mdc-encourages-people-be-bear-aware-spring; Missouri Department of Conservation: Be Bear Aware (feeders April through November)|https://mdc.mo.gov/newsroom/mdc-encourages-public-be-bear-aware-spring-0; Missouri Department of Conservation: MDC reminds people to Be BearWise|https://mdc.mo.gov/newsroom/mdc-reminds-people-be-bearwise-avoid-conflicts-black-bears; Cornell Lab: Eurasian Tree Sparrow|https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/
 ---
-Missouri feeders get a Southern mix of birds: cardinals, Carolina chickadees, titmice and Carolina wrens all year, plus juncos and sparrows in winter. St. Louis is the main US home of a bird most Americans never see: the Eurasian tree sparrow. And in the Ozarks, a growing bear population sets the feeding calendar.
+Missouri feeders get a Southern mix of birds: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) all year, plus juncos and sparrows in winter. St. Louis is the main US home of a bird most Americans never see: the [Eurasian tree sparrow](/birds/eurasian-tree-sparrow/). And in the Ozarks, a growing bear population sets the feeding calendar.
 
 ## Most common backyard birds in Missouri
 
@@ -67,12 +67,24 @@ How many of the 23 birds on this page eat each food:
 - **[Nyjer](/foods/nyjer/)** for goldfinches.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos and sparrows.
 - **[Mealworms](/foods/mealworms/)** for bluebirds, the state bird.
-- **[Safflower](/foods/safflower/)** if house sparrows, Eurasian tree sparrows or grackles take over.
+- **[Safflower](/foods/safflower/)** if [house sparrows](/birds/house-sparrow/), Eurasian tree sparrows or grackles take over.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Missouri's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Missouri Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Missouri's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Missouri matters
@@ -132,7 +144,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Missouri's state bird?
 
-The eastern bluebird. It rarely eats seed; offer mealworms and put up a nest box in an open yard.
+The [eastern bluebird](/birds/eastern-bluebird/). It rarely eats seed; offer mealworms and put up a nest box in an open yard.
 
 ### When should I take bird feeders down in Missouri?
 

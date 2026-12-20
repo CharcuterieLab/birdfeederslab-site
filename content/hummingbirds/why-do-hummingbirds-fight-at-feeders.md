@@ -20,8 +20,8 @@ Hummingbirds burn energy faster than almost any other animal and need to feed ev
 Who fights most:
 
 - **Males on breeding territory** in late spring and summer
-- **Rufous hummingbirds**, which Cornell Lab calls very territorial and known to attack much larger hummingbirds
-- **Anna's hummingbirds**, especially males; Birds Connect Seattle notes they may not share a feeder
+- **[Rufous hummingbirds](/birds/rufous-hummingbird/)**, which Cornell Lab calls very territorial and known to attack much larger hummingbirds
+- **[Anna's hummingbirds](/birds/annas-hummingbird/)**, especially males; Birds Connect Seattle notes they may not share a feeder
 - **Migrants in late summer**, when lots of birds compete for the same feeders
 
 ## How to stop one bird hogging the feeder

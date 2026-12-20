@@ -30,10 +30,10 @@ Cornell describes suet feeders as wire cages or wood (real or fake) for smearing
 
 ## Which birds use suet feeders
 
-Cornell lists woodpeckers, nuthatches, chickadees, titmice, starlings and jays, plus sometimes Carolina wrens and pine warblers. The University of Florida adds bluebirds, cardinals and wrens as regulars at suet cages.
+Cornell lists woodpeckers, nuthatches, chickadees, titmice, starlings and jays, plus sometimes [Carolina wrens](/birds/carolina-wren/) and [pine warblers](/birds/pine-warbler/). The University of Florida adds bluebirds, cardinals and wrens as regulars at suet cages.
 
 - **[Downy woodpeckers](/birds/downy-woodpecker/)**: the most common suet bird
-- **Red-bellied and hairy woodpeckers**, and **pileated woodpeckers** in wooded yards
+- **Red-bellied and [hairy woodpeckers](/birds/hairy-woodpecker/)**, and **pileated woodpeckers** in wooded yards
 - **Nuthatches, chickadees and titmice**
 - **[Starlings](/problems/keep-starlings-off-bird-feeders/)**: the main suet thief
 

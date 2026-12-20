@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, nuth
 related: /states/ohio/, /states/michigan/, /birds/dark-eyed-junco/, /birds/northern-cardinal/
 sources: University of Illinois Extension: What's the best thing to feed birds?|https://extension.illinois.edu/blogs/good-growing/2021-01-28-whats-best-thing-feed-birds; University of Illinois Extension: The dark-eyed junco in Illinois winters|https://extension.illinois.edu/blogs/naturalist-news/2021-12-21-funky-fidgety-wild-bird-illinois-winters-dark-eyed-junco; Chicago Botanic Garden: Feed the Birds|https://chicagobotanic.org/birds/feeding; Illinois DNR, OutdoorIllinois: Snow Birds of the Feathered Variety (PDF)|https://dnr.illinois.gov/content/dam/soi/en/web/dnr/oi/documents/dec10snowbirds.pdf; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/
 ---
-Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the northern cardinal, is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
+Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
 
 ## Most common backyard birds in Illinois
 
@@ -76,12 +76,24 @@ How many of the 25 birds on this page eat each food:
 [Open the Illinois Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Illinois's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Illinois matters
 
 ::box tiles
-- **Chicago and Northern Illinois:** black-capped chickadees, three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
+- **Chicago and Northern Illinois:** [black-capped chickadees](/birds/black-capped-chickadee/), three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
 - **Central Illinois:** farm country with big winter flocks of juncos, tree sparrows and goldfinches. Shelterbelts and shrubs near feeders matter more here.
-- **Southern Illinois:** Carolina chickadees and Carolina wrens, more tufted titmice, and milder winters.
+- **Southern Illinois:** [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/), more tufted titmice, and milder winters.
 ::endbox
 
 ## Illinois tips: winter is the main season
@@ -92,7 +104,7 @@ Illinois has no bear rules to worry about for backyard feeders, so you can feed 
 - **Start before the cold.** Juncos and tree sparrows arrive in late fall and settle where they find food early.
 - **Keep it going.** Once you start in winter, keep feeders full through cold snaps and snow. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Water.** A [heated birdbath](/best/heated-birdbaths/) is one of the best things you can add in an Illinois winter.
-- **House sparrows and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
+- **[House sparrows](/birds/house-sparrow/) and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
 ::endbox
 
 ## A year at Illinois feeders

@@ -72,6 +72,17 @@ How many of the 20 birds on this page eat each food:
 [Open the Nova Scotia Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Nova Scotia's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Nova Scotia matters
 
 ::box tiles

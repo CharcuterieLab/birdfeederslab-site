@@ -38,7 +38,7 @@ Price tiers are relative ($ = least expensive).
 
 ## Kettle Moraine Cedar Tail Prop: best overall
 
-**Who it's for:** most yards with downy, hairy and red-bellied woodpeckers.
+**Who it's for:** most yards with downy, hairy and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/).
 
 A tail prop is a long panel below the suet cage. Woodpeckers brace their stiff tails against it, the same way they do on a tree trunk, which makes them more comfortable and more likely to stay. Bob Vila's testers named this cedar model their best overall.
 

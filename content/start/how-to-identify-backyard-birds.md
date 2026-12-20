@@ -85,4 +85,4 @@ Use Merlin's Sound ID: hold up your phone and it shows likely species in real ti
 
 ### What are the most common backyard birds?
 
-Across much of North America: cardinals, chickadees, juncos, house finches, goldfinches, mourning doves, blue jays and downy woodpeckers.
+Across much of North America: cardinals, chickadees, juncos, house finches, goldfinches, [mourning doves](/birds/mourning-dove/), [blue jays](/birds/blue-jay/) and downy woodpeckers.

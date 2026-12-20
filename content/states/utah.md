@@ -77,13 +77,25 @@ How many of the 25 birds on this page eat each food:
 [Open the Utah Seed Finder](/seed-finder/?birds=housefinch,goldfinch,siskin,chickadee,junco,dove,downy)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Utah's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Utah matters
 
 ::box tiles
 - **Wasatch Front (Salt Lake City, Ogden, Provo):** house finches, goldfinches, magpies, collared-doves and big winter junco flocks. Foothill neighborhoods along the benches see bears and deer at feeders.
-- **Northern Utah and Cache Valley:** black-capped chickadees, American goldfinches and colder winters.
-- **Mountains and Park City:** Steller's jays, mountain chickadees, Cassin's finches and broad-tailed hummingbirds; deer at feeders in hard winters.
-- **Southern Utah (St. George and the red-rock country):** desert birds like Gambel's quail and Abert's towhees, lesser goldfinches and black-chinned hummingbirds.
+- **Northern Utah and Cache Valley:** [black-capped chickadees](/birds/black-capped-chickadee/), American goldfinches and colder winters.
+- **Mountains and Park City:** [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches and [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/); deer at feeders in hard winters.
+- **Southern Utah (St. George and the red-rock country):** desert birds like Gambel's quail and Abert's towhees, lesser goldfinches and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/).
 ::endbox
 
 ## When to take down bird feeders in Utah

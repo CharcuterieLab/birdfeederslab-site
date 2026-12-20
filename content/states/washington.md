@@ -11,7 +11,7 @@ facts: State bird=American goldfinch | Top feeder birds=Chickadees, junco, house
 related: /states/california/, /birds/stellers-jay/, /birds/pine-siskin/, /problems/sick-birds-at-feeder/
 sources: WDFW: Do your part to keep bears wild by cleaning up backyard attractants|https://wdfw.medium.com/do-your-part-to-keep-bears-wild-by-cleaning-up-backyard-attractants-ac4011386b55; WDFW: Black bear handout (PDF)|https://wdfw.wa.gov/sites/default/files/2024-10/black-bear-handout.pdf; WDFW: Prevent conflicts with hungry bears this spring|https://wdfw.wa.gov/newsroom/news-release/prevent-conflicts-hungry-bears-spring; WDFW: Leave bird feeders down until April 1 to protect wild birds from deadly salmonellosis (2021, archived)|https://wdfw.wa.gov/news/leave-bird-feeders-down-until-april-1-protect-wild-birds-deadly-salmonellosis; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/
 ---
-Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, mountain chickadees and flocks of finches. The state bird, the American goldfinch, is common on both sides.
+Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, [mountain chickadees](/birds/mountain-chickadee/) and flocks of finches. The state bird, the [American goldfinch](/birds/american-goldfinch/), is common on both sides.
 
 ## Most common backyard birds in Washington
 
@@ -64,14 +64,25 @@ How many of the 21 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches, finches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins. Clean these feeders often: siskins are prone to salmonellosis.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos, towhees and sparrows.
-- **[Suet](/foods/suet/)** in winter for flickers, woodpeckers, nuthatches and bushtits. Bears love suet, so take it in when bears are active.
-- **[Peanuts](/foods/peanuts/)** for Steller's jays and scrub-jays.
-- **Sugar water** all year west of the Cascades for Anna's hummingbirds; keep it from freezing in cold snaps.
+- **[Suet](/foods/suet/)** in winter for flickers, woodpeckers, nuthatches and [bushtits](/birds/bushtit/). Bears love suet, so take it in when bears are active.
+- **[Peanuts](/foods/peanuts/)** for [Steller's jays](/birds/stellers-jay/) and scrub-jays.
+- **Sugar water** all year west of the Cascades for [Anna's hummingbirds](/birds/annas-hummingbird/); keep it from freezing in cold snaps.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Washington's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Washington Seed Finder](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,downy,songsparrow)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Washington's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Washington matters

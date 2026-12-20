@@ -63,7 +63,7 @@ Wet seed sprouts and molds on a solid tray within days. Full steps: [how to clea
 ## The downsides
 
 - **Squirrels, chipmunks, raccoons and deer** can all reach most platforms. Cornell recommends a baffle on the support.
-- **Bully birds:** pigeons, starlings, house sparrows and grackles can crowd out other species.
+- **Bully birds:** pigeons, starlings, [house sparrows](/birds/house-sparrow/) and grackles can crowd out other species.
 - **Rodents:** leftover seed draws [rats and mice](/problems/rats-under-bird-feeders/). Feed only what's eaten in a day or two.
 - **Disease:** droppings mix with food more easily than on tubes or hoppers.
 

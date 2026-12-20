@@ -20,7 +20,7 @@ The tufted titmouse is the chickadee's crested cousin: small, gray, bold and alm
 - **Large black eyes** that stand out on the plain face
 - A loud, whistled *peter-peter-peter* song, heard even in winter
 
-In central and southern Texas, the similar **black-crested titmouse** replaces it.
+In central and southern Texas, the similar **[black-crested titmouse](/birds/black-crested-titmouse/)** replaces it.
 
 ## What titmice eat at feeders
 

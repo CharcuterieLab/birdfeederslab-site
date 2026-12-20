@@ -53,7 +53,7 @@ Towhees rarely use hanging feeders. Instead:
 
 ## Where eastern towhees live
 
-Eastern towhees live in forest edges, thickets, overgrown fields and brushy yards across the eastern US. Many stay year-round in the Southeast and mid-Atlantic. Birds that breed in the North and upper Midwest migrate south for winter. In the West, the similar **spotted towhee** replaces them; it has white spots on its back and wings.
+Eastern towhees live in forest edges, thickets, overgrown fields and brushy yards across the eastern US. Many stay year-round in the Southeast and mid-Atlantic. Birds that breed in the North and upper Midwest migrate south for winter. In the West, the similar **[spotted towhee](/birds/spotted-towhee/)** replaces them; it has white spots on its back and wings.
 
 ## Questions
 

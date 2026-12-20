@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, titm
 related: /states/virginia/, /states/pennsylvania/, /states/kentucky/, /problems/bears-and-bird-feeders/
 sources: WVDNR: Warns public about nuisance bear behavior (April 2022)|https://wvdnr.gov/wvdnr-warns-public-about-nuisance-bear-behavior/; WVDNR: Feeding bears puts people, property and bears at risk (2020)|https://wvdnr.gov/west-virginia-division-of-natural-resources-warns-feeding-bears-puts-people-property-and-bears-at-risk/; WVDNR: Increased nuisance bear activity around the state (2020)|https://wvdnr.gov/wvdnr-reports-increased-nuisance-bear-activity-around-the-state/; WVDNR: Reminds residents to remove bear attractants from property|https://wvdnr.gov/wvdnr-reminds-residents-to-remove-bear-attractants-from-property/; WVU Extension: Living with Black Bears in West Virginia|https://extension.wvu.edu/natural-resources/wildlife/black-bears
 ---
-West Virginia is mountain country, and its state bird and state animal both show up in backyards: the northern cardinal at feeders all year, and the black bear, which is why West Virginia feeders come down in spring. Winter feeders are busy with chickadees, titmice, nuthatches, woodpeckers, juncos and sparrows.
+West Virginia is mountain country, and its state bird and state animal both show up in backyards: the [northern cardinal](/birds/northern-cardinal/) at feeders all year, and the black bear, which is why West Virginia feeders come down in spring. Winter feeders are busy with chickadees, titmice, nuthatches, woodpeckers, juncos and sparrows.
 
 ## Most common backyard birds in West Virginia
 
@@ -78,12 +78,23 @@ Feed from late fall through winter.
 [Open the West Virginia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for West Virginia's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in West Virginia matters
 
 ::box tiles
-- **The high Allegheny Mountains (Snowshoe, Canaan Valley, the Monongahela):** black-capped chickadees, juncos and red-breasted nuthatches all year, and the most bears.
+- **The high Allegheny Mountains (Snowshoe, Canaan Valley, the Monongahela):** [black-capped chickadees](/birds/black-capped-chickadee/), juncos and red-breasted nuthatches all year, and the most bears.
 - **The Eastern Panhandle (Martinsburg, Harpers Ferry):** a Mid-Atlantic mix, milder winters.
-- **Charleston, Huntington and the southern coalfields:** Carolina chickadees and Carolina wrens. The WVDNR's urban bear study found bears living in and around major cities.
+- **Charleston, Huntington and the southern coalfields:** [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/). The WVDNR's urban bear study found bears living in and around major cities.
 ::endbox
 
 ## When to take down bird feeders in West Virginia

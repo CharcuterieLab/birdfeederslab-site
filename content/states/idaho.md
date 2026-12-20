@@ -11,7 +11,7 @@ facts: State bird=Mountain bluebird (rarely at feeders) | Top feeder birds=Chick
 related: /states/washington/, /states/oregon/, /states/utah/, /problems/bears-and-bird-feeders/
 sources: Idaho Fish and Game: Simple steps to keep you safe in bear country|https://idfg.idaho.gov/article/fg-reminds-public-how-simple-steps-can-keep-you-safe-bear-country; Idaho Fish and Game: Valley County residents can help avoid bear conflicts|https://idfg.idaho.gov/press/valley-county-residents-can-help-avoid-bear-conflicts-storing-food-and-garbage-properly; Idaho Fish and Game: Spring flowers are emerging, and so are bears|https://idfg.idaho.gov/article/spring-flowers-are-emerging-and-so-are-bears; Idaho Fish and Game: Put your bird feeders up, but keep them clean|https://idfg.idaho.gov/press/put-your-bird-feeders-keep-them-clean-says-idaho-fish-and-game; Idaho Fish and Game: Avoid bear conflicts by storing food and garbage properly|https://idfg.idaho.gov/article/avoid-bear-conflicts-storing-food-and-garbage-properly
 ---
-Idaho is bear country almost everywhere outside the big valleys, and Idaho Fish and Game's rule of thumb is clear: feed birds in winter, when bears are asleep. Winter feeders bring chickadees, nuthatches, finches, juncos and magpies, and the Boise area adds California quail and lesser goldfinches.
+Idaho is bear country almost everywhere outside the big valleys, and Idaho Fish and Game's rule of thumb is clear: feed birds in winter, when bears are asleep. Winter feeders bring chickadees, nuthatches, finches, juncos and magpies, and the Boise area adds [California quail](/birds/california-quail/) and lesser goldfinches.
 
 ## Most common backyard birds in Idaho
 
@@ -79,12 +79,24 @@ Feed from November to March, when bears are hibernating.
 [Open the Idaho Seed Finder](/seed-finder/?birds=chickadee,housefinch,goldfinch,siskin,junco,nuthatch,downy)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Idaho's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Idaho matters
 
 ::box tiles
 - **Boise and southwest Idaho:** California quail, lesser goldfinches, magpies and collared-doves; bears in the foothills and the mountains to the north.
-- **North Idaho (Coeur d'Alene, Sandpoint):** Steller's jays, chestnut-backed and black-capped chickadees, evening grosbeaks, and both black bears and grizzlies.
-- **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** mountain chickadees, Cassin's finches, and frequent bear visits.
+- **North Idaho (Coeur d'Alene, Sandpoint):** [Steller's jays](/birds/stellers-jay/), chestnut-backed and [black-capped chickadees](/birds/black-capped-chickadee/), [evening grosbeaks](/birds/evening-grosbeak/), and both black bears and grizzlies.
+- **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches, and frequent bear visits.
 - **Eastern Idaho (Idaho Falls, Pocatello):** magpies, juncos and high-desert birds; grizzlies near Yellowstone.
 ::endbox
 

@@ -61,7 +61,7 @@ How many of the 19 birds on this page eat each food:
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for cardinals, titmice, chickadees and jays.
 - **[Safflower](/foods/safflower/)** if grackles or squirrels empty your feeders. Cardinals still eat it.
-- **[White millet](/foods/white-proso-millet/)** in a small, low feeder for painted buntings in winter. A caged millet feeder keeps doves off.
+- **[White millet](/foods/white-proso-millet/)** in a small, low feeder for [painted buntings](/birds/painted-bunting/) in winter. A caged millet feeder keeps doves off.
 - **[Nyjer](/foods/nyjer/)** from November to March for goldfinches.
 - **[Suet](/foods/suet/)** in winter for warblers and woodpeckers. Use no-melt suet; regular suet goes rancid fast in Florida heat.
 - **[Hulled seed](/foods/sunflower-hearts/)** if you live in bear country. University of Florida Extension advises shelled seed because spilled shells attract bears.
@@ -72,10 +72,20 @@ How many of the 19 birds on this page eat each food:
 [Open the Florida Seed Finder](/seed-finder/?birds=cardinal,bluejay,wren,titmouse,chickadee,redbellied,dove,goldfinch)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Florida's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+::endbox
+
 ## Where you live in Florida matters
 
 ::box tiles
-- **Panhandle and North Florida:** feeders look like Georgia's: Carolina chickadees, tufted titmice, brown-headed nuthatches, house finches and winter juncos in some years. Black bears are common here.
+- **Panhandle and North Florida:** feeders look like Georgia's: [Carolina chickadees](/birds/carolina-chickadee/), tufted titmice, brown-headed nuthatches, house finches and winter juncos in some years. Black bears are common here.
 - **Central Florida:** painted buntings in winter, sandhill cranes in yards (never feed them) and bears in and around the Ocala and central forests.
 - **South Florida:** fewer chickadees and titmice, but more winter warblers and buntings, and non-native parrots and parakeets at feeders in Miami and nearby cities.
 ::endbox
@@ -123,7 +133,7 @@ Feeder birds change across state lines. Compare:
 
 ### What birds come to feeders in Florida?
 
-Northern cardinals, blue jays, mourning doves, Carolina wrens, tufted titmice and red-bellied woodpeckers all year, plus American goldfinches, painted buntings, chipping sparrows and warblers in winter.
+[Northern cardinals](/birds/northern-cardinal/), blue jays, mourning doves, Carolina wrens, tufted titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) all year, plus American goldfinches, painted buntings, [chipping sparrows](/birds/chipping-sparrow/) and warblers in winter.
 
 ### How do I attract painted buntings in Florida?
 

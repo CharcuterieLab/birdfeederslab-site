@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Card
 related: /states/kansas/, /states/iowa/, /states/colorado/, /birds/dark-eyed-junco/
 sources: Nebraska Extension: Backyard Wildlife: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/backard-wildlife-feeding-birds; Nebraska Extension in Lancaster County: Feeding Birds in Winter|https://lancaster.unl.edu/feeding-birds-winter; University of Nebraska–Lincoln: Backyard bird feeding tips (seed mix)|https://newsroom.unl.edu/announce/stories/62705; Nebraska Game and Parks: Bird-friendly backyards|https://birdtrail.outdoornebraska.gov/birdfriendlybackyards; NEBRASKAland Magazine: winter birding (pine siskins at Wildcat Hills)|https://mag.outdoornebraska.gov/i/1488009/47
 ---
-Nebraska has nearly 400 bird species, and Nebraska Extension says 15 to 20 or more commonly visit backyard feeders. Eastern woodland birds dominate Omaha and Lincoln, while the Panhandle gets western birds. Winter brings juncos, Harris's sparrows and finches, and there are no bear rules to plan around.
+Nebraska has nearly 400 bird species, and Nebraska Extension says 15 to 20 or more commonly visit backyard feeders. Eastern woodland birds dominate Omaha and Lincoln, while the Panhandle gets western birds. Winter brings juncos, [Harris's sparrows](/birds/harriss-sparrow/) and finches, and there are no bear rules to plan around.
 
 ## Most common backyard birds in Nebraska
 
@@ -65,7 +65,7 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[White millet](/foods/white-proso-millet/)** and **[cracked corn](/foods/cracked-corn/)** on a tray for juncos, sparrows and doves.
-- **[Suet](/foods/suet/)** for woodpeckers, nuthatches and blue jays. Hang it out of reach of pets.
+- **[Suet](/foods/suet/)** for woodpeckers, nuthatches and [blue jays](/birds/blue-jay/). Hang it out of reach of pets.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins.
 - **Water.** Nebraska Game and Parks calls a birdbath or other water source one of the best ways to attract birds.
 
@@ -75,10 +75,22 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 [Open the Nebraska Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,bluejay,goldfinch,junco,treesparrow,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Nebraska's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Nebraska matters
 
 ::box tiles
-- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, red-bellied woodpeckers, Baltimore orioles, rose-breasted grosbeaks and Harris's sparrows in winter.
+- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) and Harris's sparrows in winter.
 - **Central Nebraska and the Platte River:** a mix of eastern and western birds; the Platte is famous for spring sandhill crane migration.
 - **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and black-headed grosbeaks, and big winter flocks of pine siskins at places like Wildcat Hills.
 ::endbox

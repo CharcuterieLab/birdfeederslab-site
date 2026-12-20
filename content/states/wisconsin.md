@@ -11,7 +11,7 @@ facts: State bird=American robin (rarely eats seed) | Top feeder birds=Chickadee
 related: /states/michigan/, /states/illinois/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Wisconsin DNR: Help slow the spread of CWD; follow baiting and feeding bans (bird feeding devices)|https://dnr.wisconsin.gov/newsroom/release/50376; Wisconsin Administrative Code NR 19.60: Feeding of wild animals|https://docs.legis.wisconsin.gov/document/administrativecode/subch.%20II%20of%20ch.%20NR%2019; Wisconsin DNR: Avoid baiting and feeding deer (2024)|https://dnr.wisconsin.gov/newsroom/release/98896; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/
 ---
-Wisconsin winters are long and cold, which makes feeders busy from November to April. The north woods get boreal finches in irruption years, and the south gets cardinals, titmice and red-bellied woodpeckers. Wisconsin also has more detailed feeding rules than most states, because of bears up north and chronic wasting disease (CWD) in deer.
+Wisconsin winters are long and cold, which makes feeders busy from November to April. The north woods get boreal finches in irruption years, and the south gets cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/). Wisconsin also has more detailed feeding rules than most states, because of bears up north and chronic wasting disease (CWD) in deer.
 
 ## Most common backyard birds in Wisconsin
 
@@ -43,7 +43,7 @@ Winter is the main event, especially in irruption years when northern finches mo
 
 ## Spring and summer birds
 
-Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American robin, eats worms, insects and fruit.
+Summer brings orioles, grosbeaks and hummingbirds. The state bird, the [American robin](/birds/american-robin/), eats worms, insects and fruit.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
 ::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
@@ -65,7 +65,7 @@ How many of the 23 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes suggests hoppers with safflower, sunflower or cracked corn for cardinals and blue jays.
+- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes suggests hoppers with safflower, sunflower or cracked corn for cardinals and [blue jays](/birds/blue-jay/).
 - **[White millet](/foods/white-proso-millet/)** on a raised tray, not the ground, for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
@@ -75,12 +75,24 @@ How many of the 23 birds on this page eat each food:
 [Open the Wisconsin Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,cardinal,bluejay,goldfinch,junco,treesparrow,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Wisconsin's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Wisconsin matters
 
 ::box tiles
-- **Southern Wisconsin (Milwaukee, Madison, Green Bay):** cardinals, tufted titmice, red-bellied woodpeckers and the occasional Carolina wren. Many southern counties are under CWD deer feeding bans.
+- **Southern Wisconsin (Milwaukee, Madison, Green Bay):** cardinals, tufted titmice, red-bellied woodpeckers and the occasional [Carolina wren](/birds/carolina-wren/). Many southern counties are under CWD deer feeding bans.
 - **Central Wisconsin:** a mix of southern and northern birds, with big winter flocks of juncos and tree sparrows.
-- **The north woods:** red-breasted nuthatches, purple finches, evening and pine grosbeaks and redpolls in irruption years, fewer cardinals, and black bears.
+- **The north woods:** red-breasted nuthatches, purple finches, evening and [pine grosbeaks](/birds/pine-grosbeak/) and redpolls in irruption years, fewer cardinals, and black bears.
 ::endbox
 
 ## When to take down bird feeders in Wisconsin

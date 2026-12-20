@@ -75,6 +75,18 @@ Feed from December to mid-March.
 [Open the Vermont Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,bluejay,goldfinch,junco,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Vermont's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Vermont matters
 
 ::box tiles

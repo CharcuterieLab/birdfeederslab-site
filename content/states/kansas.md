@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Card
 related: /states/oklahoma/, /states/missouri/, /states/nebraska/, /states/colorado/
 sources: Kansas Department of Wildlife and Parks: Bird Feeders|https://ksoutdoors.com/Services/Wildlife-Diversity/Bird-Feeders; Kansas Department of Wildlife and Parks: Kansas Bird Feeders (PDF)|https://ftp.ksoutdoors.com/content/download/984/4832/file/KSbrdFders.pdf; K-State Research and Extension: Backyard birds need food, water during winter (2023)|https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-backyard-birds.html; Kansas Fish and Game (1981): Guide to a Winter Windowsill, who's at the Kansas birdfeeders (PDF)|https://history.ksoutdoors.com/content/download/6908/30151/file/1981%20-%20JF%20-%20Guide%20to%20a%20Winter%20Windowsill%20-%20who%27s%20at%20the%20Kansas%20birdfeeders.pdf; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/
 ---
-Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and blue jays are everywhere, and winter brings one of the state's signature birds, the Harris's sparrow, which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
+Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and [blue jays](/birds/blue-jay/) are everywhere, and winter brings one of the state's signature birds, the [Harris's sparrow](/birds/harriss-sparrow/), which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
 
 ## Most common backyard birds in Kansas
 
@@ -63,7 +63,7 @@ How many of the 24 birds on this page eat each food:
 ::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 24 ¦ birds
 ::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 24 ¦ birds
 
-Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk works for a wide variety of birds, and you can add a mix of cracked corn, sunflower, millet and thistle (nyjer). Avoid milo unless you want to attract house sparrows.
+Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk works for a wide variety of birds, and you can add a mix of cracked corn, sunflower, millet and thistle (nyjer). Avoid milo unless you want to attract [house sparrows](/birds/house-sparrow/).
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[White millet](/foods/white-proso-millet/)** on a tray or the ground for Harris's sparrows, juncos and tree sparrows.
@@ -77,10 +77,22 @@ Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk wo
 [Open the Kansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Kansas's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Kansas matters
 
 ::box tiles
-- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, red-bellied woodpeckers, Baltimore orioles and ruby-throated hummingbirds.
+- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), Baltimore orioles and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/).
 - **Central Kansas (Wichita, Salina):** a mix of eastern and western birds; big winter flocks of Harris's sparrows and juncos.
 - **Western Kansas:** prairie and high-plains birds, Bullock's orioles, white-crowned sparrows and fewer woodland species.
 ::endbox

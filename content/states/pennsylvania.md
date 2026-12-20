@@ -11,7 +11,7 @@ facts: State bird=Ruffed grouse (not a feeder bird) | Top feeder birds=Chickadee
 related: /states/new-york/, /states/ohio/, /birds/carolina-chickadee/, /problems/bears-and-bird-feeders/
 sources: Pennsylvania Game Commission: Living with Pennsylvania Black Bears|https://pgc.pa.gov/Wildlife/WildlifeSpecies/BlackBear/Pages/LivingwithBlackBears.aspx; Pennsylvania Game Commission: Six Things You Can Do for Wildlife|https://pa.gov/agencies/pgc/about-us/get-involved/six-things-you-can-do-for-wildlife; Pennsylvania Game Commission: Five Things You Can Do for Wildlife (bird feeders)|https://www.pgc.pa.gov/InformationResources/GetInvolved/Pages/Five-Things-You-Can-Do-For-Wildlife.aspx; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
 ---
-Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see black-capped chickadees; in Philadelphia, Pittsburgh and the south you'll see Carolina chickadees, and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
+Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see [black-capped chickadees](/birds/black-capped-chickadee/); in Philadelphia, Pittsburgh and the south you'll see [Carolina chickadees](/birds/carolina-chickadee/), and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
 
 ## Most common backyard birds in Pennsylvania
 
@@ -76,10 +76,22 @@ How many of the 24 birds on this page eat each food:
 [Open the Pennsylvania Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,redbellied,cardinal,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Pennsylvania's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Pennsylvania matters
 
 ::box tiles
-- **Southeast (Philadelphia and the suburbs):** Carolina chickadees, Carolina wrens and red-bellied woodpeckers; milder winters and fewer bears.
+- **Southeast (Philadelphia and the suburbs):** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/) and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/); milder winters and fewer bears.
 - **Southwest (Pittsburgh area):** a similar southern mix with Carolina chickadees.
 - **Central and north-central Pennsylvania:** the most bears in the state, black-capped chickadees, and northern finches in irruption years.
 - **Northeast (Poconos) and northwest:** snowy winters, big junco and goldfinch flocks, and plenty of bears.

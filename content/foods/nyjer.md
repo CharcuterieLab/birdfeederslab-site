@@ -41,7 +41,7 @@ Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
 - In the Geis study, thistle was an **excellent goldfinch food**, and **efficient**: birds made many visits relative to the amount eaten.
 - For American goldfinches, nyjer, hulled sunflower and black oil sunflower were all **far more attractive than striped sunflower**, and white millet was unattractive.
-- Cornell lists goldfinches, lesser goldfinches, indigo buntings, pine siskins and common redpolls as its main eaters.
+- Cornell lists goldfinches, lesser goldfinches, [indigo buntings](/birds/indigo-bunting/), pine siskins and common redpolls as its main eaters.
 
 ## The right feeder
 

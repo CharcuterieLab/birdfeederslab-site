@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chicka
 related: /states/tennessee/, /states/ohio/, /states/indiana/, /problems/bears-and-bird-feeders/
 sources: Kentucky Fish and Wildlife: Black Bears|https://fw.ky.gov/Wildlife/Pages/Black-Bears.aspx; Kentucky Fish and Wildlife: Human-bear conflicts|https://fw.ky.gov/Education/Pages/Human-Bear-Conflicts.aspx; Kentucky Fish and Wildlife helps public become BearWise (July 2025)|https://fw.ky.gov/News/Pages/Kentucky-Fish-and-Wildlife-helps-public-become-BearWise-2025.aspx; AP via Washington Times: Kentucky officials offer tips to avoid encounters (2020)|https://www.washingtontimes.com/news/2020/may/8/kentucky-officials-offer-tips-to-avoid-encounters-/
 ---
-Kentucky is cardinal country: the state bird visits feeders in every county, all year. Carolina chickadees, titmice and Carolina wrens complete the core group, and winter brings juncos and sparrows. Bears have returned to eastern Kentucky over the last 20 years, so feeders there follow bear rules.
+Kentucky is cardinal country: the state bird visits feeders in every county, all year. [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) complete the core group, and winter brings juncos and sparrows. Bears have returned to eastern Kentucky over the last 20 years, so feeders there follow bear rules.
 
 ## Most common backyard birds in Kentucky
 
@@ -74,6 +74,18 @@ How many of the 22 birds on this page eat each food:
 [Open the Kentucky Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Kentucky's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Kentucky matters
 
 ::box tiles
@@ -126,7 +138,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Kentucky's state bird?
 
-The northern cardinal. It's at feeders all year and loves black oil sunflower and safflower.
+The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
 
 ### Is it illegal to feed bears in Kentucky?
 

@@ -23,7 +23,7 @@ Crossbills have bills that look broken: the upper and lower tips cross over each
 **Females**
 - **Yellowish olive**, streaked, with the same black-and-white wings
 
-The red crossbill has plain dark wings with no white bars. Pine grosbeaks are much bigger with normal bills.
+The red crossbill has plain dark wings with no white bars. [Pine grosbeaks](/birds/pine-grosbeak/) are much bigger with normal bills.
 
 ### Song and call
 

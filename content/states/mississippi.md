@@ -11,7 +11,7 @@ facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chi
 related: /states/louisiana/, /states/alabama/, /states/arkansas/, /problems/bears-and-bird-feeders/
 sources: MDWFP: Bears in Springtime|https://www.mdwfp.com/media/news/wildlife-hunting/bears-in-springtime/; MDWFP: Living with bears / human-wildlife conflicts|https://www.mdwfp.com/wildlife-hunting/black-bear-program/living-with-bears-human-wildlife-conflicts/; Clarke County Tribune: MDWFP encourages residents to be BearWise this summer|https://www.clarkecountytrib.com/mdwfp-encourages-residents-be-bearwise-summer; MDWFP: Tracking success, black bear research|https://mdwfp.com/news/tracking-success-mdwfp-advances-black-bear-research; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/
 ---
-Mississippi feeders have the classic Deep South lineup: cardinals, Carolina chickadees, titmice, Carolina wrens and brown-headed nuthatches in the pines. Winter brings goldfinches, sparrows and warblers, and the Gulf Coast gets wintering hummingbirds. Black bears, once nearly gone, are coming back in several parts of the state.
+Mississippi feeders have the classic Deep South lineup: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice, [Carolina wrens](/birds/carolina-wren/) and brown-headed nuthatches in the pines. Winter brings goldfinches, sparrows and warblers, and the Gulf Coast gets wintering hummingbirds. Black bears, once nearly gone, are coming back in several parts of the state.
 
 ## Most common backyard birds in Mississippi
 
@@ -44,7 +44,7 @@ From about November to March, northern birds join the residents.
 
 ## Spring and summer birds
 
-Summer brings ruby-throated hummingbirds, buntings and orioles.
+Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), buntings and orioles.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
@@ -73,6 +73,17 @@ How many of the 23 birds on this page eat each food:
 **Plan your feeders in one minute.** The Seed Finder already has Mississippi's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Mississippi Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Mississippi's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
 ::endbox
 
 ## Where you live in Mississippi matters
@@ -129,7 +140,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Mississippi's state bird?
 
-The northern mockingbird. It eats mostly insects and fruit and rarely visits seed feeders.
+The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects and fruit and rarely visits seed feeders.
 
 ### Are there bears in Mississippi?
 
@@ -137,7 +148,7 @@ Yes, and the population is growing. Bears live in the southwest, the southeast (
 
 ### Do hummingbirds stay in Mississippi in winter?
 
-Some do, especially on the Gulf Coast. Leave a clean nectar feeder up through winter for a chance at a wintering rufous hummingbird.
+Some do, especially on the Gulf Coast. Leave a clean nectar feeder up through winter for a chance at a wintering [rufous hummingbird](/birds/rufous-hummingbird/).
 
 ### What is the best bird seed in Mississippi?
 

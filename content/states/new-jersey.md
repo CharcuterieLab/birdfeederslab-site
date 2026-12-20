@@ -11,7 +11,7 @@ facts: State bird=American goldfinch | Top feeder birds=Cardinal, chickadee, tit
 related: /states/new-york/, /states/pennsylvania/, /birds/american-goldfinch/, /problems/bears-and-bird-feeders/
 sources: NJDEP news release: fall activity for bears begins (feed birds December 1 to April 1)|https://www.nj.gov/dep/newsrel/2012/12_0118.htm; NJ Fish & Wildlife: Be Bear Aware (PDF)|https://nj.gov/dep/fgw/pdf/bebearaware.pdf; NJDEP news release: tips to reduce encounters with black bears (fine for feeding bears)|https://www.nj.gov/dep/newsrel/2017/17_0031.htm; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
 ---
-New Jersey packs a lot into a small state: the Kittatinny Ridge in the northwest, suburbs and cities in the middle, Pine Barrens in the south and Cape May, one of the most famous migration spots in North America. The state bird, the American goldfinch, is at feeders all year. In the north and west, bears set the feeding calendar.
+New Jersey packs a lot into a small state: the Kittatinny Ridge in the northwest, suburbs and cities in the middle, Pine Barrens in the south and Cape May, one of the most famous migration spots in North America. The state bird, the [American goldfinch](/birds/american-goldfinch/), is at feeders all year. In the north and west, bears set the feeding calendar.
 
 ## Most common backyard birds in New Jersey
 
@@ -76,12 +76,24 @@ How many of the 24 birds on this page eat each food:
 [Open the New Jersey Seed Finder](/seed-finder/?birds=goldfinch,cardinal,chickadee,titmouse,nuthatch,downy,bluejay,junco,wtsp)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for New Jersey's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in New Jersey matters
 
 ::box tiles
-- **North and northwest (Sussex, Passaic, Morris, Warren and Hunterdon counties):** black-capped chickadees, snowy winters and the state's densest bears. NJ Fish & Wildlife's December–April feeding window matters most here.
-- **Central New Jersey and the suburbs:** the classic mix, with Carolina chickadees taking over from black-cappeds as you go south. Bears do wander into suburbs, especially in late spring.
-- **South Jersey, the Pine Barrens and the shore:** Carolina chickadees, Carolina wrens, and Cape May's famous migrations in spring and fall.
+- **North and northwest (Sussex, Passaic, Morris, Warren and Hunterdon counties):** [black-capped chickadees](/birds/black-capped-chickadee/), snowy winters and the state's densest bears. NJ Fish & Wildlife's December–April feeding window matters most here.
+- **Central New Jersey and the suburbs:** the classic mix, with [Carolina chickadees](/birds/carolina-chickadee/) taking over from black-cappeds as you go south. Bears do wander into suburbs, especially in late spring.
+- **South Jersey, the Pine Barrens and the shore:** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), and Cape May's famous migrations in spring and fall.
 ::endbox
 
 ## When to take down bird feeders in New Jersey

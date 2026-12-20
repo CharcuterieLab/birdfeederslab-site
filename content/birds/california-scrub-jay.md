@@ -11,7 +11,7 @@ facts: Look=Blue head and wings, gray back, no crest | Top foods=Peanuts, sunflo
 related: /birds/stellers-jay/, /birds/blue-jay/, /foods/peanuts/, /feeders/platform-feeders/
 sources: Cornell Lab of Ornithology: California Scrub-Jay|https://www.allaboutbirds.org/guide/California_Scrub-Jay/; Audubon Guide to North American Birds: California Scrub-Jay|https://www.audubon.org/field-guide/bird/california-scrub-jay; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
-If you live along the West Coast and see a blue jay with no crest, it's a California scrub-jay. They're bold, loud and very smart, and they'll quickly learn your feeder routine.
+If you live along the West Coast and see a [blue jay](/birds/blue-jay/) with no crest, it's a California scrub-jay. They're bold, loud and very smart, and they'll quickly learn your feeder routine.
 
 ## How to identify a California scrub-jay
 
@@ -24,7 +24,7 @@ If you live along the West Coast and see a blue jay with no crest, it's a Califo
 
 ### Scrub-jays used to be one species
 
-In 2016 the western scrub-jay was split into the **California scrub-jay** (Pacific Coast, bolder colors) and **Woodhouse's scrub-jay** (Great Basin and Southwest, paler and duller, with a weaker necklace). The Florida scrub-jay and island scrub-jay are separate species too.
+In 2016 the western scrub-jay was split into the **California scrub-jay** (Pacific Coast, bolder colors) and **[Woodhouse's scrub-jay](/birds/woodhouses-scrub-jay/)** (Great Basin and Southwest, paler and duller, with a weaker necklace). The Florida scrub-jay and island scrub-jay are separate species too.
 
 Compared with the crested [Steller's jay](/birds/stellers-jay/), scrub-jays live in lower, more open habitats such as oak woodland, chaparral and suburbs.
 

@@ -15,7 +15,7 @@ Zebra doves are the small doves pecking around every outdoor restaurant table an
 
 ## How to identify a zebra dove
 
-- **Small and slim**, smaller than a mourning dove, with a long tail
+- **Small and slim**, smaller than a [mourning dove](/birds/mourning-dove/), with a long tail
 - **Fine black-and-white barring** on the neck, chest sides and back
 - A **blue-gray face** with blue skin around the eye
 - Pinkish-gray chest

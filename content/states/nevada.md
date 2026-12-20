@@ -11,7 +11,7 @@ facts: State bird=Mountain bluebird (rarely at feeders) | Top feeder birds=House
 related: /states/california/, /states/arizona/, /states/utah/, /problems/bears-and-bird-feeders/
 sources: KTVN 2 News: NDOW urges residents to remove bird feeders as bear activity picks up|https://www.2news.com/news/california/ndow-urges-residents-to-remove-bird-feeders-as-bear-activity-picks-up/article_76bfc7f5-4f31-4054-ab11-6567ad5e0547.html; California Department of Fish and Wildlife: Spring weather brings hungry bears to Tahoe region (Tahoe Interagency Bear Team)|https://wildlife.ca.gov/News/Archive/spring-weather-brings-hungry-bears-to-tahoe-region; California State Parks: Keep Tahoe Bears Wild (interagency release)|https://www.parks.ca.gov/NewsRelease/885; AP via News 3 LV: Don't feed the bears, but birds OK, Tahoe research shows|https://news3lv.com/news/offbeat/dont-feed-bears-birds-ok-tahoe-research-yellowstone-national-park-university-nevada-scientists-professor-vladimir-pravosudovs-chickadee-cognition-lab; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/
 ---
-Nevada has two very different feeder worlds. Las Vegas and the south are Mojave Desert, with quail, doves, verdins and hummingbirds all year. Reno, Carson City and Lake Tahoe sit against the Sierra Nevada, with mountain chickadees, jays and juncos, and black bears that come right into neighborhoods. The state bird, the mountain bluebird, rarely visits feeders at all.
+Nevada has two very different feeder worlds. Las Vegas and the south are Mojave Desert, with quail, doves, [verdins](/birds/verdin/) and hummingbirds all year. Reno, Carson City and Lake Tahoe sit against the Sierra Nevada, with [mountain chickadees](/birds/mountain-chickadee/), jays and juncos, and black bears that come right into neighborhoods. The state bird, the mountain bluebird, rarely visits feeders at all.
 
 ## Most common backyard birds in Nevada
 
@@ -76,12 +76,23 @@ How many of the 24 birds on this page eat each food:
 [Open the Nevada Seed Finder](/seed-finder/?birds=housefinch,goldfinch,dove,junco,chickadee,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Nevada's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Nevada matters
 
 ::box tiles
 - **Las Vegas and southern Nevada:** Mojave Desert birds: quail, doves, verdins, house finches, lesser goldfinches and hummingbirds all year. Water brings in as many birds as seed. No bear issues in the city.
-- **Reno, Carson City and western Nevada:** California quail, house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
-- **Lake Tahoe:** mountain chickadees, Steller's jays, juncos and Cassin's finches, and prime bear country.
+- **Reno, Carson City and western Nevada:** [California quail](/birds/california-quail/), house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
+- **Lake Tahoe:** mountain chickadees, [Steller's jays](/birds/stellers-jay/), juncos and Cassin's finches, and prime bear country.
 - **Northern and eastern Nevada (Elko, Ely):** high-desert birds, magpies and pinyon jays, with cold winters.
 ::endbox
 
@@ -137,7 +148,7 @@ The mountain bluebird. It eats mostly insects and rarely visits seed feeders, th
 
 ### Should I leave my hummingbird feeder up in winter in Las Vegas?
 
-Yes. Anna's hummingbirds live in Las Vegas all year and start nesting in winter.
+Yes. [Anna's hummingbirds](/birds/annas-hummingbird/) live in Las Vegas all year and start nesting in winter.
 
 ### What birds come to feeders in Las Vegas?
 

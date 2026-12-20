@@ -8,7 +8,7 @@ cluster: orioles-tanagers
 updated: 2026-12-20
 answer: "Bullock's orioles are the common oriole of the western US. Males are bright orange with a black crown, a black line through the eye and a big white wing patch; females are yellow-orange on the head and gray on the back. They arrive in April and May and leave by September. Attract them with orange halves, grape jelly and an oriole nectar feeder."
 facts: Top foods=Oranges, grape jelly, nectar | Feeder=Oriole nectar or jelly feeder | Look=Orange face, black eye line, white wing patch | Season=April to August | Nest=Hanging woven pouch
-related: /birds/baltimore-oriole/, /birds/hooded-oriole/, /diy/orange-bird-feeder/, /hummingbirds/hummingbird-nectar-recipe/
+related: /birds/how-to-attract-orioles/, /best/oriole-feeders/, /birds/baltimore-oriole/, /birds/hooded-oriole/
 sources: Cornell Lab of Ornithology: Bullock's Oriole|https://www.allaboutbirds.org/guide/Bullocks_Oriole/; Audubon Guide to North American Birds: Bullock's Oriole|https://www.audubon.org/field-guide/bird/bullocks-oriole; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Bullock's orioles are the western counterpart of the [Baltimore oriole](/birds/baltimore-oriole/). They nest in cottonwoods and shade trees from the Great Plains to the Pacific and come readily to fruit and nectar feeders.
@@ -46,6 +46,8 @@ At feeders:
 - Hang feeders near **tall trees**, especially cottonwoods, willows and sycamores
 - Keep jelly portions small, and **clean nectar feeders** every few days in heat
 - Leave out short pieces of natural fiber or pet hair in spring for nest building
+
+More tips in [how to attract orioles](/birds/how-to-attract-orioles/), and feeder picks in [the best oriole feeders](/best/oriole-feeders/).
 
 ## Where Bullock's orioles live
 

@@ -62,9 +62,9 @@ How many of the 22 birds on this page eat each food:
 ::bar [Peanuts](/foods/peanuts/) ¦ 4 ¦ 22 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube is the one food that works everywhere in Texas.
-- **[Safflower](/foods/safflower/)** keeps cardinals and chickadees coming when white-winged doves, grackles or house sparrows take over.
+- **[Safflower](/foods/safflower/)** keeps cardinals and chickadees coming when [white-winged doves](/birds/white-winged-dove/), grackles or [house sparrows](/birds/house-sparrow/) take over.
 - **[Nyjer](/foods/nyjer/)** from November to April for goldfinches, siskins and lesser goldfinches.
-- **[White millet](/foods/white-proso-millet/)** on a low platform for painted buntings in spring and summer, but expect doves too.
+- **[White millet](/foods/white-proso-millet/)** on a low platform for [painted buntings](/birds/painted-bunting/) in spring and summer, but expect doves too.
 - **[Suet](/foods/suet/)** in winter only in most of the state; use [no-melt suet](/foods/no-melt-suet/) if you offer it in warm weather.
 - **Water** matters more than food in a Texas summer. A shallow [birdbath](/start/water-for-birds/) in the shade can draw more birds than a feeder.
 
@@ -74,10 +74,20 @@ How many of the 22 birds on this page eat each food:
 [Open the Texas Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,housefinch,goldfinch,bluejay,dove,redbellied)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Texas's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+::endbox
+
 ## Where you live in Texas matters
 
 ::box tiles
-- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, red-bellied woodpecker, brown-headed nuthatch in the pines and ruby-throated hummingbirds in summer.
+- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, [red-bellied woodpecker](/birds/red-bellied-woodpecker/), brown-headed nuthatch in the pines and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) in summer.
 - **Central Texas and the Hill Country:** the black-crested titmouse replaces the tufted titmouse, golden-fronted woodpeckers appear, white-winged doves crowd feeders and lesser goldfinches join the American goldfinches. Black-chinned hummingbirds take over from ruby-throats.
 - **West Texas and the Panhandle:** western birds take over: house finches, white-crowned sparrows, juncos and the occasional Cassin's finch. Blue jays and Carolina wrens thin out.
 - **Rio Grande Valley:** a different world. Green jays, great kiskadees, plain chachalacas and Altamira orioles visit feeders here and almost nowhere else in the US. Oranges and suet bring them in.

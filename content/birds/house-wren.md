@@ -33,7 +33,7 @@ Mostly **insects and spiders**: caterpillars, beetles, grasshoppers and flies. T
 ## Attract house wrens with a nest box
 
 House wrens nest in cavities and love nest boxes:
-1. **Entrance hole:** 1 to 1 1/8 inches, which keeps out house sparrows and starlings.
+1. **Entrance hole:** 1 to 1 1/8 inches, which keeps out [house sparrows](/birds/house-sparrow/) and starlings.
 2. **Height:** 5 to 10 feet, on a pole, post or tree.
 3. **Spot:** near shrubs or the edge of woods.
 4. **Timing:** put boxes up in early spring, before wrens return in April and May.

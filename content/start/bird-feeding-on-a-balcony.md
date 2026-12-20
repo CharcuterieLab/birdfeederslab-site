@@ -32,7 +32,7 @@ Shells and hulls blowing onto a neighbor's balcony cause most complaints. Choose
 - **[Safflower](/foods/safflower/)**: fewer pigeons and grackles
 - **[No-melt suet](/foods/no-melt-suet/)** cakes
 
-Avoid cheap mixes, millet and cracked corn, which attract pigeons and house sparrows and get [thrown everywhere](/problems/birds-throwing-seed-out-of-feeder/).
+Avoid cheap mixes, millet and cracked corn, which attract pigeons and [house sparrows](/birds/house-sparrow/) and get [thrown everywhere](/problems/birds-throwing-seed-out-of-feeder/).
 
 ## Keep it tidy
 

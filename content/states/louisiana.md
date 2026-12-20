@@ -11,7 +11,7 @@ facts: State bird=Brown pelican (not a feeder bird) | Top feeder birds=Cardinal,
 related: /states/texas/, /states/alabama/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
 sources: Louisiana Department of Wildlife and Fisheries: Louisiana Bear Wise|https://www.wlf.louisiana.gov/page/louisiana-bear-wise; Louisiana Department of Wildlife and Fisheries: Louisiana black bear|https://www.wlf.louisiana.gov/page/louisiana-black-bear; LDWF: Bearwise.org offers resources to prevent conflicts|https://www.wlf.louisiana.gov/news/bearwiseorg-offers-resources-to-prevent-conflicts-and-resolve-bear-problems; US Fish and Wildlife Service: Louisiana black bear post-delisting fact sheet (PDF)|https://fws.gov/sites/default/files/documents/2024-08/louisiana_black_bear_post-delisting_fact_sheet.pdf; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/
 ---
-Louisiana feeders are at their best in winter, when goldfinches, sparrows and warblers arrive and some yards host hummingbirds all season. The rest of the year belongs to cardinals, Carolina wrens, titmice and doves. Louisiana also has its own bear: the Louisiana black bear, the state mammal, which lives in the Atchafalaya Basin, the Tensas River area and along the coast.
+Louisiana feeders are at their best in winter, when goldfinches, sparrows and warblers arrive and some yards host hummingbirds all season. The rest of the year belongs to cardinals, [Carolina wrens](/birds/carolina-wren/), titmice and doves. Louisiana also has its own bear: the Louisiana black bear, the state mammal, which lives in the Atchafalaya Basin, the Tensas River area and along the coast.
 
 ## Most common backyard birds in Louisiana
 
@@ -44,7 +44,7 @@ Winter is peak season. Louisiana is one of the best states for wintering humming
 
 ## Spring and summer birds
 
-Summer brings ruby-throated hummingbirds, buntings and orioles.
+Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), buntings and orioles.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Southwest and coastal Louisiana in summer
@@ -66,13 +66,24 @@ How many of the 23 birds on this page eat each food:
 - **[Safflower](/foods/safflower/)** if grackles, doves or squirrels take over.
 - **[Suet](/foods/suet/)** in winter for warblers, woodpeckers and wrens; no-melt suet the rest of the year.
 - **[Nyjer](/foods/nyjer/)** from November to March for goldfinches.
-- **[White millet](/foods/white-proso-millet/)** in a small caged feeder for painted buntings.
+- **[White millet](/foods/white-proso-millet/)** in a small caged feeder for [painted buntings](/birds/painted-bunting/).
 - **Sugar water all winter** in south Louisiana for wintering hummingbirds.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Louisiana's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Louisiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,dove,redbellied,goldfinch)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Louisiana's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
 ::endbox
 
 ## Where you live in Louisiana matters

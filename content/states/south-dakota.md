@@ -11,7 +11,7 @@ facts: State bird=Ring-necked pheasant (introduced) | Top feeder birds=Chickadee
 related: /states/north-dakota/, /states/nebraska/, /states/minnesota/, /states/wyoming/
 sources: OutdoorHub (SD Game, Fish and Parks): Feed winter birds and be a winter scientist in South Dakota|https://www.outdoorhub.com/news/2011/10/19/feed-winter-birds-and-be-a-winter-scientist-in-south-dakota/; KKRC: Feeding South Dakota birds in the winter (The Outdoor Campus)|https://973kkrc.com/feeding-south-dakota-birds-in-the-winter/; Dakota News Now: Winter birding, attracting feathered friends (2026)|https://www.dakotanewsnow.com/2026/11/18/winter-birding-attracting-feathered-friends-your-yard/; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/
 ---
-South Dakota winters are long, windy and cold, which makes feeders busy from November to April. Eastern South Dakota gets cardinals and blue jays; the Black Hills get mountain birds like pygmy nuthatches and red crossbills. The state bird, the ring-necked pheasant, is an introduced game bird that sometimes eats spilled corn in rural yards.
+South Dakota winters are long, windy and cold, which makes feeders busy from November to April. Eastern South Dakota gets cardinals and [blue jays](/birds/blue-jay/); the Black Hills get mountain birds like pygmy nuthatches and red crossbills. The state bird, the ring-necked pheasant, is an introduced game bird that sometimes eats spilled corn in rural yards.
 
 ## Most common backyard birds in South Dakota
 
@@ -76,12 +76,24 @@ How many of the 24 birds on this page eat each food:
 [Open the South Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for South Dakota's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in South Dakota matters
 
 ::box tiles
-- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, red-bellied woodpeckers in the southeast, Baltimore orioles and Harris's sparrows in migration.
+- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) in the southeast, [Baltimore orioles](/birds/baltimore-oriole/) and [Harris's sparrows](/birds/harriss-sparrow/) in migration.
 - **Central South Dakota and the Missouri River:** prairie birds, pheasants in rural yards and big winter tree sparrow flocks.
-- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and Bullock's orioles.
+- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and [Bullock's orioles](/birds/bullocks-oriole/).
 ::endbox
 
 ## South Dakota tips: wind, cold and consistency

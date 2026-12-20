@@ -27,7 +27,7 @@ How fast your feeder empties depends on how many birds you have, the season, the
 
 ## How much do birds eat?
 
-Small birds burn energy fast, especially in cold weather. A black-capped chickadee can need the equivalent of more than half its body weight in seeds on a very cold day. But feeders are only part of their diet. Classic chickadee research found feeder visitors got about a fifth to a quarter of their daily energy from feeders, finding the rest in the wild.
+Small birds burn energy fast, especially in cold weather. A [black-capped chickadee](/birds/black-capped-chickadee/) can need the equivalent of more than half its body weight in seeds on a very cold day. But feeders are only part of their diet. Classic chickadee research found feeder visitors got about a fifth to a quarter of their daily energy from feeders, finding the rest in the wild.
 
 For a rough budget: a typical suburban yard with one or two busy feeders might go through **a few pounds of sunflower a week in winter**, much more during irruptions or with blackbird or squirrel visitors.
 

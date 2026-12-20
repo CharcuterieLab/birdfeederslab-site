@@ -25,9 +25,9 @@ The South and North dates come from Cornell Lab's NestWatch. NC State Extension 
 
 ## Who starts looking first
 
-- **Eastern bluebirds** get serious about nest sites in February and March in much of their range, a Cornell Lab biologist told the National Wildlife Federation. In South Carolina, bluebird nesting runs February through September, according to Clemson Extension.
+- **[Eastern bluebirds](/birds/eastern-bluebird/)** get serious about nest sites in February and March in much of their range, a Cornell Lab biologist told the National Wildlife Federation. In South Carolina, bluebird nesting runs February through September, according to Clemson Extension.
 - **Chickadees, titmice and nuthatches** stay all winter and claim cavities early.
-- **Tree swallows and house wrens** arrive later in spring, so boxes for them can go up a little later.
+- **Tree swallows and [house wrens](/birds/house-wren/)** arrive later in spring, so boxes for them can go up a little later.
 
 Purdue Extension notes some birds claim a territory three to four weeks before laying eggs, which is why "before nesting season" really means late winter.
 

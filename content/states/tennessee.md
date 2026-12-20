@@ -11,7 +11,7 @@ facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chi
 related: /states/north-carolina/, /states/georgia/, /states/missouri/, /problems/bears-and-bird-feeders/
 sources: TWRA: Black Bears in Tennessee|https://www.tn.gov/twra/wildlife/mammals/large/black-bears.html; TWRA: Stressing BearWise practices (Oct 2023)|https://tn.gov/twra/news/2023/10/5/twra-stressing--bearwise--practices-after-removal-of-pet-feeder-from-cub-s-head.html; WJHL: Bears emerging from hibernation in Northeast Tennessee|https://www.yahoo.com/news/bears-emerging-hibernation-northeast-tennessee-165416818.html; WBIR: TWRA asks North Knoxville to remove bird feeders|https://wbir.com/article/news/local/twra-asks-n-knoxville-to-remove-bird-feeders-and-other-bear-attractants-temporarily/51-72d56fea-4042-4a2d-9132-ea36fc21caa1; Cornell Lab: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/
 ---
-Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but its feeder birds are remarkably similar across the state: cardinals, Carolina chickadees, titmice and Carolina wrens everywhere. Winter adds juncos and sparrows. The main difference is bears, which are common in East Tennessee and rare elsewhere.
+Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but its feeder birds are remarkably similar across the state: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) everywhere. Winter adds juncos and sparrows. The main difference is bears, which are common in East Tennessee and rare elsewhere.
 
 ## Most common backyard birds in Tennessee
 
@@ -75,6 +75,18 @@ How many of the 23 birds on this page eat each food:
 [Open the Tennessee Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Tennessee's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Tennessee matters
 
 ::box tiles
@@ -136,7 +148,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is the state bird of Tennessee?
 
-The northern mockingbird. It eats mostly insects and fruit, so it rarely uses seed feeders; try mealworms or berry-bearing shrubs.
+The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects and fruit, so it rarely uses seed feeders; try mealworms or berry-bearing shrubs.
 
 ### Do I need to take down bird feeders for bears in Tennessee?
 

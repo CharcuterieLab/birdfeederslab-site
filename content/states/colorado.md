@@ -11,7 +11,7 @@ facts: State bird=Lark bunting (not a feeder bird) | Top feeder birds=House finc
 related: /states/utah/, /states/arizona/, /birds/stellers-jay/, /problems/bears-and-bird-feeders/
 sources: Colorado Parks and Wildlife: Spring is here and bear activity is increasing (April 2025)|https://cpw.state.co.us/news/04172025/spring-here-and-bear-activity-increasing-keep-food-sources-secured-reduce-conflicts; Colorado Parks and Wildlife: Protect your home from wildlife|https://cpw.state.co.us/protect-your-home-wildlife; Colorado Parks and Wildlife: Bears and Bird Feeders (PDF)|https://cpw.State.Co.Us/Documents/Education/LivingWithWildlife/Bears-and-Bird-Feeders.pdf; Aspen Times: Roaring Fork Valley needs to consider bird feeders bear feeders|https://aspentimes.com/news/roaring-fork-valley-needs-to-consider-bird-feeders-bear-feeders; Colorado Parks and Wildlife: Colorado saw more human-bear conflicts in 2024|https://cpw.state.co.us/news/02252025/colorado-saw-more-human-bear-conflicts-2024-cpw-provides-bear-media-kit-news-outlets; Cornell Lab: Broad-tailed Hummingbird|https://www.allaboutbirds.org/guide/Broad-tailed_Hummingbird/
 ---
-Colorado feeders change with elevation. On the plains and the Front Range you get house finches, blue jays, magpies and big winter flocks of juncos. In the foothills and mountains you get Steller's jays, mountain chickadees and nuthatches, and in some mountain towns, winter flocks of rosy-finches. Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
+Colorado feeders change with elevation. On the plains and the Front Range you get house finches, [blue jays](/birds/blue-jay/), magpies and big winter flocks of juncos. In the foothills and mountains you get [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/) and nuthatches, and in some mountain towns, winter flocks of [rosy-finches](/birds/rosy-finches/). Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
 
 ## Most common backyard birds in Colorado
 
@@ -77,10 +77,22 @@ How many of the 25 birds on this page eat each food:
 [Open the Colorado Seed Finder](/seed-finder/?birds=housefinch,chickadee,nuthatch,downy,bluejay,goldfinch,junco,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Colorado's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Colorado matters
 
 ::box tiles
-- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, black-capped chickadees and big winter junco flocks. Bears regularly come into foothill neighborhoods.
+- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, [black-capped chickadees](/birds/black-capped-chickadee/) and big winter junco flocks. Bears regularly come into foothill neighborhoods.
 - **Eastern plains:** prairie birds, blue jays, goldfinches and wintering sparrows; few bears.
 - **Mountains and mountain towns:** Steller's jays, mountain chickadees, pygmy nuthatches, Cassin's finches and, in some towns, winter rosy-finch flocks. Prime bear country.
 - **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, white-crowned sparrows and lesser goldfinches.

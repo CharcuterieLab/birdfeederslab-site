@@ -41,7 +41,7 @@ The baffle should sit high enough that a raccoon can't reach over it from the gr
 
 **Hole guard.** A metal plate or a wooden block with the correct hole, fixed over the entrance, stops squirrels and woodpeckers from chewing the hole bigger, Tennessee's wildlife agency notes.
 
-**Wren guard.** A temporary screen that hides the entrance from house wrens; some bluebird monitors install it after the first egg is laid.
+**Wren guard.** A temporary screen that hides the entrance from [house wrens](/birds/house-wren/); some bluebird monitors install it after the first egg is laid.
 
 ## 4. Build the box to resist reaching paws
 

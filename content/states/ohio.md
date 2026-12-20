@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, titm
 related: /states/illinois/, /states/pennsylvania/, /birds/carolina-chickadee/, /foods/black-oil-sunflower/
 sources: Ohio Department of Natural Resources: Attracting Birds in Ohio (PDF)|https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/backyard-wildlife/Attracting%20Birds%20in%20Ohio%20pub037.pdf; Ohio State University, Fairfield County Master Gardeners: Winter Bird Feeding Tips|https://u.osu.edu/fairfieldmg/2024/01/20/winter-bird-feeding-tips-to-consider; Cincinnati Parks: Bird Feeding Tips|https://www.cincinnati-oh.gov/cincyparks/learn-explore/adventure-on-your-own/bird-feeding-tips/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
 ---
-Ohio is cardinal country: the state bird is at feeders all year in every county. The state sits on the line between northern and southern birds, so northern Ohio feeders get black-capped chickadees and southern Ohio feeders get Carolina chickadees. Winter brings juncos and sparrows, and goldfinches stay all winter.
+Ohio is cardinal country: the state bird is at feeders all year in every county. The state sits on the line between northern and southern birds, so northern Ohio feeders get [black-capped chickadees](/birds/black-capped-chickadee/) and southern Ohio feeders get [Carolina chickadees](/birds/carolina-chickadee/). Winter brings juncos and sparrows, and goldfinches stay all winter.
 
 ## Most common backyard birds in Ohio
 
@@ -32,7 +32,7 @@ These birds live in Ohio all year and visit feeders in most parts of the state.
 
 ## Winter visitors
 
-Juncos, tree sparrows and white-throated sparrows arrive in fall, and the Ohio DNR notes that goldfinches don't leave in winter, so keep nyjer up all year.
+Juncos, tree sparrows and [white-throated sparrows](/birds/white-throated-sparrow/) arrive in fall, and the Ohio DNR notes that goldfinches don't leave in winter, so keep nyjer up all year.
 
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds on the ground
 ::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farm edges and fields
@@ -70,7 +70,7 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 - **[Suet](/foods/suet/)** and **[peanuts](/foods/peanuts/)** for woodpeckers, nuthatches, titmice and jays.
 - **[White millet](/foods/white-proso-millet/)** on the ground for juncos, sparrows and doves.
 - **[Mealworms](/foods/mealworms/)** for bluebirds and wrens.
-- **Skip the fillers.** The DNR advises against milo, wheat and cracked corn as filler because songbirds don't prefer them and they can attract house sparrows.
+- **Skip the fillers.** The DNR advises against milo, wheat and cracked corn as filler because songbirds don't prefer them and they can attract [house sparrows](/birds/house-sparrow/).
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Ohio's common feeder birds picked and shows the fewest foods that bring them all.
@@ -78,12 +78,24 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 [Open the Ohio Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Ohio's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Ohio matters
 
 ::box tiles
 - **Northern Ohio and the Lake Erie shore:** black-capped chickadees, lake-effect snow and a front-row seat for spring migration along the lake.
 - **Central Ohio (Columbus area):** where black-capped and Carolina chickadees meet and sometimes hybridize.
-- **Southern and southeastern Ohio:** Carolina chickadees, Carolina wrens, more forest birds and, increasingly, black bears in the eastern hills. If a bear visits, take feeders down for a few weeks.
+- **Southern and southeastern Ohio:** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), more forest birds and, increasingly, black bears in the eastern hills. If a bear visits, take feeders down for a few weeks.
 ::endbox
 
 ## Ohio tips from the DNR

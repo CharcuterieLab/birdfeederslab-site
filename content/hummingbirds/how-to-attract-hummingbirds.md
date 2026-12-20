@@ -34,7 +34,7 @@ Audubon suggests planting red or orange tubular flowers and hanging the feeder n
 | Red-flowering currant (*Ribes sanguineum*) | Shrub | Early spring | Pacific Northwest |
 | Penstemons (*Penstemon* species) | Perennial | Spring and summer | Many, especially in the West |
 
-Audubon's plant guide notes trumpet honeysuckle blooms early with one big spring flush and smaller ones through summer and fall. Virginia's Department of Forestry adds that cardinal flower grows well in moist spots in sun or shade, and that trumpet creeper can be aggressive, so give it room. Washington State University Extension points Pacific Northwest gardeners to red-flowering currant for Anna's hummingbirds in early spring.
+Audubon's plant guide notes trumpet honeysuckle blooms early with one big spring flush and smaller ones through summer and fall. Virginia's Department of Forestry adds that cardinal flower grows well in moist spots in sun or shade, and that trumpet creeper can be aggressive, so give it room. Washington State University Extension points Pacific Northwest gardeners to red-flowering currant for [Anna's hummingbirds](/birds/annas-hummingbird/) in early spring.
 
 For a list made for your ZIP code, use Audubon's native plants database.
 

@@ -28,7 +28,7 @@ That's why hot pepper seed, suet and coatings are sold for feeders.
 Audubon reported on feeder trials run by biologist Gabriel Colbeck and students at Maryville University in Missouri. The results were not yet published.
 
 - Seed ranged from **no spice up to about 1 million Scoville units** (ghost pepper heat).
-- **Northern cardinals, Carolina chickadees and house finches** ate normally up to about 500,000 Scovilles.
+- **[Northern cardinals](/birds/northern-cardinal/), [Carolina chickadees](/birds/carolina-chickadee/) and house finches** ate normally up to about 500,000 Scovilles.
 - Above that, they **ate less**, and at ghost pepper strength they **refused the seed**. Cardinals dropped off the most.
 - **Squirrels ate the plain seed first, but hungry squirrels still ate even the hottest seed.**
 

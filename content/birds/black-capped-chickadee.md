@@ -18,7 +18,7 @@ Chickadees are the welcome committee of the feeder world: curious, bold and usua
 - A small, round songbird with a **black cap and black bib**, **white cheeks**, a gray back and buffy sides.
 - Its namesake call is a clear *chick-a-dee-dee-dee*; its song is a whistled *fee-bee*.
 
-In the southeastern US, the very similar **Carolina chickadee** replaces it. Where their ranges meet, the two can hybridize and are hard to tell apart.
+In the southeastern US, the very similar **[Carolina chickadee](/birds/carolina-chickadee/)** replaces it. Where their ranges meet, the two can hybridize and are hard to tell apart.
 
 ## What chickadees eat at feeders
 

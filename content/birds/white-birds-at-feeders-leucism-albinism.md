@@ -11,7 +11,7 @@ facts: Most likely=Leucism | Albino clue=Pink or red eyes | Leucistic eyes=Norma
 related: /start/how-to-identify-backyard-birds/, /seasons/project-feederwatch/, /birds/dark-eyed-junco/, /birds/red-birds-at-feeders/
 sources: Project FeederWatch: Color Variants|https://feederwatch.org/learn/unusual-birds/color-variants/; Cornell Lab of Ornithology: What can cause birds to show weird color variations?|https://www.allaboutbirds.org/news/?p=15649; Audubon: Why Is This Bird Half White?|https://audubon.org/news/why-bird-half-white; Bay Nature: Why Is That Woodpecker White?|https://baynature.org/2025/12/04/why-is-that-woodpecker-white/; BTO: Leucism and albinism|https://bto.org/cy/node/55282
 ---
-A robin with a white head. A junco splashed with white. A ghostly pale house finch. These "unusual birds" are some of the most exciting things you can see at a feeder, and there's usually a simple genetic explanation.
+A robin with a white head. A junco splashed with white. A ghostly pale [house finch](/birds/house-finch/). These "unusual birds" are some of the most exciting things you can see at a feeder, and there's usually a simple genetic explanation.
 
 ## Leucism: the usual answer
 

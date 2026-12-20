@@ -11,7 +11,7 @@ facts: Stops starlings=Hole 1 1/2 in or smaller | Stops house sparrows=Hole 1 1/
 related: /problems/house-sparrows-at-bird-feeders/, /birds/house-sparrow/, /birds/european-starling/, /nest-boxes/bluebird-houses/
 sources: Cornell Lab NestWatch: Managing House Sparrows and European Starlings|https://nestwatch.org/learn/all-about-birdhouses/managing-house-sparrows-and-european-starlings/; Purdue Extension: Nest boxes for wildlife (FNR-246-W, PDF)|https://www.extension.purdue.edu/extmedia/FNR/FNR-246-W.pdf; US Fish and Wildlife Service: Depredation FAQ (PDF)|https://fws.gov/sites/default/files/documents/2025-01/3-200-13-depredation-frequently-asked-questions.pdf; Maryland DNR: The Migratory Bird Treaty Act of 1918|https://dnr.maryland.gov/wildlife/pages/plants_wildlife/mbirdtreatyact.aspx; South Dakota GFP: Nest protection|https://gfp.sd.gov/native-bird-nest/; Iowa DNR: Eastern bluebird|https://www.iowadnr.gov/programs-services/iowas-wildlife/eastern-bluebird; UC Master Gardeners: Nest boxes|https://ucanr.edu/node/129783; North American Bluebird Society: Getting started with bluebirds (PDF via USACE)|https://www.swf-wc.usace.army.mil/granger/Brochures/Getting%20Started%20With%20Bluebirds.pdf
 ---
-Put up a nest box near a house, barn or busy feeder and there's a good chance a house sparrow will claim it first. House sparrows and European starlings were brought to North America in the 1800s. Both nest in cavities, both nest early, and both will fight native birds for a box.
+Put up a nest box near a house, barn or busy feeder and there's a good chance a house sparrow will claim it first. House sparrows and [European starlings](/birds/european-starling/) were brought to North America in the 1800s. Both nest in cavities, both nest early, and both will fight native birds for a box.
 
 ## How to tell a house sparrow nest
 
@@ -25,7 +25,7 @@ If you aren't sure, don't touch the nest. Many native sparrows look similar, and
 
 ## Is it legal to remove house sparrow nests?
 
-In the United States, house sparrows and European starlings are non-native and not protected by the Migratory Bird Treaty Act, so their nests and eggs can be removed. NestWatch stresses that harming or harassing native birds is illegal, and its sparrow-control methods are only for these two species. South Dakota GFP lists rock pigeons and Eurasian collared-doves as the other unprotected exotic species there. Check your state or province for any local rules.
+In the United States, house sparrows and European starlings are non-native and not protected by the Migratory Bird Treaty Act, so their nests and eggs can be removed. NestWatch stresses that harming or harassing native birds is illegal, and its sparrow-control methods are only for these two species. South Dakota GFP lists rock pigeons and [Eurasian collared-doves](/birds/eurasian-collared-dove/) as the other unprotected exotic species there. Check your state or province for any local rules.
 
 ## How to keep house sparrows out
 

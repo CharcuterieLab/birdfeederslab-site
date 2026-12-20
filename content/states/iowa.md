@@ -11,7 +11,7 @@ facts: State bird=American goldfinch | Top feeder birds=Cardinal, chickadee, nut
 related: /states/illinois/, /states/minnesota/, /birds/american-goldfinch/, /birds/dark-eyed-junco/
 sources: Iowa DNR: Tips for better winter bird feeding|https://www.iowadnr.gov/news-release/2015-01-15/tips-better-winter-bird-feeding; Iowa DNR: Winter Bird Feeding Basics|https://iowadnr.gov/About-DNR/DNR-News-Releases/ArticleID/1634/Winter-Bird-Feeding-Basics; Iowa DNR: Bird feeding 101: attracting birds and maintaining feeders (2024)|https://www.iowadnr.gov/news-release/2024-11-19/bird-feeding-101-attracting-birds-and-maintaining-feeders; Iowa State University Extension: Feeding wildlife|https://naturalresources.extension.iastate.edu/wildlife/feeding-wildlife
 ---
-Iowa's state bird, the American goldfinch, is at feeders all year, bright yellow in summer and olive-drab in winter. Cardinals, chickadees, nuthatches and three kinds of woodpeckers make up the rest of the core group, and winter brings juncos and tree sparrows. With no bear rules to worry about, Iowans can feed whenever they like.
+Iowa's state bird, the [American goldfinch](/birds/american-goldfinch/), is at feeders all year, bright yellow in summer and olive-drab in winter. Cardinals, chickadees, nuthatches and three kinds of woodpeckers make up the rest of the core group, and winter brings juncos and tree sparrows. With no bear rules to worry about, Iowans can feed whenever they like.
 
 ## Most common backyard birds in Iowa
 
@@ -74,12 +74,24 @@ How many of the 22 birds on this page eat each food:
 [Open the Iowa Seed Finder](/seed-finder/?birds=goldfinch,cardinal,chickadee,nuthatch,downy,redbellied,bluejay,junco,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Iowa's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Iowa matters
 
 ::box tiles
-- **Eastern Iowa and the Mississippi River (Dubuque, Davenport, Cedar Rapids):** the most woodland birds, including tufted titmice and Carolina wrens near the river.
+- **Eastern Iowa and the Mississippi River (Dubuque, Davenport, Cedar Rapids):** the most woodland birds, including tufted titmice and [Carolina wrens](/birds/carolina-wren/) near the river.
 - **Central Iowa (Des Moines, Ames):** farm-country feeders with big winter flocks of juncos, tree sparrows and goldfinches.
-- **Western Iowa and the Loess Hills:** prairie edge birds and the occasional Harris's sparrow in winter.
+- **Western Iowa and the Loess Hills:** prairie edge birds and the occasional [Harris's sparrow](/birds/harriss-sparrow/) in winter.
 ::endbox
 
 ## Iowa tips from the DNR
@@ -140,4 +152,4 @@ Not for bears. Take them down only if you see sick birds, then clean them before
 
 ### What birds come to feeders in Iowa in winter?
 
-Cardinals, chickadees, nuthatches, woodpeckers, blue jays and goldfinches, plus dark-eyed juncos and American tree sparrows from the north.
+Cardinals, chickadees, nuthatches, woodpeckers, blue jays and goldfinches, plus [dark-eyed juncos](/birds/dark-eyed-junco/) and [American tree sparrows](/birds/american-tree-sparrow/) from the north.

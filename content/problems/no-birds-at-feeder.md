@@ -39,7 +39,7 @@ Cheap mixes full of red millet, milo and wheat attract few feeder birds. Switch 
 
 See [hawks at bird feeders](/problems/hawks-at-bird-feeders/) for the full guide.
 
-Cooper's and sharp-shinned hawks hunt at feeders. When one is around, small birds hide or leave for a while. It's natural and usually temporary. More nearby cover helps birds escape; if a hawk becomes a fixture, take feeders down for a week or two so the birds disperse.
+Cooper's and [sharp-shinned hawks](/birds/sharp-shinned-hawk/) hunt at feeders. When one is around, small birds hide or leave for a while. It's natural and usually temporary. More nearby cover helps birds escape; if a hawk becomes a fixture, take feeders down for a week or two so the birds disperse.
 
 ## 7. Bully birds are taking over
 

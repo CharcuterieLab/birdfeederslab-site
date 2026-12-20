@@ -33,7 +33,7 @@ For nest boxes, see our [nest box guides](/nest-boxes/), starting with [birdhous
 - **[Black-capped](/birds/black-capped-chickadee/)** and **[Carolina chickadees](/birds/carolina-chickadee/)**
 - **[Carolina wrens](/birds/carolina-wren/)**
 - **[Titmice](/birds/tufted-titmouse/)** and **nuthatches**
-- **Downy woodpeckers**
+- **[Downy woodpeckers](/birds/downy-woodpecker/)**
 
 Birds may also roost in **nest boxes** left up over winter. Some people plug the ventilation gaps for winter and reopen them in spring.
 

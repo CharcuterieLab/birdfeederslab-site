@@ -20,7 +20,7 @@ Plenty of birdhouses are made to look good on a shelf, not to raise birds. A saf
 1. **The right entrance hole.** Match it to the bird you want; see the [hole size chart](/nest-boxes/nest-box-sizes/).
 2. **Untreated, unpainted wood.** NestWatch recommends cedar, pine or cypress. Skip pressure-treated wood, and don't paint or stain the inside or the hole.
 3. **Thick walls.** At least 3/4 inch, which is what a board sold as "1 inch" actually measures. Thick wood insulates against heat and cold.
-4. **No perch.** Birds don't need one, and NestWatch and NC State Extension both say perches help predators and house sparrows instead.
+4. **No perch.** Birds don't need one, and NestWatch and NC State Extension both say perches help predators and [house sparrows](/birds/house-sparrow/) instead.
 5. **A sloped roof with an overhang.** NestWatch suggests 2 to 4 inches over the front and about 2 inches over the sides, so rain runs off and a raccoon's reach is shortened.
 6. **Ventilation.** Small holes or a gap near the top of the side walls let hot air escape. NestWatch suggests two 5/8-inch holes on each side.
 7. **Drainage.** A floor recessed at least 1/4 inch up from the bottom of the walls, with four or more drainage holes or clipped corners, so water can't pool in the nest.

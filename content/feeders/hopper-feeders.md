@@ -22,7 +22,7 @@ Seed sits in a central bin under a roof. A gap at the bottom lets seed trickle o
 
 ## Birds that use hopper feeders
 
-The University of Florida says hoppers attract all the same species as tube feeders, plus larger birds like blue jays, cardinals, grosbeaks and woodpeckers.
+The University of Florida says hoppers attract all the same species as tube feeders, plus larger birds like [blue jays](/birds/blue-jay/), cardinals, grosbeaks and woodpeckers.
 
 | Bird | How often |
 | --- | --- |

@@ -11,7 +11,7 @@ facts: State bird=California quail | Top feeder birds=House finch, lesser goldfi
 related: /birds/california-scrub-jay/, /birds/house-finch/, /states/texas/, /problems/bears-and-bird-feeders/
 sources: Audubon California: Top 10 Birds in California|https://www.audubon.org/california/news/top-10-birds-california; California Department of Fish and Wildlife: Human-Wildlife Conflicts: Black Bears|https://wildlife.ca.gov/HWC/Black-Bears; California Department of Fish and Wildlife: California Outdoors Q&A (songbirds)|https://wildlife.ca.gov/COQA/tag/songbirds; California Department of Fish and Wildlife: Bear brochure (PDF)|https://dpw.lacounty.gov/epd/swims/docs/CDFW%20Bear%20Brochure.pdf; Cornell Lab: California Towhee|https://www.allaboutbirds.org/guide/California_Towhee/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/
 ---
-California has one of the longest bird lists of any state, and its feeders look nothing like those back East. There are no cardinals or blue jays here. Instead you get scrub-jays, towhees, lesser goldfinches and hummingbirds that stay all year. What you see depends heavily on whether you live on the coast, in a valley, in the mountains or in the desert.
+California has one of the longest bird lists of any state, and its feeders look nothing like those back East. There are no cardinals or [blue jays](/birds/blue-jay/) here. Instead you get scrub-jays, towhees, lesser goldfinches and hummingbirds that stay all year. What you see depends heavily on whether you live on the coast, in a valley, in the mountains or in the desert.
 
 ## Most common backyard birds in California
 
@@ -62,15 +62,26 @@ How many of the 20 birds on this page eat each food:
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for finches, chickadees, titmice and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser and American goldfinches. In many California yards it is the busiest feeder.
-- **[White millet](/foods/white-proso-millet/)** on the ground or a low platform for towhees, sparrows, juncos and doves. The Cornell Lab notes that millet draws California towhees into the open.
-- **[Peanuts](/foods/peanuts/)** for scrub-jays and Steller's jays.
-- **[Suet](/foods/suet/)** for bushtits, woodpeckers and titmice; use no-melt suet in hot inland summers.
-- **Sugar water** all year for Anna's hummingbirds. Change it every few days in warm weather.
+- **[White millet](/foods/white-proso-millet/)** on the ground or a low platform for towhees, sparrows, juncos and doves. The Cornell Lab notes that millet draws [California towhees](/birds/california-towhee/) into the open.
+- **[Peanuts](/foods/peanuts/)** for scrub-jays and [Steller's jays](/birds/stellers-jay/).
+- **[Suet](/foods/suet/)** for [bushtits](/birds/bushtit/), woodpeckers and titmice; use no-melt suet in hot inland summers.
+- **Sugar water** all year for [Anna's hummingbirds](/birds/annas-hummingbird/). Change it every few days in warm weather.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has California's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the California Seed Finder](/seed-finder/?birds=housefinch,goldfinch,junco,dove,chickadee,nuthatch,downy)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for California's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
 ::endbox
 
 ## Where you live in California matters

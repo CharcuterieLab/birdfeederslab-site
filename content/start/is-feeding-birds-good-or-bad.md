@@ -17,11 +17,11 @@ Tens of millions of people feed birds in North America, and it's fair to ask whe
 
 ### Better winter survival
 
-A classic Wisconsin study by Margaret Brittingham and Stanley Temple found that black-capped chickadees in woods with feeders died at a lower monthly rate in winter than chickadees in woods without feeders, with the biggest difference in the harshest weather.
+A classic Wisconsin study by Margaret Brittingham and Stanley Temple found that [black-capped chickadees](/birds/black-capped-chickadee/) in woods with feeders died at a lower monthly rate in winter than chickadees in woods without feeders, with the biggest difference in the harshest weather.
 
 ### Range expansions
 
-Several species, including the tufted titmouse, northern cardinal, house finch and red-bellied woodpecker, have spread north over recent decades, and many researchers think feeders helped.
+Several species, including the [tufted titmouse](/birds/tufted-titmouse/), [northern cardinal](/birds/northern-cardinal/), [house finch](/birds/house-finch/) and [red-bellied woodpecker](/birds/red-bellied-woodpecker/), have spread north over recent decades, and many researchers think feeders helped.
 
 ### Connection to nature
 

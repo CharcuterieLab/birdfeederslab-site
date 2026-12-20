@@ -21,13 +21,13 @@ Bluebirds are the reason many people put up their first nest box. They nest in c
 | Western bluebird | 1 9/16 in (1 1/2 in works) | — |
 | Mountain bluebird | 1 9/16 in | — |
 
-The North American Bluebird Society (NABS) says a 1 9/16-inch round hole works for all three bluebirds, and should be used where western and mountain bluebird ranges overlap. Bigger than that and European starlings can get in.
+The North American Bluebird Society (NABS) says a 1 9/16-inch round hole works for all three bluebirds, and should be used where western and mountain bluebird ranges overlap. Bigger than that and [European starlings](/birds/european-starling/) can get in.
 
 ## The box itself
 
 - **Floor:** at least 4 by 4 inches for eastern bluebirds. The New York State Bluebird Society says western and mountain bluebird boxes should be at least 5 by 5 inches for their larger clutches.
 - **Hole height:** about 6 to 7 inches above the floor (University of Missouri Extension), deep enough that a cat or raccoon can't reach the eggs.
-- **No perch.** NABS says perches attract house sparrows and house wrens.
+- **No perch.** NABS says perches attract [house sparrows](/birds/house-sparrow/) and [house wrens](/birds/house-wren/).
 - **Opens easily** from the top, side or front, with a screw or nail so predators can't open it.
 - **Vents and drainage,** and grooves inside below the hole. NABS recommends against clear plastic or metal roofs, which can overheat.
 

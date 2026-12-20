@@ -66,8 +66,8 @@ How many of the 24 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper feeds almost every New York feeder bird.
 - **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches and chickadees.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[White millet](/foods/white-proso-millet/)** on a low platform for juncos, tree sparrows and white-throated sparrows.
-- **[Peanuts](/foods/peanuts/)** for blue jays, titmice and woodpeckers.
+- **[White millet](/foods/white-proso-millet/)** on a low platform for juncos, tree sparrows and [white-throated sparrows](/birds/white-throated-sparrow/).
+- **[Peanuts](/foods/peanuts/)** for [blue jays](/birds/blue-jay/), titmice and woodpeckers.
 - A **[heated birdbath](/best/heated-birdbaths/)** brings more birds than almost any food in a frozen New York winter.
 
 ::box cta
@@ -76,13 +76,25 @@ How many of the 24 birds on this page eat each food:
 [Open the New York Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,bluebird)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for New York's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in New York matters
 
 ::box tiles
-- **New York City and Long Island:** the warmest part of the state, with more red-bellied woodpeckers, Carolina wrens and wintering sparrows. Few bears, so feeders can stay up longer.
+- **New York City and Long Island:** the warmest part of the state, with more [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Carolina wrens](/birds/carolina-wren/) and wintering sparrows. Few bears, so feeders can stay up longer.
 - **Hudson Valley, Catskills and Southern Tier:** classic mixed-forest feeder birds, and bears. Expect DEC's April 1 guidance to apply.
 - **Central and Western New York:** big winter flocks of juncos, tree sparrows and goldfinches; snowy winters make feeders important.
-- **Adirondacks and the North Country:** northern finches in irruption years (evening grosbeaks, redpolls, pine siskins), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
+- **Adirondacks and the North Country:** northern finches in irruption years ([evening grosbeaks](/birds/evening-grosbeak/), redpolls, pine siskins), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
 ::endbox
 
 ## When to take down bird feeders in New York

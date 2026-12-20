@@ -11,7 +11,7 @@ facts: State bird=Greater roadrunner (not a feeder bird) | Top feeder birds=Hous
 related: /states/arizona/, /states/colorado/, /states/texas/, /problems/bears-and-bird-feeders/
 sources: New Mexico Game and Fish: Bear activity in the Santa Fe foothills (2020)|https://wildlife.dgf.nm.gov/?p=36476; New Mexico Game and Fish: Feeding bears can create unsafe conditions|https://wildlife.dgf.nm.gov/?p=29530; New Mexico Game and Fish: Q&A: Living with bears|https://magazine.wildlife.state.nm.us/?p=3363; New Mexico Game and Fish archive (2010): bears are back|https://www.wildlife.state.nm.us/legacy/publications/press_releases/documents/2010/060810bears.html; City of Albuquerque: Be a friend to bears|https://www.cabq.gov/abq-wildlife-coexistence/be-a-friend-to-bears
 ---
-New Mexico feeders are a mix of desert, grassland and mountain birds. In Albuquerque and Las Cruces you get house finches, lesser goldfinches, doves, thrashers and towhees. In Santa Fe, Los Alamos and the mountains you get scrub-jays, Steller's jays and mountain chickadees. The state bird, the roadrunner, might stroll through your yard, but it's hunting lizards, not eating seed. The black bear is the state animal.
+New Mexico feeders are a mix of desert, grassland and mountain birds. In Albuquerque and Las Cruces you get house finches, lesser goldfinches, doves, thrashers and towhees. In Santa Fe, Los Alamos and the mountains you get scrub-jays, [Steller's jays](/birds/stellers-jay/) and [mountain chickadees](/birds/mountain-chickadee/). The state bird, the roadrunner, might stroll through your yard, but it's hunting lizards, not eating seed. The black bear is the state animal.
 
 ## Most common backyard birds in New Mexico
 
@@ -76,10 +76,22 @@ How many of the 24 birds on this page eat each food:
 [Open the New Mexico Seed Finder](/seed-finder/?birds=housefinch,goldfinch,junco,dove,siskin,chickadee)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for New Mexico's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in New Mexico matters
 
 ::box tiles
-- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, curve-billed thrashers, spotted towhees and black-chinned hummingbirds. Bears come down from the Sandia foothills in dry years.
+- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, [curve-billed thrashers](/birds/curve-billed-thrasher/), [spotted towhees](/birds/spotted-towhee/) and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/). Bears come down from the Sandia foothills in dry years.
 - **Santa Fe, Los Alamos and the northern mountains:** scrub-jays, Steller's jays, mountain chickadees, juncos and broad-tailed hummingbirds, and frequent bear activity in the foothills.
 - **Southern New Mexico (Las Cruces, Silver City, Ruidoso):** Gambel's and scaled quail, pyrrhuloxias, desert birds, and bears around Ruidoso.
 - **Eastern plains:** grassland birds and wintering sparrows.

@@ -25,7 +25,7 @@ Cornell Lab gives its length as about 3.9 inches and its weight as 0.1 to 0.2 ou
 - Green above, grayish below
 - **A small patch of pink or red spots** in the center of the throat, which Cornell Lab calls unusual for a female hummingbird
 
-**Look-alikes:** Costa's hummingbird (desert Southwest) has a purple, not pink, head and throat. Female rufous and Allen's hummingbirds show orange on the sides and tail.
+**Look-alikes:** [Costa's hummingbird](/birds/costas-hummingbird/) (desert Southwest) has a purple, not pink, head and throat. Female rufous and [Allen's hummingbirds](/birds/allens-hummingbird/) show orange on the sides and tail.
 
 ## Where Anna's hummingbirds live
 

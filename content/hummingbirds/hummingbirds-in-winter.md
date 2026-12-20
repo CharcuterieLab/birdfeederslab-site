@@ -15,14 +15,14 @@ Most North American hummingbirds spend the winter in Mexico and Central America.
 
 ## Where hummingbirds stay for the winter
 
-- **Pacific Coast:** Anna's hummingbirds live year-round from Baja California to southern coastal British Columbia, according to Project FeederWatch. Cornell Lab notes their range spread north as people planted flowering trees and put up feeders. Allen's hummingbirds stay year-round on the coast of Southern California.
-- **Desert Southwest:** FeederWatch says Arizona can host about a dozen species, with some Costa's and black-chinned hummingbirds wintering around Phoenix.
+- **Pacific Coast:** Anna's hummingbirds live year-round from Baja California to southern coastal British Columbia, according to Project FeederWatch. Cornell Lab notes their range spread north as people planted flowering trees and put up feeders. [Allen's hummingbirds](/birds/allens-hummingbird/) stay year-round on the coast of Southern California.
+- **Desert Southwest:** FeederWatch says Arizona can host about a dozen species, with some Costa's and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/) wintering around Phoenix.
 - **Gulf Coast and Florida:** wintering hummingbirds are reported regularly in Texas, Louisiana, Mississippi, Alabama and Florida.
 - **The rest of the East:** rare, but late birds show up every year at feeders as far north as the Mid-Atlantic and beyond.
 
 ## A winter hummingbird in the East is probably not a ruby-throat
 
-FeederWatch says ruby-throated hummingbirds are rare in winter outside extreme southern Florida, and that winter hummingbirds in the Southeast are more likely to be [rufous hummingbirds](/birds/rufous-hummingbird/). Hummingbird banders there catch dozens each winter, along with black-chinned, calliope and other western species. If one visits you, take photos and contact a local bird club; banders often want to confirm the species.
+FeederWatch says [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) are rare in winter outside extreme southern Florida, and that winter hummingbirds in the Southeast are more likely to be [rufous hummingbirds](/birds/rufous-hummingbird/). Hummingbird banders there catch dozens each winter, along with black-chinned, calliope and other western species. If one visits you, take photos and contact a local bird club; banders often want to confirm the species.
 
 ## Keep the nectar the same
 

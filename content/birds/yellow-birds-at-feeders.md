@@ -43,8 +43,8 @@ Big, noisy and unmistakable: **yellow body, dusky head, bold yellow eyebrow, bla
 ## Warblers at feeders
 
 Most warblers eat insects, but two visit feeders in winter:
-- **Pine warbler:** olive-yellow with white wing bars; eats suet, sunflower hearts and mealworms in the Southeast.
-- **Yellow-rumped warbler:** visits suet and fruit; look for the yellow rump patch.
+- **[Pine warbler](/birds/pine-warbler/):** olive-yellow with white wing bars; eats suet, sunflower hearts and mealworms in the Southeast.
+- **[Yellow-rumped warbler](/birds/yellow-rumped-warbler/):** visits suet and fruit; look for the yellow rump patch.
 
 ## Spring and summer yellow birds
 

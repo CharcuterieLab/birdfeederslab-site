@@ -8,7 +8,7 @@ cluster: orioles-tanagers
 updated: 2026-12-20
 answer: "Hooded orioles are slim, yellow-orange orioles of California and the Southwest with a black face and throat and a slightly curved bill. Females are olive-yellow with no black. They arrive in March and April and often sew their nests to the underside of palm fronds. They are regular visitors to hummingbird and oriole nectar feeders and also eat oranges and jelly."
 facts: Top foods=Nectar, oranges, jelly | Feeder=Hummingbird or oriole nectar feeder | Look=Yellow-orange, black throat, curved bill | Season=March to September | Nest=Under palm fronds
-related: /birds/bullocks-oriole/, /birds/baltimore-oriole/, /hummingbirds/hummingbird-nectar-recipe/, /diy/orange-bird-feeder/
+related: /birds/how-to-attract-orioles/, /best/oriole-feeders/, /birds/bullocks-oriole/, /birds/baltimore-oriole/
 sources: Cornell Lab of Ornithology: Hooded Oriole|https://www.allaboutbirds.org/guide/Hooded_Oriole/; Audubon Guide to North American Birds: Hooded Oriole|https://www.audubon.org/field-guide/bird/hooded-oriole; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 If an oriole is hanging upside down on your hummingbird feeder in Southern California or Arizona, it's probably a hooded oriole.
@@ -44,6 +44,8 @@ At feeders:
 - Put up nectar by **early March** in the low deserts and Southern California
 - Choose feeders with **perches** and bee guards
 - Palms, sycamores and cottonwoods nearby give them nest sites
+
+More tips in [how to attract orioles](/birds/how-to-attract-orioles/), and feeder picks in [the best oriole feeders](/best/oriole-feeders/).
 
 ## The palm-frond nest
 

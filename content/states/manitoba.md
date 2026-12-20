@@ -66,7 +66,7 @@ Manitoba Co-operator's bird writer calls black oil sunflower the best food to of
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for redpolls.
 - **[Suet](/foods/suet/)** for woodpeckers and nuthatches.
 - **[Peanuts](/foods/peanuts/)** for jays and magpies.
-- **[White millet](/foods/white-proso-millet/)** on a tray for snow buntings and juncos.
+- **[White millet](/foods/white-proso-millet/)** on a tray for [snow buntings](/birds/snow-bunting/) and juncos.
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Manitoba's common feeder birds picked and shows the fewest foods that bring them all.
@@ -74,12 +74,24 @@ Manitoba Co-operator's bird writer calls black oil sunflower the best food to of
 [Open the Manitoba Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,grosbeak)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Manitoba's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Manitoba matters
 
 ::box tiles
 - **Winnipeg and the Red River Valley:** jays, chickadees, house finches and big waxwing flocks; bears are uncommon in the city.
 - **Eastern Manitoba and the Whiteshell (Pinawa, Lac du Bonnet):** boreal edge birds and many black bears.
-- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, Canada jays and bears.
+- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, [Canada jays](/birds/canada-jay/) and bears.
 ::endbox
 
 ## When to take down bird feeders in Manitoba

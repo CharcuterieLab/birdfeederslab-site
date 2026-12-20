@@ -29,7 +29,7 @@ Both have a **huge, pale, cone-shaped bill**, made for cracking seeds. In the Gr
 
 ### Song and call
 
-The song is a long, sweet run of whistled phrases, like an American robin's song but smoother and faster. The call is a sharp metallic *eek*, like a sneaker squeaking on a gym floor.
+The song is a long, sweet run of whistled phrases, like an [American robin](/birds/american-robin/)'s song but smoother and faster. The call is a sharp metallic *eek*, like a sneaker squeaking on a gym floor.
 
 ## What rose-breasted grosbeaks eat
 

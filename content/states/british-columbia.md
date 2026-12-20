@@ -12,7 +12,7 @@ facts: Provincial bird=Steller's jay (a feeder bird) | Top feeder birds=Chickade
 related: /provinces/alberta/, /states/washington/, /states/oregon/, /problems/bears-and-bird-feeders/
 sources: Government of BC: Bears (staying safe around wildlife)|https://www2.gov.bc.ca/gov/content/environment/plants-animals-ecosystems/wildlife/human-wildlife-conflict/staying-safe-around-wildlife/bears; Global News: BC Conservation Officer Service on keeping bears out of neighbourhoods|https://globalnews.ca/news/9596643/bc-bears-keep-out-of-neighbourhoods; WildSafeBC via Coast Reporter: Birdfeeders or bear feeders?|https://www.coastreporter.net/in-the-community/birdfeeders-or-bear-feeders-3389449; BC SPCA: Don't feed wildlife|https://spca.bc.ca/news/dont-feed-wildlife/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/
 ---
-British Columbia has some of Canada's most varied feeders. On the mild South Coast, Anna's hummingbirds stay all winter and chestnut-backed chickadees and spotted towhees visit year-round. In the Interior and the north, winters bring mountain chickadees, grosbeaks and redpolls. The provincial bird, the Steller's jay, is a regular at peanut feeders. BC also has black bears and grizzlies, and the province's advice is simple: feed birds in winter only.
+British Columbia has some of Canada's most varied feeders. On the mild South Coast, [Anna's hummingbirds](/birds/annas-hummingbird/) stay all winter and [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/) and [spotted towhees](/birds/spotted-towhee/) visit year-round. In the Interior and the north, winters bring [mountain chickadees](/birds/mountain-chickadee/), grosbeaks and redpolls. The provincial bird, the [Steller's jay](/birds/stellers-jay/), is a regular at peanut feeders. BC also has black bears and grizzlies, and the province's advice is simple: feed birds in winter only.
 
 ## Most common backyard birds in British Columbia
 
@@ -76,6 +76,18 @@ How many of the 25 birds on this page eat each food:
 **Plan your feeders in one minute.** The Seed Finder already has British Columbia's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the British Columbia Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for British Columbia's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in British Columbia matters

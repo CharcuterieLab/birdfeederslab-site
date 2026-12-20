@@ -8,7 +8,7 @@ cluster: orioles-tanagers
 updated: 2026-12-20
 answer: "Orchard orioles are the smallest oriole in North America. Adult males are black with deep brick-red chestnut underparts; females are greenish-yellow; first-year males are yellow-green with a black bib. They arrive in late April and May and leave early, by late July or August. Attract them with grape jelly, orange halves and oriole or hummingbird nectar feeders."
 facts: Top foods=Grape jelly, oranges, nectar | Feeder=Jelly or nectar feeder | Look=Black and brick red; female yellow-green | Season=Late April to early August | Size=Smallest oriole
-related: /birds/baltimore-oriole/, /birds/bullocks-oriole/, /diy/orange-bird-feeder/, /hummingbirds/hummingbird-nectar-recipe/
+related: /birds/how-to-attract-orioles/, /best/oriole-feeders/, /birds/baltimore-oriole/, /birds/bullocks-oriole/
 sources: Cornell Lab of Ornithology: Orchard Oriole|https://www.allaboutbirds.org/guide/Orchard_Oriole/; Audubon Guide to North American Birds: Orchard Oriole|https://www.audubon.org/field-guide/bird/orchard-oriole; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 Orchard orioles are smaller and darker than [Baltimore orioles](/birds/baltimore-oriole/), and they leave much sooner. Many are already heading south by the end of July.
@@ -47,6 +47,8 @@ At feeders:
 - They like **open areas with scattered trees**: farmyards, parks, riverbanks and orchards
 - **Mulberry** trees are a magnet in early summer
 - Keep nectar and jelly fresh in hot weather
+
+More tips in [how to attract orioles](/birds/how-to-attract-orioles/), and feeder picks in [the best oriole feeders](/best/oriole-feeders/).
 
 ## Where orchard orioles live
 

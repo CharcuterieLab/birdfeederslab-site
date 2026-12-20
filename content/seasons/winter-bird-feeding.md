@@ -57,7 +57,7 @@ Crowded winter feeders can spread disease. Keep cleaning every week or two, rake
 
 ## Winter feeder birds to expect
 
-Across most of the US and southern Canada: chickadees, nuthatches, titmice, [cardinals](/birds/northern-cardinal/), blue jays, [downy](/birds/downy-woodpecker/) and other woodpeckers, house finches, goldfinches, juncos and native sparrows. In some winters, northern finches such as pine siskins and redpolls move south in large numbers.
+Across most of the US and southern Canada: chickadees, nuthatches, titmice, [cardinals](/birds/northern-cardinal/), [blue jays](/birds/blue-jay/), [downy](/birds/downy-woodpecker/) and other woodpeckers, house finches, goldfinches, juncos and native sparrows. In some winters, northern finches such as [pine siskins](/birds/pine-siskin/) and redpolls move south in large numbers.
 
 Cold snaps empty feeders fast; see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/).
 

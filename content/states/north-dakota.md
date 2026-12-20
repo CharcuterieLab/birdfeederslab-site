@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chic
 related: /states/south-dakota/, /states/minnesota/, /states/montana/, /seasons/winter-finch-irruptions/
 sources: NDSU Extension: Dakota Gardener: Invite songbirds to your yard|https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-invite-songbirds-to-your-yard; NDSU Extension: Invite birds to your yard (2018)|https://www.ag.ndsu.edu/df/yardandgardenreport/2018-1101/invite-birds-to-your-yard; NDSU Extension: Landscaping to attract birds|https://www.ag.ndsu.edu/yardandgardenreport/2019-11-01/landscaping-to-attract-birds; North Dakota Game and Fish: Plans for building nesting structures and feeders for songbirds|https://gf.nd.gov/publications/497
 ---
-North Dakota winters are among the hardest in the lower 48, which is exactly why feeders matter here. Chickadees, nuthatches and woodpeckers are steady all winter, and irruption years bring flocks of redpolls, pine grosbeaks and Bohemian waxwings from the north. Late winter is when birds struggle most, according to NDSU Extension.
+North Dakota winters are among the hardest in the lower 48, which is exactly why feeders matter here. Chickadees, nuthatches and woodpeckers are steady all winter, and irruption years bring flocks of redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and [Bohemian waxwings](/birds/bohemian-waxwing/) from the north. Late winter is when birds struggle most, according to NDSU Extension.
 
 ## Most common backyard birds in North Dakota
 
@@ -76,10 +76,22 @@ NDSU Extension's advice: make a commitment to feed all winter, or don't feed at 
 [Open the North Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,goldfinch,junco,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for North Dakota's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in North Dakota matters
 
 ::box tiles
-- **The Red River Valley (Fargo, Grand Forks):** cardinals, blue jays and woodland birds along the river; the most variety.
+- **The Red River Valley (Fargo, Grand Forks):** cardinals, [blue jays](/birds/blue-jay/) and woodland birds along the river; the most variety.
 - **Central North Dakota (Bismarck, Minot):** prairie towns with big winter redpoll and waxwing flocks.
 - **Western North Dakota and the Badlands:** magpies, western birds and fewer trees, so a windbreak near feeders matters.
 ::endbox
@@ -133,7 +145,7 @@ NDSU Extension says to commit to feeding all winter or not feed at all. Late win
 
 ### What are the small red-capped finches at my North Dakota feeder?
 
-Probably common redpolls, often the most numerous winter finch in North Dakota. They love nyjer and sunflower hearts.
+Probably [common redpolls](/birds/common-redpoll/), often the most numerous winter finch in North Dakota. They love nyjer and sunflower hearts.
 
 ### What is North Dakota's state bird?
 

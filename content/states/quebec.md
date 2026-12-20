@@ -12,7 +12,7 @@ facts: Provincial bird=Snowy owl (not a feeder bird) | Top feeder birds=Chickade
 related: /provinces/ontario/, /provinces/new-brunswick/, /states/vermont/, /problems/bears-and-bird-feeders/
 sources: Gouvernement du Québec: Cohabiter avec l'ours noir (PDF, in French)|https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/ours-noir-cohabiter.pdf; Gouvernement du Québec: Vivre en sécurité avec l'ours noir (in French)|https://www.quebec.ca/nouvelles/actualites/details/vivre-en-securite-avec-lours-noir-834; Gouvernement du Québec: Plan de gestion de l'ours noir (in French)|https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/gestion-especes-fauniques/plans-gestion/ours-noir; MFFP: Spatial and temporal distribution of nuisance black bear reports in Quebec (PDF, in French)|https://mffp.gouv.qc.ca/documents/faune/distribution-signalements-ours-noirs-2015.pdf
 ---
-Quebec feeders are a winter institution, with chickadees (mésange à tête noire), nuthatches, jays and goldfinches from Montreal to the Gaspé, and pine and evening grosbeaks in good finch years. Quebec also has one of the largest black bear populations in eastern North America, estimated by the province at 70,000 to 75,000 bears, so in most of the province feeding birds is a winter activity.
+Quebec feeders are a winter institution, with chickadees (mésange à tête noire), nuthatches, jays and goldfinches from Montreal to the Gaspé, and pine and [evening grosbeaks](/birds/evening-grosbeak/) in good finch years. Quebec also has one of the largest black bear populations in eastern North America, estimated by the province at 70,000 to 75,000 bears, so in most of the province feeding birds is a winter activity.
 
 ## Most common backyard birds in Quebec
 
@@ -72,6 +72,18 @@ How many of the 21 birds on this page eat each food:
 **Plan your feeders in one minute.** The Seed Finder already has Quebec's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Quebec Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,grosbeak)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Quebec's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Quebec matters

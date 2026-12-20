@@ -11,7 +11,7 @@ facts: Top foods=Millet, small seeds | Feeder=Ground, low platform | Look=Rusty 
 related: /birds/dark-eyed-junco/, /foods/white-proso-millet/, /birds/song-sparrow/, /birds/white-crowned-sparrow/
 sources: Cornell Lab of Ornithology: American Tree Sparrow|https://www.allaboutbirds.org/guide/American_Tree_Sparrow/; Audubon Guide to North American Birds: American Tree Sparrow|https://www.audubon.org/field-guide/bird/american-tree-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
-Despite its name, the American tree sparrow spends little time in trees. It nests on the ground at the edge of the Arctic tundra and arrives in fields and backyards only when the snow flies. Early settlers named it after the Eurasian tree sparrow, which it resembles.
+Despite its name, the American tree sparrow spends little time in trees. It nests on the ground at the edge of the Arctic tundra and arrives in fields and backyards only when the snow flies. Early settlers named it after the [Eurasian tree sparrow](/birds/eurasian-tree-sparrow/), which it resembles.
 
 ## How to identify an American tree sparrow
 

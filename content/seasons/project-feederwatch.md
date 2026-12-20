@@ -41,8 +41,8 @@ FeederWatch also collects reports of unusual-looking birds; see [white birds at 
 FeederWatch counts also power its Top 25 lists of the most common feeder birds in each state and province. Our [backyard birds by state](/states/) pages link to them.
 
 FeederWatch data have helped scientists track:
-- Range expansions, such as **Carolina wrens** and **red-bellied woodpeckers** moving north
-- Disease outbreaks, such as **house finch eye disease** and **salmonella** in siskins (see [sick birds at your feeder](/problems/sick-birds-at-feeder/))
+- Range expansions, such as **[Carolina wrens](/birds/carolina-wren/)** and **[red-bellied woodpeckers](/birds/red-bellied-woodpecker/)** moving north
+- Disease outbreaks, such as **[house finch](/birds/house-finch/) eye disease** and **salmonella** in siskins (see [sick birds at your feeder](/problems/sick-birds-at-feeder/))
 - [Winter finch irruptions](/seasons/winter-finch-irruptions/)
 - How hawks, weather and feeder types affect birds
 

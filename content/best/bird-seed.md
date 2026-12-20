@@ -62,7 +62,7 @@ If you want one bag for many species, choose a mix **led by sunflower** and othe
 
 ## Wagner's Safflower: for bully birds and squirrels
 
-[Safflower](/foods/safflower/) is a favorite of cardinals and is mostly ignored by grackles, starlings, house sparrows and many squirrels. Birds may take a week or two to switch.
+[Safflower](/foods/safflower/) is a favorite of cardinals and is mostly ignored by grackles, starlings, [house sparrows](/birds/house-sparrow/) and many squirrels. Birds may take a week or two to switch.
 
 ## What to avoid
 

@@ -11,7 +11,7 @@ facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chi
 related: /states/missouri/, /states/oklahoma/, /states/tennessee/, /problems/bears-and-bird-feeders/
 sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx
 ---
-Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, Carolina chickadees, titmice and Carolina wrens, plus winter goldfinches and sparrows.
+Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/), plus winter goldfinches and sparrows.
 
 ## Most common backyard birds in Arkansas
 
@@ -75,11 +75,23 @@ How many of the 23 birds on this page eat each food:
 [Open the Arkansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Arkansas's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Arkansas matters
 
 ::box tiles
 - **The Ozarks (northwest and north-central, including Fayetteville and Bentonville):** forest birds and many of the state's bears; young bears have even turned up on the University of Arkansas campus.
-- **The Ouachitas and Hot Springs area:** pine woods with brown-headed nuthatches and pine warblers, and bears.
+- **The Ouachitas and Hot Springs area:** pine woods with brown-headed nuthatches and [pine warblers](/birds/pine-warbler/), and bears.
 - **Central Arkansas (Little Rock):** the classic mix; bears are less common but do wander in.
 - **The Delta (east):** farmland birds, big winter sparrow and blackbird flocks, and a smaller bear population in the river bottoms.
 ::endbox
@@ -142,7 +154,7 @@ About 6,000, according to the AGFC, mostly in the Ozarks, the Ouachitas and the 
 
 ### What is Arkansas's state bird?
 
-The northern mockingbird. It eats mostly insects and fruit and rarely uses seed feeders.
+The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects and fruit and rarely uses seed feeders.
 
 ### What should I do if a bear gets into my bird feeder in Arkansas?
 

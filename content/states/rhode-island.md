@@ -11,7 +11,7 @@ facts: State bird=Rhode Island Red (a chicken) | Top feeder birds=Chickadee, tit
 related: /states/connecticut/, /states/massachusetts/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
 sources: RI DEM: Remove bird feeders by early April (press release)|https://www.ri.gov/press/view/30096; RI DEM: Bears emerge; take down bird feeders April to early November|https://www.ri.gov/press/view/27241; RI DEM: Remove potential food sources (bear sightings 2022)|https://www.ri.gov/press/view/43547; RI DEM: Almost every call is about bird feeders|https://www.ri.gov/press/view/35971; RI DEM: American Black Bear fact sheet (PDF)|https://dem.ri.gov/programs/bnatres/fishwild/pdf/blackbear.pdf
 ---
-Rhode Island is small, but its feeders are busy: chickadees, titmice, cardinals, jays and Carolina wrens all year, with juncos and sparrows in winter. Its state bird is the Rhode Island Red, a chicken, so it won't be visiting your feeder. Black bears vanished from Rhode Island around 1800, but they're back, and RI DEM now asks residents to treat feeding as a winter activity.
+Rhode Island is small, but its feeders are busy: chickadees, titmice, cardinals, jays and [Carolina wrens](/birds/carolina-wren/) all year, with juncos and sparrows in winter. Its state bird is the Rhode Island Red, a chicken, so it won't be visiting your feeder. Black bears vanished from Rhode Island around 1800, but they're back, and RI DEM now asks residents to treat feeding as a winter activity.
 
 ## Most common backyard birds in Rhode Island
 
@@ -73,6 +73,18 @@ How many of the 21 birds on this page eat each food:
 [Open the Rhode Island Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wren)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Rhode Island's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Rhode Island matters
 
 ::box tiles
@@ -128,7 +140,7 @@ By early April, according to RI DEM, and leave them down until early November.
 
 ### What is Rhode Island's state bird?
 
-The Rhode Island Red, a breed of chicken. Wild birds at Rhode Island feeders include chickadees, titmice, cardinals and blue jays.
+The Rhode Island Red, a breed of chicken. Wild birds at Rhode Island feeders include chickadees, titmice, cardinals and [blue jays](/birds/blue-jay/).
 
 ### Are there bears in Rhode Island?
 

@@ -12,7 +12,7 @@ facts: Provincial bird=Blue jay (a feeder bird) | Top feeder birds=Blue jay, chi
 related: /provinces/nova-scotia/, /provinces/new-brunswick/, /birds/blue-jay/, /birds/black-capped-chickadee/
 sources: Government of PEI: Birding on Prince Edward Island|https://www.princeedwardisland.ca/en/information/environment-energy-and-climate-action/birding-on-prince-edward-island; Tourism PEI: Are there bears in PEI?|https://www.tourismpei.com/askanislander/questions/are-there-bears-in-pei; CBC: There were bears on P.E.I. in bygone days|https://www.cbc.ca/1.5109653; CBC: No need to worry about P.E.I. wildlife in stormy weather|https://amp.cbc.ca/lite/story/1.5917413; Cornell Lab: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/
 ---
-Prince Edward Island's provincial bird is a feeder regular: the blue jay. Bird watching and bird feeding are common pastimes on the Island, where some 368 species have been recorded. Black bears once lived here but were gone by the 1900s, so PEI is the one province where bear rules don't apply to bird feeders.
+Prince Edward Island's provincial bird is a feeder regular: the [blue jay](/birds/blue-jay/). Bird watching and bird feeding are common pastimes on the Island, where some 368 species have been recorded. Black bears once lived here but were gone by the 1900s, so PEI is the one province where bear rules don't apply to bird feeders.
 
 ## Most common backyard birds in Prince Edward Island
 
@@ -72,11 +72,22 @@ How many of the 20 birds on this page eat each food:
 [Open the Prince Edward Island Seed Finder](/seed-finder/?birds=bluejay,chickadee,nuthatch,downy,goldfinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Prince Edward Island's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Prince Edward Island matters
 
 ::box tiles
-- **Charlottetown and Summerside:** jays, chickadees, goldfinches and house sparrows; the most feeders.
-- **Rural and farming areas:** tree sparrows, snow buntings and juncos in winter.
+- **Charlottetown and Summerside:** jays, chickadees, goldfinches and [house sparrows](/birds/house-sparrow/); the most feeders.
+- **Rural and farming areas:** tree sparrows, [snow buntings](/birds/snow-bunting/) and juncos in winter.
 - **Eastern and western PEI woodlands:** nuthatches, purple finches and grosbeaks in irruption years.
 ::endbox
 

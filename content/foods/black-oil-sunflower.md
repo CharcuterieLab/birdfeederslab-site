@@ -27,7 +27,7 @@ Black oil sunflower ("oilers") is a small sunflower seed with a thin, all-black 
 | Preferred by | Most feeder birds | Blue jays, cardinals, grosbeaks |
 | Bully birds | House sparrows and blackbirds eat it | Harder for sparrows and blackbirds |
 
-Cornell's tip: if house sparrows or blackbirds take over your black oil feeder, switching to striped sunflower is one way to shift the balance back.
+Cornell's tip: if [house sparrows](/birds/house-sparrow/) or blackbirds take over your black oil feeder, switching to striped sunflower is one way to shift the balance back.
 
 ## Birds that eat it (and birds that don't)
 

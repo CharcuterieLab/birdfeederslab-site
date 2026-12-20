@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chic
 related: /states/idaho/, /states/wyoming/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Montana FWP: Living in bear country|https://fwp.mt.gov/conservation/wildlife-management/bear/be-bear-aware/living-bear-country; Missoula Current: Time to remove food attractants as bears emerge (FWP)|https://missoulacurrent.com/food-attractants-bears; Montana FWP: Black bears removed near Bozeman|https://content.govdelivery.com/accounts/MTFWP/bulletins/42d134a; Daily Montanan: Bear activity ramping up with black bears, grizzlies (2024)|https://dailymontanan.com/2024/08/14/bear-activity-ramping-up-with-black-bears-grizzlies/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears
 ---
-Montana feeders are at their best in the deep of winter, when chickadees, nuthatches and woodpeckers are joined by flocks of redpolls, grosbeaks and Bohemian waxwings. It's also the one state in the lower 48 where many backyards see both black bears and grizzlies, which makes Montana's feeder season short and its rules important.
+Montana feeders are at their best in the deep of winter, when chickadees, nuthatches and woodpeckers are joined by flocks of redpolls, grosbeaks and [Bohemian waxwings](/birds/bohemian-waxwing/). It's also the one state in the lower 48 where many backyards see both black bears and grizzlies, which makes Montana's feeder season short and its rules important.
 
 ## Most common backyard birds in Montana
 
@@ -81,12 +81,24 @@ Feed in winter, after bears have denned.
 [Open the Montana Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco,grosbeak)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Montana's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Montana matters
 
 ::box tiles
 - **Northwest Montana (Kalispell, Whitefish, the Flathead):** abundant black bears and grizzlies; FWP regularly reports bears at bird feeders in Whitefish and Bigfork.
-- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, Steller's jays and big winter junco flocks; both bear species move into valley bottoms in spring.
-- **Eastern plains (Billings, Great Falls, Miles City):** blue jays, prairie birds, tree sparrows and fewer bears.
+- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, [Steller's jays](/birds/stellers-jay/) and big winter junco flocks; both bear species move into valley bottoms in spring.
+- **Eastern plains (Billings, Great Falls, Miles City):** [blue jays](/birds/blue-jay/), prairie birds, tree sparrows and fewer bears.
 ::endbox
 
 ## When to take down bird feeders in Montana

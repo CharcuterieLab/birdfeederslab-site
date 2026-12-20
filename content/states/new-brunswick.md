@@ -12,7 +12,7 @@ facts: Provincial bird=Black-capped chickadee (a feeder bird) | Top feeder birds
 related: /provinces/nova-scotia/, /provinces/quebec/, /states/maine/, /birds/black-capped-chickadee/
 sources: Government of New Brunswick: Be aware of black bears (PDF)|https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Wildlife/be-aware-of-black-bears.pdf; Government of New Brunswick: Spring and early summer are the most common times for black bear sightings (2017)|https://mynbpropertyassessment.ca/content/gnb/en/departments/erd/news/news_release.2017.06.0835.html; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/
 ---
-New Brunswick is the one province whose official bird is a feeder regular: the black-capped chickadee. Winter feeders here also draw nuthatches, jays, goldfinches and, in good years, evening grosbeaks and redpolls. The black bear is found throughout the province's mainland, and the government says spring and early summer are the most common times for bear sightings.
+New Brunswick is the one province whose official bird is a feeder regular: the [black-capped chickadee](/birds/black-capped-chickadee/). Winter feeders here also draw nuthatches, jays, goldfinches and, in good years, [evening grosbeaks](/birds/evening-grosbeak/) and redpolls. The black bear is found throughout the province's mainland, and the government says spring and early summer are the most common times for bear sightings.
 
 ## Most common backyard birds in New Brunswick
 
@@ -73,12 +73,24 @@ How many of the 21 birds on this page eat each food:
 [Open the New Brunswick Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,purplefinch,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for New Brunswick's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in New Brunswick matters
 
 ::box tiles
 - **Fredericton and the Saint John River valley:** the most variety, including orioles in summer and cardinals in a few towns.
 - **Moncton, Dieppe and the southeast:** chickadees, jays and goldfinches; bears turn up on the edges of town.
-- **The north and Acadian Peninsula:** boreal birds, Canada jays and grosbeaks in winter.
+- **The north and Acadian Peninsula:** boreal birds, [Canada jays](/birds/canada-jay/) and grosbeaks in winter.
 ::endbox
 
 ## When to take down bird feeders in New Brunswick

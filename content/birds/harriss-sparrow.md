@@ -24,7 +24,7 @@ Harris's sparrows are a Great Plains specialty. They nest only where the Canadia
 **First-winter birds**
 - A **buffy face**, white throat and a necklace of dark streaks instead of a full bib
 
-They're bigger than a [white-crowned sparrow](/birds/white-crowned-sparrow/), with a long tail. A house sparrow male has a black bib but a gray crown, chestnut sides of the head and a dark bill.
+They're bigger than a [white-crowned sparrow](/birds/white-crowned-sparrow/), with a long tail. A [house sparrow](/birds/house-sparrow/) male has a black bib but a gray crown, chestnut sides of the head and a dark bill.
 
 ### Song
 

@@ -11,7 +11,7 @@ facts: State bird=Black-capped chickadee | Top feeder birds=Chickadee, nuthatche
 related: /states/massachusetts/, /states/new-york/, /birds/black-capped-chickadee/, /seasons/winter-finch-irruptions/
 sources: Maine IFW: Living with Black Bears|https://www.maine.gov/ifw/fish-wildlife/wildlife/living-with-wildlife/avoid-resolve-conflict/bears.html; Maine IFW: Remove backyard attractants (bear biologist)|https://www.maine.gov/ifw/news-events/single-release.html?id=619927; Maine IFW: Bear Conflicts brochure (PDF, 2021)|https://www1.maine.gov/ifw/docs/21-MDIFW-9-Bear-Conflicts-Reprint-2021.pdf; Bangor Daily News: Bears are out of their dens, time to move bird feeders indoors (2021)|https://bangordailynews.com/2021/04/02/outdoors/bears-are-out-of-their-dens-so-its-time-to-move-bird-feeders-indoors/; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/
 ---
-Maine's state bird, the black-capped chickadee, is the star of every Maine feeder. Long winters bring nuthatches, woodpeckers, jays and, in good years, flocks of redpolls, siskins and grosbeaks from the north woods. Maine also has the largest black bear population in the eastern US, so feeding here is a winter activity.
+Maine's state bird, the [black-capped chickadee](/birds/black-capped-chickadee/), is the star of every Maine feeder. Long winters bring nuthatches, woodpeckers, jays and, in good years, flocks of redpolls, siskins and grosbeaks from the north woods. Maine also has the largest black bear population in the eastern US, so feeding here is a winter activity.
 
 ## Most common backyard birds in Maine
 
@@ -77,12 +77,24 @@ Feed from November 1 to April 1.
 [Open the Maine Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,siskin,grosbeak)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Maine's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Maine matters
 
 ::box tiles
-- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and red-bellied woodpeckers spreading north; bears are increasingly common here too, according to IFW.
+- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) spreading north; bears are increasingly common here too, according to IFW.
 - **Central Maine (Augusta, Bangor):** a mix of southern and northern birds and big winter finch flocks.
-- **The north woods and Aroostook County:** boreal birds, Canada jays, evening and pine grosbeaks in irruption years, and plenty of bears.
+- **The north woods and Aroostook County:** boreal birds, [Canada jays](/birds/canada-jay/), evening and [pine grosbeaks](/birds/pine-grosbeak/) in irruption years, and plenty of bears.
 ::endbox
 
 ## When to take down bird feeders in Maine

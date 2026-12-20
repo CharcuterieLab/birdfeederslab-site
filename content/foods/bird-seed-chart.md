@@ -54,7 +54,7 @@ House sparrows, starlings, grackles and cowbirds are included so you can see whi
 
 ## What the research found
 
-- **Black oil beat striped sunflower.** In the Geis study, the small black oil-type seed was more attractive than black striped sunflower for most species, at no extra cost. Carolina chickadees made 3.5 times as many visits to black oil as to striped, and purple finches 4 times as many.
+- **Black oil beat striped sunflower.** In the Geis study, the small black oil-type seed was more attractive than black striped sunflower for most species, at no extra cost. [Carolina chickadees](/birds/carolina-chickadee/) made 3.5 times as many visits to black oil as to striped, and purple finches 4 times as many.
 - **White proso millet was the best small seed** for juncos, sparrows, cowbirds and doves.
 - **Common fillers were unattractive.** Milo, wheat, oats, rice and peanut hearts drew few birds when sunflower or white millet was available. Flax was ignored.
 - **Peanut hearts drew starlings,** while whole peanut kernels drew jays, titmice and chickadees.
@@ -78,7 +78,7 @@ For mixes, see [bird seed mixes](/foods/bird-seed-mixes/), and for brands, [the 
 
 ## Regional differences
 
-The core study was done in Maryland, and the authors expected preferences to be similar nationwide. One known exception: in the West, Cornell found Steller's jays, curve-billed thrashers and Gambel's quail preferred milo to sunflower. Western feeders may get more use from milo than eastern ones.
+The core study was done in Maryland, and the authors expected preferences to be similar nationwide. One known exception: in the West, Cornell found [Steller's jays](/birds/stellers-jay/), [curve-billed thrashers](/birds/curve-billed-thrasher/) and [Gambel's quail](/birds/gambels-quail/) preferred milo to sunflower. Western feeders may get more use from milo than eastern ones.
 
 ## Questions
 

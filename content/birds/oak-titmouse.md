@@ -19,7 +19,7 @@ Oak titmice are one of the plainest birds in California, but their loud whistled
 - A **short crest**
 - Dark eyes and a small, stubby bill
 
-That's it: no bars, spots or stripes. The very similar juniper titmouse lives in the Great Basin and is grayer; the two rarely overlap. Bushtits are smaller, with long tails and no crest.
+That's it: no bars, spots or stripes. The very similar juniper titmouse lives in the Great Basin and is grayer; the two rarely overlap. [Bushtits](/birds/bushtit/) are smaller, with long tails and no crest.
 
 ### Song and call
 

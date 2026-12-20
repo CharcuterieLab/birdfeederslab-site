@@ -63,7 +63,7 @@ How many of the 24 birds on this page eat each food:
 ::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 24 ¦ birds
 ::bar [Oranges, fruit and jelly](/diy/orange-bird-feeder/) ¦ 3 ¦ 24 ¦ birds
 
-- **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** in a hanging feeder for finches, cardinals, pyrrhuloxias and grosbeaks.
+- **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** in a hanging feeder for finches, cardinals, [pyrrhuloxias](/birds/pyrrhuloxia/) and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser goldfinches.
 - **[White millet](/foods/white-proso-millet/)** for quail, doves and sparrows, but only in small amounts on a tray. Seed on the ground draws javelina and rats.
 - **Sugar water** all year in the low deserts. Change it every 1–2 days in summer heat.
@@ -75,13 +75,24 @@ How many of the 24 birds on this page eat each food:
 [Open the Arizona Seed Finder](/seed-finder/?birds=housefinch,goldfinch,dove,junco,cardinal)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Arizona's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+::endbox
+
 ## Where you live in Arizona matters
 
 ::box tiles
 - **Phoenix, Tucson and the low deserts:** the desert mix above. Water draws as many birds as seed. State law bans feeding most wildlife here, but birds are exempt.
 - **Southeast Arizona (Sierra Vista, Patagonia, Madera Canyon):** hummingbird central, with many species in spring and summer, plus Mexican specialties at feeders.
 - **Prescott, Payson and the middle elevations:** a mix of desert and mountain birds, and bears in the oak and pine woods.
-- **Flagstaff, the White Mountains and the high country:** Steller's jays, pygmy nuthatches, mountain chickadees and juncos all year, broad-tailed hummingbirds in summer, and bear country.
+- **Flagstaff, the White Mountains and the high country:** [Steller's jays](/birds/stellers-jay/), pygmy nuthatches, [mountain chickadees](/birds/mountain-chickadee/) and juncos all year, [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/) in summer, and bear country.
 ::endbox
 
 ## Arizona rules: feeding wildlife, javelina and bears
@@ -136,7 +147,7 @@ Yes. Arizona's wildlife feeding law covers counties with more than 280,000 peopl
 
 ### What is Arizona's state bird?
 
-The cactus wren. It eats mostly insects and fruit, so offer mealworms or water rather than seed.
+The [cactus wren](/birds/cactus-wren/). It eats mostly insects and fruit, so offer mealworms or water rather than seed.
 
 ### Should I leave my hummingbird feeder up all year in Arizona?
 

@@ -41,8 +41,8 @@ Floor sizes for small songbirds range from 4 by 4 to 5 1/2 by 5 1/2 inches acros
 
 The hole is your bouncer. Every bird on the chart can fit through a hole sized for a bigger bird, so a too-large hole invites competitors and predators.
 
-- **Starlings:** a hole of 1 1/2 inches or less keeps European starlings out, according to Purdue Extension. NABS considers 1 9/16 inches safe for all three bluebirds; bluebird researchers found starlings got into 1 5/8-inch holes.
-- **House sparrows:** they can squeeze through holes as small as 1 1/4 inches, NestWatch says, so only chickadee-size 1 1/8-inch holes keep them out. Bluebird, titmouse and nuthatch boxes are all open to them. See [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
+- **Starlings:** a hole of 1 1/2 inches or less keeps [European starlings](/birds/european-starling/) out, according to Purdue Extension. NABS considers 1 9/16 inches safe for all three bluebirds; bluebird researchers found starlings got into 1 5/8-inch holes.
+- **[House sparrows](/birds/house-sparrow/):** they can squeeze through holes as small as 1 1/4 inches, NestWatch says, so only chickadee-size 1 1/8-inch holes keep them out. Bluebird, titmouse and nuthatch boxes are all open to them. See [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
 - **Squirrels and woodpeckers** sometimes chew holes larger. A metal hole guard or a wooden block with the right-size hole, screwed over the original, restores it.
 
 ## Measure the hole, not the label

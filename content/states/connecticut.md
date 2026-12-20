@@ -76,12 +76,24 @@ Connecticut feeding is a winter activity, roughly December to mid-March.
 [Open the Connecticut Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Connecticut's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Connecticut matters
 
 ::box tiles
 - **Northwest Hills (Litchfield County) and the north-central towns:** the most bears, snowiest winters and the best chance of northern finches.
 - **Hartford area and the Connecticut River Valley:** bears are common in the suburbs; DEEP reports home entries in a growing number of towns.
-- **Shoreline and Fairfield County:** milder winters, more Carolina wrens and wintering sparrows, and bears increasingly seen here too.
+- **Shoreline and Fairfield County:** milder winters, more [Carolina wrens](/birds/carolina-wren/) and wintering sparrows, and bears increasingly seen here too.
 ::endbox
 
 ## When to take down bird feeders in Connecticut
@@ -143,4 +155,4 @@ Bears have been sighted in all 169 Connecticut towns, though they're most common
 
 ### What is Connecticut's state bird?
 
-The American robin. It eats worms, insects and fruit, not seed.
+The [American robin](/birds/american-robin/). It eats worms, insects and fruit, not seed.

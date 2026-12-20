@@ -11,7 +11,7 @@ facts: State bird=Northern flicker (yellowhammer) | Top feeder birds=Cardinal, C
 related: /states/georgia/, /states/tennessee/, /birds/northern-flicker/, /problems/bears-and-bird-feeders/
 sources: Outdoor Alabama (ADCNR): Black bears and nuisance bears|https://outdooralabama.com/node/1314; Alabama Cooperative Extension: Black Bears in Alabama: History, Biology and Reducing Conflict|https://www.aces.edu/blog/topics/forestry-wildlife/black-bears-in-alabama-history-biology-reducing-conflict/; Alabama State Parks: Alabama Black Bears|https://alapark.com/BlackBears; Yahoo/McClatchy: Video shows bear take on bird feeder in Alabama (ADCNR advice)|https://sports.yahoo.com/video-shows-bear-bird-feeder-192432202.html; Alabama Cooperative Extension: Living with Black Bears in Alabama (PDF, 2026)|https://www.aces.edu/wp-content/uploads/2026/02/FOR-2198_Living-with-Black-Bears-in-Alabama_022026bL-G.pdf; Cornell Lab: Northern Flicker|https://www.allaboutbirds.org/guide/Northern_Flicker/
 ---
-Alabama feeders are busy all year, with the classic Southern mix of cardinals, Carolina chickadees, titmice and Carolina wrens. Winter brings goldfinches, sparrows and warblers from the north, and the Gulf Coast is known for hummingbirds that spend the winter. Bears live in two parts of the state, so the bear rules depend on where you are.
+Alabama feeders are busy all year, with the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). Winter brings goldfinches, sparrows and warblers from the north, and the Gulf Coast is known for hummingbirds that spend the winter. Bears live in two parts of the state, so the bear rules depend on where you are.
 
 ## Most common backyard birds in Alabama
 
@@ -44,7 +44,7 @@ From about November to March, northern birds join the residents.
 
 ## Spring and summer birds
 
-Summer brings ruby-throated hummingbirds and buntings.
+Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) and buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
@@ -75,12 +75,23 @@ How many of the 23 birds on this page eat each food:
 [Open the Alabama Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,redbellied,bluejay,goldfinch,bluebird)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Alabama's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+::endbox
+
 ## Where you live in Alabama matters
 
 ::box tiles
 - **North Alabama (Huntsville, the Tennessee Valley and the northeast):** juncos in winter and a growing bear population around DeKalb, Cherokee and Etowah counties.
 - **Central Alabama (Birmingham, Montgomery):** the classic Southern mix.
-- **South Alabama and the Gulf Coast (Mobile):** pine warblers, brown-headed nuthatches, wintering hummingbirds and Alabama's original bear population in the southwest.
+- **South Alabama and the Gulf Coast (Mobile):** [pine warblers](/birds/pine-warbler/), brown-headed nuthatches, wintering hummingbirds and Alabama's original bear population in the southwest.
 ::endbox
 
 ## When to take down bird feeders in Alabama
@@ -126,7 +137,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Alabama's state bird?
 
-The northern flicker, known in Alabama as the yellowhammer. It eats ants on the ground and comes to suet feeders.
+The [northern flicker](/birds/northern-flicker/), known in Alabama as the yellowhammer. It eats ants on the ground and comes to suet feeders.
 
 ### Are there bears in Alabama?
 

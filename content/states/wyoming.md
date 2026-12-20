@@ -11,7 +11,7 @@ facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chic
 related: /states/montana/, /states/colorado/, /states/idaho/, /problems/bears-and-bird-feeders/
 sources: Wyoming Game and Fish: Moving into fall means increased bear activity|https://wgfd.wyo.gov/news-events/moving-fall-means-increased-bear-activity; Wyoming Game and Fish: Avoid bear conflicts (Jackson region)|https://wgfd.wyo.gov/Regional-Offices/Jackson-Region/Jackson-Region-News/Game-Fish-Avoid-Bear-Conflicts; Wyoming Game and Fish: Living in Bear Country|https://wgfd.wyo.gov/es/node/11251; US Fish and Wildlife Service: Secure food, trash and other attractants (Bear Wise Jackson Hole, 2024)|https://www.fws.gov/press-release/2024-09/secure-food-trash-other-attractants-help-protect-bears-they-prepare-winter; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears
 ---
-Wyoming feeders are mountain and high-plains birds: chickadees, nuthatches, finches, magpies and juncos, with grosbeaks and rosy-finches in some mountain towns in winter. Wyoming Game and Fish is blunt that all of Wyoming is bear country, and around Jackson and Cody that includes grizzlies, so feeding birds here is mostly a winter activity.
+Wyoming feeders are mountain and high-plains birds: chickadees, nuthatches, finches, magpies and juncos, with grosbeaks and [rosy-finches](/birds/rosy-finches/) in some mountain towns in winter. Wyoming Game and Fish is blunt that all of Wyoming is bear country, and around Jackson and Cody that includes grizzlies, so feeding birds here is mostly a winter activity.
 
 ## Most common backyard birds in Wyoming
 
@@ -77,6 +77,18 @@ Feed mainly in winter.
 **Plan your feeders in one minute.** The Seed Finder already has Wyoming's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Wyoming Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Wyoming's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
 ::endbox
 
 ## Where you live in Wyoming matters

@@ -33,7 +33,7 @@ An orange cup feeder is the quickest bird feeder you can make: one orange, some 
 ## Fill it by season
 
 - **Winter:** sunflower hearts, millet and a little suet mix for chickadees, titmice, finches and nuthatches.
-- **Spring:** leave some orange pulp inside, add **orange slices**, or fill with **grape jelly** for **Baltimore and orchard orioles**, which arrive in April and May in much of the East. Catbirds and red-bellied woodpeckers like fruit too.
+- **Spring:** leave some orange pulp inside, add **orange slices**, or fill with **grape jelly** for **Baltimore and [orchard orioles](/birds/orchard-oriole/)**, which arrive in April and May in much of the East. Catbirds and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) like fruit too.
 
 Hummingbirds need their own nectar feeder; see the [hummingbird nectar recipe](/hummingbirds/hummingbird-nectar-recipe/).
 

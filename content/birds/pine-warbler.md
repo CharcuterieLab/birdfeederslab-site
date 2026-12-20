@@ -28,7 +28,7 @@ Pine warblers are a little larger and heavier-billed than most warblers. America
 
 ### Song
 
-A steady, musical trill, softer than a chipping sparrow's, often sung from high in a pine, even in late winter.
+A steady, musical trill, softer than a [chipping sparrow](/birds/chipping-sparrow/)'s, often sung from high in a pine, even in late winter.
 
 ## What pine warblers eat
 
@@ -62,7 +62,7 @@ Most don't. Pine warblers are an exception and eat sunflower hearts and suet.
 
 ### Why is a warbler at my feeder in winter?
 
-In the Southeast it's probably a pine warbler or a yellow-rumped warbler, the two most common winter feeder warblers.
+In the Southeast it's probably a pine warbler or a [yellow-rumped warbler](/birds/yellow-rumped-warbler/), the two most common winter feeder warblers.
 
 ### How can I tell a pine warbler from a goldfinch?
 

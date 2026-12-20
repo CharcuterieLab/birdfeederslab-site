@@ -11,7 +11,7 @@ facts: Lumber=6-ft 1x6 cedar or pine, plus a 1x10 offcut | Inside floor=4 x 5 1/
 related: /nest-boxes/nest-box-sizes/, /nest-boxes/how-to-choose-a-birdhouse/, /nest-boxes/where-to-put-a-birdhouse/, /diy/diy-platform-bird-feeder/
 sources: Cornell Lab NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; University of Florida IFAS: Bird houses|https://ask.ifas.ufl.edu/publication/UW058; Oregon State University Extension: Build nest boxes for wild birds|https://extension.oregonstate.edu/es/catalog/pub/ec-1556-wildlife-garden-build-nest-boxes-wild-birds; Cornell Lab NestWatch: All about birdhouses (free species plans)|https://nestwatch.org/learn/all-about-birdhouses/
 ---
-A homemade nest box can be better than most store-bought birdhouses, because you control the details that matter: the hole, the depth, the drainage and a door for cleaning. This simple side-opening design works for chickadees, titmice, nuthatches, wrens, tree swallows and eastern bluebirds; only the hole changes.
+A homemade nest box can be better than most store-bought birdhouses, because you control the details that matter: the hole, the depth, the drainage and a door for cleaning. This simple side-opening design works for chickadees, titmice, nuthatches, wrens, tree swallows and [eastern bluebirds](/birds/eastern-bluebird/); only the hole changes.
 
 This plan is our own, built around the specifications in Cornell Lab's NestWatch and university extension guides. For species-specific plans, NestWatch has free downloadable plans for dozens of birds.
 

@@ -23,7 +23,7 @@ Bird looks oddly pale or patchy? See [leucism vs. albinism](/birds/white-birds-a
 
 ## Step 2: Look at the breast
 
-- **Plain, no streaks**: house sparrow, white-throated and white-crowned sparrows, tree sparrow, chipping sparrow
+- **Plain, no streaks**: house sparrow, white-throated and [white-crowned sparrows](/birds/white-crowned-sparrow/), tree sparrow, chipping sparrow
 - **Streaked**: song sparrow, female house and purple finches, pine siskin, fox sparrow
 - **Streaks with a central spot**: song sparrow, fox sparrow (and tree sparrow has a spot on a plain breast)
 

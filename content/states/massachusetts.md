@@ -11,7 +11,7 @@ facts: State bird=Black-capped chickadee | Top feeder birds=Chickadee, titmouse,
 related: /states/new-york/, /birds/black-capped-chickadee/, /problems/bears-and-bird-feeders/, /seasons/winter-finch-irruptions/
 sources: MassWildlife: Prevent conflicts with black bears|https://www.mass.gov/info-details/prevent-conflicts-with-black-bears; MassWildlife: Take precautions: Black bears are active and searching for food (March 2025)|https://www.mass.gov/news/black-bears-are-active-and-searching-for-food-take-precautions; Lowell Sun via PressReader: Black bears wicked hungry (MassWildlife interview)|https://www.pressreader.com/usa/the-sun-lowell/20230311/281539410180159; CBS Boston: Black bears are emerging from dens in Massachusetts|https://www.cbsnews.com/boston/news/black-bears-massachusetts-season; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/
 ---
-Massachusetts has some of the busiest winter feeders in New England. The state bird, the black-capped chickadee, is usually the first bird to find a new feeder. The big change in recent years is bears: MassWildlife says the state now has more than 4,500 black bears, and they're moving east toward Boston.
+Massachusetts has some of the busiest winter feeders in New England. The state bird, the [black-capped chickadee](/birds/black-capped-chickadee/), is usually the first bird to find a new feeder. The big change in recent years is bears: MassWildlife says the state now has more than 4,500 black bears, and they're moving east toward Boston.
 
 ## Most common backyard birds in Massachusetts
 
@@ -76,12 +76,24 @@ How many of the 24 birds on this page eat each food:
 [Open the Massachusetts Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Massachusetts's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Massachusetts matters
 
 ::box tiles
 - **Western Massachusetts (the Berkshires and the Pioneer Valley):** the most bears, snowy winters and northern finches in irruption years.
 - **Worcester County and northern Middlesex County:** bears are now common here too; MassWildlife names these areas in its take-down-your-feeder warnings.
-- **Greater Boston, the North and South Shores:** fewer bears for now, but MassWildlife says they're moving east. More Carolina wrens and red-bellied woodpeckers.
+- **Greater Boston, the North and South Shores:** fewer bears for now, but MassWildlife says they're moving east. More [Carolina wrens](/birds/carolina-wren/) and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/).
 - **Cape Cod and the Islands:** milder winters, coastal sparrows and few if any bears.
 ::endbox
 

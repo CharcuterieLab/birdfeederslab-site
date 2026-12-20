@@ -31,13 +31,13 @@ These are typical years. A cold spring can hold birds back, and a warm one bring
 
 ## East of the Rockies: one hummingbird
 
-The ruby-throated hummingbird is the only hummingbird that breeds in the East. Audubon says it arrives on the Gulf Coast in numbers by early March and spreads north over the next two months, reaching the northern states and southern provinces by late April or early May. Males usually come about a week before females.
+The [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) is the only hummingbird that breeds in the East. Audubon says it arrives on the Gulf Coast in numbers by early March and spreads north over the next two months, reaching the northern states and southern provinces by late April or early May. Males usually come about a week before females.
 
 So in the East, the timing is about one bird moving north. If you're halfway between two regions in the table, pick the earlier date.
 
 ## In the West: several species
 
-Western yards can see black-chinned, broad-tailed, calliope, rufous, Anna's, Allen's and Costa's hummingbirds. According to Audubon:
+Western yards can see black-chinned, broad-tailed, calliope, rufous, Anna's, Allen's and [Costa's hummingbirds](/birds/costas-hummingbird/). According to Audubon:
 
 - **Black-chinned, broad-tailed and calliope** arrive as the first flowers bloom, from early March near the Mexican border to early or mid-May in the northern Rockies.
 - **Rufous** move north early along the Pacific Coast, reaching Oregon by the end of February.

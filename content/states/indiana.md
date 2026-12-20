@@ -11,7 +11,7 @@ facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, titm
 related: /states/illinois/, /states/ohio/, /states/michigan/, /birds/northern-cardinal/
 sources: Purdue Extension (Got Nature?): Winter Bird Feeding|https://www.purdue.edu/fnr/extension/winter-bird-feeding; Indiana DNR: Songbird deaths|https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/wildlife-diseases-in-indiana/songbird-deaths/; Purdue Extension: IN DNR shares how to keep your backyard birds healthy|https://www.purdue.edu/fnr/extension/in-dnr-shares-tips-to-keep-your-backyard-birds-healthy/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
 ---
-Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets black-capped chickadees and southern Indiana gets Carolina chickadees. Winter is the main feeding season, and there are no bear rules to plan around.
+Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets [black-capped chickadees](/birds/black-capped-chickadee/) and southern Indiana gets [Carolina chickadees](/birds/carolina-chickadee/). Winter is the main feeding season, and there are no bear rules to plan around.
 
 ## Most common backyard birds in Indiana
 
@@ -77,12 +77,24 @@ Purdue Extension's advice: if you can only pick one food to start, offer black o
 [Open the Indiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Indiana's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Indiana matters
 
 ::box tiles
 - **Northern Indiana (South Bend, Fort Wayne, the Calumet):** black-capped chickadees, lake-effect snow near Lake Michigan, and the best chance of redpolls and siskins.
 - **Central Indiana (Indianapolis):** where black-capped and Carolina chickadees meet; huge winter goldfinch and junco flocks.
-- **Southern Indiana (the hills and the Ohio River):** Carolina chickadees, Carolina wrens, more forest birds and milder winters.
+- **Southern Indiana (the hills and the Ohio River):** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), more forest birds and milder winters.
 ::endbox
 
 ## Indiana tips: winter feeding and healthy feeders
@@ -129,7 +141,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is the state bird of Indiana?
 
-The northern cardinal. It's at feeders all year and loves black oil sunflower and safflower.
+The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
 
 ### What is the best bird seed in Indiana?
 

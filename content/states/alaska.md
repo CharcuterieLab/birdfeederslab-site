@@ -40,7 +40,7 @@ Winter brings the finches.
 
 ## Spring and summer birds
 
-Summer feeders are off-limits in bear country. Rufous hummingbirds can be attracted with flowers instead.
+Summer feeders are off-limits in bear country. [Rufous hummingbirds](/birds/rufous-hummingbird/) can be attracted with flowers instead.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Southeast and Southcentral Alaska
 ::bird varied-thrush ¦ /birds/varied-thrush/ ¦ Varied thrush ¦ native shrubs ¦ Nests in forests
@@ -71,11 +71,22 @@ Feed from about late November to the end of March, only when bears are denned.
 [Open the Alaska Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,siskin,junco)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Alaska's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Alaska matters
 
 ::box tiles
-- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** black-capped chickadees, redpolls, magpies, Steller's jays and pine grosbeaks; both black and brown bears in neighborhoods.
-- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and Canada jays at extreme cold; black bears in summer.
+- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** [black-capped chickadees](/birds/black-capped-chickadee/), redpolls, magpies, [Steller's jays](/birds/stellers-jay/) and [pine grosbeaks](/birds/pine-grosbeak/); both black and brown bears in neighborhoods.
+- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and [Canada jays](/birds/canada-jay/) at extreme cold; black bears in summer.
 - **Juneau and Southeast:** chestnut-backed chickadees, Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
 ::endbox
 

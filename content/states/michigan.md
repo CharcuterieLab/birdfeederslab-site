@@ -11,7 +11,7 @@ facts: State bird=American robin (rarely eats seed) | Top feeder birds=Chickadee
 related: /states/illinois/, /states/ohio/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Michigan DNR: Michigan is bear country, and here they come (March 2026)|https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/12/michigan-is-bear-country-and-here-they-come; Michigan DNR: As bears push further south in Michigan, here's how we can coexist|https://content.govdelivery.com/accounts/MIDNR/bulletins/3dacd45; Michigan DNR: Help keep Michigan black bears at a distance|https://content.govdelivery.com/accounts/MIDNR/bulletins/1a20e93; Michigan DNR: Bear-havior: Preventing problem bear behavior this spring|https://content.govdelivery.com/accounts/MIDNR/bulletins/3515a50; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/
 ---
-Michigan is two feeder states in one. Southern Lower Michigan has cardinals, titmice and red-bellied woodpeckers like Ohio. The north woods and the Upper Peninsula get boreal birds and, in good years, flocks of redpolls, siskins and evening grosbeaks. The north is also bear country, which changes when you can feed.
+Michigan is two feeder states in one. Southern Lower Michigan has cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) like Ohio. The north woods and the Upper Peninsula get boreal birds and, in good years, flocks of redpolls, siskins and [evening grosbeaks](/birds/evening-grosbeak/). The north is also bear country, which changes when you can feed.
 
 ## Most common backyard birds in Michigan
 
@@ -43,7 +43,7 @@ Winter is when Michigan feeders shine, especially in irruption years when northe
 
 ## Spring and summer birds
 
-Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American robin, eats worms, insects and fruit, not seed.
+Summer brings orioles, grosbeaks and hummingbirds. The state bird, the [American robin](/birds/american-robin/), eats worms, insects and fruit, not seed.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
 ::bird baltimore-oriole ¦ /birds/baltimore-oriole/ ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
@@ -65,7 +65,7 @@ How many of the 23 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes recommends hoppers with safflower, sunflower or cracked corn for cardinals and blue jays.
+- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes recommends hoppers with safflower, sunflower or cracked corn for cardinals and [blue jays](/birds/blue-jay/).
 - **[White millet](/foods/white-proso-millet/)** on the ground for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
@@ -75,10 +75,22 @@ How many of the 23 birds on this page eat each food:
 [Open the Michigan Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,cardinal,bluejay,goldfinch,junco,treesparrow,siskin)
 ::endbox
 
+**Shopping for feeders?** Our research-based picks for Michigan's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
+
 ## Where you live in Michigan matters
 
 ::box tiles
-- **Southern Lower Peninsula (Detroit, Grand Rapids, Lansing):** cardinals, tufted titmice, red-bellied woodpeckers and Carolina wrens creeping north. Bears are rare but are pushing south into mid-Michigan.
+- **Southern Lower Peninsula (Detroit, Grand Rapids, Lansing):** cardinals, tufted titmice, red-bellied woodpeckers and [Carolina wrens](/birds/carolina-wren/) creeping north. Bears are rare but are pushing south into mid-Michigan.
 - **Northern Lower Peninsula:** a mix of southern and northern birds, more red-breasted nuthatches and purple finches, and about 2,000 bears.
 - **Upper Peninsula:** boreal birds, evening grosbeaks and pine grosbeaks in irruption years, fewer cardinals, and most of Michigan's bears (about 10,000).
 ::endbox

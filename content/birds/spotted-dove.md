@@ -18,7 +18,7 @@ Spotted doves are bigger than zebra doves and wear a striking collar of white po
 - **Pinkish-brown** head and chest, browner back
 - A broad **black collar** on the back of the neck covered in **white spots**
 - A long tail with **white corners**, flashed on takeoff
-- About the size of a mourning dove
+- About the size of a [mourning dove](/birds/mourning-dove/)
 
 The [Eurasian collared-dove](/birds/eurasian-collared-dove/) has a thin, plain black collar and paler body. The [zebra dove](/birds/zebra-dove/) is smaller and finely barred.
 

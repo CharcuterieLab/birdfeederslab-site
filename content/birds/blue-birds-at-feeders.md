@@ -37,9 +37,9 @@ Few birds are truly blue, and several that visit feeders are easy to tell apart 
 
 ## Buntings
 
-- **Indigo bunting:** a small, **all-blue** finch-like bird that visits feeders with nyjer, millet and sunflower hearts in spring and summer in the East. Females are plain brown.
-- **Painted bunting:** a rainbow of blue head, red underparts and green back, in the South.
-- **Lazuli bunting:** blue with an orange breast and white wing bars, in the West.
+- **[Indigo bunting](/birds/indigo-bunting/):** a small, **all-blue** finch-like bird that visits feeders with nyjer, millet and sunflower hearts in spring and summer in the East. Females are plain brown.
+- **[Painted bunting](/birds/painted-bunting/):** a rainbow of blue head, red underparts and green back, in the South.
+- **[Lazuli bunting](/birds/lazuli-bunting/):** blue with an orange breast and white wing bars, in the West.
 
 ## Not really blue
 

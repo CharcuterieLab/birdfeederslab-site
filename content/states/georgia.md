@@ -11,7 +11,7 @@ facts: State bird=Brown thrasher | Top feeder birds=Cardinal, Carolina chickadee
 related: /states/north-carolina/, /states/florida/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
 sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring Sightings Not Unusual|https://georgiawildlife.com/black-bears-georgia-spring-sightings-not-unusual; Georgia State Parks: Be Ready for Black Bear Sightings This Spring|https://gastateparks.org/be-ready-black-bear-sightings-spring-be-bearwise-and-know-what-do; CBS Atlanta: Bear in Sandy Springs as Georgia DNR urges residents to remove bird feeders|https://www.cbsnews.com/atlanta/news/black-bear-caught-on-camera-roaming-sandy-springs-neighborhood-as-georgia-dnr-urges-residents-to-remove-bird-feeders/; Albany Herald (Georgia DNR release): It's the time of the year to become BearWise|https://albanyherald.com/?p=261112; Albany Herald (Georgia DNR release): Georgia black bear population estimated at 4,100|https://albanyherald.com/?p=215871; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; Cornell Lab: Brown Thrasher|https://www.allaboutbirds.org/guide/Brown_Thrasher/
 ---
-Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny brown-headed nuthatch, a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
+Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny [brown-headed nuthatch](/birds/brown-headed-nuthatch/), a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
 
 ## Most common backyard birds in Georgia
 
@@ -46,7 +46,7 @@ From about November to April, northern birds fill Georgia feeders. Goldfinches c
 
 ## Spring and summer birds
 
-Spring and summer bring hummingbirds and buntings. Painted buntings nest along the coast.
+Spring and summer bring hummingbirds and buntings. [Painted buntings](/birds/painted-bunting/) nest along the coast.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal Georgia in summer
@@ -69,12 +69,22 @@ How many of the 25 birds on this page eat each food:
 - **[Suet](/foods/suet/)** in winter; use no-melt suet if you offer it when it's warm.
 - **[Nyjer](/foods/nyjer/)** from November to April for goldfinches and siskins.
 - **[White millet](/foods/white-proso-millet/)** on the ground for sparrows and juncos, or in a small feeder for painted buntings on the coast.
-- **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and brown thrashers.
+- **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and [brown thrashers](/birds/brown-thrasher/).
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has Georgia's common feeder birds picked and shows the fewest foods that bring them all.
 
 [Open the Georgia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+**Shopping for feeders?** Our research-based picks for Georgia's birds:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
 ::endbox
 
 ## Where you live in Georgia matters

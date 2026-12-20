@@ -26,7 +26,7 @@ A small bird that looks electric blue in the sun but almost black in the shade i
 **Fall males**
 - Patchy brown and blue as they molt
 
-Indigo buntings are **sparrow-sized**, with a short, cone-shaped, silvery bill. Eastern bluebirds are larger with orange chests; blue grosbeaks are bigger with rusty wing bars. See [blue birds at feeders](/birds/blue-birds-at-feeders/) to sort them out.
+Indigo buntings are **sparrow-sized**, with a short, cone-shaped, silvery bill. [Eastern bluebirds](/birds/eastern-bluebird/) are larger with orange chests; blue grosbeaks are bigger with rusty wing bars. See [blue birds at feeders](/birds/blue-birds-at-feeders/) to sort them out.
 
 ### Song
 
