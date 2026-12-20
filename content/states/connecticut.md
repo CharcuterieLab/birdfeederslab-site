@@ -17,53 +17,50 @@ Connecticut has classic New England feeders: chickadees, titmice, nuthatches, ca
 
 These birds live in Connecticut all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Most common feeder woodpecker |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Wooded yards |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Stays all winter |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Common, especially near the coast |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Most common feeder woodpecker
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Stays all winter
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Common, especially near the coast
 
 ## Winter visitors
 
 Winter is Connecticut's feeding season, from December to mid-March.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Ground feeder |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Field edges |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Ground feeder
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
 ## Spring and summer birds
 
 Summer birds like orioles, catbirds and hummingbirds are best attracted with native plants and water in Connecticut, since DEEP asks for all feeders, including hummingbird feeders, to come down.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
-| Baltimore oriole | Flowering and fruiting trees | Arrives in early May |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
-| [American robin](/birds/american-robin/) | Fruit, worms | The state bird |
-
-## Where you live in Connecticut matters
-
-- **Northwest Hills (Litchfield County) and the north-central towns:** the most bears, snowiest winters and the best chance of northern finches.
-- **Hartford area and the Connecticut River Valley:** bears are common in the suburbs; DEEP reports home entries in a growing number of towns.
-- **Shoreline and Fairfield County:** milder winters, more Carolina wrens and wintering sparrows, and bears increasingly seen here too.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
+::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in early May
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
+::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, worms ¦ The state bird
 
 ## What to feed in Connecticut
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 4 ¦ 23 ¦ birds
 
 Connecticut feeding is a winter activity, roughly December to mid-March.
 
@@ -73,10 +70,23 @@ Connecticut feeding is a winter activity, roughly December to mid-March.
 - **Small tube feeders over big platforms.** DEEP says large platforms tend to draw starlings that dominate the feeder.
 - **Store seed in a closed garage,** not a screened porch or shed a bear could break into.
 
-> **Plan your feeders:** open the [Seed Finder with Connecticut's common feeder birds already picked](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Connecticut's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Connecticut Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp)
+::endbox
+
+## Where you live in Connecticut matters
+
+::box tiles
+- **Northwest Hills (Litchfield County) and the north-central towns:** the most bears, snowiest winters and the best chance of northern finches.
+- **Hartford area and the Connecticut River Valley:** bears are common in the suburbs; DEEP reports home entries in a growing number of towns.
+- **Shoreline and Fairfield County:** milder winters, more Carolina wrens and wintering sparrows, and bears increasingly seen here too.
+::endbox
 
 ## When to take down bird feeders in Connecticut
 
+::box tiles
 Connecticut now has a law on feeding bears. Public Act 23-77, in effect since October 1, 2023, makes it illegal to intentionally feed bears and other potentially dangerous wildlife. A DEEP biologist said in 2025 that the ban doesn't currently apply to putting out bird seed, but DEEP is working on rules to clarify when feeding birds becomes feeding bears.
 
 DEEP's guidance for bird feeders:
@@ -87,23 +97,35 @@ DEEP's guidance for bird feeders:
 - **Include hummingbird feeders.** DEEP and Audubon Connecticut ask that these come down too.
 
 Some Connecticut towns have their own feeding bans, so check your town's rules. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Connecticut feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–mid-Mar | Feeding season: chickadees, titmice, juncos, sparrows, finches | Feed, clean up spilled seed, add a heated birdbath |
-| Mid-March | Bears leave dens | Take feeders down, clean and store them |
-| Apr–Oct | Migrants and nesting birds | Native plants, water and nest boxes; no feeders |
-| Nov | Bears preparing to den | Wait until December to put feeders back |
+::season Dec–mid-Mar ¦ Feeding season: chickadees, titmice, juncos, sparrows, finches ¦ Feed, clean up spilled seed, add a heated birdbath
+::season Mid-March ¦ Bears leave dens ¦ Take feeders down, clean and store them
+::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes; no feeders
+::season Nov ¦ Bears preparing to den ¦ Wait until December to put feeders back
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Connecticut are actually seeing right now. [eBird's Connecticut page](https://ebird.org/region/US-CT) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Connecticut are reporting right now.
+
+::box chip-links
+- [eBird: recent Connecticut sightings](https://ebird.org/region/US-CT)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [New York](/states/new-york/), [Massachusetts](/states/massachusetts/) and [Rhode Island](/states/rhode-island/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [New York](/states/new-york/)
+- [Massachusetts](/states/massachusetts/)
+- [Rhode Island](/states/rhode-island/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

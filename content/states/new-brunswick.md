@@ -18,51 +18,48 @@ New Brunswick is the one province whose official bird is a feeder regular: the b
 
 These birds live in New Brunswick all year and visit feeders across the province.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | The provincial bird |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Hardwoods |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Province-wide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Forests and towns |
-| [Pileated woodpecker](/birds/pileated-woodpecker/) | [Suet](/foods/suet/) | Wooded yards |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ The provincial bird
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Hardwoods
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Province-wide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Forests and towns
+::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
 ## Winter visitors
 
 Winter is the main feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Province-wide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Farmland |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters |
-| Canada jay | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Northern forests |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Province-wide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farmland
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern forests
 
 ## Spring and summer birds
 
 Summer birds are best attracted with flowers, water and nest boxes.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
-| Rose-breasted grosbeak | Native shrubs | Hardwood forests |
-| Baltimore oriole | Flowering and fruiting trees | Saint John River valley |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-
-## Where you live in New Brunswick matters
-
-- **Fredericton and the Saint John River valley:** the most variety, including orioles in summer and cardinals in a few towns.
-- **Moncton, Dieppe and the southeast:** chickadees, jays and goldfinches; bears turn up on the edges of town.
-- **The north and Acadian Peninsula:** boreal birds, Canada jays and grosbeaks in winter.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
+::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Saint John River valley
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 
 ## What to feed in New Brunswick
+
+How many of the 21 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 21 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 21 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 21 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 21 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 21 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 21 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for the chickadee and almost everything else.
 - **[Suet](/foods/suet/)** in winter.
@@ -70,30 +67,56 @@ Summer birds are best attracted with flowers, water and nest boxes.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos.
 - **[Peanuts](/foods/peanuts/)** for chickadees, nuthatches and jays.
 
-> **Plan your feeders:** open the [Seed Finder with New Brunswick's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,purplefinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has New Brunswick's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the New Brunswick Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,purplefinch,junco)
+::endbox
+
+## Where you live in New Brunswick matters
+
+::box tiles
+- **Fredericton and the Saint John River valley:** the most variety, including orioles in summer and cardinals in a few towns.
+- **Moncton, Dieppe and the southeast:** chickadees, jays and goldfinches; bears turn up on the edges of town.
+- **The north and Acadian Peninsula:** boreal birds, Canada jays and grosbeaks in winter.
+::endbox
 
 ## When to take down bird feeders in New Brunswick
 
+::box tiles
 The Government of New Brunswick says the black bear is found throughout the province's mainland and sometimes wanders into urban areas, and that a bear will eat anything that looks, smells or tastes like food. Spring and early summer are the most common times for bear sightings.
 
 In bear country, that means feeding from about December through March and putting feeders, seed and suet away when bears wake in spring, the same advice given in neighbouring [Nova Scotia](/provinces/nova-scotia/) and [Maine](/states/maine/). Report nuisance bears to the Department of Natural Resources and Energy Development. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at New Brunswick feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Feeding season: chickadees, nuthatches, jays; finches in irruption years | Feed; suet and water |
-| Apr | Bears wake | Take feeders down |
-| May–Oct | Hummingbirds, grosbeaks, orioles | Flowers, water and nest boxes |
-| Nov | Bears den | Put feeders back once bears are denned |
+::season Dec–Mar ¦ Feeding season: chickadees, nuthatches, jays; finches in irruption years ¦ Feed; suet and water
+::season Apr ¦ Bears wake ¦ Take feeders down
+::season May–Oct ¦ Hummingbirds, grosbeaks, orioles ¦ Flowers, water and nest boxes
+::season Nov ¦ Bears den ¦ Put feeders back once bears are denned
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in New Brunswick are actually seeing right now. [eBird's New Brunswick page](https://ebird.org/region/CA-NB) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in New Brunswick are reporting right now.
+
+::box chip-links
+- [eBird: recent New Brunswick sightings](https://ebird.org/region/CA-NB)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Quebec](/provinces/quebec/), [Nova Scotia](/provinces/nova-scotia/), [Prince Edward Island](/provinces/prince-edward-island/) and [Maine](/states/maine/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Quebec](/provinces/quebec/)
+- [Nova Scotia](/provinces/nova-scotia/)
+- [Prince Edward Island](/provinces/prince-edward-island/)
+- [Maine](/states/maine/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

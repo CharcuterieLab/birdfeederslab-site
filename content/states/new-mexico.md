@@ -17,55 +17,51 @@ New Mexico feeders are a mix of desert, grassland and mountain birds. In Albuque
 
 These birds live in New Mexico all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Statewide in towns |
-| Lesser goldfinch | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Very common |
-| Woodhouse's scrub-jay | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Foothills and pinyon-juniper |
-| Curve-billed thrasher | [White millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) | Desert neighborhoods |
-| Spotted towhee | [White millet](/foods/white-proso-millet/) | Shrubby yards |
-| [White-winged dove](/birds/white-winged-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Southern and central New Mexico |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/) | Statewide |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Very common in towns |
-| Gambel's quail | [White millet](/foods/white-proso-millet/) | Southern New Mexico |
-| Scaled quail | [White millet](/foods/white-proso-millet/) | Grasslands and desert edges |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; lower in winter |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Towns with trees |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Statewide in towns
+::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
+::bird  ¦  ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and pinyon-juniper
+::bird  ¦  ¦ Curve-billed thrasher ¦ [white millet](/foods/white-proso-millet/), [mealworms](/foods/mealworms/) ¦ Desert neighborhoods
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
+::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern and central New Mexico
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird  ¦  ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/) ¦ Southern New Mexico
+::bird  ¦  ¦ Scaled quail ¦ [white millet](/foods/white-proso-millet/) ¦ Grasslands and desert edges
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Towns with trees
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 
 ## Winter visitors
 
 Winter is peak season, when sparrows, juncos and finches move into towns.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Several color forms; very common |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common winter flocks |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Common winter visitor |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Several color forms; very common
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, grosbeaks and orioles, but in bear country flowers are safer than feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Lowlands and valleys |
-| Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in July and August |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountain canyons and towns |
-| Bullock's oriole | Orange halves, sugar water | River valleys |
-
-## Where you live in New Mexico matters
-
-- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, curve-billed thrashers, spotted towhees and black-chinned hummingbirds. Bears come down from the Sandia foothills in dry years.
-- **Santa Fe, Los Alamos and the northern mountains:** scrub-jays, Steller's jays, mountain chickadees, juncos and broad-tailed hummingbirds, and frequent bear activity in the foothills.
-- **Southern New Mexico (Las Cruces, Silver City, Ruidoso):** Gambel's and scaled quail, pyrrhuloxias, desert birds, and bears around Ruidoso.
-- **Eastern plains:** grassland birds and wintering sparrows.
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Lowlands and valleys
+::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains and foothills
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in July and August
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain canyons and towns
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ River valleys
 
 ## What to feed in New Mexico
+
+How many of the 24 birds on this page eat each food:
+
+::bar [White millet](/foods/white-proso-millet/) ¦ 9 ¦ 24 ¦ birds
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 4 ¦ 24 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 4 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for finches, grosbeaks and chickadees.
 - **[Nyjer](/foods/nyjer/)** for lesser goldfinches and siskins.
@@ -74,32 +70,60 @@ Summer brings hummingbirds, grosbeaks and orioles, but in bear country flowers a
 - **[Suet](/foods/suet/)** in winter for flickers, woodpeckers and chickadees.
 - **Water.** In New Mexico's dry climate, a birdbath draws as many birds as seed.
 
-> **Plan your feeders:** open the [Seed Finder with New Mexico's common feeder birds already picked](/seed-finder/?birds=housefinch,goldfinch,junco,dove,siskin,chickadee) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has New Mexico's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the New Mexico Seed Finder](/seed-finder/?birds=housefinch,goldfinch,junco,dove,siskin,chickadee)
+::endbox
+
+## Where you live in New Mexico matters
+
+::box tiles
+- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, curve-billed thrashers, spotted towhees and black-chinned hummingbirds. Bears come down from the Sandia foothills in dry years.
+- **Santa Fe, Los Alamos and the northern mountains:** scrub-jays, Steller's jays, mountain chickadees, juncos and broad-tailed hummingbirds, and frequent bear activity in the foothills.
+- **Southern New Mexico (Las Cruces, Silver City, Ruidoso):** Gambel's and scaled quail, pyrrhuloxias, desert birds, and bears around Ruidoso.
+- **Eastern plains:** grassland birds and wintering sparrows.
+::endbox
 
 ## When to take down bird feeders in New Mexico
 
+::box tiles
 New Mexico Game and Fish says it is never acceptable to feed bears or other wildlife, and in bear areas it recommends removing bird feeders when bears are active. In 2010, a department officer warned that anyone who intentionally or unintentionally feeds a bear that becomes a nuisance could be fined $500.
 
 The department's bear biologist has said you don't have to give up feeders entirely in bear country, but you should take them in every night. In neighborhoods where bears are being seen, like the Santa Fe foothills, take them down.
 
 Drought makes things worse: in dry years, bears move closer to towns looking for food, and problem bears may be euthanized. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at New Mexico feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, white-crowned sparrows, finches | Seed, suet and water |
-| Mar–May | Hummingbirds return; bears wake up | Bring feeders in at night in bear country |
-| Jun–Sep | Dry season, then monsoon; bears roam in dry years | Take feeders down where bears are seen; water first |
-| Oct–Nov | Winter sparrows and juncos arrive | Restart winter feeding once bears den |
+::season Dec–Feb ¦ Peak season: juncos, white-crowned sparrows, finches ¦ Seed, suet and water
+::season Mar–May ¦ Hummingbirds return; bears wake up ¦ Bring feeders in at night in bear country
+::season Jun–Sep ¦ Dry season, then monsoon; bears roam in dry years ¦ Take feeders down where bears are seen; water first
+::season Oct–Nov ¦ Winter sparrows and juncos arrive ¦ Restart winter feeding once bears den
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in New Mexico are actually seeing right now. [eBird's New Mexico page](https://ebird.org/region/US-NM) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in New Mexico are reporting right now.
+
+::box chip-links
+- [eBird: recent New Mexico sightings](https://ebird.org/region/US-NM)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Colorado](/states/colorado/), [Oklahoma](/states/oklahoma/), [Texas](/states/texas/), [Arizona](/states/arizona/) and [Utah](/states/utah/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Colorado](/states/colorado/)
+- [Oklahoma](/states/oklahoma/)
+- [Texas](/states/texas/)
+- [Arizona](/states/arizona/)
+- [Utah](/states/utah/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

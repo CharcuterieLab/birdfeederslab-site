@@ -17,56 +17,52 @@ Idaho is bear country almost everywhere outside the big valleys, and Idaho Fish 
 
 These birds live in Idaho all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; lower in winter |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| Lesser goldfinch | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Southwest Idaho (Boise) |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Red-shafted form |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Southern Idaho |
-| California quail | [White millet](/foods/white-proso-millet/) | Boise and southwest valleys |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Towns |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Northern Idaho and the mountains |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southwest Idaho (Boise)
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Red-shafted form
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Idaho
+::bird  ¦  ¦ California quail ¦ [white millet](/foods/white-proso-millet/) ¦ Boise and southwest valleys
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Northern Idaho and the mountains
 
 ## Winter visitors
 
 Winter is Idaho's feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive; prone to salmonellosis |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/) | Southern valleys |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Northern Idaho |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/) | Northern Idaho in irruption years |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive; prone to salmonellosis
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Southern valleys
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Northern Idaho
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/) ¦ Northern Idaho in irruption years
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and grosbeaks, but Fish and Game asks residents to take feeders down; birdbaths and flowers work instead.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Calliope hummingbird | Flowers | Mountains in summer |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Passes through in summer |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Flowers | Southern valleys |
-| Black-headed grosbeak | Native shrubs | Foothills |
-| Lazuli bunting | Native plants | Shrubby foothills |
-| Bullock's oriole | Fruit trees | River valleys |
-
-## Where you live in Idaho matters
-
-- **Boise and southwest Idaho:** California quail, lesser goldfinches, magpies and collared-doves; bears in the foothills and the mountains to the north.
-- **North Idaho (Coeur d'Alene, Sandpoint):** Steller's jays, chestnut-backed and black-capped chickadees, evening grosbeaks, and both black bears and grizzlies.
-- **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** mountain chickadees, Cassin's finches, and frequent bear visits.
-- **Eastern Idaho (Idaho Falls, Pocatello):** magpies, juncos and high-desert birds; grizzlies near Yellowstone.
+::bird  ¦  ¦ Calliope hummingbird ¦ flowers ¦ Mountains in summer
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Passes through in summer
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ flowers ¦ Southern valleys
+::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Foothills
+::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Shrubby foothills
+::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ River valleys
 
 ## What to feed in Idaho
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 25 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 25 ¦ birds
 
 Feed from November to March, when bears are hibernating.
 
@@ -77,32 +73,62 @@ Feed from November to March, when bears are hibernating.
 - **[Peanuts](/foods/peanuts/)** for jays and magpies.
 - **A birdbath** in summer instead of feeders. Fish and Game calls it an effective way to attract birds.
 
-> **Plan your feeders:** open the [Seed Finder with Idaho's common feeder birds already picked](/seed-finder/?birds=chickadee,housefinch,goldfinch,siskin,junco,nuthatch,downy) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Idaho's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Idaho Seed Finder](/seed-finder/?birds=chickadee,housefinch,goldfinch,siskin,junco,nuthatch,downy)
+::endbox
+
+## Where you live in Idaho matters
+
+::box tiles
+- **Boise and southwest Idaho:** California quail, lesser goldfinches, magpies and collared-doves; bears in the foothills and the mountains to the north.
+- **North Idaho (Coeur d'Alene, Sandpoint):** Steller's jays, chestnut-backed and black-capped chickadees, evening grosbeaks, and both black bears and grizzlies.
+- **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** mountain chickadees, Cassin's finches, and frequent bear visits.
+- **Eastern Idaho (Idaho Falls, Pocatello):** magpies, juncos and high-desert birds; grizzlies near Yellowstone.
+::endbox
 
 ## When to take down bird feeders in Idaho
 
+::box tiles
 Idaho Fish and Game says to remove bird feeders completely, or use them only when bears are hibernating (November to March). Several regional offices put it as: remove bird feeders between April and mid-November.
 
 Why so strict? Fish and Game points out that one pound of black oil sunflower seed gives a bear about 2,500 calories, and 32 ounces of hummingbird food about 3,200. A bear that learns this becomes food-conditioned, and Fish and Game says a food-conditioned bear can't be successfully relocated.
 
 **Keep feeders clean.** After salmonellosis outbreaks among finches, Fish and Game recommends cleaning feeders and birdbaths at least every two weeks. See [sick birds at your feeder](/problems/sick-birds-at-feeder/) and [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Idaho feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Nov–Mar | Feeding season: chickadees, nuthatches, finches, juncos, magpies | Feed; clean feeders every two weeks; add heated water |
-| Apr | Bears leave dens | Take all feeders down, including hummingbird feeders |
-| May–Aug | Hummingbirds, grosbeaks, buntings; peak bear complaints in July and August | Birdbath and native plants |
-| Sep–Oct | Bears feeding heavily before denning | Wait until mid-November to restart |
+::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, finches, juncos, magpies ¦ Feed; clean feeders every two weeks; add heated water
+::season Apr ¦ Bears leave dens ¦ Take all feeders down, including hummingbird feeders
+::season May–Aug ¦ Hummingbirds, grosbeaks, buntings; peak bear complaints in July and August ¦ Birdbath and native plants
+::season Sep–Oct ¦ Bears feeding heavily before denning ¦ Wait until mid-November to restart
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Idaho are actually seeing right now. [eBird's Idaho page](https://ebird.org/region/US-ID) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Idaho are reporting right now.
+
+::box chip-links
+- [eBird: recent Idaho sightings](https://ebird.org/region/US-ID)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Washington](/states/washington/), [Oregon](/states/oregon/), [Nevada](/states/nevada/), [Utah](/states/utah/), [Wyoming](/states/wyoming/), [Montana](/states/montana/) and [British Columbia](/provinces/british-columbia/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Washington](/states/washington/)
+- [Oregon](/states/oregon/)
+- [Nevada](/states/nevada/)
+- [Utah](/states/utah/)
+- [Wyoming](/states/wyoming/)
+- [Montana](/states/montana/)
+- [British Columbia](/provinces/british-columbia/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

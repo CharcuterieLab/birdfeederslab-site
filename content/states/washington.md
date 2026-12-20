@@ -17,53 +17,49 @@ Washington has two feeder climates. West of the Cascades, mild wet winters bring
 
 These birds live in Washington all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| Chestnut-backed chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | West of the Cascades in conifers |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common in winter; nests in forests |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | The state bird |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers statewide |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Forests and wooded suburbs |
-| Spotted towhee | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Scratches under shrubs |
-| [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common west of the Cascades |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Red-shafted form; loves suet |
-| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year west of the Cascades |
-| Bushtit | [Suet](/foods/suet/) | Flocks west of the Cascades |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ West of the Cascades in conifers
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common in winter; nests in forests
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ The state bird
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers statewide
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Forests and wooded suburbs
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Scratches under shrubs
+::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common west of the Cascades
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Red-shafted form; loves suet
+::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ All year west of the Cascades
+::bird  ¦  ¦ Bushtit ¦ [suet](/foods/suet/) ¦ Flocks west of the Cascades
 
 ## Winter visitors
 
 Winter brings the biggest crowds, especially sparrows from the north and finches from the mountains.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| Golden-crowned sparrow | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common west of the Cascades |
-| [Fox sparrow](/birds/fox-sparrow/) | [White millet](/foods/white-proso-millet/) | Dark sooty forms in the west |
-| Varied thrush | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Feeds on the ground; also takes fruit |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Big flocks some winters; prone to salmonellosis |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irregular; more in the east |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/) | Mostly east of the Cascades |
+::bird  ¦  ¦ Golden-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common west of the Cascades
+::bird fox-sparrow ¦ /birds/fox-sparrow/ ¦ Fox sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Dark sooty forms in the west
+::bird  ¦  ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds on the ground; also takes fruit
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters; prone to salmonellosis
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irregular; more in the east
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Mostly east of the Cascades
 
 ## Spring and summer birds
 
 Summer brings migrant hummingbirds and grosbeaks. In bear country, WDFW asks people to take seed and hummingbird feeders down.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water, flowers | Arrives in early spring |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Visits sunflower feeders |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/) | Brings young to feeders |
-
-## Where you live in Washington matters
-
-- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** chestnut-backed chickadees, bushtits, spotted towhees, Anna's hummingbirds all year and golden-crowned sparrows and varied thrushes in winter. Bears live in greenbelts near many towns.
-- **Southwest Washington and the Columbia (Vancouver):** similar birds, with scrub-jays spreading north.
-- **East of the Cascades (Spokane, Yakima, Wenatchee, the Tri-Cities):** California quail, black-billed magpies, mountain chickadees, evening grosbeaks some winters, and colder, snowier feeding seasons.
-- **Mountains:** Steller's jays, Canada jays and mountain chickadees, and plenty of bears.
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Arrives in early spring
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/) ¦ Brings young to feeders
 
 ## What to feed in Washington
+
+How many of the 21 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 21 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 7 ¦ 21 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 7 ¦ 21 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 21 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 21 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 2 ¦ 21 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches, finches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins. Clean these feeders often: siskins are prone to salmonellosis.
@@ -72,30 +68,56 @@ Summer brings migrant hummingbirds and grosbeaks. In bear country, WDFW asks peo
 - **[Peanuts](/foods/peanuts/)** for Steller's jays and scrub-jays.
 - **Sugar water** all year west of the Cascades for Anna's hummingbirds; keep it from freezing in cold snaps.
 
-> **Plan your feeders:** open the [Seed Finder with Washington's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,downy,songsparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Washington's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Washington Seed Finder](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,downy,songsparrow)
+::endbox
+
+## Where you live in Washington matters
+
+::box tiles
+- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** chestnut-backed chickadees, bushtits, spotted towhees, Anna's hummingbirds all year and golden-crowned sparrows and varied thrushes in winter. Bears live in greenbelts near many towns.
+- **Southwest Washington and the Columbia (Vancouver):** similar birds, with scrub-jays spreading north.
+- **East of the Cascades (Spokane, Yakima, Wenatchee, the Tri-Cities):** California quail, black-billed magpies, mountain chickadees, evening grosbeaks some winters, and colder, snowier feeding seasons.
+- **Mountains:** Steller's jays, Canada jays and mountain chickadees, and plenty of bears.
+::endbox
 
 ## When to take down bird feeders in Washington
 
+::box tiles
 **Bears.** WDFW says black bears may be found nearly anywhere in Washington, including suburban greenbelts. It asks people to take down seed, suet and hummingbird feeders when bears are active in their area, and notes that in some parts of the state that could mean all year. Feeding or negligently attracting black bears is illegal in Washington under RCW 77.15.790, with fines of up to $1,025. WDFW will not relocate a habituated bear unless the food sources around it are removed first. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 **Salmonellosis in pine siskins.** In 2021, a die-off of pine siskins and other finches led WDFW to ask people to take feeders down until April 1. If you see sick or dead finches, take feeders down for a couple of weeks and [clean them](/start/how-to-clean-a-bird-feeder/) with a dilute bleach solution before refilling. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
+::endbox
 
 ## A year at Washington feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, siskins, varied thrushes; Anna's hummingbirds nesting | Keep feeders clean; protect nectar from freezing |
-| Mar–May | Rufous hummingbirds and grosbeaks arrive; bears active | Take seed and suet feeders down in bear areas |
-| Jun–Aug | Nesting season; young jays and finches | Water, native plants and nest boxes |
-| Sep–Nov | Winter sparrows and juncos return | Restart feeding once bears den in your area |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, siskins, varied thrushes; Anna's hummingbirds nesting ¦ Keep feeders clean; protect nectar from freezing
+::season Mar–May ¦ Rufous hummingbirds and grosbeaks arrive; bears active ¦ Take seed and suet feeders down in bear areas
+::season Jun–Aug ¦ Nesting season; young jays and finches ¦ Water, native plants and nest boxes
+::season Sep–Nov ¦ Winter sparrows and juncos return ¦ Restart feeding once bears den in your area
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Washington are actually seeing right now. [eBird's Washington page](https://ebird.org/region/US-WA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Washington are reporting right now.
+
+::box chip-links
+- [eBird: recent Washington sightings](https://ebird.org/region/US-WA)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Idaho](/states/idaho/), [Oregon](/states/oregon/) and [British Columbia](/provinces/british-columbia/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Idaho](/states/idaho/)
+- [Oregon](/states/oregon/)
+- [British Columbia](/provinces/british-columbia/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

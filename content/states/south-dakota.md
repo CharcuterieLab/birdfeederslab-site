@@ -17,54 +17,51 @@ South Dakota winters are long, windy and cold, which makes feeders busy from Nov
 
 These birds live in South Dakota all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers; Black Hills all year |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Eastern South Dakota |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Very common in towns |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Western South Dakota |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers; Black Hills all year
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Eastern South Dakota
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Western South Dakota
 
 ## Winter visitors
 
 Winter is the main season. Sparrows arrive from the north in October and November.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide |
-| Harris's sparrow | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Eastern South Dakota, mostly in migration |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | A common winter visitor in the east |
-| Bohemian waxwing | Fruit | Some winters |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide
+::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Eastern South Dakota, mostly in migration
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ A common winter visitor in the east
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Some winters
 
 ## Spring and summer birds
 
 Summer brings orioles, grosbeaks and migrant hummingbirds.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Mostly migrants in the east |
-| Baltimore oriole | Orange halves, grape jelly | Eastern South Dakota |
-| Bullock's oriole | Orange halves, sugar water | Western South Dakota |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Eastern South Dakota |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Black Hills |
-
-## Where you live in South Dakota matters
-
-- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, red-bellied woodpeckers in the southeast, Baltimore orioles and Harris's sparrows in migration.
-- **Central South Dakota and the Missouri River:** prairie birds, pheasants in rural yards and big winter tree sparrow flocks.
-- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and Bullock's orioles.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mostly migrants in the east
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern South Dakota
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western South Dakota
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern South Dakota
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Black Hills
 
 ## What to feed in South Dakota
+
+How many of the 24 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 24 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 24 ¦ birds
+::bar [Oranges, fruit and jelly](/diy/orange-bird-feeder/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** all winter. Some South Dakota feeders make their own from fat and peanut butter.
@@ -73,33 +70,61 @@ Summer brings orioles, grosbeaks and migrant hummingbirds.
 - **Quality seed.** The director of South Dakota's Outdoor Campus suggests reading the ingredients and buying higher-quality seed in winter.
 - **Shelter from the wind.** Local experts say wind is one thing birds don't like, so place feeders near evergreens or a windbreak.
 
-> **Plan your feeders:** open the [Seed Finder with South Dakota's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,treesparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has South Dakota's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the South Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,treesparrow)
+::endbox
+
+## Where you live in South Dakota matters
+
+::box tiles
+- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, red-bellied woodpeckers in the southeast, Baltimore orioles and Harris's sparrows in migration.
+- **Central South Dakota and the Missouri River:** prairie birds, pheasants in rural yards and big winter tree sparrow flocks.
+- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and Bullock's orioles.
+::endbox
 
 ## South Dakota tips: wind, cold and consistency
 
+::box tiles
 South Dakota has no bear rules for bird feeders. Local tips:
 
 - **Keep it going through winter,** but don't panic about a missed day. South Dakota Game, Fish and Parks notes that feeder birds usually visit other feeding stations too.
 - **Block the wind.** Evergreens, a fence or a brush pile near feeders give birds a place to shelter.
 - **Plan for blizzards.** Fill feeders before storms and clear snow from trays. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Open water.** A [heated birdbath](/best/heated-birdbaths/) is a magnet in a Dakota winter.
+::endbox
 
 ## A year at South Dakota feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: chickadees, nuthatches, juncos, tree sparrows, redpolls | Feed before storms; suet and heated water |
-| Mar–May | Harris's sparrows pass through; orioles arrive in May | Add oranges and jelly |
-| Jun–Aug | Nesting season | Water and native plants |
-| Sep–Nov | Winter sparrows and finches arrive | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: chickadees, nuthatches, juncos, tree sparrows, redpolls ¦ Feed before storms; suet and heated water
+::season Mar–May ¦ Harris's sparrows pass through; orioles arrive in May ¦ Add oranges and jelly
+::season Jun–Aug ¦ Nesting season ¦ Water and native plants
+::season Sep–Nov ¦ Winter sparrows and finches arrive ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in South Dakota are actually seeing right now. [eBird's South Dakota page](https://ebird.org/region/US-SD) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in South Dakota are reporting right now.
+
+::box chip-links
+- [eBird: recent South Dakota sightings](https://ebird.org/region/US-SD)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [North Dakota](/states/north-dakota/), [Minnesota](/states/minnesota/), [Iowa](/states/iowa/), [Nebraska](/states/nebraska/), [Wyoming](/states/wyoming/) and [Montana](/states/montana/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [North Dakota](/states/north-dakota/)
+- [Minnesota](/states/minnesota/)
+- [Iowa](/states/iowa/)
+- [Nebraska](/states/nebraska/)
+- [Wyoming](/states/wyoming/)
+- [Montana](/states/montana/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

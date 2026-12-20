@@ -17,55 +17,51 @@ Nevada has two very different feeder worlds. Las Vegas and the south are Mojave 
 
 Which of these you see depends on whether you're in the southern desert or the western mountains.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Statewide in towns |
-| Lesser goldfinch | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Las Vegas and Reno |
-| Gambel's quail | [White millet](/foods/white-proso-millet/) | Southern Nevada; comes in coveys |
-| California quail | [White millet](/foods/white-proso-millet/) | Reno, Carson City and western valleys |
-| [White-winged dove](/birds/white-winged-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Southern Nevada, mostly summer |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/) | Statewide |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Common in towns |
-| Verdin | Sugar water, insects | Southern Nevada |
-| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water, flowers | All year in Las Vegas; increasing in Reno |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Reno, Tahoe and the mountains |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Tahoe and the Sierra foothills |
-| Woodhouse's scrub-jay | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Foothills and pinyon-juniper |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Northern Nevada |
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Statewide in towns
+::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Las Vegas and Reno
+::bird  ¦  ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/) ¦ Southern Nevada; comes in coveys
+::bird  ¦  ¦ California quail ¦ [white millet](/foods/white-proso-millet/) ¦ Reno, Carson City and western valleys
+::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Nevada, mostly summer
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Common in towns
+::bird  ¦  ¦ Verdin ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), insects ¦ Southern Nevada
+::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ All year in Las Vegas; increasing in Reno
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Reno, Tahoe and the mountains
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Tahoe and the Sierra foothills
+::bird  ¦  ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and pinyon-juniper
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern Nevada
 
 ## Winter visitors
 
 Winter brings sparrows and juncos to both ends of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common statewide in winter |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Winter in Las Vegas; all year in the mountains |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive; mostly northern Nevada |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Common winter visitor |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common statewide in winter
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter in Las Vegas; all year in the mountains
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive; mostly northern Nevada
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and grosbeaks, especially in the north.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Costa's hummingbird | Sugar water, flowers | Southern Nevada, mostly spring |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Southern Nevada and valleys |
-| Calliope hummingbird | Sugar water, flowers | Western Nevada mountains |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Western Nevada |
-| Bullock's oriole | Orange halves, sugar water | Valleys statewide |
-
-## Where you live in Nevada matters
-
-- **Las Vegas and southern Nevada:** Mojave Desert birds: quail, doves, verdins, house finches, lesser goldfinches and hummingbirds all year. Water brings in as many birds as seed. No bear issues in the city.
-- **Reno, Carson City and western Nevada:** California quail, house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
-- **Lake Tahoe:** mountain chickadees, Steller's jays, juncos and Cassin's finches, and prime bear country.
-- **Northern and eastern Nevada (Elko, Ely):** high-desert birds, magpies and pinyon jays, with cold winters.
+::bird  ¦  ¦ Costa's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Southern Nevada, mostly spring
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Southern Nevada and valleys
+::bird  ¦  ¦ Calliope hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western Nevada mountains
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in late summer
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Western Nevada
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Valleys statewide
 
 ## What to feed in Nevada
+
+How many of the 24 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 24 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 7 ¦ 24 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 7 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for finches, chickadees and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser goldfinches and siskins.
@@ -74,32 +70,60 @@ Summer brings hummingbirds and grosbeaks, especially in the north.
 - **Sugar water** all year in Las Vegas; change it every 1–2 days in summer heat.
 - **Water.** In the desert, a shaded birdbath is the best bird magnet you can offer.
 
-> **Plan your feeders:** open the [Seed Finder with Nevada's common feeder birds already picked](/seed-finder/?birds=housefinch,goldfinch,dove,junco,chickadee,siskin) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Nevada's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Nevada Seed Finder](/seed-finder/?birds=housefinch,goldfinch,dove,junco,chickadee,siskin)
+::endbox
+
+## Where you live in Nevada matters
+
+::box tiles
+- **Las Vegas and southern Nevada:** Mojave Desert birds: quail, doves, verdins, house finches, lesser goldfinches and hummingbirds all year. Water brings in as many birds as seed. No bear issues in the city.
+- **Reno, Carson City and western Nevada:** California quail, house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
+- **Lake Tahoe:** mountain chickadees, Steller's jays, juncos and Cassin's finches, and prime bear country.
+- **Northern and eastern Nevada (Elko, Ely):** high-desert birds, magpies and pinyon jays, with cold winters.
+::endbox
 
 ## When to take down bird feeders in Nevada
 
+::box tiles
 **Bears in western Nevada and Tahoe.** NDOW says July is one of the busiest months for bear activity in western Nevada, and it sees more calls about bears at bird feeders and hummingbird feeders. Its advice is to remove bird feeders, including hummingbird feeders, if bears have been seen in your area, and to plant native flowers for hummingbirds instead. Around Lake Tahoe, the interagency bear team asks people to take feeders down completely, warning that bears can be active day and night.
 
 Feeding bears, even unintentionally, can lead to fines and possible jail time in the Tahoe Basin, according to the agencies there.
 
 **The good news for chickadee fans:** University of Nevada, Reno researchers found that feeding wild mountain chickadees near Tahoe didn't harm them, as long as proper food was used. The bear rules are about where and when, not whether birds benefit. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Nevada feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: white-crowned sparrows, juncos, finches; Anna's hummingbirds nesting in Las Vegas | Seed, nectar and water |
-| Mar–May | Hummingbird migration; bears wake up in the Sierra | Bring feeders in or take them down in bear areas |
-| Jun–Aug | Desert heat in the south; peak bear calls in the west | Water first; no feeders where bears have been seen |
-| Sep–Nov | Winter sparrows arrive | Restart feeders once bears den in the west |
+::season Dec–Feb ¦ Peak season: white-crowned sparrows, juncos, finches; Anna's hummingbirds nesting in Las Vegas ¦ Seed, nectar and water
+::season Mar–May ¦ Hummingbird migration; bears wake up in the Sierra ¦ Bring feeders in or take them down in bear areas
+::season Jun–Aug ¦ Desert heat in the south; peak bear calls in the west ¦ Water first; no feeders where bears have been seen
+::season Sep–Nov ¦ Winter sparrows arrive ¦ Restart feeders once bears den in the west
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Nevada are actually seeing right now. [eBird's Nevada page](https://ebird.org/region/US-NV) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Nevada are reporting right now.
+
+::box chip-links
+- [eBird: recent Nevada sightings](https://ebird.org/region/US-NV)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Oregon](/states/oregon/), [Idaho](/states/idaho/), [Utah](/states/utah/), [Arizona](/states/arizona/) and [California](/states/california/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Oregon](/states/oregon/)
+- [Idaho](/states/idaho/)
+- [Utah](/states/utah/)
+- [Arizona](/states/arizona/)
+- [California](/states/california/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

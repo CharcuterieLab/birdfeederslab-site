@@ -18,50 +18,47 @@ Manitoba winter feeders are a small, hardy crowd: chickadees, nuthatches, woodpe
 
 These birds live in much of Manitoba all year and visit feeders in towns and yards.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Province-wide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southern Manitoba |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Province-wide |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Southern Manitoba |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Winnipeg and towns |
-| [House sparrow](/birds/house-sparrow/) | [White millet](/foods/white-proso-millet/) | Towns |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southern Manitoba
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Province-wide
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Manitoba
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Winnipeg and towns
+::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
 
 ## Winter visitors
 
 Winter brings northern finches and waxwings.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Often abundant |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Bohemian waxwing | Fruit | Flocks in Winnipeg and towns |
-| Snow bunting | [White millet](/foods/white-proso-millet/) | Rural yards |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Migration |
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often abundant
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Flocks in Winnipeg and towns
+::bird  ¦  ¦ Snow bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Rural yards
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Migration
 
 ## Spring and summer birds
 
 The province suggests birdhouses, birdbaths and bird-friendly plants in summer instead of feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Southern Manitoba |
-| Baltimore oriole | Fruit trees | Southern Manitoba |
-| Rose-breasted grosbeak | Native shrubs | Southern Manitoba |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-| [American goldfinch](/birds/american-goldfinch/) | Native flowers | Spring to fall |
-
-## Where you live in Manitoba matters
-
-- **Winnipeg and the Red River Valley:** jays, chickadees, house finches and big waxwing flocks; bears are uncommon in the city.
-- **Eastern Manitoba and the Whiteshell (Pinawa, Lac du Bonnet):** boreal edge birds and many black bears.
-- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, Canada jays and bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ Southern Manitoba
+::bird  ¦  ¦ Baltimore oriole ¦ fruit trees ¦ Southern Manitoba
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Southern Manitoba
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ native flowers ¦ Spring to fall
 
 ## What to feed in Manitoba
+
+How many of the 20 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 20 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 20 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 20 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 2 ¦ 20 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 2 ¦ 20 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 20 ¦ birds
 
 Manitoba Co-operator's bird writer calls black oil sunflower the best food to offer.
 
@@ -71,10 +68,23 @@ Manitoba Co-operator's bird writer calls black oil sunflower the best food to of
 - **[Peanuts](/foods/peanuts/)** for jays and magpies.
 - **[White millet](/foods/white-proso-millet/)** on a tray for snow buntings and juncos.
 
-> **Plan your feeders:** open the [Seed Finder with Manitoba's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,grosbeak) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Manitoba's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Manitoba Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,grosbeak)
+::endbox
+
+## Where you live in Manitoba matters
+
+::box tiles
+- **Winnipeg and the Red River Valley:** jays, chickadees, house finches and big waxwing flocks; bears are uncommon in the city.
+- **Eastern Manitoba and the Whiteshell (Pinawa, Lac du Bonnet):** boreal edge birds and many black bears.
+- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, Canada jays and bears.
+::endbox
 
 ## When to take down bird feeders in Manitoba
 
+::box tiles
 The Government of Manitoba says one of the most common causes of bear-human conflict is the presence of bird feeders. Its advice:
 
 - **Remove bird feeders from April to November.** Birds have plenty of natural food in summer.
@@ -82,23 +92,36 @@ The Government of Manitoba says one of the most common causes of bear-human conf
 - **Use birdhouses, birdbaths and bird-friendly plants** to enjoy birds in summer.
 
 Black Bear Rescue Manitoba has cared for cubs orphaned after their mothers were killed in conflicts tied to bird feeders. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Manitoba feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Feeding season: chickadees, nuthatches, jays, redpolls, grosbeaks | Feed, with feeders 2 m up |
-| April | Bears wake | Remove feeders |
-| May–Oct | Orioles, hummingbirds, nesting birds | Birdhouses, birdbaths, plants |
-| Late November | Bears den | Put feeders back up |
+::season Dec–Mar ¦ Feeding season: chickadees, nuthatches, jays, redpolls, grosbeaks ¦ Feed, with feeders 2 m up
+::season April ¦ Bears wake ¦ Remove feeders
+::season May–Oct ¦ Orioles, hummingbirds, nesting birds ¦ Birdhouses, birdbaths, plants
+::season Late November ¦ Bears den ¦ Put feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Manitoba are actually seeing right now. [eBird's Manitoba page](https://ebird.org/region/CA-MB) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Manitoba are reporting right now.
+
+::box chip-links
+- [eBird: recent Manitoba sightings](https://ebird.org/region/CA-MB)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Saskatchewan](/provinces/saskatchewan/), [Ontario](/provinces/ontario/), [North Dakota](/states/north-dakota/) and [Minnesota](/states/minnesota/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Saskatchewan](/provinces/saskatchewan/)
+- [Ontario](/provinces/ontario/)
+- [North Dakota](/states/north-dakota/)
+- [Minnesota](/states/minnesota/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

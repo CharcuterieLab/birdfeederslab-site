@@ -17,54 +17,50 @@ Arkansas was once called the Bear State, and thanks to restoration work it has a
 
 These birds live in Arkansas all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | The state bird; rarely eats seed |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## Winter visitors
 
 Winter is the best time at Arkansas feeders.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Big flocks some winters |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/) | Flocks under feeders |
-| Harris's sparrow | [White millet](/foods/white-proso-millet/) | Northwest Arkansas some winters |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Flocks under feeders
+::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Northwest Arkansas some winters
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, buntings and orioles.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Common in summer |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Parts of Arkansas in summer |
-| Orchard oriole | Orange halves, jelly | Statewide in summer |
-
-## Where you live in Arkansas matters
-
-- **The Ozarks (northwest and north-central, including Fayetteville and Bentonville):** forest birds and many of the state's bears; young bears have even turned up on the University of Arkansas campus.
-- **The Ouachitas and Hot Springs area:** pine woods with brown-headed nuthatches and pine warblers, and bears.
-- **Central Arkansas (Little Rock):** the classic mix; bears are less common but do wander in.
-- **The Delta (east):** farmland birds, big winter sparrow and blackbird flocks, and a smaller bear population in the river bottoms.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About April to October
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Common in summer
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Parts of Arkansas in summer
+::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
 
 ## What to feed in Arkansas
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 7 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Arkansas feeder bird.
 - **[Suet](/foods/suet/)** in winter for woodpeckers, wrens and nuthatches.
@@ -73,10 +69,24 @@ Summer brings hummingbirds, buntings and orioles.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 - **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and mockingbirds.
 
-> **Plan your feeders:** open the [Seed Finder with Arkansas's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Arkansas's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Arkansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch,junco)
+::endbox
+
+## Where you live in Arkansas matters
+
+::box tiles
+- **The Ozarks (northwest and north-central, including Fayetteville and Bentonville):** forest birds and many of the state's bears; young bears have even turned up on the University of Arkansas campus.
+- **The Ouachitas and Hot Springs area:** pine woods with brown-headed nuthatches and pine warblers, and bears.
+- **Central Arkansas (Little Rock):** the classic mix; bears are less common but do wander in.
+- **The Delta (east):** farmland birds, big winter sparrow and blackbird flocks, and a smaller bear population in the river bottoms.
+::endbox
 
 ## When to take down bird feeders in Arkansas
 
+::box tiles
 It's illegal to feed bears in Arkansas except during a bear hunting season and the 30 days before it, according to the AGFC. Its large carnivore coordinator says nuisance bear calls start rising every May, and almost all involve young males looking for territory.
 
 The AGFC's advice:
@@ -87,23 +97,38 @@ The AGFC's advice:
 - **Neighbors need to act together.** A bear that finds food next door will stay in the area.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Arkansas feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: goldfinches, juncos, sparrows | Keep feeders full; suet and water |
-| Mar–Apr | Hummingbirds return | Put up sugar water |
-| May–Aug | Young bears roam; nesting season | In bear country, empty seed feeders until late summer |
-| Sep–Nov | Fall migration; winter birds return | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: goldfinches, juncos, sparrows ¦ Keep feeders full; suet and water
+::season Mar–Apr ¦ Hummingbirds return ¦ Put up sugar water
+::season May–Aug ¦ Young bears roam; nesting season ¦ In bear country, empty seed feeders until late summer
+::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Arkansas are actually seeing right now. [eBird's Arkansas page](https://ebird.org/region/US-AR) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Arkansas are reporting right now.
+
+::box chip-links
+- [eBird: recent Arkansas sightings](https://ebird.org/region/US-AR)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Missouri](/states/missouri/), [Tennessee](/states/tennessee/), [Mississippi](/states/mississippi/), [Louisiana](/states/louisiana/), [Texas](/states/texas/) and [Oklahoma](/states/oklahoma/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Missouri](/states/missouri/)
+- [Tennessee](/states/tennessee/)
+- [Mississippi](/states/mississippi/)
+- [Louisiana](/states/louisiana/)
+- [Texas](/states/texas/)
+- [Oklahoma](/states/oklahoma/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

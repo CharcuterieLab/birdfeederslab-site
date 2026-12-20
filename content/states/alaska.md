@@ -17,48 +17,45 @@ Alaska bird feeding is a winter sport. From October to April, feeders in Anchora
 
 These birds live in much of Alaska all year and keep feeders busy through the winter.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southcentral and Interior |
-| Boreal chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Spruce forests |
-| Chestnut-backed chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southeast and the coast |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Southcentral and Interior |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide in forests |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide; some winter in Southcentral and Southeast |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Southcentral and the Interior |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Southeast and Southcentral |
-| Canada jay | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Spruce forests |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southcentral and Interior
+::bird  ¦  ¦ Boreal chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Spruce forests
+::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southeast and the coast
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Southcentral and Interior
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide in forests
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide; some winter in Southcentral and Southeast
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southcentral and the Interior
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southeast and Southcentral
+::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Spruce forests
 
 ## Winter visitors
 
 Winter brings the finches.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Often the most abundant winter feeder bird |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Common some winters |
-| Bohemian waxwing | Fruit | Big flocks in towns with mountain-ash |
-| Varied thrush | [White millet](/foods/white-proso-millet/) | Southeast and Southcentral, some winters |
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often the most abundant winter feeder bird
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Common some winters
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Big flocks in towns with mountain-ash
+::bird  ¦  ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Southeast and Southcentral, some winters
 
 ## Spring and summer birds
 
 Summer feeders are off-limits in bear country. Rufous hummingbirds can be attracted with flowers instead.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Southeast and Southcentral Alaska |
-| Varied thrush | Native shrubs | Nests in forests |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | Native plants | Nests statewide |
-
-## Where you live in Alaska matters
-
-- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** black-capped chickadees, redpolls, magpies, Steller's jays and pine grosbeaks; both black and brown bears in neighborhoods.
-- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and Canada jays at extreme cold; black bears in summer.
-- **Juneau and Southeast:** chestnut-backed chickadees, Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Southeast and Southcentral Alaska
+::bird  ¦  ¦ Varied thrush ¦ native shrubs ¦ Nests in forests
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ native plants ¦ Nests statewide
 
 ## What to feed in Alaska
+
+How many of the 16 birds on this page eat each food:
+
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 16 ¦ birds
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 6 ¦ 16 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 16 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 16 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 2 ¦ 16 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 2 ¦ 16 ¦ birds
 
 Feed from about late November to the end of March, only when bears are denned.
 
@@ -68,10 +65,23 @@ Feed from about late November to the end of March, only when bears are denned.
 - **[Peanuts](/foods/peanuts/)** for magpies and jays.
 - **Store seed indoors** in sealed containers, out of bears' reach.
 
-> **Plan your feeders:** open the [Seed Finder with Alaska's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,siskin,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Alaska's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Alaska Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,siskin,junco)
+::endbox
+
+## Where you live in Alaska matters
+
+::box tiles
+- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** black-capped chickadees, redpolls, magpies, Steller's jays and pine grosbeaks; both black and brown bears in neighborhoods.
+- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and Canada jays at extreme cold; black bears in summer.
+- **Juneau and Southeast:** chestnut-backed chickadees, Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
+::endbox
 
 ## When to take down bird feeders in Alaska
 
+::box tiles
 ADF&G says it is illegal to feed bears, even unintentionally, and that leaving out attractants can lead to a fine. Feeding game is an offense under state law with a $320 fine, Alaska Public Media reported in 2024.
 
 ADF&G's guidance for bird feeders:
@@ -81,23 +91,33 @@ ADF&G's guidance for bird feeders:
 - **Store feeders and seed** out of bears' reach.
 
 An ADF&G Anchorage biologist said in 2026 that many bear calls come from bears that found a bird feeder and came back day after day. An ADF&G spokesperson told Audubon that in bear country, there's really no safe way to feed birds without attracting bears. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Alaska feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Late Nov–Mar | Feeding season: chickadees, redpolls, grosbeaks, woodpeckers | Feed sunflower and suet; keep feeders clean |
-| April 1 | Bears leave dens | Take feeders down; clean up seed and hulls |
-| Apr–Oct | Migrants, nesting birds, rufous hummingbirds | Flowers and nest boxes only |
-| Nov | Bears den, depending on weather | Restart feeding once bears are denned (mid-to-late November) |
+::season Late Nov–Mar ¦ Feeding season: chickadees, redpolls, grosbeaks, woodpeckers ¦ Feed sunflower and suet; keep feeders clean
+::season April 1 ¦ Bears leave dens ¦ Take feeders down; clean up seed and hulls
+::season Apr–Oct ¦ Migrants, nesting birds, rufous hummingbirds ¦ Flowers and nest boxes only
+::season Nov ¦ Bears den, depending on weather ¦ Restart feeding once bears are denned (mid-to-late November)
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Alaska are actually seeing right now. [eBird's Alaska page](https://ebird.org/region/US-AK) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Alaska are reporting right now.
+
+::box chip-links
+- [eBird: recent Alaska sightings](https://ebird.org/region/US-AK)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [British Columbia](/provinces/british-columbia/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [British Columbia](/provinces/british-columbia/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

@@ -17,54 +17,51 @@ Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feede
 
 These birds live in Oklahoma all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Eastern and central Oklahoma |
-| Black-crested titmouse | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Southwest Oklahoma |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Common in towns |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [House sparrow](/birds/house-sparrow/) | [White millet](/foods/white-proso-millet/) | Towns and farms |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Eastern and central Oklahoma
+::bird  ¦  ¦ Black-crested titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southwest Oklahoma
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Common in towns
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns and farms
 
 ## Winter visitors
 
 Winter is the best time at Oklahoma feeders, when sparrows and finches arrive from the north.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| Harris's sparrow | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | A Great Plains specialty; feeds on the ground |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Western and central Oklahoma |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Eastern Oklahoma |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly a winter visitor |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| Spotted towhee | [White millet](/foods/white-proso-millet/) | Brushy areas |
+::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ A Great Plains specialty; feeds on the ground
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Western and central Oklahoma
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Eastern Oklahoma
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly a winter visitor
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Brushy areas
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and painted buntings.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern and central Oklahoma |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Western Oklahoma |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Much of Oklahoma in summer |
-| Baltimore oriole | Orange halves, grape jelly | Eastern Oklahoma |
-| Orchard oriole | Orange halves, jelly | Statewide in summer |
-
-## Where you live in Oklahoma matters
-
-- **Eastern Oklahoma (Tulsa, the Ozarks and the Ouachitas):** eastern forest birds, tufted titmice, Baltimore orioles and the state's bears. About 1,300 bears live in the Ouachita Mountains of the southeast, and a second population is growing in the Ozarks.
-- **Central Oklahoma (Oklahoma City):** a mix of eastern and western birds; ODWC says confirmed bear sightings have moved closer to the metro over the years.
-- **Western Oklahoma and the Panhandle:** prairie birds, black-crested titmice in the southwest, white-crowned sparrows, black-chinned hummingbirds and few bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern and central Oklahoma
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western Oklahoma
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Much of Oklahoma in summer
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern Oklahoma
+::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
 
 ## What to feed in Oklahoma
+
+How many of the 24 birds on this page eat each food:
+
+::bar [White millet](/foods/white-proso-millet/) ¦ 9 ¦ 24 ¦ birds
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 4 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 4 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Oklahoma feeder bird.
 - **[White millet](/foods/white-proso-millet/)** on a tray or the ground for Harris's sparrows, juncos and doves, and for painted buntings in summer.
@@ -73,30 +70,58 @@ Summer brings hummingbirds, orioles and painted buntings.
 - **[Safflower](/foods/safflower/)** if house sparrows, grackles or doves take over.
 - **Water.** A birdbath matters in Oklahoma's summer heat and drought.
 
-> **Plan your feeders:** open the [Seed Finder with Oklahoma's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,housefinch,dove,junco,goldfinch) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Oklahoma's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Oklahoma Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,housefinch,dove,junco,goldfinch)
+::endbox
+
+## Where you live in Oklahoma matters
+
+::box tiles
+- **Eastern Oklahoma (Tulsa, the Ozarks and the Ouachitas):** eastern forest birds, tufted titmice, Baltimore orioles and the state's bears. About 1,300 bears live in the Ouachita Mountains of the southeast, and a second population is growing in the Ozarks.
+- **Central Oklahoma (Oklahoma City):** a mix of eastern and western birds; ODWC says confirmed bear sightings have moved closer to the metro over the years.
+- **Western Oklahoma and the Panhandle:** prairie birds, black-crested titmice in the southwest, white-crowned sparrows, black-chinned hummingbirds and few bears.
+::endbox
 
 ## When to take down bird feeders in Oklahoma
 
+::box tiles
 ODWC says anyone in Oklahoma east of Interstate 35 could encounter a black bear in spring and summer. Its advice for bear country is to consider taking backyard bird feeders down for the summer and early fall, when birds have plenty of wild food. ODWC lists birdseed feeders and hummingbird feeders among the most common attractants in human-bear conflicts, along with deer corn feeders and pet food.
 
 ODWC's fact sheet also says not to place deer feeders within 80 yards of a home. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Oklahoma feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: Harris's sparrows, juncos, goldfinches | Fill millet, nyjer and suet |
-| Mar–May | Hummingbirds, orioles and buntings arrive; bears active in the east | Put up nectar and oranges |
-| Jun–Sep | Summer heat; bears roam | In bear country, seed feeders down; water first |
-| Oct–Nov | Winter sparrows return | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: Harris's sparrows, juncos, goldfinches ¦ Fill millet, nyjer and suet
+::season Mar–May ¦ Hummingbirds, orioles and buntings arrive; bears active in the east ¦ Put up nectar and oranges
+::season Jun–Sep ¦ Summer heat; bears roam ¦ In bear country, seed feeders down; water first
+::season Oct–Nov ¦ Winter sparrows return ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Oklahoma are actually seeing right now. [eBird's Oklahoma page](https://ebird.org/region/US-OK) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Oklahoma are reporting right now.
+
+::box chip-links
+- [eBird: recent Oklahoma sightings](https://ebird.org/region/US-OK)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Kansas](/states/kansas/), [Missouri](/states/missouri/), [Arkansas](/states/arkansas/), [Texas](/states/texas/), [New Mexico](/states/new-mexico/) and [Colorado](/states/colorado/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Kansas](/states/kansas/)
+- [Missouri](/states/missouri/)
+- [Arkansas](/states/arkansas/)
+- [Texas](/states/texas/)
+- [New Mexico](/states/new-mexico/)
+- [Colorado](/states/colorado/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

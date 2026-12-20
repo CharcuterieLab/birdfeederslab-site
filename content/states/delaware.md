@@ -17,53 +17,50 @@ Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small 
 
 These birds live in Delaware all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [American robin](/birds/american-robin/) | Fruit, mealworms | Many stay all winter |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, mealworms ¦ Many stay all winter
 
 ## Winter visitors
 
 Winter brings juncos, sparrows and finches. UD Extension notes that robins, cardinals, house finches and goldfinches stay all winter too.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/) | Winter flocks |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irruptive |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Common near the coast |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Winter flocks
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irruptive
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common near the coast
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and bluebirds.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to September |
-| Baltimore oriole | Orange halves, grape jelly | Northern Delaware |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-
-## Where you live in Delaware matters
-
-- **New Castle County (Wilmington and the Piedmont):** woodland birds, Baltimore orioles and the most variety.
-- **Kent County (Dover):** farmland and bayshore birds; big winter sparrow flocks.
-- **Sussex County and the beaches:** pine woods with brown-headed nuthatches in the south, coastal wintering birds and milder winters.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to September
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Northern Delaware
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
 
 ## What to feed in Delaware
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Delaware feeder bird.
 - **[Suet](/foods/suet/)** from December to March.
@@ -72,31 +69,56 @@ Summer brings hummingbirds, orioles and bluebirds.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 - **Sugar water** from late April for hummingbirds.
 
-> **Plan your feeders:** open the [Seed Finder with Delaware's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Delaware's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Delaware Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in Delaware matters
+
+::box tiles
+- **New Castle County (Wilmington and the Piedmont):** woodland birds, Baltimore orioles and the most variety.
+- **Kent County (Dover):** farmland and bayshore birds; big winter sparrow flocks.
+- **Sussex County and the beaches:** pine woods with brown-headed nuthatches in the south, coastal wintering birds and milder winters.
+::endbox
 
 ## Delaware tips: keep feeders clean and consistent
 
+::box tiles
 Delaware has no bear rules for bird feeders. Two local tips:
 
 - **Watch for sick birds.** In 2021, during a mid-Atlantic songbird illness, DNREC advised people to stop using feeders and birdbaths for a time, then lifted the advisory as deaths declined. If you see birds with swollen or crusty eyes, take feeders down, clean them and report it to DNREC's Division of Fish and Wildlife. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
 - **Be consistent in winter.** Delaware Cooperative Extension advises that once you start feeding in winter, you should keep going until warm weather returns. Place feeders near, but not in, trees and shrubs so cats can't ambush birds.
+::endbox
 
 ## A year at Delaware feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, goldfinches, cardinals | Keep feeders full; suet and water |
-| Mar–May | Migration; orioles and hummingbirds arrive | Add oranges, jelly and nectar |
-| Jun–Aug | Nesting season | Clean feeders often in the heat |
-| Sep–Nov | Fall migration; juncos return | Restart winter foods |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, cardinals ¦ Keep feeders full; suet and water
+::season Mar–May ¦ Migration; orioles and hummingbirds arrive ¦ Add oranges, jelly and nectar
+::season Jun–Aug ¦ Nesting season ¦ Clean feeders often in the heat
+::season Sep–Nov ¦ Fall migration; juncos return ¦ Restart winter foods
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Delaware are actually seeing right now. [eBird's Delaware page](https://ebird.org/region/US-DE) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Delaware are reporting right now.
+
+::box chip-links
+- [eBird: recent Delaware sightings](https://ebird.org/region/US-DE)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Maryland](/states/maryland/), [Pennsylvania](/states/pennsylvania/) and [New Jersey](/states/new-jersey/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Maryland](/states/maryland/)
+- [Pennsylvania](/states/pennsylvania/)
+- [New Jersey](/states/new-jersey/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

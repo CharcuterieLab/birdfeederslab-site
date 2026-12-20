@@ -17,52 +17,49 @@ Kentucky is cardinal country: the state bird visits feeders in every county, all
 
 These birds live in Kentucky all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The state bird |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The state bird
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## Winter visitors
 
 Juncos and sparrows arrive in late fall and stay until spring.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Mostly northern Kentucky |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Yellow-bellied sapsucker](/birds/yellow-bellied-sapsucker/) | [Suet](/foods/suet/) | Winter visitor |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Mostly northern Kentucky
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird yellow-bellied-sapsucker ¦ /birds/yellow-bellied-sapsucker/ ¦ Yellow-bellied sapsucker ¦ [suet](/foods/suet/) ¦ Winter visitor
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and buntings.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Common in summer |
-| Baltimore oriole | Orange halves, grape jelly | Mostly migrants; some nest |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Spring migrants |
-
-## Where you live in Kentucky matters
-
-- **Eastern Kentucky (the Appalachian counties):** forest birds and Kentucky's bears, concentrated around Pine, Cumberland and Black mountains.
-- **Central Kentucky (Lexington, Louisville and the Bluegrass):** the classic mix. Young male bears sometimes wander here in early summer.
-- **Western Kentucky:** farmland and river birds, big winter sparrow flocks, and few bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About April to October
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Common in summer
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Mostly migrants; some nest
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spring migrants
 
 ## What to feed in Kentucky
+
+How many of the 22 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 22 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 22 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 22 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 22 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 22 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 22 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Kentucky feeder bird.
 - **[Suet](/foods/suet/)** from December to March.
@@ -71,30 +68,59 @@ Summer brings hummingbirds, orioles and buntings.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 - **[Mealworms](/foods/mealworms/)** for bluebirds and Carolina wrens.
 
-> **Plan your feeders:** open the [Seed Finder with Kentucky's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Kentucky's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Kentucky Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in Kentucky matters
+
+::box tiles
+- **Eastern Kentucky (the Appalachian counties):** forest birds and Kentucky's bears, concentrated around Pine, Cumberland and Black mountains.
+- **Central Kentucky (Lexington, Louisville and the Bluegrass):** the classic mix. Young male bears sometimes wander here in early summer.
+- **Western Kentucky:** farmland and river birds, big winter sparrow flocks, and few bears.
+::endbox
 
 ## When to take down bird feeders in Kentucky
 
+::box tiles
 Kentucky Fish and Wildlife's advice for bear country is to remove bird feeders when bears are active, and an AP report on its guidance specified spring and summer. Feeding bears is illegal in Kentucky, and the agency asks people to report anyone feeding bears.
 
 Bears live mainly in eastern Kentucky, with the core population along Pine, Cumberland and Black mountains. In late spring and early summer, young male bears get pushed out of their home areas and can turn up well outside the mountains, even in central Kentucky. If one appears near you, remove feeders and other food and let it move on. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Kentucky feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, goldfinches, cardinals | Keep feeders full; suet and water |
-| Mar–May | Hummingbirds return in April; bears active in the east | Take seed feeders down in eastern Kentucky |
-| Jun–Aug | Nesting season; young bears wander | Water, plants and nest boxes |
-| Sep–Nov | Fall migration; juncos return | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, cardinals ¦ Keep feeders full; suet and water
+::season Mar–May ¦ Hummingbirds return in April; bears active in the east ¦ Take seed feeders down in eastern Kentucky
+::season Jun–Aug ¦ Nesting season; young bears wander ¦ Water, plants and nest boxes
+::season Sep–Nov ¦ Fall migration; juncos return ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Kentucky are actually seeing right now. [eBird's Kentucky page](https://ebird.org/region/US-KY) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Kentucky are reporting right now.
+
+::box chip-links
+- [eBird: recent Kentucky sightings](https://ebird.org/region/US-KY)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Indiana](/states/indiana/), [Ohio](/states/ohio/), [West Virginia](/states/west-virginia/), [Virginia](/states/virginia/), [Tennessee](/states/tennessee/), [Missouri](/states/missouri/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Indiana](/states/indiana/)
+- [Ohio](/states/ohio/)
+- [West Virginia](/states/west-virginia/)
+- [Virginia](/states/virginia/)
+- [Tennessee](/states/tennessee/)
+- [Missouri](/states/missouri/)
+- [Illinois](/states/illinois/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

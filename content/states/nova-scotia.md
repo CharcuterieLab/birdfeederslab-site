@@ -18,50 +18,47 @@ Nova Scotia feeders are busy with chickadees, nuthatches, jays and goldfinches t
 
 These birds live in Nova Scotia all year and visit feeders across the province.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Province-wide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Hardwoods |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Province-wide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/) | Some stay all winter |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Province-wide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Hardwoods
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Province-wide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Some stay all winter
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
 ## Winter visitors
 
 Winter is Nova Scotia's feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Province-wide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Farmland |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Province-wide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farmland
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
 
 ## Spring and summer birds
 
 Summer birds are best attracted with flowers, water and nest boxes.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
-| Rose-breasted grosbeak | Native shrubs | Hardwood forests |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | Native shrubs | Common nester |
-
-## Where you live in Nova Scotia matters
-
-- **Halifax and the South Shore:** chickadees, jays and goldfinches; bears on the edges of suburbs.
-- **The Annapolis Valley:** farmland birds, tree sparrows and many bear complaints in orchards and cottage areas.
-- **Cape Breton and the north shore:** boreal birds, grosbeaks and redpolls in winter.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Hardwood forests
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ native shrubs ¦ Common nester
 
 ## What to feed in Nova Scotia
+
+How many of the 20 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 20 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 5 ¦ 20 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 20 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 20 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 20 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 20 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper.
 - **[Suet](/foods/suet/)** in winter.
@@ -69,10 +66,23 @@ Summer birds are best attracted with flowers, water and nest boxes.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos and sparrows.
 - **No bread or table scraps.** The province asks people never to put them out for birds.
 
-> **Plan your feeders:** open the [Seed Finder with Nova Scotia's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Nova Scotia's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Nova Scotia Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in Nova Scotia matters
+
+::box tiles
+- **Halifax and the South Shore:** chickadees, jays and goldfinches; bears on the edges of suburbs.
+- **The Annapolis Valley:** farmland birds, tree sparrows and many bear complaints in orchards and cottage areas.
+- **Cape Breton and the north shore:** boreal birds, grosbeaks and redpolls in winter.
+::endbox
 
 ## When to take down bird feeders in Nova Scotia
 
+::box tiles
 Nova Scotia's Department of Natural Resources says to **not use bird feeders in bear season, April to October,** and to offer birds natural alternatives such as flowers instead. Its spring guidance also asks people to take down bird feeders and never put out bread, table scraps or other food for birds.
 
 Bear notes from the department:
@@ -82,23 +92,34 @@ Bear notes from the department:
 - **Bird feeders also feed mice and raccoons,** which can draw foxes and other predators into yards.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Nova Scotia feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Nov–Mar | Feeding season: chickadees, nuthatches, jays, juncos; finches in irruption years | Feed; suet and water |
-| April | Bears active | Take feeders down |
-| May–Sep | Hummingbirds and nesting birds | Flowers, water and nest boxes |
-| Late Oct–Nov | Bears den | Put feeders back up |
+::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, jays, juncos; finches in irruption years ¦ Feed; suet and water
+::season April ¦ Bears active ¦ Take feeders down
+::season May–Sep ¦ Hummingbirds and nesting birds ¦ Flowers, water and nest boxes
+::season Late Oct–Nov ¦ Bears den ¦ Put feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Nova Scotia are actually seeing right now. [eBird's Nova Scotia page](https://ebird.org/region/CA-NS) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Nova Scotia are reporting right now.
+
+::box chip-links
+- [eBird: recent Nova Scotia sightings](https://ebird.org/region/CA-NS)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [New Brunswick](/provinces/new-brunswick/) and [Prince Edward Island](/provinces/prince-edward-island/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [New Brunswick](/provinces/new-brunswick/)
+- [Prince Edward Island](/provinces/prince-edward-island/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

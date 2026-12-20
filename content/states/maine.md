@@ -17,53 +17,50 @@ Maine's state bird, the black-capped chickadee, is the star of every Maine feede
 
 These birds live in Maine all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | The state bird |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Hardwoods and towns |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Southern and central Maine; spreading north |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Southern Maine |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | More common than in most states |
-| [Pileated woodpecker](/birds/pileated-woodpecker/) | [Suet](/foods/suet/) | Wooded yards |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ The state bird
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Hardwoods and towns
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Southern and central Maine; spreading north
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southern Maine
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ More common than in most states
+::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
 ## Winter visitors
 
 Winter is Maine's feeding season, and irruption years can be spectacular.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide in winter |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years; north woods |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters; often in crabapples too |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide in winter
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years; north woods
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters; often in crabapples too
 
 ## Spring and summer birds
 
 Summer birds are best attracted with plants, water and nest boxes, since Maine IFW asks for feeders to come down from April to November.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | About May to September |
-| Baltimore oriole | Flowering and fruiting trees | Arrives in May |
-| Rose-breasted grosbeak | Native shrubs | Nests in Maine |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
-
-## Where you live in Maine matters
-
-- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and red-bellied woodpeckers spreading north; bears are increasingly common here too, according to IFW.
-- **Central Maine (Augusta, Bangor):** a mix of southern and northern birds and big winter finch flocks.
-- **The north woods and Aroostook County:** boreal birds, Canada jays, evening and pine grosbeaks in irruption years, and plenty of bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ About May to September
+::bird  ¦  ¦ Baltimore oriole ¦ flowering and fruiting trees ¦ Arrives in May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Nests in Maine
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 
 ## What to feed in Maine
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 Feed from November 1 to April 1.
 
@@ -74,10 +71,23 @@ Feed from November 1 to April 1.
 - **[White millet](/foods/white-proso-millet/)** on a raised tray for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
-> **Plan your feeders:** open the [Seed Finder with Maine's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,siskin,grosbeak) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Maine's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Maine Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,siskin,grosbeak)
+::endbox
+
+## Where you live in Maine matters
+
+::box tiles
+- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and red-bellied woodpeckers spreading north; bears are increasingly common here too, according to IFW.
+- **Central Maine (Augusta, Bangor):** a mix of southern and northern birds and big winter finch flocks.
+- **The north woods and Aroostook County:** boreal birds, Canada jays, evening and pine grosbeaks in irruption years, and plenty of bears.
+::endbox
 
 ## When to take down bird feeders in Maine
 
+::box tiles
 Maine IFW says Maine has the largest black bear population in the eastern US, and that bears are most active between April 1 and November 1. Its advice for that period:
 
 - **Take down bird feeders,** rake up and dispose of seed on the ground, and store remaining seed indoors.
@@ -86,23 +96,35 @@ Maine IFW says Maine has the largest black bear population in the eastern US, an
 - **You can still feed birds in winter.**
 
 IFW's bear biologist says most bears have left their dens by early April, which is when feeders should come in. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Maine feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Nov 1–Mar | Feeding season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years | Feed; suet and heated water |
-| April 1 | Bears leave dens | Take feeders down, rake up seed, store seed indoors |
-| Apr–Oct | Migrants and nesting birds | Native plants, water and nest boxes |
-| Nov 1 | Bears den | Put feeders back up |
+::season Nov 1–Mar ¦ Feeding season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years ¦ Feed; suet and heated water
+::season April 1 ¦ Bears leave dens ¦ Take feeders down, rake up seed, store seed indoors
+::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
+::season Nov 1 ¦ Bears den ¦ Put feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Maine are actually seeing right now. [eBird's Maine page](https://ebird.org/region/US-ME) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Maine are reporting right now.
+
+::box chip-links
+- [eBird: recent Maine sightings](https://ebird.org/region/US-ME)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [New Hampshire](/states/new-hampshire/), [New Brunswick](/provinces/new-brunswick/) and [Quebec](/provinces/quebec/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [New Hampshire](/states/new-hampshire/)
+- [New Brunswick](/provinces/new-brunswick/)
+- [Quebec](/provinces/quebec/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

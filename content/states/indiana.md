@@ -17,54 +17,51 @@ Indiana is cardinal country: the state bird is at feeders in every county, all y
 
 These birds live in Indiana all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The state bird |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Central and southern Indiana |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Northern Indiana |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Mostly central and southern Indiana |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The state bird
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Central and southern Indiana
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Northern Indiana
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Mostly central and southern Indiana
 
 ## Winter visitors
 
 Juncos and tree sparrows arrive in late fall, and northern finches turn up in some winters.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Ground feeder; statewide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Field edges; winter only |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Rare; irruption years |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Ground feeder; statewide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Field edges; winter only
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Rare; irruption years
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and bright migrants.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to early October |
-| Baltimore oriole | Orange halves, grape jelly | Arrives late April–May |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants at sunflower feeders |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
-
-## Where you live in Indiana matters
-
-- **Northern Indiana (South Bend, Fort Wayne, the Calumet):** black-capped chickadees, lake-effect snow near Lake Michigan, and the best chance of redpolls and siskins.
-- **Central Indiana (Indianapolis):** where black-capped and Carolina chickadees meet; huge winter goldfinch and junco flocks.
-- **Southern Indiana (the hills and the Ohio River):** Carolina chickadees, Carolina wrens, more forest birds and milder winters.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to early October
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives late April–May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## What to feed in Indiana
+
+How many of the 24 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 12 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 24 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 5 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 24 ¦ birds
 
 Purdue Extension's advice: if you can only pick one food to start, offer black oil sunflower. It also recommends one food per feeder where possible, because cheap mixes often contain fillers that attract unwanted birds.
 
@@ -74,33 +71,59 @@ Purdue Extension's advice: if you can only pick one food to start, offer black o
 - **[White millet](/foods/white-proso-millet/)** on a covered platform or low tray for juncos and sparrows.
 - **[Peanuts](/foods/peanuts/)** for jays, titmice and woodpeckers.
 
-> **Plan your feeders:** open the [Seed Finder with Indiana's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Indiana's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Indiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+::endbox
+
+## Where you live in Indiana matters
+
+::box tiles
+- **Northern Indiana (South Bend, Fort Wayne, the Calumet):** black-capped chickadees, lake-effect snow near Lake Michigan, and the best chance of redpolls and siskins.
+- **Central Indiana (Indianapolis):** where black-capped and Carolina chickadees meet; huge winter goldfinch and junco flocks.
+- **Southern Indiana (the hills and the Ohio River):** Carolina chickadees, Carolina wrens, more forest birds and milder winters.
+::endbox
 
 ## Indiana tips: winter feeding and healthy feeders
 
+::box tiles
 Indiana has no bear rules for bird feeders, so you can feed all year if you like. A few local tips:
 
 - **Watch for sick birds.** In 2021, the Indiana DNR asked people to take feeders down while it investigated a songbird illness that caused eye swelling and crusting. The advice has since been lifted, but the DNR still recommends cleaning feeders and birdbaths regularly and taking feeders down if you see sick birds. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
 - **Keep seed dry.** Covered platforms with drainage holes keep seed from spoiling in wet Indiana winters.
 - **Plan for snow.** Fill feeders before storms; see [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Add water.** A [heated birdbath](/best/heated-birdbaths/) brings in birds all winter.
+::endbox
 
 ## A year at Indiana feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, tree sparrows, goldfinches, cardinals | Keep feeders full before storms; suet and water |
-| Mar–May | Spring migration; orioles, grosbeaks and hummingbirds | Add oranges, jelly and sugar water by late April |
-| Jun–Aug | Nesting season; goldfinches nest late | Keep nyjer up; clean feeders often in heat |
-| Sep–Nov | Hummingbirds leave; juncos return | Restart suet; watch for irruptive finches |
+::season Dec–Feb ¦ Peak season: juncos, tree sparrows, goldfinches, cardinals ¦ Keep feeders full before storms; suet and water
+::season Mar–May ¦ Spring migration; orioles, grosbeaks and hummingbirds ¦ Add oranges, jelly and sugar water by late April
+::season Jun–Aug ¦ Nesting season; goldfinches nest late ¦ Keep nyjer up; clean feeders often in heat
+::season Sep–Nov ¦ Hummingbirds leave; juncos return ¦ Restart suet; watch for irruptive finches
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Indiana are actually seeing right now. [eBird's Indiana page](https://ebird.org/region/US-IN) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Indiana are reporting right now.
+
+::box chip-links
+- [eBird: recent Indiana sightings](https://ebird.org/region/US-IN)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Ohio](/states/ohio/), [Kentucky](/states/kentucky/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Michigan](/states/michigan/)
+- [Ohio](/states/ohio/)
+- [Kentucky](/states/kentucky/)
+- [Illinois](/states/illinois/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

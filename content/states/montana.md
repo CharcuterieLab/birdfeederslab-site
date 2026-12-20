@@ -17,57 +17,54 @@ Montana feeders are at their best in the deep of winter, when chickadees, nuthat
 
 These birds live in Montana all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; lower in winter |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains and western valleys |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Statewide |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Towns |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Eastern Montana |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Western Montana |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains and western valleys
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern Montana
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Western Montana
 
 ## Winter visitors
 
 Winter is the feeding season, and irruption years bring big northern flocks.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountain towns in winter |
-| Bohemian waxwing | Fruit | Big flocks in towns with fruit trees |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Eastern plains |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain towns in winter
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Big flocks in towns with fruit trees
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Eastern plains
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and grosbeaks, but FWP asks bear-country residents to use flowers and birdbaths instead of feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Calliope hummingbird | Flowers | Western mountains |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Passes through in summer |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Flowers | Southwestern valleys |
-| Black-headed grosbeak | Native shrubs | Western valleys |
-| Lazuli bunting | Native plants | Shrubby foothills |
-| Bullock's oriole | Fruit trees | River valleys |
-
-## Where you live in Montana matters
-
-- **Northwest Montana (Kalispell, Whitefish, the Flathead):** abundant black bears and grizzlies; FWP regularly reports bears at bird feeders in Whitefish and Bigfork.
-- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, Steller's jays and big winter junco flocks; both bear species move into valley bottoms in spring.
-- **Eastern plains (Billings, Great Falls, Miles City):** blue jays, prairie birds, tree sparrows and fewer bears.
+::bird  ¦  ¦ Calliope hummingbird ¦ flowers ¦ Western mountains
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Passes through in summer
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ flowers ¦ Southwestern valleys
+::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Western valleys
+::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Shrubby foothills
+::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ River valleys
 
 ## What to feed in Montana
+
+How many of the 27 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 27 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 27 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 27 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 27 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 27 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 27 ¦ birds
 
 Feed in winter, after bears have denned.
 
@@ -78,32 +75,61 @@ Feed in winter, after bears have denned.
 - **Fruit trees and shrubs** for Bohemian waxwings and grosbeaks.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the cold.
 
-> **Plan your feeders:** open the [Seed Finder with Montana's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco,grosbeak) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Montana's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Montana Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco,grosbeak)
+::endbox
+
+## Where you live in Montana matters
+
+::box tiles
+- **Northwest Montana (Kalispell, Whitefish, the Flathead):** abundant black bears and grizzlies; FWP regularly reports bears at bird feeders in Whitefish and Bigfork.
+- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, Steller's jays and big winter junco flocks; both bear species move into valley bottoms in spring.
+- **Eastern plains (Billings, Great Falls, Miles City):** blue jays, prairie birds, tree sparrows and fewer bears.
+::endbox
 
 ## When to take down bird feeders in Montana
 
+::box tiles
 Montana FWP asks residents to remove bear attractants by April 1, including garbage cans, bird feeders and bird seed. Bears start moving down to lower elevations in mid-March, and an FWP bear specialist has noted that some newcomers to Montana want to hang four or five bird feeders in their yard, which in bear country invites trouble.
 
 Both black bears and grizzlies raid bird feeders. FWP says unsecured food attractants are the most common cause of human-bear conflicts, which often end with the bear being killed. An Alaska Fish and Game spokesperson summed it up for Audubon: in bear country, there's really no safe way to feed birds without attracting bears.
 
 If you feed at all, do it only in winter, bring feeders in by April 1, and keep bird seed stored indoors. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Montana feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: chickadees, nuthatches, finches; redpolls, grosbeaks, waxwings | Feed; suet and heated water |
-| Mar | Bears leave dens and move to valley bottoms | Take feeders down by April 1, earlier is better |
-| Apr–Oct | Hummingbirds, grosbeaks, buntings; peak bear activity late summer | Flowers, birdbaths, nest boxes |
-| Nov | Bears den; winter finches arrive | Put feeders back up once bears are denned |
+::season Dec–Feb ¦ Peak season: chickadees, nuthatches, finches; redpolls, grosbeaks, waxwings ¦ Feed; suet and heated water
+::season Mar ¦ Bears leave dens and move to valley bottoms ¦ Take feeders down by April 1, earlier is better
+::season Apr–Oct ¦ Hummingbirds, grosbeaks, buntings; peak bear activity late summer ¦ Flowers, birdbaths, nest boxes
+::season Nov ¦ Bears den; winter finches arrive ¦ Put feeders back up once bears are denned
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Montana are actually seeing right now. [eBird's Montana page](https://ebird.org/region/US-MT) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Montana are reporting right now.
+
+::box chip-links
+- [eBird: recent Montana sightings](https://ebird.org/region/US-MT)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Idaho](/states/idaho/), [Wyoming](/states/wyoming/), [South Dakota](/states/south-dakota/), [North Dakota](/states/north-dakota/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/) and [Saskatchewan](/provinces/saskatchewan/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Idaho](/states/idaho/)
+- [Wyoming](/states/wyoming/)
+- [South Dakota](/states/south-dakota/)
+- [North Dakota](/states/north-dakota/)
+- [Alberta](/provinces/alberta/)
+- [British Columbia](/provinces/british-columbia/)
+- [Saskatchewan](/provinces/saskatchewan/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

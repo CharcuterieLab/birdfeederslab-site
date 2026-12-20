@@ -17,53 +17,50 @@ Wisconsin winters are long and cold, which makes feeders busy from November to A
 
 These birds live in Wisconsin all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers, especially up north |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Common in the south; scarcer up north |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Southern and central Wisconsin |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Southern Wisconsin |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers, especially up north
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Common in the south; scarcer up north
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Southern and central Wisconsin
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southern Wisconsin
 
 ## Winter visitors
 
 Winter is the main event, especially in irruption years when northern finches move south.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide in winter |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years; more up north |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | North woods in irruption years |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | More common up north |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide in winter
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years; more up north
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ North woods in irruption years
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ More common up north
 
 ## Spring and summer birds
 
 Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American robin, eats worms, insects and fruit.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
-| Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in Wisconsin; visits sunflower feeders |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-| [American robin](/birds/american-robin/) | Mealworms, fruit | The state bird |
-
-## Where you live in Wisconsin matters
-
-- **Southern Wisconsin (Milwaukee, Madison, Green Bay):** cardinals, tufted titmice, red-bellied woodpeckers and the occasional Carolina wren. Many southern counties are under CWD deer feeding bans.
-- **Central Wisconsin:** a mix of southern and northern birds, with big winter flocks of juncos and tree sparrows.
-- **The north woods:** red-breasted nuthatches, purple finches, evening and pine grosbeaks and redpolls in irruption years, fewer cardinals, and black bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in Wisconsin; visits sunflower feeders
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ mealworms, fruit ¦ The state bird
 
 ## What to feed in Wisconsin
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 11 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 6 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March.
@@ -72,30 +69,56 @@ Summer brings orioles, grosbeaks and hummingbirds. The state bird, the American 
 - **[White millet](/foods/white-proso-millet/)** on a raised tray, not the ground, for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
-> **Plan your feeders:** open the [Seed Finder with Wisconsin's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,cardinal,bluejay,goldfinch,junco,treesparrow,siskin) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Wisconsin's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Wisconsin Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,cardinal,bluejay,goldfinch,junco,treesparrow,siskin)
+::endbox
+
+## Where you live in Wisconsin matters
+
+::box tiles
+- **Southern Wisconsin (Milwaukee, Madison, Green Bay):** cardinals, tufted titmice, red-bellied woodpeckers and the occasional Carolina wren. Many southern counties are under CWD deer feeding bans.
+- **Central Wisconsin:** a mix of southern and northern birds, with big winter flocks of juncos and tree sparrows.
+- **The north woods:** red-breasted nuthatches, purple finches, evening and pine grosbeaks and redpolls in irruption years, fewer cardinals, and black bears.
+::endbox
 
 ## When to take down bird feeders in Wisconsin
 
+::box tiles
 **Deer feeding bans.** Wisconsin law requires the DNR to ban baiting and feeding deer in any county with a CWD-positive deer, and in counties within 10 miles of one. Bird feeders are still allowed, but under the DNR's rules, if deer, bears or elk are using a bird feeder, it must be enclosed or raised higher so they can't get at it. Seed on the ground is what draws deer, so use hanging feeders and raised trays and check your county's status on the DNR website.
 
 **Bears.** Black bears live across northern and central Wisconsin. If a bear visits your feeder, take it down and clean up spilled seed for a few weeks so the bear moves on. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Wisconsin feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, tree sparrows, finches; irruptions up north | Keep feeders full; suet and water |
-| Mar–Apr | Bears leave dens up north; first migrants | Up north, take feeders down or raise them out of reach |
-| May–Aug | Orioles, grosbeaks, hummingbirds, nesting birds | Oranges, jelly and nectar where bears aren't a problem |
-| Sep–Nov | Juncos and sparrows return; watch for irruptive finches | Restart feeding; keep seed off the ground in deer-ban counties |
+::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches; irruptions up north ¦ Keep feeders full; suet and water
+::season Mar–Apr ¦ Bears leave dens up north; first migrants ¦ Up north, take feeders down or raise them out of reach
+::season May–Aug ¦ Orioles, grosbeaks, hummingbirds, nesting birds ¦ Oranges, jelly and nectar where bears aren't a problem
+::season Sep–Nov ¦ Juncos and sparrows return; watch for irruptive finches ¦ Restart feeding; keep seed off the ground in deer-ban counties
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Wisconsin are actually seeing right now. [eBird's Wisconsin page](https://ebird.org/region/US-WI) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Wisconsin are reporting right now.
+
+::box chip-links
+- [eBird: recent Wisconsin sightings](https://ebird.org/region/US-WI)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Iowa](/states/iowa/) and [Illinois](/states/illinois/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Michigan](/states/michigan/)
+- [Minnesota](/states/minnesota/)
+- [Iowa](/states/iowa/)
+- [Illinois](/states/illinois/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

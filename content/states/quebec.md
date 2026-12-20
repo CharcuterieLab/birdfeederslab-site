@@ -18,51 +18,48 @@ Quebec feeders are a winter institution, with chickadees (mésange à tête noir
 
 These birds live in southern Quebec all year and visit feeders in most of the settled parts of the province.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Province-wide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southern Quebec |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Southern Quebec |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Southern Quebec |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Montreal and the south; spreading |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Southern Quebec |
-| [Pileated woodpecker](/birds/pileated-woodpecker/) | [Suet](/foods/suet/) | Wooded yards |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Province-wide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southern Quebec
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southern Quebec
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Montreal and the south; spreading
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
+::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
 ## Winter visitors
 
 Winter is the main feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Migration and mild winters |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Farmland |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters |
-| Canada jay | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Boreal forest |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Migration and mild winters
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farmland
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird  ¦  ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Boreal forest
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and orioles. Where bears are active, use flowers, water and nest boxes.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
-| Baltimore oriole | Orange halves, grape jelly | Southern Quebec |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Southern Quebec |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Forests and towns |
-
-## Where you live in Quebec matters
-
-- **Montreal and the St. Lawrence Lowlands:** cardinals, house finches and the most variety; few bears in the city.
-- **Eastern Townships, Laurentians and Outaouais:** classic mixed-forest feeders and many bears.
-- **Quebec City, Saguenay, Bas-Saint-Laurent and the Gaspé:** boreal birds, grosbeaks and redpolls in winter.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Southern Quebec
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Forests and towns
 
 ## What to feed in Quebec
+
+How many of the 21 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 21 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 21 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 21 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 21 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 21 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 21 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper.
 - **[Suet](/foods/suet/)** all winter.
@@ -71,32 +68,61 @@ Summer brings hummingbirds and orioles. Where bears are active, use flowers, wat
 - **[Peanuts](/foods/peanuts/)** for chickadees, nuthatches and jays.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
-> **Plan your feeders:** open the [Seed Finder with Quebec's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,grosbeak) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Quebec's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Quebec Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,grosbeak)
+::endbox
+
+## Where you live in Quebec matters
+
+::box tiles
+- **Montreal and the St. Lawrence Lowlands:** cardinals, house finches and the most variety; few bears in the city.
+- **Eastern Townships, Laurentians and Outaouais:** classic mixed-forest feeders and many bears.
+- **Quebec City, Saguenay, Bas-Saint-Laurent and the Gaspé:** boreal birds, grosbeaks and redpolls in winter.
+::endbox
 
 ## When to take down bird feeders in Quebec
 
+::box tiles
 Quebec's wildlife ministry tells residents never to feed a bear, intentionally or not, and names bird feeders and pet food as things that attract bears. Its brochure on living with black bears asks people to **remove bird feeders during the periods when bears are likely to be around**, and says it's the owner's responsibility to remove attractants from their property.
 
 A 2015 ministry study of nuisance bear reports found bird feeders were behind about 12% of them, after garbage and food smells and fruit trees.
 
 In practice, that means feeding from about December through March in bear country, then putting feeders and seed away when bears wake in spring. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Quebec feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: chickadees, nuthatches, jays; grosbeaks and redpolls | Feed; suet and heated water |
-| Apr | Bears leave dens | Remove feeders in bear country |
-| May–Oct | Hummingbirds, orioles, grosbeaks | Flowers, water and nest boxes |
-| Nov | Bears den; juncos pass through | Put feeders back once bears are denned |
+::season Dec–Mar ¦ Peak season: chickadees, nuthatches, jays; grosbeaks and redpolls ¦ Feed; suet and heated water
+::season Apr ¦ Bears leave dens ¦ Remove feeders in bear country
+::season May–Oct ¦ Hummingbirds, orioles, grosbeaks ¦ Flowers, water and nest boxes
+::season Nov ¦ Bears den; juncos pass through ¦ Put feeders back once bears are denned
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Quebec are actually seeing right now. [eBird's Quebec page](https://ebird.org/region/CA-QC) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Quebec are reporting right now.
+
+::box chip-links
+- [eBird: recent Quebec sightings](https://ebird.org/region/CA-QC)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Ontario](/provinces/ontario/), [New Brunswick](/provinces/new-brunswick/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [New York](/states/new-york/), [Vermont](/states/vermont/), [New Hampshire](/states/new-hampshire/) and [Maine](/states/maine/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Ontario](/provinces/ontario/)
+- [New Brunswick](/provinces/new-brunswick/)
+- [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/)
+- [New York](/states/new-york/)
+- [Vermont](/states/vermont/)
+- [New Hampshire](/states/new-hampshire/)
+- [Maine](/states/maine/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

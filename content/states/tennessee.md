@@ -17,53 +17,50 @@ Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but
 
 These birds live in Tennessee all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | The state bird; rarely eats seed |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## Winter visitors
 
 Juncos and sparrows arrive in late fall and stay until spring.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter; all year in the high Smokies |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/) | Winter flocks |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Yellow-bellied sapsucker](/birds/yellow-bellied-sapsucker/) | [Suet](/foods/suet/) | Winter visitor |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter; all year in the high Smokies
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Winter flocks
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird yellow-bellied-sapsucker ¦ /birds/yellow-bellied-sapsucker/ ¦ Yellow-bellied sapsucker ¦ [suet](/foods/suet/) ¦ Winter visitor
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, buntings and orioles.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Common in summer |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants in spring; nests in the high mountains |
-| Baltimore oriole | Orange halves, grape jelly | Mostly in migration |
-
-## Where you live in Tennessee matters
-
-- **East Tennessee (Knoxville, Chattanooga, the Tri-Cities and the Smokies):** the most bears. TWRA has asked residents of neighborhoods where bears are seen, even in North Knoxville, to take feeders down. Juncos live all year at high elevations.
-- **Middle Tennessee (Nashville and the Cumberland Plateau):** the classic Southern mix; bears are less common but do show up on the Plateau.
-- **West Tennessee (Memphis and the Delta):** cardinals, Carolina wrens and big winter flocks of sparrows and blackbirds in farm country.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About April to October
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Common in summer
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants in spring; nests in the high mountains
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Mostly in migration
 
 ## What to feed in Tennessee
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Tennessee feeder bird.
 - **[Suet](/foods/suet/)** from December to March; no-melt suet if you offer it in warm weather.
@@ -72,10 +69,23 @@ Summer brings hummingbirds, buntings and orioles.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 - **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and mockingbirds.
 
-> **Plan your feeders:** open the [Seed Finder with Tennessee's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Tennessee's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Tennessee Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+## Where you live in Tennessee matters
+
+::box tiles
+- **East Tennessee (Knoxville, Chattanooga, the Tri-Cities and the Smokies):** the most bears. TWRA has asked residents of neighborhoods where bears are seen, even in North Knoxville, to take feeders down. Juncos live all year at high elevations.
+- **Middle Tennessee (Nashville and the Cumberland Plateau):** the classic Southern mix; bears are less common but do show up on the Plateau.
+- **West Tennessee (Memphis and the Delta):** cardinals, Carolina wrens and big winter flocks of sparrows and blackbirds in farm country.
+::endbox
 
 ## When to take down bird feeders in Tennessee
 
+::box tiles
 TWRA is a founding member of BearWise, and its advice for bear country is to remove bird feeders where bears are active. Bears are regularly seen in East Tennessee and less common in the middle and west of the state.
 
 TWRA's black bear biologist has explained that bears coming out of their dens in spring look for easy, high-calorie meals, and that garbage, bird seed and pet food left outside are what they usually find. When a bear turns up in a neighborhood, TWRA asks residents to take feeders down for at least a couple of weeks so the bear moves on.
@@ -87,23 +97,40 @@ If you live in East Tennessee:
 - Bring hummingbird feeders in at night, or skip them where bears are active.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Tennessee feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, goldfinches | Keep feeders full; suet and water |
-| Mar–May | Hummingbirds and buntings return; bears active in the east | Take seed feeders down in bear country; put up nectar elsewhere |
-| Jun–Aug | Nesting season | Water, plants, nest boxes |
-| Sep–Nov | Fall migration; winter birds return | Restart winter feeding once bears den |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches ¦ Keep feeders full; suet and water
+::season Mar–May ¦ Hummingbirds and buntings return; bears active in the east ¦ Take seed feeders down in bear country; put up nectar elsewhere
+::season Jun–Aug ¦ Nesting season ¦ Water, plants, nest boxes
+::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding once bears den
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Tennessee are actually seeing right now. [eBird's Tennessee page](https://ebird.org/region/US-TN) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Tennessee are reporting right now.
+
+::box chip-links
+- [eBird: recent Tennessee sightings](https://ebird.org/region/US-TN)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Kentucky](/states/kentucky/), [Virginia](/states/virginia/), [North Carolina](/states/north-carolina/), [Georgia](/states/georgia/), [Alabama](/states/alabama/), [Mississippi](/states/mississippi/), [Arkansas](/states/arkansas/) and [Missouri](/states/missouri/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Kentucky](/states/kentucky/)
+- [Virginia](/states/virginia/)
+- [North Carolina](/states/north-carolina/)
+- [Georgia](/states/georgia/)
+- [Alabama](/states/alabama/)
+- [Mississippi](/states/mississippi/)
+- [Arkansas](/states/arkansas/)
+- [Missouri](/states/missouri/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

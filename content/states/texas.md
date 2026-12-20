@@ -17,53 +17,49 @@ Texas is big enough to hold several different feeder worlds. A yard in Tyler get
 
 A Texas Parks and Wildlife ornithologist ranked these as the most abundant birds at Texas seed feeders. Most live here all year.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The top feeder bird in Texas |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | The only chickadee in nearly all of Texas |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Long common in the west; a newer arrival in the east |
-| [White-winged dove](/birds/white-winged-dove/) | [Black oil sunflower](/foods/black-oil-sunflower/), [white millet](/foods/white-proso-millet/) | Can take over feeders in South and Central Texas |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Comes in small groups |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Also takes small seeds and insects |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Feeds on the ground |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/), [suet](/foods/suet/) | Tufted in the east; black-crested in Central and South Texas |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | The most common woodpecker east of I-35 |
-| [House sparrow](/birds/house-sparrow/) | [White millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) | Not native; first recorded at Galveston in 1867 |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The top feeder bird in Texas
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ The only chickadee in nearly all of Texas
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Long common in the west; a newer arrival in the east
+::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [black oil sunflower](/foods/black-oil-sunflower/), [white millet](/foods/white-proso-millet/) ¦ Can take over feeders in South and Central Texas
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Comes in small groups
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Also takes small seeds and insects
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Feeds on the ground
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Tufted in the east; black-crested in Central and South Texas
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ The most common woodpecker east of I-35
+::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ Not native; first recorded at Galveston in 1867
 
 ## Winter visitors
 
 Cooler months bring the biggest variety. Finches and sparrows arrive from the north, and goldfinches can be the busiest bird at a nyjer feeder from late fall into spring.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly a winter visitor; nests only in a few spots |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irregular; some winters bring big flocks |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly in the north and west |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Feeds under feeders, often in small flocks |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common winter flocks in the east and central parts |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Comes to suet and peanut butter |
-| [American robin](/birds/american-robin/) | Fruit, mealworms | Flocks roam for berries; rarely eats seed |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly a winter visitor; nests only in a few spots
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irregular; some winters bring big flocks
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly in the north and west
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds under feeders, often in small flocks
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks in the east and central parts
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Comes to suet and peanut butter
+::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, mealworms ¦ Flocks roam for berries; rarely eats seed
 
 ## Spring and summer birds
 
 Spring migration through Texas is famous, and summer brings colorful birds that sunflower alone won't reach.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | The usual hummingbird in the east |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | The usual hummingbird in the west |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Breeds across much of Texas; loves white millet |
-| Indigo bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | East and central parts in summer |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | The state bird; rarely eats seed |
-
-## Where you live in Texas matters
-
-- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, red-bellied woodpecker, brown-headed nuthatch in the pines and ruby-throated hummingbirds in summer.
-- **Central Texas and the Hill Country:** the black-crested titmouse replaces the tufted titmouse, golden-fronted woodpeckers appear, white-winged doves crowd feeders and lesser goldfinches join the American goldfinches. Black-chinned hummingbirds take over from ruby-throats.
-- **West Texas and the Panhandle:** western birds take over: house finches, white-crowned sparrows, juncos and the occasional Cassin's finch. Blue jays and Carolina wrens thin out.
-- **Rio Grande Valley:** a different world. Green jays, great kiskadees, plain chachalacas and Altamira orioles visit feeders here and almost nowhere else in the US. Oranges and suet bring them in.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The usual hummingbird in the east
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The usual hummingbird in the west
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Breeds across much of Texas; loves white millet
+::bird  ¦  ¦ Indigo bunting ¦ [white millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) ¦ East and central parts in summer
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 
 ## What to feed in Texas
+
+How many of the 22 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 22 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 8 ¦ 22 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 22 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 5 ¦ 22 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 22 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 4 ¦ 22 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube is the one food that works everywhere in Texas.
 - **[Safflower](/foods/safflower/)** keeps cardinals and chickadees coming when white-winged doves, grackles or house sparrows take over.
@@ -72,32 +68,59 @@ Spring migration through Texas is famous, and summer brings colorful birds that 
 - **[Suet](/foods/suet/)** in winter only in most of the state; use [no-melt suet](/foods/no-melt-suet/) if you offer it in warm weather.
 - **Water** matters more than food in a Texas summer. A shallow [birdbath](/start/water-for-birds/) in the shade can draw more birds than a feeder.
 
-> **Plan your feeders:** open the [Seed Finder with Texas's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,housefinch,goldfinch,bluejay,dove,redbellied) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Texas's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Texas Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,housefinch,goldfinch,bluejay,dove,redbellied)
+::endbox
+
+## Where you live in Texas matters
+
+::box tiles
+- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, red-bellied woodpecker, brown-headed nuthatch in the pines and ruby-throated hummingbirds in summer.
+- **Central Texas and the Hill Country:** the black-crested titmouse replaces the tufted titmouse, golden-fronted woodpeckers appear, white-winged doves crowd feeders and lesser goldfinches join the American goldfinches. Black-chinned hummingbirds take over from ruby-throats.
+- **West Texas and the Panhandle:** western birds take over: house finches, white-crowned sparrows, juncos and the occasional Cassin's finch. Blue jays and Carolina wrens thin out.
+- **Rio Grande Valley:** a different world. Green jays, great kiskadees, plain chachalacas and Altamira orioles visit feeders here and almost nowhere else in the US. Oranges and suet bring them in.
+::endbox
 
 ## Texas tips: heat, doves and water
 
+::box tiles
 Two things make feeding birds in Texas different from most states.
 
 **White-winged doves.** Texas Parks and Wildlife notes that these doves now take over feeders in South and Central Texas. If they crowd out smaller birds, switch to tube feeders with short perches, add a weight-activated feeder, or offer [safflower](/foods/safflower/), which doves eat less of than sunflower. Scatter a little millet away from the main feeders to keep them busy.
 
 **Heat.** Seed and suet spoil quickly in humid summer heat. Fill feeders with a few days' seed at a time, [store seed](/foods/how-to-store-bird-seed/) somewhere cool and dry, and [clean feeders](/start/how-to-clean-a-bird-feeder/) every week or two. Change sugar water every two days when it's above 90°F.
+::endbox
 
 ## A year at Texas feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak variety: goldfinches, siskins, sparrows, juncos (north and west) | Keep nyjer and suet full; add water |
-| Mar–May | Huge spring migration; hummingbirds and painted buntings return | Put up sugar water by early March in the south; add millet for buntings |
-| Jun–Aug | Fewer seed eaters; nesting cardinals, wrens, buntings | Small seed amounts, fresh water, shade |
-| Sep–Nov | Fall migration; hummingbirds peak in September | Keep sugar water up; restart suet when nights cool |
+::season Dec–Feb ¦ Peak variety: goldfinches, siskins, sparrows, juncos (north and west) ¦ Keep nyjer and suet full; add water
+::season Mar–May ¦ Huge spring migration; hummingbirds and painted buntings return ¦ Put up sugar water by early March in the south; add millet for buntings
+::season Jun–Aug ¦ Fewer seed eaters; nesting cardinals, wrens, buntings ¦ Small seed amounts, fresh water, shade
+::season Sep–Nov ¦ Fall migration; hummingbirds peak in September ¦ Keep sugar water up; restart suet when nights cool
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Texas are actually seeing right now. [eBird's Texas page](https://ebird.org/region/US-TX) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Texas are reporting right now.
+
+::box chip-links
+- [eBird: recent Texas sightings](https://ebird.org/region/US-TX)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Arkansas](/states/arkansas/) and [Louisiana](/states/louisiana/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [New Mexico](/states/new-mexico/)
+- [Oklahoma](/states/oklahoma/)
+- [Arkansas](/states/arkansas/)
+- [Louisiana](/states/louisiana/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

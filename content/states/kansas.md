@@ -17,54 +17,51 @@ Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardina
 
 These birds live in Kansas all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Most of the state |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southeast Kansas |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Eastern and central Kansas |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Very common in towns |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Eastern Kansas |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Most of the state
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southeast Kansas
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Eastern and central Kansas
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Eastern Kansas
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 
 ## Winter visitors
 
 Winter is peak season. Sparrows and juncos arrive from the north in October and November.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| Harris's sparrow | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | A signature Kansas winter bird |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide in winter |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Central and western Kansas |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irruptive |
-| Spotted towhee | [White millet](/foods/white-proso-millet/) | Brushy areas |
+::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ A signature Kansas winter bird
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide in winter
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Central and western Kansas
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irruptive
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Brushy areas
 
 ## Spring and summer birds
 
 Summer brings orioles, buntings and, in the east, hummingbirds.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern Kansas |
-| Baltimore oriole | Orange halves, grape jelly | Eastern Kansas |
-| Bullock's oriole | Orange halves, sugar water | Western Kansas |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | South-central Kansas in summer |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Eastern Kansas |
-
-## Where you live in Kansas matters
-
-- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, red-bellied woodpeckers, Baltimore orioles and ruby-throated hummingbirds.
-- **Central Kansas (Wichita, Salina):** a mix of eastern and western birds; big winter flocks of Harris's sparrows and juncos.
-- **Western Kansas:** prairie and high-plains birds, Bullock's orioles, white-crowned sparrows and fewer woodland species.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern Kansas
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern Kansas
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western Kansas
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ South-central Kansas in summer
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Eastern Kansas
 
 ## What to feed in Kansas
+
+How many of the 24 birds on this page eat each food:
+
+::bar [White millet](/foods/white-proso-millet/) ¦ 9 ¦ 24 ¦ birds
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 24 ¦ birds
 
 Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk works for a wide variety of birds, and you can add a mix of cracked corn, sunflower, millet and thistle (nyjer). Avoid milo unless you want to attract house sparrows.
 
@@ -74,33 +71,59 @@ Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk wo
 - **[Nyjer](/foods/nyjer/)** for goldfinches.
 - **Water.** K-State Extension notes that food is the resource birds lack most in winter, but water in a drought-prone state brings them in too.
 
-> **Plan your feeders:** open the [Seed Finder with Kansas's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Kansas's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Kansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+::endbox
+
+## Where you live in Kansas matters
+
+::box tiles
+- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, red-bellied woodpeckers, Baltimore orioles and ruby-throated hummingbirds.
+- **Central Kansas (Wichita, Salina):** a mix of eastern and western birds; big winter flocks of Harris's sparrows and juncos.
+- **Western Kansas:** prairie and high-plains birds, Bullock's orioles, white-crowned sparrows and fewer woodland species.
+::endbox
 
 ## Kansas tips: wind, cold and fillers
 
+::box tiles
 Kansas has no bear rules for bird feeders, so you can feed whenever you like. A few local tips:
 
 - **Skip milo-heavy mixes.** KDWP says milo mostly draws house sparrows.
 - **Shelter from the wind.** Place feeders near a windbreak, hedge or evergreen so birds can feed out of the wind.
 - **Plan for ice storms.** Fill feeders before storms and knock ice off perches.
 - **Keep seed dry.** Covered feeders keep sleet and snow out. See [moldy bird seed](/problems/moldy-bird-seed/).
+::endbox
 
 ## A year at Kansas feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: Harris's sparrows, juncos, tree sparrows, cardinals | Feed before storms; suet and water |
-| Mar–May | Winter sparrows leave; orioles and hummingbirds arrive | Add oranges, jelly and nectar in the east |
-| Jun–Aug | Nesting season; painted buntings in the south | Water and millet |
-| Sep–Nov | Winter sparrows return | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: Harris's sparrows, juncos, tree sparrows, cardinals ¦ Feed before storms; suet and water
+::season Mar–May ¦ Winter sparrows leave; orioles and hummingbirds arrive ¦ Add oranges, jelly and nectar in the east
+::season Jun–Aug ¦ Nesting season; painted buntings in the south ¦ Water and millet
+::season Sep–Nov ¦ Winter sparrows return ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Kansas are actually seeing right now. [eBird's Kansas page](https://ebird.org/region/US-KS) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Kansas are reporting right now.
+
+::box chip-links
+- [eBird: recent Kansas sightings](https://ebird.org/region/US-KS)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Nebraska](/states/nebraska/), [Missouri](/states/missouri/), [Oklahoma](/states/oklahoma/) and [Colorado](/states/colorado/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Nebraska](/states/nebraska/)
+- [Missouri](/states/missouri/)
+- [Oklahoma](/states/oklahoma/)
+- [Colorado](/states/colorado/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

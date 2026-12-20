@@ -17,56 +17,52 @@ Colorado feeders change with elevation. On the plains and the Front Range you ge
 
 These birds live in Colorado all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | The most common feeder bird in many towns |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Front Range and lower elevations |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; on the plains in winter |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Red-shafted form; loves suet |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Front Range and plains |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Foothills and mountains |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Front Range and western valleys |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year at lower elevations |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/) | Ground feeder |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Now common in towns |
-| Spotted towhee | [White millet](/foods/white-proso-millet/) | Shrubby yards |
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ The most common feeder bird in many towns
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Front Range and lower elevations
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; on the plains in winter
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Red-shafted form; loves suet
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Front Range and plains
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and mountains
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Front Range and western valleys
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year at lower elevations
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Ground feeder
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Now common in towns
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
 
 ## Winter visitors
 
 Winter is the main feeding season on the Front Range, and mountain birds move down to lower elevations.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Several color forms; very common |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive; big flocks some winters |
-| Rosy-finches | [Black oil sunflower](/foods/black-oil-sunflower/), [sunflower hearts](/foods/sunflower-hearts/) | Some mountain towns in winter |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains, irregular |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/) | Migrants on the plains |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Several color forms; very common
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive; big flocks some winters
+::bird  ¦  ¦ Rosy-finches ¦ [black oil sunflower](/foods/black-oil-sunflower/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Some mountain towns in winter
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains, irregular
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Migrants on the plains
 
 ## Spring and summer birds
 
 Summer hummingbirds are the stars, but CPW asks bear-country residents to attract them with flowers rather than feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Broad-tailed hummingbird | Sugar water, flowers | The common summer hummingbird; listen for its wing trill |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water, flowers | Passes through in July and August |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Foothills in summer |
-| Lazuli bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | Shrubby foothills |
-| Bullock's oriole | Orange halves, sugar water | Plains and river towns |
-
-## Where you live in Colorado matters
-
-- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, black-capped chickadees and big winter junco flocks. Bears regularly come into foothill neighborhoods.
-- **Eastern plains:** prairie birds, blue jays, goldfinches and wintering sparrows; few bears.
-- **Mountains and mountain towns:** Steller's jays, mountain chickadees, pygmy nuthatches, Cassin's finches and, in some towns, winter rosy-finch flocks. Prime bear country.
-- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, white-crowned sparrows and lesser goldfinches.
+::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ The common summer hummingbird; listen for its wing trill
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Passes through in July and August
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills in summer
+::bird  ¦  ¦ Lazuli bunting ¦ [white millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) ¦ Shrubby foothills
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Plains and river towns
 
 ## What to feed in Colorado
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 11 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 25 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 25 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches, finches and jays.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins.
@@ -75,10 +71,24 @@ Summer hummingbirds are the stars, but CPW asks bear-country residents to attrac
 - **[Peanuts](/foods/peanuts/)** for jays and magpies.
 - **Water and flowers** in summer instead of feeders, especially in bear country.
 
-> **Plan your feeders:** open the [Seed Finder with Colorado's common feeder birds already picked](/seed-finder/?birds=housefinch,chickadee,nuthatch,downy,bluejay,goldfinch,junco,siskin) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Colorado's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Colorado Seed Finder](/seed-finder/?birds=housefinch,chickadee,nuthatch,downy,bluejay,goldfinch,junco,siskin)
+::endbox
+
+## Where you live in Colorado matters
+
+::box tiles
+- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, black-capped chickadees and big winter junco flocks. Bears regularly come into foothill neighborhoods.
+- **Eastern plains:** prairie birds, blue jays, goldfinches and wintering sparrows; few bears.
+- **Mountains and mountain towns:** Steller's jays, mountain chickadees, pygmy nuthatches, Cassin's finches and, in some towns, winter rosy-finch flocks. Prime bear country.
+- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, white-crowned sparrows and lesser goldfinches.
+::endbox
 
 ## When to take down bird feeders in Colorado
 
+::box tiles
 CPW's advice is direct: bird feeders are a major source of bear conflicts, so **do not hang bird feeders from April 15 to November 15**. CPW notes that most Colorado bears are active from mid-March through early November and recommends not feeding birds during that time.
 
 If you do feed in bear country:
@@ -89,23 +99,39 @@ If you do feed in bear country:
 - Hang them where deer can't reach. CPW says bird seed can cause digestive disease in deer.
 
 Some towns, such as Aspen, have their own feeder rules, so check locally. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Colorado feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Nov 15–Mar | Peak season: juncos, chickadees, nuthatches, finches; rosy-finches in some mountain towns | Feed freely; suet and heated water |
-| Mar–Apr | Bears wake up from mid-March | Take feeders down by April 15 |
-| Apr–Sep | Broad-tailed hummingbirds, grosbeaks, buntings and orioles | Flowers, water and nest boxes; no feeders in bear country |
-| Oct–Nov | Juncos return; bears feeding heavily before denning | Wait until November 15 to put feeders back |
+::season Nov 15–Mar ¦ Peak season: juncos, chickadees, nuthatches, finches; rosy-finches in some mountain towns ¦ Feed freely; suet and heated water
+::season Mar–Apr ¦ Bears wake up from mid-March ¦ Take feeders down by April 15
+::season Apr–Sep ¦ Broad-tailed hummingbirds, grosbeaks, buntings and orioles ¦ Flowers, water and nest boxes; no feeders in bear country
+::season Oct–Nov ¦ Juncos return; bears feeding heavily before denning ¦ Wait until November 15 to put feeders back
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Colorado are actually seeing right now. [eBird's Colorado page](https://ebird.org/region/US-CO) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Colorado are reporting right now.
+
+::box chip-links
+- [eBird: recent Colorado sightings](https://ebird.org/region/US-CO)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Wyoming](/states/wyoming/), [Nebraska](/states/nebraska/), [Kansas](/states/kansas/), [Oklahoma](/states/oklahoma/), [New Mexico](/states/new-mexico/), [Arizona](/states/arizona/) and [Utah](/states/utah/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Wyoming](/states/wyoming/)
+- [Nebraska](/states/nebraska/)
+- [Kansas](/states/kansas/)
+- [Oklahoma](/states/oklahoma/)
+- [New Mexico](/states/new-mexico/)
+- [Arizona](/states/arizona/)
+- [Utah](/states/utah/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

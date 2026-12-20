@@ -17,52 +17,49 @@ North Dakota winters are among the hardest in the lower 48, which is exactly why
 
 These birds live in North Dakota all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly spring to fall; some winter |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Eastern North Dakota; spreading west |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Towns |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Western North Dakota |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly spring to fall; some winter
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Eastern North Dakota; spreading west
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Western North Dakota
 
 ## Winter visitors
 
 Winter is when North Dakota feeders shine, especially in irruption years.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Often the most numerous winter finch |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly migration and early winter |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Migration and mild winters |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Some winters |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Bohemian waxwing | Fruit | Flocks in towns with mountain-ash and crabapples |
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often the most numerous winter finch
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly migration and early winter
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Migration and mild winters
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Some winters
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Flocks in towns with mountain-ash and crabapples
 
 ## Spring and summer birds
 
 Summer brings orioles and grosbeaks; hummingbirds mostly pass through.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Mostly migrants; some nest in the east |
-| Baltimore oriole | Orange halves, grape jelly | Eastern North Dakota |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Eastern North Dakota |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-
-## Where you live in North Dakota matters
-
-- **The Red River Valley (Fargo, Grand Forks):** cardinals, blue jays and woodland birds along the river; the most variety.
-- **Central North Dakota (Bismarck, Minot):** prairie towns with big winter redpoll and waxwing flocks.
-- **Western North Dakota and the Badlands:** magpies, western birds and fewer trees, so a windbreak near feeders matters.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mostly migrants; some nest in the east
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern North Dakota
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern North Dakota
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 
 ## What to feed in North Dakota
+
+How many of the 22 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 22 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 22 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 22 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 22 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 22 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 22 ¦ birds
 
 NDSU Extension's advice: make a commitment to feed all winter, or don't feed at all, because birds are especially vulnerable in late winter when natural food runs lowest.
 
@@ -73,33 +70,60 @@ NDSU Extension's advice: make a commitment to feed all winter, or don't feed at 
 - **Weight-sensitive feeders** can keep squirrels and blackbirds off, NDSU notes.
 - **Water.** A thermostat-controlled heater keeps a birdbath open all winter.
 
-> **Plan your feeders:** open the [Seed Finder with North Dakota's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,goldfinch,junco,siskin) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has North Dakota's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the North Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,goldfinch,junco,siskin)
+::endbox
+
+## Where you live in North Dakota matters
+
+::box tiles
+- **The Red River Valley (Fargo, Grand Forks):** cardinals, blue jays and woodland birds along the river; the most variety.
+- **Central North Dakota (Bismarck, Minot):** prairie towns with big winter redpoll and waxwing flocks.
+- **Western North Dakota and the Badlands:** magpies, western birds and fewer trees, so a windbreak near feeders matters.
+::endbox
 
 ## North Dakota tips: commit to the whole winter
 
+::box tiles
 North Dakota has no bear rules for bird feeders. Local tips:
 
 - **Don't quit in February.** NDSU Extension says birds are most vulnerable to hunger in late winter.
 - **Plant for birds.** NDSU recommends trees and shrubs such as mountain-ash and crabapples, which feed Bohemian waxwings and grosbeaks.
 - **Build your own.** North Dakota Game and Fish publishes plans for songbird feeders and nest boxes.
 - **Count your birds.** See [how to join Project FeederWatch](/seasons/project-feederwatch/).
+::endbox
 
 ## A year at North Dakota feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Nov–Mar | Feeding season: chickadees, nuthatches, woodpeckers; redpolls, grosbeaks, waxwings | Feed all winter; suet and heated water |
-| Apr–May | Spring migration; juncos and sparrows pass through | Keep feeding into spring; add oranges for orioles in May |
-| Jun–Aug | Nesting season | Water and native plants |
-| Sep–Oct | Fall migration | Start feeders before the first hard cold |
+::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, woodpeckers; redpolls, grosbeaks, waxwings ¦ Feed all winter; suet and heated water
+::season Apr–May ¦ Spring migration; juncos and sparrows pass through ¦ Keep feeding into spring; add oranges for orioles in May
+::season Jun–Aug ¦ Nesting season ¦ Water and native plants
+::season Sep–Oct ¦ Fall migration ¦ Start feeders before the first hard cold
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in North Dakota are actually seeing right now. [eBird's North Dakota page](https://ebird.org/region/US-ND) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in North Dakota are reporting right now.
+
+::box chip-links
+- [eBird: recent North Dakota sightings](https://ebird.org/region/US-ND)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Minnesota](/states/minnesota/), [South Dakota](/states/south-dakota/), [Montana](/states/montana/), [Manitoba](/provinces/manitoba/) and [Saskatchewan](/provinces/saskatchewan/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Minnesota](/states/minnesota/)
+- [South Dakota](/states/south-dakota/)
+- [Montana](/states/montana/)
+- [Manitoba](/provinces/manitoba/)
+- [Saskatchewan](/provinces/saskatchewan/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

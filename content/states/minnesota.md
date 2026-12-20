@@ -17,53 +17,50 @@ Minnesota is one of the best winter feeder states in the country. Long, cold win
 
 These birds live in Minnesota all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide; often the first bird at a new feeder |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers; more common up north |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Southern and central Minnesota; spreading north |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Southern half; spreading north |
-| [Pileated woodpecker](/birds/pileated-woodpecker/) | [Suet](/foods/suet/) | Wooded yards; comes to suet |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide; often the first bird at a new feeder
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers; more common up north
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Southern and central Minnesota; spreading north
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Southern half; spreading north
+::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards; comes to suet
 
 ## Winter visitors
 
 Winter is the main event. Irruption years can bring hundreds of finches to a single yard.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide; some stay all winter in the south |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide in winter |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years; can be abundant |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | North Shore and the north woods |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | More common up north |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide; some stay all winter in the south
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide in winter
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years; can be abundant
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ North Shore and the north woods
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ More common up north
 
 ## Spring and summer birds
 
 Summer brings orioles, grosbeaks and hummingbirds, but in bear country the DNR suggests flowers and water rather than feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
-| Baltimore oriole | Orange halves, grape jelly | Arrives in early May |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in Minnesota; visits sunflower feeders |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-
-## Where you live in Minnesota matters
-
-- **Twin Cities and southern Minnesota:** cardinals, red-bellied woodpeckers and the occasional tufted titmouse. The DNR's bear biologist says bears are now seen around the outer-ring suburbs, and a small population lives in the bluff country near Rochester.
-- **Central Minnesota:** a mix of southern and northern birds, with bears in the wooded lake country.
-- **The north woods and the North Shore (Duluth, the Arrowhead):** boreal birds, evening and pine grosbeaks, redpolls and Canada jays in winter, fewer cardinals and plenty of bears.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in early May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in Minnesota; visits sunflower feeders
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 
 ## What to feed in Minnesota
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 6 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 4 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March; Minnesota winters keep it firm.
@@ -72,10 +69,23 @@ Summer brings orioles, grosbeaks and hummingbirds, but in bear country the DNR s
 - **[White millet](/foods/white-proso-millet/)** on a raised tray for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)**: open water is scarce all winter.
 
-> **Plan your feeders:** open the [Seed Finder with Minnesota's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,siskin,treesparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Minnesota's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Minnesota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,siskin,treesparrow)
+::endbox
+
+## Where you live in Minnesota matters
+
+::box tiles
+- **Twin Cities and southern Minnesota:** cardinals, red-bellied woodpeckers and the occasional tufted titmouse. The DNR's bear biologist says bears are now seen around the outer-ring suburbs, and a small population lives in the bluff country near Rochester.
+- **Central Minnesota:** a mix of southern and northern birds, with bears in the wooded lake country.
+- **The north woods and the North Shore (Duluth, the Arrowhead):** boreal birds, evening and pine grosbeaks, redpolls and Canada jays in winter, fewer cardinals and plenty of bears.
+::endbox
 
 ## When to take down bird feeders in Minnesota
 
+::box tiles
 The Minnesota DNR's bear project leader sums it up: "Bird feeders can become bear feeders." The DNR's advice:
 
 - **Remove bird feeders in spring.** If bears are a problem, keep them down while bears are active, typically late March to early November (dates vary with natural food).
@@ -83,23 +93,38 @@ The Minnesota DNR's bear project leader sums it up: "Bird feeders can become bea
 - **Once a bear finds a feeder, it will likely return,** so prevention matters most.
 
 The DNR's bear biologist has said they usually start asking people to pull feeders around tax day (mid-April), and to keep them down from about Easter until Thanksgiving. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Minnesota feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years | Keep feeders full; suet and open water |
-| Late Mar–Apr | Bears leave dens | Take feeders down in bear country |
-| May–Aug | Orioles, grosbeaks, hummingbirds, nesting birds | Flowers, water, nest boxes; feeders only where bears aren't a problem |
-| Sep–Nov | Juncos and tree sparrows return; watch for irruptive finches | Restart feeders once bears den, around Thanksgiving |
+::season Dec–Mar ¦ Peak season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years ¦ Keep feeders full; suet and open water
+::season Late Mar–Apr ¦ Bears leave dens ¦ Take feeders down in bear country
+::season May–Aug ¦ Orioles, grosbeaks, hummingbirds, nesting birds ¦ Flowers, water, nest boxes; feeders only where bears aren't a problem
+::season Sep–Nov ¦ Juncos and tree sparrows return; watch for irruptive finches ¦ Restart feeders once bears den, around Thanksgiving
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Minnesota are actually seeing right now. [eBird's Minnesota page](https://ebird.org/region/US-MN) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Minnesota are reporting right now.
+
+::box chip-links
+- [eBird: recent Minnesota sightings](https://ebird.org/region/US-MN)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Wisconsin](/states/wisconsin/), [Iowa](/states/iowa/), [South Dakota](/states/south-dakota/), [North Dakota](/states/north-dakota/), [Ontario](/provinces/ontario/) and [Manitoba](/provinces/manitoba/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Wisconsin](/states/wisconsin/)
+- [Iowa](/states/iowa/)
+- [South Dakota](/states/south-dakota/)
+- [North Dakota](/states/north-dakota/)
+- [Ontario](/provinces/ontario/)
+- [Manitoba](/provinces/manitoba/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

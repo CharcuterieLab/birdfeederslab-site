@@ -71,6 +71,19 @@ function parseFile(file) {
   return { fm, body: m[2].trim() };
 }
 
+// ---------- bird cards (state pages) ----------
+// "::bird slug ¦ /birds/url/ ¦ Name ¦ food, food ¦ note". Thumbnails live at public/images/birds/thumbs/<slug>.webp
+// (320x180, made by states-source/thumbs.py); a bird with no thumbnail gets a drawn placeholder.
+const BIRD_PLACEHOLDER = '<svg viewBox="0 0 64 36" aria-hidden="true"><path d="M20 24c2-7 8-11 15-11 4 0 6 2 8 4l6-1-4 4c0 6-5 10-12 10h-9l-6 3 2-5c-2 0-3-2 0-4z" fill="currentColor"/><circle cx="41" cy="17" r="1.3" fill="#fff"/></svg>';
+function birdCard([slug, url, name, foods, note]) {
+  const thumb = slug ? `/images/birds/thumbs/${slug}.webp` : '';
+  const hasThumb = thumb && fs.existsSync(path.join(ROOT, 'public', thumb));
+  const img = hasThumb ? `<img src="${thumb}" width="320" height="180" alt="" loading="lazy">` : `<span class="bird-ph">${BIRD_PLACEHOLDER}</span>`;
+  const title = url ? `<a href="${url}">${esc(name)}</a>` : esc(name);
+  const chips = (foods || '').split(/,\s*(?![^\[]*\])/).map((f) => f.trim()).filter(Boolean).map((f) => `<span class="fchip">${inline(f)}</span>`).join('');
+  return `<li class="bird-card">${img}<div class="bird-body"><strong class="bird-name">${title}</strong>${chips ? `<span class="fchips">${chips}</span>` : ''}${note ? `<span class="bird-note">${inline(note)}</span>` : ''}</div></li>`;
+}
+
 // ---------- tiny markdown ----------
 function inline(s) {
   let t = esc(s);
@@ -93,10 +106,45 @@ function markdown(src) {
   const out = [];
   const headings = [];
   let para = [];
-  const flush = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
+  const boxes = [];
+  const inBox = (c) => boxes.some((b) => b.split(/\s+/).includes(c));
+  const flush = () => {
+    if (!para.length) return;
+    const text = para.join(' ');
+    const cls = inBox('tiles') && text.startsWith('**') ? 'tile' : inBox('cta') && /^\[[^\]]+\]\([^)\s]+\)$/.test(text) ? 'cta-btn' : '';
+    out.push(`<p${cls ? ` class="${cls}"` : ''}>${inline(text)}</p>`); para = [];
+  };
+  // Consecutive "::name a ¦ b ¦ c" lines (bird cards, bars, seasons) are read as one group.
+  const group = (i, name) => {
+    const rows = [];
+    while (i < lines.length && lines[i].startsWith('::' + name + ' ')) { rows.push(lines[i].slice(name.length + 3).split('¦').map((x) => x.trim())); i++; }
+    return rows;
+  };
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];
     if (!line.trim()) { flush(); continue; }
+    const bx = line.match(/^::box\s+([a-z0-9 -]+)\s*$/);
+    if (bx) { flush(); boxes.push(bx[1]); out.push(`<div class="${bx[1]}">`); continue; }
+    if (/^::endbox\s*$/.test(line)) { flush(); boxes.pop(); out.push('</div>'); continue; }
+    if (line.startsWith('::bird ')) {
+      flush();
+      const rows = group(i, 'bird'); i += rows.length - 1;
+      out.push(`<ul class="birdgrid">${rows.map(birdCard).join('')}</ul>`);
+      continue;
+    }
+    if (line.startsWith('::bar ')) {
+      flush();
+      const rows = group(i, 'bar'); i += rows.length - 1;
+      const max = Math.max(...rows.map((r) => +r[1] || 0), 1);
+      out.push(`<div class="bars">${rows.map(([label, v, of, sub]) => `<div class="bar-row"><span class="bar-label">${inline(label)}</span><span class="bar-track"><span class="bar-fill" style="width:${Math.round((+v / max) * 100)}%"></span></span><span class="bar-val">${esc(v)}${of ? ` of ${esc(of)}` : ''}${sub ? ` ${esc(sub)}` : ''}</span></div>`).join('')}</div>`);
+      continue;
+    }
+    if (line.startsWith('::season ')) {
+      flush();
+      const rows = group(i, 'season'); i += rows.length - 1;
+      out.push(`<ol class="seasons">${rows.map(([when, expect, todo], k) => `<li class="season s${k + 1}"><strong class="season-when">${inline(when)}</strong><span class="season-label">Expect</span><p>${inline(expect)}</p><span class="season-label">Do</span><p>${inline(todo)}</p></li>`).join('')}</ol>`);
+      continue;
+    }
     const pk = line.match(/^::pick\s+(.*)$/);
     if (pk) {
       flush();
@@ -144,7 +192,7 @@ function markdown(src) {
       const items = [];
       while (i < lines.length && /^\s*[-*]\s+/.test(lines[i])) { items.push(lines[i].replace(/^\s*[-*]\s+/, '')); i++; }
       i--;
-      out.push(`<ul>${items.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>`);
+      out.push(`<ul${inBox('tiles') ? ' class="tile-list"' : ''}>${items.map((x) => `<li>${inline(x)}</li>`).join('')}</ul>`);
       continue;
     }
     if (/^\s*\d+\.\s+/.test(line)) {

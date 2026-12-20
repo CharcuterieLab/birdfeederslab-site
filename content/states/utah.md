@@ -17,56 +17,52 @@ Utah feeders are mostly western birds: house finches, goldfinches, chickadees, j
 
 These birds live in Utah all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | The most common feeder bird in many towns |
-| Lesser goldfinch | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Very common; loves nyjer |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Northern Utah |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Northern Utah valleys and canyons |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; lower in winter |
-| Woodhouse's scrub-jay | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Foothills and scrub |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Northern and central Utah |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Very common in towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/) | Ground feeder |
-| California quail | [White millet](/foods/white-proso-millet/) | Many valley neighborhoods; feeds in coveys |
-| Spotted towhee | [White millet](/foods/white-proso-millet/) | Shrubby yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide in towns |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Red-shafted form |
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ The most common feeder bird in many towns
+::bird  ¦  ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common; loves nyjer
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Northern Utah
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Northern Utah valleys and canyons
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird  ¦  ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and scrub
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern and central Utah
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/) ¦ Ground feeder
+::bird  ¦  ¦ California quail ¦ [white millet](/foods/white-proso-millet/) ¦ Many valley neighborhoods; feeds in coveys
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide in towns
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Red-shafted form
 
 ## Winter visitors
 
 Winter is peak season along the Wasatch Front, when mountain birds move down and sparrows arrive.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common; several color forms |
-| [White-crowned sparrow](/birds/white-crowned-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common winter flocks |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive; prone to salmonellosis |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers; irruptive |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irregular |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common; several color forms
+::bird white-crowned-sparrow ¦ /birds/white-crowned-sparrow/ ¦ White-crowned sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common winter flocks
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive; prone to salmonellosis
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers; irruptive
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irregular
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, grosbeaks and buntings. In foothill neighborhoods, flowers are safer than feeders.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Black-chinned hummingbird](/birds/black-chinned-hummingbird/) | Sugar water, flowers | Valleys and towns |
-| Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Foothills and canyons |
-| Lazuli bunting | [White millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) | Shrubby foothills |
-| Bullock's oriole | Orange halves, sugar water | Valleys |
-
-## Where you live in Utah matters
-
-- **Wasatch Front (Salt Lake City, Ogden, Provo):** house finches, goldfinches, magpies, collared-doves and big winter junco flocks. Foothill neighborhoods along the benches see bears and deer at feeders.
-- **Northern Utah and Cache Valley:** black-capped chickadees, American goldfinches and colder winters.
-- **Mountains and Park City:** Steller's jays, mountain chickadees, Cassin's finches and broad-tailed hummingbirds; deer at feeders in hard winters.
-- **Southern Utah (St. George and the red-rock country):** desert birds like Gambel's quail and Abert's towhees, lesser goldfinches and black-chinned hummingbirds.
+::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Valleys and towns
+::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains and foothills
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in late summer
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and canyons
+::bird  ¦  ¦ Lazuli bunting ¦ [white millet](/foods/white-proso-millet/), [nyjer](/foods/nyjer/) ¦ Shrubby foothills
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Valleys
 
 ## What to feed in Utah
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 7 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 25 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 4 ¦ 25 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for finches, chickadees and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser goldfinches and siskins. Clean these feeders at least monthly.
@@ -75,10 +71,24 @@ Summer brings hummingbirds, grosbeaks and buntings. In foothill neighborhoods, f
 - **[Peanuts](/foods/peanuts/)** for scrub-jays and magpies.
 - **Water.** In Utah's dry climate a birdbath brings in as many birds as seed.
 
-> **Plan your feeders:** open the [Seed Finder with Utah's common feeder birds already picked](/seed-finder/?birds=housefinch,goldfinch,siskin,chickadee,junco,dove,downy) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Utah's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Utah Seed Finder](/seed-finder/?birds=housefinch,goldfinch,siskin,chickadee,junco,dove,downy)
+::endbox
+
+## Where you live in Utah matters
+
+::box tiles
+- **Wasatch Front (Salt Lake City, Ogden, Provo):** house finches, goldfinches, magpies, collared-doves and big winter junco flocks. Foothill neighborhoods along the benches see bears and deer at feeders.
+- **Northern Utah and Cache Valley:** black-capped chickadees, American goldfinches and colder winters.
+- **Mountains and Park City:** Steller's jays, mountain chickadees, Cassin's finches and broad-tailed hummingbirds; deer at feeders in hard winters.
+- **Southern Utah (St. George and the red-rock country):** desert birds like Gambel's quail and Abert's towhees, lesser goldfinches and black-chinned hummingbirds.
+::endbox
 
 ## When to take down bird feeders in Utah
 
+::box tiles
 Utah doesn't ban feeding wildlife statewide, though some cities have no-feeding ordinances. But Utah DWR has asked residents of the foothills and mountains to remove or secure anything that attracts bears, including both seed and hummingbird feeders. In 2026, a drought year, DWR and law enforcement had responded to 168 bear incidents by late August, more than double the year before, and DWR called it Utah's highest recorded number of bears entering cities.
 
 Two other Utah issues:
@@ -87,23 +97,38 @@ Two other Utah issues:
 - **Deer.** If deer gather around your feeders in winter, DWR says to take the feeders down temporarily.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Utah feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, white-crowned sparrows, finches | Feed, clean monthly, add water |
-| Mar–Apr | Bears leave dens; hummingbirds return | In foothill neighborhoods, take feeders down |
-| May–Aug | Grosbeaks, buntings and hummingbirds; bears roam in dry years | Flowers and water; feeders only away from bear areas |
-| Sep–Nov | Winter sparrows and juncos return | Restart feeders once bears den |
+::season Dec–Feb ¦ Peak season: juncos, white-crowned sparrows, finches ¦ Feed, clean monthly, add water
+::season Mar–Apr ¦ Bears leave dens; hummingbirds return ¦ In foothill neighborhoods, take feeders down
+::season May–Aug ¦ Grosbeaks, buntings and hummingbirds; bears roam in dry years ¦ Flowers and water; feeders only away from bear areas
+::season Sep–Nov ¦ Winter sparrows and juncos return ¦ Restart feeders once bears den
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Utah are actually seeing right now. [eBird's Utah page](https://ebird.org/region/US-UT) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Utah are reporting right now.
+
+::box chip-links
+- [eBird: recent Utah sightings](https://ebird.org/region/US-UT)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Idaho](/states/idaho/), [Wyoming](/states/wyoming/), [Colorado](/states/colorado/), [Arizona](/states/arizona/), [Nevada](/states/nevada/) and [New Mexico](/states/new-mexico/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Idaho](/states/idaho/)
+- [Wyoming](/states/wyoming/)
+- [Colorado](/states/colorado/)
+- [Arizona](/states/arizona/)
+- [Nevada](/states/nevada/)
+- [New Mexico](/states/new-mexico/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

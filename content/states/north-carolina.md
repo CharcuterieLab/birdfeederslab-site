@@ -17,54 +17,51 @@ North Carolina runs from the Outer Banks to mountain peaks over 6,000 feet, and 
 
 These birds live in North Carolina all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The state bird |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Nearly the whole state |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains and Piedmont |
-| Brown-headed nuthatch | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Pine woods in the Piedmont and coastal plain |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year; more in winter |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The state bird
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Nearly the whole state
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains and Piedmont
+::bird  ¦  ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods in the Piedmont and coastal plain
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year; more in winter
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
 ## Winter visitors
 
 Winter brings sparrows, juncos and finches down from the north and from the mountains.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | All year in the high mountains; statewide in winter |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Flocks under feeders |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive; all year in mountain spruce-fir |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year in the high mountains; statewide in winter
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive; all year in mountain spruce-fir
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
 
 ## Spring and summer birds
 
 Spring and summer bring hummingbirds and buntings. Rose-breasted grosbeaks nest in the mountains.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About April to October |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Nests in the mountains; migrants elsewhere |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Southern coast in summer |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
-
-## Where you live in North Carolina matters
-
-- **Mountains (Asheville, Boone and the Smokies):** juncos and red-breasted nuthatches all year at high elevations, rose-breasted grosbeaks in summer, and the most bears. Buncombe County has an emergency rule against feeding bears, including through bird feeders in bear-prone areas.
-- **Piedmont (Charlotte, the Triangle and the Triad):** the classic North Carolina mix plus brown-headed nuthatches in the pines. Bears now wander into Piedmont neighborhoods too.
-- **Coastal plain and coast:** brown-headed nuthatches, painted buntings near the southern coast, and a large black bear population.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About April to October
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Nests in the mountains; migrants elsewhere
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Southern coast in summer
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## What to feed in North Carolina
+
+How many of the 24 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 11 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 24 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 24 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper for nearly every feeder bird.
 - **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches, chickadees and pine warblers.
@@ -73,10 +70,23 @@ Spring and summer bring hummingbirds and buntings. Rose-breasted grosbeaks nest 
 - **[Safflower](/foods/safflower/)** if squirrels or grackles take over.
 - **Native plants.** NC Wildlife encourages native plants as a natural alternative to feeders, especially where bears are a problem.
 
-> **Plan your feeders:** open the [Seed Finder with North Carolina's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has North Carolina's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the North Carolina Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in North Carolina matters
+
+::box tiles
+- **Mountains (Asheville, Boone and the Smokies):** juncos and red-breasted nuthatches all year at high elevations, rose-breasted grosbeaks in summer, and the most bears. Buncombe County has an emergency rule against feeding bears, including through bird feeders in bear-prone areas.
+- **Piedmont (Charlotte, the Triangle and the Triad):** the classic North Carolina mix plus brown-headed nuthatches in the pines. Bears now wander into Piedmont neighborhoods too.
+- **Coastal plain and coast:** brown-headed nuthatches, painted buntings near the southern coast, and a large black bear population.
+::endbox
 
 ## When to take down bird feeders in North Carolina
 
+::box tiles
 The North Carolina Wildlife Resources Commission (NCWRC) lists "remove bird feeders when bears are active" among its BearWise basics, and says to remove both seed and hummingbird feeders if bears are in the area. If you do keep feeders up, NCWRC advises:
 
 - Don't hang feeders from your house or deck.
@@ -84,23 +94,36 @@ The North Carolina Wildlife Resources Commission (NCWRC) lists "remove bird feed
 - Bring feeders in at night.
 
 NCWRC will not trap and relocate nuisance bears. It says the long-term fix is removing attractants like bird feeders. In Buncombe County (Asheville), an emergency rule now prohibits both intentional and passive feeding of bears, including bird feeders in bear-prone areas. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at North Carolina feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, goldfinches | Keep feeders full; suet and water |
-| Mar–May | Hummingbirds return in April; bears active; spring migrants | Take seed feeders down in bear areas; put up sugar water where it's safe |
-| Jun–Aug | Nesting season; buntings and hummingbirds | Water, plants and nest boxes |
-| Sep–Nov | Fall migration; winter birds return | Restart winter feeding once bears den |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches ¦ Keep feeders full; suet and water
+::season Mar–May ¦ Hummingbirds return in April; bears active; spring migrants ¦ Take seed feeders down in bear areas; put up sugar water where it's safe
+::season Jun–Aug ¦ Nesting season; buntings and hummingbirds ¦ Water, plants and nest boxes
+::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding once bears den
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in North Carolina are actually seeing right now. [eBird's North Carolina page](https://ebird.org/region/US-NC) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in North Carolina are reporting right now.
+
+::box chip-links
+- [eBird: recent North Carolina sightings](https://ebird.org/region/US-NC)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Virginia](/states/virginia/), [Tennessee](/states/tennessee/), [Georgia](/states/georgia/) and [South Carolina](/states/south-carolina/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Virginia](/states/virginia/)
+- [Tennessee](/states/tennessee/)
+- [Georgia](/states/georgia/)
+- [South Carolina](/states/south-carolina/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

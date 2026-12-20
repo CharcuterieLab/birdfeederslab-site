@@ -17,53 +17,50 @@ Missouri feeders get a Southern mix of birds: cardinals, Carolina chickadees, ti
 
 These birds live in Missouri all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | The state bird; nest boxes in open areas |
-| Eurasian tree sparrow | [White millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) | St. Louis area and nearby Illinois |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ The state bird; nest boxes in open areas
+::bird  ¦  ¦ Eurasian tree sparrow ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ St. Louis area and nearby Illinois
 
 ## Winter visitors
 
 Juncos, sparrows and sometimes northern finches arrive in late fall.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Mostly northern Missouri |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Mostly northern Missouri
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and buntings.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About mid-April to October |
-| Baltimore oriole | Orange halves, grape jelly | Arrives in late April |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants at sunflower feeders |
-
-## Where you live in Missouri matters
-
-- **St. Louis:** the main US home of the Eurasian tree sparrow, plus the classic Missouri mix.
-- **Kansas City and northern Missouri:** farm country with big winter flocks of juncos, tree sparrows and goldfinches.
-- **The Ozarks and southern Missouri:** forest birds, Carolina wrens and most of Missouri's bears. MDC says most bears live south of Interstate 44 and their range is expanding north.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About mid-April to October
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in late April
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
 
 ## What to feed in Missouri
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Missouri feeder bird.
 - **[Suet](/foods/suet/)** from December to March.
@@ -72,10 +69,23 @@ Summer brings hummingbirds, orioles and buntings.
 - **[Mealworms](/foods/mealworms/)** for bluebirds, the state bird.
 - **[Safflower](/foods/safflower/)** if house sparrows, Eurasian tree sparrows or grackles take over.
 
-> **Plan your feeders:** open the [Seed Finder with Missouri's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Missouri's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Missouri Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+## Where you live in Missouri matters
+
+::box tiles
+- **St. Louis:** the main US home of the Eurasian tree sparrow, plus the classic Missouri mix.
+- **Kansas City and northern Missouri:** farm country with big winter flocks of juncos, tree sparrows and goldfinches.
+- **The Ozarks and southern Missouri:** forest birds, Carolina wrens and most of Missouri's bears. MDC says most bears live south of Interstate 44 and their range is expanding north.
+::endbox
 
 ## When to take down bird feeders in Missouri
 
+::box tiles
 The Missouri Department of Conservation (MDC) estimates Missouri now has more than 1,000 black bears, mostly in the forests south of Interstate 44, and says their range is growing north. MDC advises people in bear country to:
 
 - **Skip bird feeders from April through November.**
@@ -83,23 +93,40 @@ The Missouri Department of Conservation (MDC) estimates Missouri now has more th
 - Remember that even if a bear can't reach the seed, the smell can still draw it in.
 
 Outside bear country, winter and year-round feeding are fine. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Missouri feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: juncos, sparrows, goldfinches, all the residents | Feed freely; suet and water |
-| Apr–May | Bears active in the Ozarks; hummingbirds and orioles arrive | In bear country, feeders down; nectar and oranges only where bears aren't a problem |
-| Jun–Aug | Nesting season; bluebirds raise second broods | Mealworms for bluebirds, water, nest boxes |
-| Sep–Nov | Fall migration; juncos return | Restart feeders in December in bear country |
+::season Dec–Mar ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Feed freely; suet and water
+::season Apr–May ¦ Bears active in the Ozarks; hummingbirds and orioles arrive ¦ In bear country, feeders down; nectar and oranges only where bears aren't a problem
+::season Jun–Aug ¦ Nesting season; bluebirds raise second broods ¦ Mealworms for bluebirds, water, nest boxes
+::season Sep–Nov ¦ Fall migration; juncos return ¦ Restart feeders in December in bear country
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Missouri are actually seeing right now. [eBird's Missouri page](https://ebird.org/region/US-MO) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Missouri are reporting right now.
+
+::box chip-links
+- [eBird: recent Missouri sightings](https://ebird.org/region/US-MO)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Iowa](/states/iowa/), [Illinois](/states/illinois/), [Kentucky](/states/kentucky/), [Tennessee](/states/tennessee/), [Arkansas](/states/arkansas/), [Oklahoma](/states/oklahoma/), [Kansas](/states/kansas/) and [Nebraska](/states/nebraska/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Iowa](/states/iowa/)
+- [Illinois](/states/illinois/)
+- [Kentucky](/states/kentucky/)
+- [Tennessee](/states/tennessee/)
+- [Arkansas](/states/arkansas/)
+- [Oklahoma](/states/oklahoma/)
+- [Kansas](/states/kansas/)
+- [Nebraska](/states/nebraska/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

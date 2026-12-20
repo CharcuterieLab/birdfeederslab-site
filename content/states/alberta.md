@@ -18,53 +18,50 @@ Alberta feeders work hardest in the deep cold, when chickadees, nuthatches and w
 
 These birds live in much of Alberta all year and visit feeders in the cities and towns.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Province-wide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Aspen parkland and river valleys |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Very common |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Central and northern Alberta |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Cities |
-| [House sparrow](/birds/house-sparrow/) | [White millet](/foods/white-proso-millet/) | Cities and farms |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains and Calgary in winter |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Province-wide |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Aspen parkland and river valleys
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Very common
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Central and northern Alberta
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Cities
+::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Cities and farms
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains and Calgary in winter
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Province-wide
 
 ## Winter visitors
 
 Winter is Alberta's main feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Often the most numerous winter finch |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Common some winters |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Bohemian waxwing | Fruit | Huge flocks in cities with mountain-ash and crabapples |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Migration and mild winters |
-| Snow bunting | [White millet](/foods/white-proso-millet/) | Rural yards and fields |
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Often the most numerous winter finch
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Common some winters
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Huge flocks in cities with mountain-ash and crabapples
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Migration and mild winters
+::bird  ¦  ¦ Snow bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Rural yards and fields
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and orioles. In bear country, BearSmart asks that seed feeders stay down.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Flowers | Central and northern Alberta |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers | Mountains and foothills |
-| Baltimore oriole | Fruit trees | River valleys |
-| Rose-breasted grosbeak | Native shrubs | Aspen parkland |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-
-## Where you live in Alberta matters
-
-- **Calgary and southern Alberta:** magpies, mountain chickadees in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
-- **Edmonton and central Alberta:** blue jays, redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
-- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, Canada jays and grosbeaks; black bears are a common sight in Wood Buffalo.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ flowers ¦ Central and northern Alberta
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Mountains and foothills
+::bird  ¦  ¦ Baltimore oriole ¦ fruit trees ¦ River valleys
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Aspen parkland
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 
 ## What to feed in Alberta
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for redpolls and siskins.
@@ -73,10 +70,23 @@ Summer brings hummingbirds and orioles. In bear country, BearSmart asks that see
 - **[White millet](/foods/white-proso-millet/)** on a tray for juncos and sparrows.
 - **Fruit-bearing trees** for waxwings and grosbeaks (pick fruit before late summer in bear country).
 
-> **Plan your feeders:** open the [Seed Finder with Alberta's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco,grosbeak) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Alberta's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Alberta Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco,grosbeak)
+::endbox
+
+## Where you live in Alberta matters
+
+::box tiles
+- **Calgary and southern Alberta:** magpies, mountain chickadees in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
+- **Edmonton and central Alberta:** blue jays, redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
+- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, Canada jays and grosbeaks; black bears are a common sight in Wood Buffalo.
+::endbox
 
 ## When to take down bird feeders in Alberta
 
+::box tiles
 Alberta's government asks residents in bear country to:
 
 - **Remove bird feeders in the months when bears are active,** usually from the beginning of April until the end of November.
@@ -84,23 +94,35 @@ Alberta's government asks residents in bear country to:
 - **Never leave food out for wildlife.**
 
 Black bears are found across most of the province, except some farmland in the southeast, and grizzlies live mainly along the Rocky Mountains and Foothills, according to Alberta BearSmart. BearSmart also asks people to pick fruit before it ripens in late summer, since fruit trees pull bears into towns. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Alberta feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: chickadees, nuthatches, redpolls, grosbeaks, waxwings | Feed; suet and heated water |
-| April | Bears leave dens | Remove feeders in bear country |
-| May–Oct | Hummingbirds, orioles, grosbeaks | Flowers and nest boxes |
-| End of November | Bears den | Put feeders back up |
+::season Dec–Mar ¦ Peak season: chickadees, nuthatches, redpolls, grosbeaks, waxwings ¦ Feed; suet and heated water
+::season April ¦ Bears leave dens ¦ Remove feeders in bear country
+::season May–Oct ¦ Hummingbirds, orioles, grosbeaks ¦ Flowers and nest boxes
+::season End of November ¦ Bears den ¦ Put feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Alberta are actually seeing right now. [eBird's Alberta page](https://ebird.org/region/CA-AB) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Alberta are reporting right now.
+
+::box chip-links
+- [eBird: recent Alberta sightings](https://ebird.org/region/CA-AB)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [British Columbia](/provinces/british-columbia/), [Saskatchewan](/provinces/saskatchewan/) and [Montana](/states/montana/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [British Columbia](/provinces/british-columbia/)
+- [Saskatchewan](/provinces/saskatchewan/)
+- [Montana](/states/montana/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

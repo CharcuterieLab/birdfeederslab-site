@@ -18,50 +18,47 @@ Prince Edward Island's provincial bird is a feeder regular: the blue jay. Bird w
 
 These birds live on Prince Edward Island all year and visit feeders across the province.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | The provincial bird |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Island-wide |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Island-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Island-wide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/) | Some stay all winter |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [European starling](/birds/european-starling/) | [Suet](/foods/suet/) | Towns |
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ The provincial bird
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Island-wide
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Island-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Island-wide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Some stay all winter
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird european-starling ¦ /birds/european-starling/ ¦ European starling ¦ [suet](/foods/suet/) ¦ Towns
 
 ## Winter visitors
 
 Winter brings juncos, sparrows and, in good years, northern finches.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Island-wide |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Farmland |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruption years |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Snow bunting | [White millet](/foods/white-proso-millet/) | Fields and shore |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Island-wide
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farmland
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruption years
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Snow bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Fields and shore
 
 ## Spring and summer birds
 
 With no bears, PEI feeders can stay up in summer. Keep them clean in warm weather.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About May to September |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Hardwood edges |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/) | Common nester |
-| [Gray catbird](/birds/gray-catbird/) | Fruit | Shrubby yards |
-
-## Where you live in Prince Edward Island matters
-
-- **Charlottetown and Summerside:** jays, chickadees, goldfinches and house sparrows; the most feeders.
-- **Rural and farming areas:** tree sparrows, snow buntings and juncos in winter.
-- **Eastern and western PEI woodlands:** nuthatches, purple finches and grosbeaks in irruption years.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About May to September
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Hardwood edges
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Common nester
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 
 ## What to feed in Prince Edward Island
+
+How many of the 20 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 20 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 20 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 5 ¦ 20 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 20 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 20 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 20 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for the blue jay and nearly everything else.
 - **[Peanuts](/foods/peanuts/)** for blue jays and chickadees.
@@ -69,10 +66,23 @@ With no bears, PEI feeders can stay up in summer. Keep them clean in warm weathe
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos and sparrows.
 
-> **Plan your feeders:** open the [Seed Finder with Prince Edward Island's common feeder birds already picked](/seed-finder/?birds=bluejay,chickadee,nuthatch,downy,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Prince Edward Island's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Prince Edward Island Seed Finder](/seed-finder/?birds=bluejay,chickadee,nuthatch,downy,goldfinch,junco)
+::endbox
+
+## Where you live in Prince Edward Island matters
+
+::box tiles
+- **Charlottetown and Summerside:** jays, chickadees, goldfinches and house sparrows; the most feeders.
+- **Rural and farming areas:** tree sparrows, snow buntings and juncos in winter.
+- **Eastern and western PEI woodlands:** nuthatches, purple finches and grosbeaks in irruption years.
+::endbox
 
 ## PEI bird-feeding tips: no bears, so focus on consistency and cleanliness
 
+::box tiles
 Prince Edward Island has no bears. Black bears were once common on the Island but disappeared by the early 1900s, so you can feed birds all year.
 
 Local tips:
@@ -80,23 +90,34 @@ Local tips:
 - **Keep feeders full before storms,** especially if you've been feeding all winter and have shrubs or softwood trees nearby where birds can shelter, as a local wildlife expert told CBC.
 - **Clean feeders every couple of weeks,** more often in summer, to prevent disease. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
 - **Watch for rats and squirrels** under feeders, and clean up spilled seed.
+::endbox
 
 ## A year at Prince Edward Island feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: jays, chickadees, juncos; finches in irruption years | Keep feeders full before storms |
-| Mar–May | Migrants return; hummingbirds in May | Add nectar in May |
-| Jun–Aug | Nesting season | Clean feeders often |
-| Sep–Nov | Juncos and sparrows return | Restart winter foods |
+::season Dec–Feb ¦ Peak season: jays, chickadees, juncos; finches in irruption years ¦ Keep feeders full before storms
+::season Mar–May ¦ Migrants return; hummingbirds in May ¦ Add nectar in May
+::season Jun–Aug ¦ Nesting season ¦ Clean feeders often
+::season Sep–Nov ¦ Juncos and sparrows return ¦ Restart winter foods
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Prince Edward Island are actually seeing right now. [eBird's Prince Edward Island page](https://ebird.org/region/CA-PE) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Prince Edward Island are reporting right now.
+
+::box chip-links
+- [eBird: recent Prince Edward Island sightings](https://ebird.org/region/CA-PE)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Nova Scotia](/provinces/nova-scotia/) and [New Brunswick](/provinces/new-brunswick/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Nova Scotia](/provinces/nova-scotia/)
+- [New Brunswick](/provinces/new-brunswick/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

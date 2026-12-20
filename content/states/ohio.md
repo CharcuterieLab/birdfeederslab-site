@@ -17,54 +17,51 @@ Ohio is cardinal country: the state bird is at feeders all year in every county.
 
 These birds live in Ohio all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The state bird |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Northern Ohio |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Central and southern Ohio |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Loves peanuts |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Stays all winter in drab green |
-| [House finch](/birds/house-finch/) | [Nyjer](/foods/nyjer/), [black oil sunflower](/foods/black-oil-sunflower/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Southern two-thirds |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The state bird
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Northern Ohio
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Central and southern Ohio
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Loves peanuts
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Stays all winter in drab green
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [nyjer](/foods/nyjer/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Southern two-thirds
 
 ## Winter visitors
 
 Juncos, tree sparrows and white-throated sparrows arrive in fall, and the Ohio DNR notes that goldfinches don't leave in winter, so keep nyjer up all year.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Feeds on the ground |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Farm edges and fields |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irruptive |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds on the ground
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farm edges and fields
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irruptive
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
 ## Spring and summer birds
 
 Summer brings hummingbirds, orioles and fruit eaters. The Ohio DNR recommends mealworms for bluebirds and wrens and fruit for catbirds and robins.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to early October |
-| Baltimore oriole | Orange halves, grape jelly | Arrives in late April–May |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Migrants at sunflower feeders |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open yards |
-| [Gray catbird](/birds/gray-catbird/) | Fruit, jelly | Shrubby yards |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-
-## Where you live in Ohio matters
-
-- **Northern Ohio and the Lake Erie shore:** black-capped chickadees, lake-effect snow and a front-row seat for spring migration along the lake.
-- **Central Ohio (Columbus area):** where black-capped and Carolina chickadees meet and sometimes hybridize.
-- **Southern and southeastern Ohio:** Carolina chickadees, Carolina wrens, more forest birds and, increasingly, black bears in the eastern hills. If a bear visits, take feeders down for a few weeks.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to early October
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives in late April–May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open yards
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit, jelly ¦ Shrubby yards
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 
 ## What to feed in Ohio
+
+How many of the 24 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 11 ¦ 24 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 24 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 5 ¦ 24 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 24 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 4 ¦ 24 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 24 ¦ birds
 
 The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of most birds found in Ohio. A Master Gardener group at Ohio State says sunflower and cardinal mixes make up about 80–90% of the seed used in the state.
 
@@ -75,31 +72,58 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 - **[Mealworms](/foods/mealworms/)** for bluebirds and wrens.
 - **Skip the fillers.** The DNR advises against milo, wheat and cracked corn as filler because songbirds don't prefer them and they can attract house sparrows.
 
-> **Plan your feeders:** open the [Seed Finder with Ohio's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Ohio's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Ohio Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in Ohio matters
+
+::box tiles
+- **Northern Ohio and the Lake Erie shore:** black-capped chickadees, lake-effect snow and a front-row seat for spring migration along the lake.
+- **Central Ohio (Columbus area):** where black-capped and Carolina chickadees meet and sometimes hybridize.
+- **Southern and southeastern Ohio:** Carolina chickadees, Carolina wrens, more forest birds and, increasingly, black bears in the eastern hills. If a bear visits, take feeders down for a few weeks.
+::endbox
 
 ## Ohio tips from the DNR
 
+::box tiles
 - **Feeding all year is fine** in most of Ohio, but keep feeders full and clear of snow and ice in winter, especially early morning and late afternoon.
 - **Hummingbird nectar:** the DNR recommends 4 parts water to 1 part white sugar, boiled for 2 minutes and cooled. Hummingbirds migrate on schedule regardless of feeders, so it's fine to leave feeders up into fall.
 - **Hawks:** Cooper's hawks, sharp-shinned hawks and American kestrels may hunt at Ohio feeders. See [hawks at bird feeders](/problems/hawks-at-bird-feeders/).
 - **Disease:** the Ohio Division of Wildlife has lifted its earlier advice to stop feeding birds, but [clean feeders](/start/how-to-clean-a-bird-feeder/) regularly.
+::endbox
 
 ## A year at Ohio feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, sparrows, goldfinches, all the residents | Keep feeders full and clear of snow; add suet and water |
-| Mar–May | Spring migration; orioles and hummingbirds by late April | Add oranges, jelly and sugar water |
-| Jun–Aug | Nesting season; goldfinches nest late in summer | Keep nyjer up; offer mealworms for bluebirds |
-| Sep–Nov | Hummingbirds leave by early October; juncos return | Leave nectar up for late migrants; restart suet |
+::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Keep feeders full and clear of snow; add suet and water
+::season Mar–May ¦ Spring migration; orioles and hummingbirds by late April ¦ Add oranges, jelly and sugar water
+::season Jun–Aug ¦ Nesting season; goldfinches nest late in summer ¦ Keep nyjer up; offer mealworms for bluebirds
+::season Sep–Nov ¦ Hummingbirds leave by early October; juncos return ¦ Leave nectar up for late migrants; restart suet
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Ohio are actually seeing right now. [eBird's Ohio page](https://ebird.org/region/US-OH) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Ohio are reporting right now.
+
+::box chip-links
+- [eBird: recent Ohio sightings](https://ebird.org/region/US-OH)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Michigan](/states/michigan/), [Pennsylvania](/states/pennsylvania/), [West Virginia](/states/west-virginia/), [Kentucky](/states/kentucky/) and [Indiana](/states/indiana/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Michigan](/states/michigan/)
+- [Pennsylvania](/states/pennsylvania/)
+- [West Virginia](/states/west-virginia/)
+- [Kentucky](/states/kentucky/)
+- [Indiana](/states/indiana/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

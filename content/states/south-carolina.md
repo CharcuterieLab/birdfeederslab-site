@@ -17,53 +17,50 @@ South Carolina's state bird, the Carolina wren, is one of its most common feeder
 
 These birds live in South Carolina all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | The state bird |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| Brown-headed nuthatch | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Pine woods statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | Common; rarely eats seed |
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ The state bird
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird  ¦  ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ Common; rarely eats seed
 
 ## Winter visitors
 
 From about November to April, northern birds fill South Carolina feeders.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Big flocks some winters |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Flocks under feeders |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly the Upstate |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Common winter visitor |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly the Upstate
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Common winter visitor
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and, along the coast, painted buntings.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Coastal South Carolina in summer |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Raises several broods |
-
-## Where you live in South Carolina matters
-
-- **Upstate (Greenville, Spartanburg and the mountains):** juncos in winter, the state's mountain bears, and the most snow.
-- **Midlands (Columbia):** the classic South Carolina mix, with brown-headed nuthatches in the pines.
-- **Lowcountry and coast (Charleston, Myrtle Beach):** painted buntings in summer, milder winters and, in the northern coastal counties, a growing bear population.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal South Carolina in summer
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Raises several broods
 
 ## What to feed in South Carolina
+
+How many of the 22 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 22 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 22 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 22 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 22 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 22 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 22 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every feeder bird.
 - **[Suet](/foods/suet/)** for wrens, woodpeckers, nuthatches and pine warblers; use no-melt suet in warm weather.
@@ -72,10 +69,23 @@ Summer brings hummingbirds and, along the coast, painted buntings.
 - **[Mealworms](/foods/mealworms/)** for Carolina wrens and bluebirds.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 
-> **Plan your feeders:** open the [Seed Finder with South Carolina's common feeder birds already picked](/seed-finder/?birds=wren,cardinal,chickadee,titmouse,nuthatch,redbellied,bluejay,goldfinch,bluebird) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has South Carolina's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the South Carolina Seed Finder](/seed-finder/?birds=wren,cardinal,chickadee,titmouse,nuthatch,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+## Where you live in South Carolina matters
+
+::box tiles
+- **Upstate (Greenville, Spartanburg and the mountains):** juncos in winter, the state's mountain bears, and the most snow.
+- **Midlands (Columbia):** the classic South Carolina mix, with brown-headed nuthatches in the pines.
+- **Lowcountry and coast (Charleston, Myrtle Beach):** painted buntings in summer, milder winters and, in the northern coastal counties, a growing bear population.
+::endbox
 
 ## When to take down bird feeders in South Carolina
 
+::box tiles
 Feeding bears is illegal in South Carolina, and SCDNR says violations can bring a fine of up to $500 or 30 days in jail. Filling and using ordinary bird feeders is legal, but SCDNR's bear biologists ask people in bear areas to:
 
 - **Take feeders down if a bear has been reported nearby, and leave them down.** Don't wait until a bear has knocked yours over.
@@ -83,23 +93,34 @@ Feeding bears is illegal in South Carolina, and SCDNR says violations can bring 
 - **Get the whole neighborhood involved.** SCDNR notes that if only a few people take their feeders down, the bear will find a reason to stay.
 
 Long-time residents of the Upstate mountain counties already take feeders down in the busiest bear months, and SCDNR says sightings are rising in the northern coastal counties too. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at South Carolina feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: goldfinches, sparrows, pine warblers | Fill nyjer, suet and millet |
-| Mar–May | Hummingbirds return; bears active; painted buntings arrive on the coast | Put up sugar water; take seed feeders down if bears are nearby |
-| Jun–Aug | Nesting season; buntings and wrens raise young | Mealworms, water and nest boxes |
-| Sep–Nov | Fall migration; winter birds return | Restart winter feeders |
+::season Dec–Feb ¦ Peak season: goldfinches, sparrows, pine warblers ¦ Fill nyjer, suet and millet
+::season Mar–May ¦ Hummingbirds return; bears active; painted buntings arrive on the coast ¦ Put up sugar water; take seed feeders down if bears are nearby
+::season Jun–Aug ¦ Nesting season; buntings and wrens raise young ¦ Mealworms, water and nest boxes
+::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeders
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in South Carolina are actually seeing right now. [eBird's South Carolina page](https://ebird.org/region/US-SC) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in South Carolina are reporting right now.
+
+::box chip-links
+- [eBird: recent South Carolina sightings](https://ebird.org/region/US-SC)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [North Carolina](/states/north-carolina/) and [Georgia](/states/georgia/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [North Carolina](/states/north-carolina/)
+- [Georgia](/states/georgia/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

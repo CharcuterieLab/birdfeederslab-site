@@ -17,55 +17,52 @@ Illinois feeders are at their best from November to March, when juncos arrive "w
 
 These birds live in Illinois all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | The state bird; at feeders all year |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Most of the state |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Southern Illinois |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Central and Southern Illinois; scarcer in the north |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) | Wooded yards statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | The most common of the feeder woodpeckers |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Larger cousin of the downy |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year; drab in winter |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ The state bird; at feeders all year
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Most of the state
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Southern Illinois
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Central and Southern Illinois; scarcer in the north
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Wooded yards statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ The most common of the feeder woodpeckers
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Larger cousin of the downy
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year; drab in winter
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
 ## Winter visitors
 
 Illinois Extension notes that juncos tend to arrive in northern Illinois with the first snow flurries, often by late November. Northern finches come in some years when seed crops fail farther north.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Late fall to spring; feeds on the ground |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Winter only |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/) | Rare; northern Illinois in big flight years |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Late fall to spring; feeds on the ground
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Winter only
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/) ¦ Rare; northern Illinois in big flight years
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
 ## Spring and summer birds
 
 Spring migration through Illinois is excellent. These summer birds take nectar, fruit or insects more than seed.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to early October |
-| Baltimore oriole | Orange halves, grape jelly | Arrives late April–May |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Visits sunflower feeders in migration |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges and parks |
-| [House wren](/birds/house-wren/) | [Mealworms](/foods/mealworms/) | Nest boxes |
-| [Gray catbird](/birds/gray-catbird/) | Fruit, jelly | Shrubby yards |
-
-## Where you live in Illinois matters
-
-- **Chicago and Northern Illinois:** black-capped chickadees, three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
-- **Central Illinois:** farm country with big winter flocks of juncos, tree sparrows and goldfinches. Shelterbelts and shrubs near feeders matter more here.
-- **Southern Illinois:** Carolina chickadees and Carolina wrens, more tufted titmice, and milder winters.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to early October
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Arrives late April–May
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders in migration
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges and parks
+::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit, jelly ¦ Shrubby yards
 
 ## What to feed in Illinois
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 11 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 6 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 25 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 5 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 25 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** on a platform or in a hopper. An Illinois Extension educator says his own yard runs on just black oil sunflower and suet, and it puts on "quite a show."
 - **[Suet](/foods/suet/)** in cages from November to March for woodpeckers, nuthatches and chickadees.
@@ -73,33 +70,61 @@ Spring migration through Illinois is excellent. These summer birds take nectar, 
 - **[White millet](/foods/white-proso-millet/)** on the ground for juncos and tree sparrows.
 - **Skip milo.** Illinois Extension notes that Illinois birds usually leave milo behind, so avoid mixes with a lot of it.
 
-> **Plan your feeders:** open the [Seed Finder with Illinois's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Illinois's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Illinois Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+::endbox
+
+## Where you live in Illinois matters
+
+::box tiles
+- **Chicago and Northern Illinois:** black-capped chickadees, three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
+- **Central Illinois:** farm country with big winter flocks of juncos, tree sparrows and goldfinches. Shelterbelts and shrubs near feeders matter more here.
+- **Southern Illinois:** Carolina chickadees and Carolina wrens, more tufted titmice, and milder winters.
+::endbox
 
 ## Illinois tips: winter is the main season
 
+::box tiles
 Illinois has no bear rules to worry about for backyard feeders, so you can feed year-round if you like. A few local tips:
 
 - **Start before the cold.** Juncos and tree sparrows arrive in late fall and settle where they find food early.
 - **Keep it going.** Once you start in winter, keep feeders full through cold snaps and snow. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Water.** A [heated birdbath](/best/heated-birdbaths/) is one of the best things you can add in an Illinois winter.
 - **House sparrows and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
+::endbox
 
 ## A year at Illinois feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, tree sparrows, finches; cardinals bright against snow | Feeders full before storms; suet and water |
-| Mar–May | Juncos leave; spring migration brings orioles, grosbeaks and hummingbirds | Add oranges, jelly and sugar water by late April |
-| Jun–Aug | Nesting cardinals, wrens and goldfinches (they nest late) | Keep nyjer up for goldfinches; clean feeders often |
-| Sep–Nov | Hummingbirds leave by early October; juncos return | Restart suet; check for irruptive finches |
+::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches; cardinals bright against snow ¦ Feeders full before storms; suet and water
+::season Mar–May ¦ Juncos leave; spring migration brings orioles, grosbeaks and hummingbirds ¦ Add oranges, jelly and sugar water by late April
+::season Jun–Aug ¦ Nesting cardinals, wrens and goldfinches (they nest late) ¦ Keep nyjer up for goldfinches; clean feeders often
+::season Sep–Nov ¦ Hummingbirds leave by early October; juncos return ¦ Restart suet; check for irruptive finches
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Illinois are actually seeing right now. [eBird's Illinois page](https://ebird.org/region/US-IL) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Illinois are reporting right now.
+
+::box chip-links
+- [eBird: recent Illinois sightings](https://ebird.org/region/US-IL)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Wisconsin](/states/wisconsin/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Missouri](/states/missouri/), [Iowa](/states/iowa/) and [Michigan](/states/michigan/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Wisconsin](/states/wisconsin/)
+- [Indiana](/states/indiana/)
+- [Kentucky](/states/kentucky/)
+- [Missouri](/states/missouri/)
+- [Iowa](/states/iowa/)
+- [Michigan](/states/michigan/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

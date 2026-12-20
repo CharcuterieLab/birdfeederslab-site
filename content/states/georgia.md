@@ -17,55 +17,52 @@ Georgia feeders are busy all year, and winter adds goldfinches and sparrows from
 
 These birds live in Georgia all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Loud, common, often nests on porches |
-| Brown-headed nuthatch | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Pine woods; a Southeastern specialty |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | North and central Georgia |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards; uses nest boxes |
-| Brown thrasher | Suet, mealworms | The state bird; feeds on the ground |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Loud, common, often nests on porches
+::bird  ¦  ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods; a Southeastern specialty
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ North and central Georgia
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards; uses nest boxes
+::bird  ¦  ¦ Brown thrasher ¦ suet, mealworms ¦ The state bird; feeds on the ground
 
 ## Winter visitors
 
 From about November to April, northern birds fill Georgia feeders. Goldfinches can be the busiest birds of all.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Big flocks some winters |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Common near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Flocks under feeders |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly North Georgia |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular; more common in the north |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Yellow-bellied sapsucker](/birds/yellow-bellied-sapsucker/) | [Suet](/foods/suet/) | Winter visitor |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods; eats suet and seed |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Common near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly North Georgia
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular; more common in the north
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird yellow-bellied-sapsucker ¦ /birds/yellow-bellied-sapsucker/ ¦ Yellow-bellied sapsucker ¦ [suet](/foods/suet/) ¦ Winter visitor
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods; eats suet and seed
 
 ## Spring and summer birds
 
 Spring and summer bring hummingbirds and buntings. Painted buntings nest along the coast.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Coastal Georgia in summer |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Spring migrants at sunflower feeders |
-
-## Where you live in Georgia matters
-
-- **North Georgia mountains:** juncos (some all year at high elevations), purple finches, white-breasted nuthatches and the state's densest bears.
-- **Metro Atlanta and the Piedmont:** the classic Georgia mix. Young bears now regularly wander into north metro suburbs in late spring and summer.
-- **Coastal plain and coast:** brown-headed nuthatches in the pines, painted buntings in summer, and bears around the Okefenokee and coastal swamps.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal Georgia in summer
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spring migrants at sunflower feeders
 
 ## What to feed in Georgia
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 6 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 25 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 25 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Georgia feeder bird.
 - **[Safflower](/foods/safflower/)** if squirrels, grackles or starlings are a problem.
@@ -74,10 +71,23 @@ Spring and summer bring hummingbirds and buntings. Painted buntings nest along t
 - **[White millet](/foods/white-proso-millet/)** on the ground for sparrows and juncos, or in a small feeder for painted buntings on the coast.
 - **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and brown thrashers.
 
-> **Plan your feeders:** open the [Seed Finder with Georgia's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Georgia's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Georgia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+::endbox
+
+## Where you live in Georgia matters
+
+::box tiles
+- **North Georgia mountains:** juncos (some all year at high elevations), purple finches, white-breasted nuthatches and the state's densest bears.
+- **Metro Atlanta and the Piedmont:** the classic Georgia mix. Young bears now regularly wander into north metro suburbs in late spring and summer.
+- **Coastal plain and coast:** brown-headed nuthatches in the pines, painted buntings in summer, and bears around the Okefenokee and coastal swamps.
+::endbox
 
 ## When to take down bird feeders in Georgia
 
+::box tiles
 The Georgia DNR Wildlife Resources Division puts "remove bird feeders when bears are active" on its list of at-home BearWise basics, because birdseed is high in calories and very attractive to bears. The DNR estimates about 4,100 black bears statewide, mostly in the North Georgia mountains, central Georgia and the swamps of southeast Georgia.
 
 A DNR urban wildlife biologist told CBS Atlanta that young bears leave their mothers in late spring and early summer and travel south from the mountains into the north metro area, where they often find bird feeders. If you live in north Georgia or the north Atlanta suburbs:
@@ -87,23 +97,37 @@ A DNR urban wildlife biologist told CBS Atlanta that young bears leave their mot
 - Tell your neighbors. A bear that finds food at one house will check the next.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Georgia feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: goldfinches, sparrows, juncos (north), pine warblers | Keep nyjer, suet and millet full |
-| Mar–May | Hummingbirds return in March; winter birds leave by April; bears wake up | Put up sugar water; take seed feeders down in bear areas |
-| Jun–Aug | Nesting season; painted buntings on the coast; young bears roam | Water, nectar and plants; small amounts of seed where there are no bears |
-| Sep–Nov | Fall migration; winter birds return in November | Restart winter feeding once bears den |
+::season Dec–Feb ¦ Peak season: goldfinches, sparrows, juncos (north), pine warblers ¦ Keep nyjer, suet and millet full
+::season Mar–May ¦ Hummingbirds return in March; winter birds leave by April; bears wake up ¦ Put up sugar water; take seed feeders down in bear areas
+::season Jun–Aug ¦ Nesting season; painted buntings on the coast; young bears roam ¦ Water, nectar and plants; small amounts of seed where there are no bears
+::season Sep–Nov ¦ Fall migration; winter birds return in November ¦ Restart winter feeding once bears den
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Georgia are actually seeing right now. [eBird's Georgia page](https://ebird.org/region/US-GA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Georgia are reporting right now.
+
+::box chip-links
+- [eBird: recent Georgia sightings](https://ebird.org/region/US-GA)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Florida](/states/florida/), [Alabama](/states/alabama/), [Tennessee](/states/tennessee/), [North Carolina](/states/north-carolina/) and [South Carolina](/states/south-carolina/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Florida](/states/florida/)
+- [Alabama](/states/alabama/)
+- [Tennessee](/states/tennessee/)
+- [North Carolina](/states/north-carolina/)
+- [South Carolina](/states/south-carolina/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

@@ -17,54 +17,50 @@ Mississippi feeders have the classic Deep South lineup: cardinals, Carolina chic
 
 These birds live in Mississippi all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| Brown-headed nuthatch | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Pine woods |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | The state bird; rarely eats seed |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Open yards with nest boxes |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird  ¦  ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Pine woods
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
 ## Winter visitors
 
 From about November to March, northern birds join the residents.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Winter only |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Flocks under feeders |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Very common |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Some winter, especially on the coast |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular, mostly north |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter only
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Very common
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Some winter, especially on the coast
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular, mostly north
 
 ## Spring and summer birds
 
 Summer brings ruby-throated hummingbirds, buntings and orioles.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Parts of the state in summer |
-| Orchard oriole | Orange halves, jelly | Statewide in summer |
-
-## Where you live in Mississippi matters
-
-- **North Mississippi (Tupelo, Oxford):** juncos and purple finches in some winters.
-- **The Delta:** farmland birds and big winter flocks; bears along the Mississippi River bottoms.
-- **Central and southwest Mississippi (Jackson, Natchez):** the classic mix, and bears in the southwest river country.
-- **The Gulf Coast:** mild winters, wintering hummingbirds and warblers, and Louisiana black bears in the southeast.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Parts of the state in summer
+::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
 
 ## What to feed in Mississippi
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Mississippi feeder bird.
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
@@ -73,10 +69,24 @@ Summer brings ruby-throated hummingbirds, buntings and orioles.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for sparrows.
 - **Sugar water through winter** on the coast for wintering hummingbirds.
 
-> **Plan your feeders:** open the [Seed Finder with Mississippi's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Mississippi's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Mississippi Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch)
+::endbox
+
+## Where you live in Mississippi matters
+
+::box tiles
+- **North Mississippi (Tupelo, Oxford):** juncos and purple finches in some winters.
+- **The Delta:** farmland birds and big winter flocks; bears along the Mississippi River bottoms.
+- **Central and southwest Mississippi (Jackson, Natchez):** the classic mix, and bears in the southwest river country.
+- **The Gulf Coast:** mild winters, wintering hummingbirds and warblers, and Louisiana black bears in the southeast.
+::endbox
 
 ## When to take down bird feeders in Mississippi
 
+::box tiles
 Mississippi's bear population is growing, with bears in the southwest, the southeast and along the Delta. MDWFP's black bear biologist describes bears as "lazy" foragers that take advantage of easy meals, including bird feeders. MDWFP's advice:
 
 - **Store bird feeders** where bears are active.
@@ -84,23 +94,36 @@ Mississippi's bear population is growing, with bears in the southwest, the south
 - **Tell your neighbors** when a bear is seen so they can take precautions too.
 
 See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Mississippi feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: goldfinches, sparrows, warblers; wintering hummingbirds on the coast | Fill nyjer, suet and nectar |
-| Mar–May | Hummingbirds return; bears active | Store seed feeders in bear areas |
-| Jun–Aug | Nesting season | Water, plants and nest boxes |
-| Sep–Nov | Fall migration; winter birds return | Restart winter feeding; keep nectar up on the coast |
+::season Dec–Feb ¦ Peak season: goldfinches, sparrows, warblers; wintering hummingbirds on the coast ¦ Fill nyjer, suet and nectar
+::season Mar–May ¦ Hummingbirds return; bears active ¦ Store seed feeders in bear areas
+::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes
+::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding; keep nectar up on the coast
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Mississippi are actually seeing right now. [eBird's Mississippi page](https://ebird.org/region/US-MS) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Mississippi are reporting right now.
+
+::box chip-links
+- [eBird: recent Mississippi sightings](https://ebird.org/region/US-MS)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Tennessee](/states/tennessee/), [Alabama](/states/alabama/), [Louisiana](/states/louisiana/) and [Arkansas](/states/arkansas/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Tennessee](/states/tennessee/)
+- [Alabama](/states/alabama/)
+- [Louisiana](/states/louisiana/)
+- [Arkansas](/states/arkansas/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

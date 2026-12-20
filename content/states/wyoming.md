@@ -17,56 +17,52 @@ Wyoming feeders are mountain and high-plains birds: chickadees, nuthatches, finc
 
 These birds live in Wyoming all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide at lower elevations |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Mountains; lower in winter |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| Cassin's finch | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountains and foothills |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide |
-| Black-billed magpie | [Peanuts](/foods/peanuts/), [suet](/foods/suet/) | Statewide |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Towns |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Mountains |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide at lower elevations
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains; lower in winter
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird  ¦  ¦ Cassin's finch ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains and foothills
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide
+::bird  ¦  ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Statewide
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
 
 ## Winter visitors
 
 Winter is Wyoming's main feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common; several color forms |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| Rosy-finches | [Black oil sunflower](/foods/black-oil-sunflower/), [sunflower hearts](/foods/sunflower-hearts/) | Some mountain towns in winter |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | Irruption years |
-| Pine grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Mountain towns |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Eastern plains |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common; several color forms
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird  ¦  ¦ Rosy-finches ¦ [black oil sunflower](/foods/black-oil-sunflower/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Some mountain towns in winter
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Irruption years
+::bird  ¦  ¦ Pine grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountain towns
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Eastern plains
 
 ## Spring and summer birds
 
 Summer brings hummingbirds and grosbeaks. Game and Fish asks that hummingbird feeders hang well out of bears' reach.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Broad-tailed hummingbird | Sugar water, flowers | Mountains and foothills |
-| Calliope hummingbird | Sugar water, flowers | Western mountains |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | Passes through in late summer |
-| Black-headed grosbeak | Native shrubs | Foothills |
-| Lazuli bunting | Native plants | Shrubby areas |
-| Bullock's oriole | Fruit trees | River valleys |
-
-## Where you live in Wyoming matters
-
-- **Jackson Hole and northwest Wyoming:** grizzlies and black bears in the valley; Teton County has its own bird feeder regulations.
-- **Cody and the Bighorn Basin:** bears along the mountain fronts, magpies and juncos in town.
-- **Sheridan, Casper and the eastern mountains:** black bears in foothill neighborhoods; Game and Fish has had to remove bears that kept getting food in residential areas.
-- **Cheyenne, Laramie and the southeast plains:** fewer bears, prairie and plains birds, and big winter junco flocks.
+::bird  ¦  ¦ Broad-tailed hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Mountains and foothills
+::bird  ¦  ¦ Calliope hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western mountains
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Passes through in late summer
+::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Foothills
+::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Shrubby areas
+::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ River valleys
 
 ## What to feed in Wyoming
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 10 ¦ 25 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 3 ¦ 25 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 3 ¦ 25 ¦ birds
 
 Feed mainly in winter.
 
@@ -77,10 +73,24 @@ Feed mainly in winter.
 - **[Peanuts](/foods/peanuts/)** for magpies and jays.
 - **A catch pan** under every feeder to keep spilled seed off the ground.
 
-> **Plan your feeders:** open the [Seed Finder with Wyoming's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Wyoming's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Wyoming Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco)
+::endbox
+
+## Where you live in Wyoming matters
+
+::box tiles
+- **Jackson Hole and northwest Wyoming:** grizzlies and black bears in the valley; Teton County has its own bird feeder regulations.
+- **Cody and the Bighorn Basin:** bears along the mountain fronts, magpies and juncos in town.
+- **Sheridan, Casper and the eastern mountains:** black bears in foothill neighborhoods; Game and Fish has had to remove bears that kept getting food in residential areas.
+- **Cheyenne, Laramie and the southeast plains:** fewer bears, prairie and plains birds, and big winter junco flocks.
+::endbox
 
 ## When to take down bird feeders in Wyoming
 
+::box tiles
 Wyoming Game and Fish says all of Wyoming is bear country, and its guidance on feeders is:
 
 - **Feed suet only in winter.**
@@ -88,23 +98,38 @@ Wyoming Game and Fish says all of Wyoming is bear country, and its guidance on f
 - **If a bear gets into a feeder or other food, remove the attractant immediately** and report it to Game and Fish.
 
 Around Jackson, the Bear Wise Jackson Hole partners (including Game and Fish and Grand Teton National Park) ask people to take bird feeders down until winter. Teton County regulations require bird feeders to hang with a catch pan, at least 10 feet off the ground, deck railing or patio and 4 feet from any tree, post or support. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Wyoming feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: chickadees, nuthatches, juncos, finches; rosy-finches in some towns | Feed; suet allowed in winter |
-| Apr | Bears leave dens | Take seed and suet feeders down in bear areas |
-| May–Oct | Hummingbirds, grosbeaks, buntings; bears feeding heavily in fall | Hummingbird feeders high and out of reach, or flowers instead |
-| Nov | Bears den | Put winter feeders back up |
+::season Dec–Mar ¦ Peak season: chickadees, nuthatches, juncos, finches; rosy-finches in some towns ¦ Feed; suet allowed in winter
+::season Apr ¦ Bears leave dens ¦ Take seed and suet feeders down in bear areas
+::season May–Oct ¦ Hummingbirds, grosbeaks, buntings; bears feeding heavily in fall ¦ Hummingbird feeders high and out of reach, or flowers instead
+::season Nov ¦ Bears den ¦ Put winter feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Wyoming are actually seeing right now. [eBird's Wyoming page](https://ebird.org/region/US-WY) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Wyoming are reporting right now.
+
+::box chip-links
+- [eBird: recent Wyoming sightings](https://ebird.org/region/US-WY)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Montana](/states/montana/), [South Dakota](/states/south-dakota/), [Nebraska](/states/nebraska/), [Colorado](/states/colorado/), [Utah](/states/utah/) and [Idaho](/states/idaho/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Montana](/states/montana/)
+- [South Dakota](/states/south-dakota/)
+- [Nebraska](/states/nebraska/)
+- [Colorado](/states/colorado/)
+- [Utah](/states/utah/)
+- [Idaho](/states/idaho/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

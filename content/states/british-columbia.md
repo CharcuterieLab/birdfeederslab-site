@@ -18,55 +18,52 @@ British Columbia has some of Canada's most varied feeders. On the mild South Coa
 
 These birds live in much of British Columbia all year and visit feeders across the populated south.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Province-wide |
-| Chestnut-backed chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | The coast |
-| Mountain chickadee | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | The Interior |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Province-wide in conifers |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Hairy woodpecker](/birds/hairy-woodpecker/) | [Suet](/foods/suet/) | Province-wide |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Province-wide |
-| [Steller's jay](/birds/stellers-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | The provincial bird |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| Spotted towhee | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Southern BC |
-| [Song sparrow](/birds/song-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | The coast |
-| [Anna's hummingbird](/birds/annas-hummingbird/) | Sugar water | Year-round on the South Coast |
-| Bushtit | [Suet](/foods/suet/) | South Coast |
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide
+::bird  ¦  ¦ Chestnut-backed chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The coast
+::bird  ¦  ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ The Interior
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Province-wide in conifers
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Province-wide
+::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ The provincial bird
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird  ¦  ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Southern BC
+::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ The coast
+::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Year-round on the South Coast
+::bird  ¦  ¦ Bushtit ¦ [suet](/foods/suet/) ¦ South Coast
 
 ## Winter visitors
 
 Winter is BC's feeding season.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Very common |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Irruptive |
-| Varied thrush | [White millet](/foods/white-proso-millet/) | Coast and southern Interior |
-| [Fox sparrow](/birds/fox-sparrow/) | [White millet](/foods/white-proso-millet/) | The coast |
-| [Evening grosbeak](/birds/evening-grosbeak/) | [Black oil sunflower](/foods/black-oil-sunflower/) | The Interior |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | The north and Interior |
-| Bohemian waxwing | Fruit | Interior and northern towns |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Very common
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Irruptive
+::bird  ¦  ¦ Varied thrush ¦ [white millet](/foods/white-proso-millet/) ¦ Coast and southern Interior
+::bird fox-sparrow ¦ /birds/fox-sparrow/ ¦ Fox sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ The coast
+::bird evening-grosbeak ¦ /birds/evening-grosbeak/ ¦ Evening grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ The Interior
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ The north and Interior
+::bird  ¦  ¦ Bohemian waxwing ¦ fruit ¦ Interior and northern towns
 
 ## Spring and summer birds
 
 Summer brings rufous hummingbirds and grosbeaks; in bear country, BC asks that seed feeders stay down.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Flowers, sugar water | Province-wide in summer |
-| Calliope hummingbird | Flowers | Southern Interior |
-| Black-headed grosbeak | Native shrubs | Southern BC |
-| Bullock's oriole | Fruit trees | Southern Interior |
-| Lazuli bunting | Native plants | Southern Interior |
-
-## Where you live in British Columbia matters
-
-- **Lower Mainland and Vancouver Island (Vancouver, Victoria, Nanaimo):** chestnut-backed chickadees, bushtits, towhees, Anna's hummingbirds all year; black bears in North Shore and island neighbourhoods.
-- **Okanagan and the southern Interior (Kelowna, Kamloops):** mountain chickadees, California quail in some valleys, Bullock's orioles; black bears and some grizzlies.
-- **The north and Kootenays (Prince George, Nelson):** boreal and mountain birds, grosbeaks, redpolls and waxwings; both bear species.
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Province-wide in summer
+::bird  ¦  ¦ Calliope hummingbird ¦ flowers ¦ Southern Interior
+::bird  ¦  ¦ Black-headed grosbeak ¦ native shrubs ¦ Southern BC
+::bird  ¦  ¦ Bullock's oriole ¦ fruit trees ¦ Southern Interior
+::bird  ¦  ¦ Lazuli bunting ¦ native plants ¦ Southern Interior
 
 ## What to feed in British Columbia
+
+How many of the 25 birds on this page eat each food:
+
+::bar [Suet](/foods/suet/) ¦ 8 ¦ 25 ¦ birds
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 7 ¦ 25 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 5 ¦ 25 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 25 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 25 ¦ birds
+::bar [Nectar (sugar water)](/hummingbirds/hummingbird-nectar-recipe/) ¦ 2 ¦ 25 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** (no shells to clean up).
 - **[Suet](/foods/suet/)** in winter for woodpeckers, nuthatches and bushtits.
@@ -75,10 +72,23 @@ Summer brings rufous hummingbirds and grosbeaks; in bear country, BC asks that s
 - **Sugar water** all winter for Anna's hummingbirds on the coast, kept from freezing.
 - **Clean feeders often.** The BC SPCA treats many songbirds with infections linked to dirty feeders.
 
-> **Plan your feeders:** open the [Seed Finder with British Columbia's common feeder birds already picked](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has British Columbia's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the British Columbia Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco)
+::endbox
+
+## Where you live in British Columbia matters
+
+::box tiles
+- **Lower Mainland and Vancouver Island (Vancouver, Victoria, Nanaimo):** chestnut-backed chickadees, bushtits, towhees, Anna's hummingbirds all year; black bears in North Shore and island neighbourhoods.
+- **Okanagan and the southern Interior (Kelowna, Kamloops):** mountain chickadees, California quail in some valleys, Bullock's orioles; black bears and some grizzlies.
+- **The north and Kootenays (Prince George, Nelson):** boreal and mountain birds, grosbeaks, redpolls and waxwings; both bear species.
+::endbox
 
 ## When to take down bird feeders in British Columbia
 
+::box tiles
 The BC government says birdseed and suet attract bears with their smell and are a high-protein food for them. Its advice:
 
 - **Use bird feeders only in winter,** when bears are hibernating and natural bird food is limited.
@@ -87,23 +97,37 @@ The BC government says birdseed and suet attract bears with their smell and are 
 The BC Conservation Officer Service puts it more simply: bird feeders often become bear feeders, so take them down between March and November and keep the ground clear of seed. WildSafeBC suggests a water feature as another way to attract birds.
 
 The BC SPCA, separately, doesn't support seed feeders in months when natural food is plentiful, except liquid hummingbird feeders. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at British Columbia feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: chickadees, juncos, towhees, Anna's hummingbirds on the coast | Feed seed and suet; keep nectar thawed |
-| Mar | Bears wake (March–April) | Take seed feeders down |
-| Apr–Oct | Rufous hummingbirds, grosbeaks, orioles | Flowers, water and nest boxes |
-| Nov | Bears den (mid-November) | Put winter feeders back up |
+::season Dec–Feb ¦ Peak season: chickadees, juncos, towhees, Anna's hummingbirds on the coast ¦ Feed seed and suet; keep nectar thawed
+::season Mar ¦ Bears wake (March–April) ¦ Take seed feeders down
+::season Apr–Oct ¦ Rufous hummingbirds, grosbeaks, orioles ¦ Flowers, water and nest boxes
+::season Nov ¦ Bears den (mid-November) ¦ Put winter feeders back up
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in British Columbia are actually seeing right now. [eBird's British Columbia page](https://ebird.org/region/CA-BC) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in British Columbia are reporting right now.
+
+::box chip-links
+- [eBird: recent British Columbia sightings](https://ebird.org/region/CA-BC)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states and provinces
 
-Feeder birds change across borders. Compare [Alberta](/provinces/alberta/), [Washington](/states/washington/), [Idaho](/states/idaho/), [Montana](/states/montana/) and [Alaska](/states/alaska/), or see [backyard birds in every state and province](/states/).
+Feeder birds change across borders. Compare:
+
+::box chip-links
+- [Alberta](/provinces/alberta/)
+- [Washington](/states/washington/)
+- [Idaho](/states/idaho/)
+- [Montana](/states/montana/)
+- [Alaska](/states/alaska/)
+- [All states and provinces](/states/)
+::endbox
 
 ## Questions
 

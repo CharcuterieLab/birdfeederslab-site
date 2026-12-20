@@ -17,53 +17,50 @@ Louisiana feeders are at their best in winter, when goldfinches, sparrows and wa
 
 These birds live in Louisiana all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| [White-winged dove](/birds/white-winged-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Spreading east across the state |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Common in towns |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Fruit, mealworms | Common; rarely eats seed |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird white-winged-dove ¦ /birds/white-winged-dove/ ¦ White-winged dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spreading east across the state
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Common in towns
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ Common; rarely eats seed
 
 ## Winter visitors
 
 Winter is peak season. Louisiana is one of the best states for wintering hummingbirds, so leave a nectar feeder up.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Winter only |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Flocks under feeders |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| Pine warbler | [Suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) | Pine woods |
-| Yellow-rumped warbler | [Suet](/foods/suet/) | Very common |
-| [Rufous hummingbird](/birds/rufous-hummingbird/) | Sugar water | The most frequent wintering hummingbird |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular, mostly north Louisiana |
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Winter only
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Flocks under feeders
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird  ¦  ¦ Pine warbler ¦ [suet](/foods/suet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Pine woods
+::bird  ¦  ¦ Yellow-rumped warbler ¦ [suet](/foods/suet/) ¦ Very common
+::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ The most frequent wintering hummingbird
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular, mostly north Louisiana
 
 ## Spring and summer birds
 
 Summer brings ruby-throated hummingbirds, buntings and orioles.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About March to October |
-| Painted bunting | [White millet](/foods/white-proso-millet/) | Southwest and coastal Louisiana in summer |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Statewide in summer |
-| Orchard oriole | Orange halves, jelly | Statewide in summer |
-
-## Where you live in Louisiana matters
-
-- **North Louisiana (Shreveport, Monroe):** purple finches and juncos in some winters, and bears in the Tensas River area.
-- **Central Louisiana and the Atchafalaya Basin (Alexandria, Lafayette, Baton Rouge):** the classic mix, plus Louisiana black bears in and near the basin.
-- **New Orleans and the coast:** mild winters, the best wintering hummingbird yards, and bears in some coastal parishes.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
+::bird  ¦  ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Southwest and coastal Louisiana in summer
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
+::bird  ¦  ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
 
 ## What to feed in Louisiana
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 8 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 7 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every feeder bird.
 - **[Safflower](/foods/safflower/)** if grackles, doves or squirrels take over.
@@ -72,30 +69,55 @@ Summer brings ruby-throated hummingbirds, buntings and orioles.
 - **[White millet](/foods/white-proso-millet/)** in a small caged feeder for painted buntings.
 - **Sugar water all winter** in south Louisiana for wintering hummingbirds.
 
-> **Plan your feeders:** open the [Seed Finder with Louisiana's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,dove,redbellied,goldfinch) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Louisiana's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Louisiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,dove,redbellied,goldfinch)
+::endbox
+
+## Where you live in Louisiana matters
+
+::box tiles
+- **North Louisiana (Shreveport, Monroe):** purple finches and juncos in some winters, and bears in the Tensas River area.
+- **Central Louisiana and the Atchafalaya Basin (Alexandria, Lafayette, Baton Rouge):** the classic mix, plus Louisiana black bears in and near the basin.
+- **New Orleans and the coast:** mild winters, the best wintering hummingbird yards, and bears in some coastal parishes.
+::endbox
 
 ## When to take down bird feeders in Louisiana
 
+::box tiles
 LDWF's Louisiana Bear Wise advice for people living near bears is to take down all bird and squirrel feeders. If you must keep feeders up, hang them at least 10 feet high and pick up all spilled seed from the ground. LDWF also asks people never to put food scraps out for wildlife.
 
 The Louisiana black bear is a subspecies found in Louisiana, western Mississippi and eastern Texas, and it remains protected under state law. Bears that get used to human food can end up relocated or euthanized, so removing feeders protects the bears as well as your yard. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Louisiana feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: goldfinches, sparrows, warblers, wintering hummingbirds | Fill nyjer, suet and nectar |
-| Mar–May | Ruby-throated hummingbirds and buntings return; bears active | Take seed feeders down in bear areas |
-| Jun–Aug | Nesting season | Water, plants and nest boxes; change nectar every 1–2 days |
-| Sep–Nov | Fall migration; winter birds and hummingbirds arrive | Keep nectar up into winter |
+::season Dec–Feb ¦ Peak season: goldfinches, sparrows, warblers, wintering hummingbirds ¦ Fill nyjer, suet and nectar
+::season Mar–May ¦ Ruby-throated hummingbirds and buntings return; bears active ¦ Take seed feeders down in bear areas
+::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes; change nectar every 1–2 days
+::season Sep–Nov ¦ Fall migration; winter birds and hummingbirds arrive ¦ Keep nectar up into winter
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Louisiana are actually seeing right now. [eBird's Louisiana page](https://ebird.org/region/US-LA) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Louisiana are reporting right now.
+
+::box chip-links
+- [eBird: recent Louisiana sightings](https://ebird.org/region/US-LA)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Texas](/states/texas/), [Arkansas](/states/arkansas/) and [Mississippi](/states/mississippi/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Texas](/states/texas/)
+- [Arkansas](/states/arkansas/)
+- [Mississippi](/states/mississippi/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

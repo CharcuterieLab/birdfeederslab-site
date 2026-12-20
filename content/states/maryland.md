@@ -17,53 +17,50 @@ Maryland has a little of everything, from Appalachian ridges in the west to the 
 
 These birds live in Maryland all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide |
-| [Carolina chickadee](/birds/carolina-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Nearly statewide |
-| [Tufted titmouse](/birds/tufted-titmouse/) | [Black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) | Statewide |
-| [Carolina wren](/birds/carolina-wren/) | [Suet](/foods/suet/), [mealworms](/foods/mealworms/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Statewide |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide
+::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Nearly statewide
+::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Statewide
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
 ## Winter visitors
 
 Winter brings juncos, sparrows and sometimes northern finches.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter; all year in Garrett County |
-| [White-throated sparrow](/birds/white-throated-sparrow/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Near shrubs |
-| [Chipping sparrow](/birds/chipping-sparrow/) | [White millet](/foods/white-proso-millet/) | Winter flocks |
-| [Purple finch](/birds/purple-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Irregular |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/) | Irregular |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Irruptive |
-| [Yellow-bellied sapsucker](/birds/yellow-bellied-sapsucker/) | [Suet](/foods/suet/) | Winter visitor |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter; all year in Garrett County
+::bird white-throated-sparrow ¦ /birds/white-throated-sparrow/ ¦ White-throated sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Near shrubs
+::bird chipping-sparrow ¦ /birds/chipping-sparrow/ ¦ Chipping sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Winter flocks
+::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/) ¦ Irregular
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Irruptive
+::bird yellow-bellied-sapsucker ¦ /birds/yellow-bellied-sapsucker/ ¦ Yellow-bellied sapsucker ¦ [suet](/foods/suet/) ¦ Winter visitor
 
 ## Spring and summer birds
 
 Spring brings the state bird back. Set out oranges and jelly in late April.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Baltimore oriole | Orange halves, grape jelly | The state bird; arrives late April–early May |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | About late April to September |
-| Indigo bunting | [Nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) | Field edges |
-| [Eastern bluebird](/birds/eastern-bluebird/) | [Mealworms](/foods/mealworms/) | Nest boxes in open areas |
-| [Gray catbird](/birds/gray-catbird/) | Fruit, jelly | Shrubby yards |
-
-## Where you live in Maryland matters
-
-- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with black-capped chickadees at the highest elevations of Garrett County and colder, snowier winters.
-- **Central Maryland (Baltimore, the DC suburbs):** the classic mix. Young bears sometimes wander east in spring and summer.
-- **Eastern Shore and Southern Maryland:** milder winters, brown-headed nuthatches in the pines and big winter flocks of sparrows.
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ The state bird; arrives late April–early May
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About late April to September
+::bird  ¦  ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
+::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit, jelly ¦ Shrubby yards
 
 ## What to feed in Maryland
+
+How many of the 23 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 23 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 7 ¦ 23 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 5 ¦ 23 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 23 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 3 ¦ 23 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 3 ¦ 23 ¦ birds
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for nearly every Maryland feeder bird.
 - **[Suet](/foods/suet/)** from December to March.
@@ -72,32 +69,58 @@ Spring brings the state bird back. Set out oranges and jelly in late April.
 - **Orange halves and grape jelly** in late April and May for Baltimore orioles.
 - **[Safflower](/foods/safflower/)** if squirrels, grackles or starlings take over.
 
-> **Plan your feeders:** open the [Seed Finder with Maryland's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Maryland's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Maryland Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+::endbox
+
+## Where you live in Maryland matters
+
+::box tiles
+- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with black-capped chickadees at the highest elevations of Garrett County and colder, snowier winters.
+- **Central Maryland (Baltimore, the DC suburbs):** the classic mix. Young bears sometimes wander east in spring and summer.
+- **Eastern Shore and Southern Maryland:** milder winters, brown-headed nuthatches in the pines and big winter flocks of sparrows.
+::endbox
 
 ## When to take down bird feeders in Maryland
 
+::box tiles
 The Maryland DNR says black bears are most common in the state's four westernmost counties: Allegany, Frederick, Garrett and Washington. Young bears can wander farther east in spring and summer.
 
 The DNR advises people in and near bear habitat to **remove backyard bird feeders from April through November**, noting that birds have plenty of wild food at that time of year. Bears begin entering dens in mid-November, and most are in dens by mid-December.
 
 A DNR wildlife biologist has warned that once a bear finds an easy meal like a bird feeder, it is likely to keep coming back. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
+::endbox
 
 ## A year at Maryland feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Mar | Peak season: juncos, sparrows, goldfinches, all the residents | Feed freely; suet and water |
-| Apr–May | Bears active; Baltimore orioles and hummingbirds arrive | In bear country, seed feeders down; oranges and nectar elsewhere |
-| Jun–Aug | Nesting season | Water, plants and nest boxes |
-| Sep–Nov | Fall migration; juncos return | In bear country, wait until bears den (mid-December) to restart |
+::season Dec–Mar ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Feed freely; suet and water
+::season Apr–May ¦ Bears active; Baltimore orioles and hummingbirds arrive ¦ In bear country, seed feeders down; oranges and nectar elsewhere
+::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes
+::season Sep–Nov ¦ Fall migration; juncos return ¦ In bear country, wait until bears den (mid-December) to restart
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Maryland are actually seeing right now. [eBird's Maryland page](https://ebird.org/region/US-MD) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Maryland are reporting right now.
+
+::box chip-links
+- [eBird: recent Maryland sightings](https://ebird.org/region/US-MD)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [Pennsylvania](/states/pennsylvania/), [Delaware](/states/delaware/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [Pennsylvania](/states/pennsylvania/)
+- [Delaware](/states/delaware/)
+- [Virginia](/states/virginia/)
+- [West Virginia](/states/west-virginia/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

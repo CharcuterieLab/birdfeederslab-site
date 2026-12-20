@@ -17,52 +17,49 @@ Nebraska has nearly 400 bird species, and Nebraska Extension says 15 to 20 or mo
 
 These birds live in Nebraska all year and visit feeders in most parts of the state.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | [Black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) | Statewide; more common in the east |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Statewide |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Wooded yards |
-| [Downy woodpecker](/birds/downy-woodpecker/) | [Suet](/foods/suet/) | Statewide |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | [Suet](/foods/suet/), [peanuts](/foods/peanuts/) | Eastern Nebraska |
-| [Blue jay](/birds/blue-jay/) | [Peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) | Statewide |
-| [House finch](/birds/house-finch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) | Towns |
-| [American goldfinch](/birds/american-goldfinch/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | All year |
-| [Mourning dove](/birds/mourning-dove/) | [White millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) | Ground feeder |
-| Eurasian collared-dove | [White millet](/foods/white-proso-millet/) | Very common in towns |
-| [Northern flicker](/birds/northern-flicker/) | [Suet](/foods/suet/) | Statewide |
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Statewide; more common in the east
+::bird black-capped-chickadee ¦ /birds/black-capped-chickadee/ ¦ Black-capped chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Statewide
+::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Wooded yards
+::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
+::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Eastern Nebraska
+::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Statewide
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
+::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year
+::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+::bird  ¦  ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
+::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 
 ## Winter visitors
 
 Winter brings sparrows and finches from the north and west.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Statewide in winter |
-| Harris's sparrow | [White millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) | Mostly eastern Nebraska |
-| [American tree sparrow](/birds/american-tree-sparrow/) | [White millet](/foods/white-proso-millet/) | Statewide in winter |
-| [Pine siskin](/birds/pine-siskin/) | [Nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) | Big flocks some winters, especially in the Panhandle |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | [Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) | Conifers; irruptive |
-| [Common redpoll](/birds/common-redpoll/) | [Nyjer](/foods/nyjer/) | Irruption years |
+::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Statewide in winter
+::bird  ¦  ¦ Harris's sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Mostly eastern Nebraska
+::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Statewide in winter
+::bird pine-siskin ¦ /birds/pine-siskin/ ¦ Pine siskin ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Big flocks some winters, especially in the Panhandle
+::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers; irruptive
+::bird common-redpoll ¦ /birds/common-redpoll/ ¦ Common redpoll ¦ [nyjer](/foods/nyjer/) ¦ Irruption years
 
 ## Spring and summer birds
 
 Summer brings orioles, grosbeaks and hummingbirds.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| [Ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) | Sugar water, flowers | Eastern Nebraska |
-| Baltimore oriole | Orange halves, grape jelly | Eastern Nebraska |
-| Bullock's oriole | Orange halves, sugar water | Western Nebraska |
-| Rose-breasted grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Eastern Nebraska |
-| Black-headed grosbeak | [Black oil sunflower](/foods/black-oil-sunflower/) | Western Nebraska |
-
-## Where you live in Nebraska matters
-
-- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, red-bellied woodpeckers, Baltimore orioles, rose-breasted grosbeaks and Harris's sparrows in winter.
-- **Central Nebraska and the Platte River:** a mix of eastern and western birds; the Platte is famous for spring sandhill crane migration.
-- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and black-headed grosbeaks, and big winter flocks of pine siskins at places like Wildcat Hills.
+::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern Nebraska
+::bird  ¦  ¦ Baltimore oriole ¦ orange halves, grape jelly ¦ Eastern Nebraska
+::bird  ¦  ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western Nebraska
+::bird  ¦  ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern Nebraska
+::bird  ¦  ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Western Nebraska
 
 ## What to feed in Nebraska
+
+How many of the 22 birds on this page eat each food:
+
+::bar [Black oil sunflower](/foods/black-oil-sunflower/) ¦ 9 ¦ 22 ¦ birds
+::bar [Suet](/foods/suet/) ¦ 6 ¦ 22 ¦ birds
+::bar [White millet](/foods/white-proso-millet/) ¦ 5 ¦ 22 ¦ birds
+::bar [Sunflower hearts](/foods/sunflower-hearts/) ¦ 4 ¦ 22 ¦ birds
+::bar [Nyjer](/foods/nyjer/) ¦ 4 ¦ 22 ¦ birds
+::bar [Peanuts](/foods/peanuts/) ¦ 2 ¦ 22 ¦ birds
 
 Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 25% millet and 25% cracked corn**.
 
@@ -72,33 +69,61 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins.
 - **Water.** Nebraska Game and Parks calls a birdbath or other water source one of the best ways to attract birds.
 
-> **Plan your feeders:** open the [Seed Finder with Nebraska's common feeder birds already picked](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,bluejay,goldfinch,junco,treesparrow,siskin) and get the fewest foods that bring them all.
+::box cta
+**Plan your feeders in one minute.** The Seed Finder already has Nebraska's common feeder birds picked and shows the fewest foods that bring them all.
+
+[Open the Nebraska Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,bluejay,goldfinch,junco,treesparrow,siskin)
+::endbox
+
+## Where you live in Nebraska matters
+
+::box tiles
+- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, red-bellied woodpeckers, Baltimore orioles, rose-breasted grosbeaks and Harris's sparrows in winter.
+- **Central Nebraska and the Platte River:** a mix of eastern and western birds; the Platte is famous for spring sandhill crane migration.
+- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and black-headed grosbeaks, and big winter flocks of pine siskins at places like Wildcat Hills.
+::endbox
 
 ## Nebraska tips: wind, cold and native plants
 
+::box tiles
 Nebraska has no bear rules for bird feeders, so you can feed all year. Local tips:
 
 - **Winter is when feeders matter most.** Nebraska Game and Parks notes that summer brings plenty of insects, berries and seeds, but winter is a different story.
 - **Plant natives too.** Seed heads on coneflowers and black-eyed Susans feed birds in winter, and native plants host the caterpillars birds need in spring.
 - **Shelter from the wind.** Put feeders near evergreens or a windbreak.
 - **Open water.** A [heated birdbath](/best/heated-birdbaths/) is a magnet in a Nebraska winter.
+::endbox
 
 ## A year at Nebraska feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Dec–Feb | Peak season: juncos, Harris's and tree sparrows, siskins | Keep feeders full; suet and water |
-| Mar–May | Sandhill cranes on the Platte; orioles and hummingbirds by May | Add oranges, jelly and nectar |
-| Jun–Aug | Nesting season | Water and native plants |
-| Sep–Nov | Winter sparrows return | Restart winter feeding |
+::season Dec–Feb ¦ Peak season: juncos, Harris's and tree sparrows, siskins ¦ Keep feeders full; suet and water
+::season Mar–May ¦ Sandhill cranes on the Platte; orioles and hummingbirds by May ¦ Add oranges, jelly and nectar
+::season Jun–Aug ¦ Nesting season ¦ Water and native plants
+::season Sep–Nov ¦ Winter sparrows return ¦ Restart winter feeding
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Nebraska are actually seeing right now. [eBird's Nebraska page](https://ebird.org/region/US-NE) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Nebraska are reporting right now.
+
+::box chip-links
+- [eBird: recent Nebraska sightings](https://ebird.org/region/US-NE)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Nearby states
 
-Feeder birds change across state lines. Compare [South Dakota](/states/south-dakota/), [Iowa](/states/iowa/), [Missouri](/states/missouri/), [Kansas](/states/kansas/), [Colorado](/states/colorado/) and [Wyoming](/states/wyoming/), or see [backyard birds in every state](/states/).
+Feeder birds change across state lines. Compare:
+
+::box chip-links
+- [South Dakota](/states/south-dakota/)
+- [Iowa](/states/iowa/)
+- [Missouri](/states/missouri/)
+- [Kansas](/states/kansas/)
+- [Colorado](/states/colorado/)
+- [Wyoming](/states/wyoming/)
+- [All 50 states](/states/)
+::endbox
 
 ## Questions
 

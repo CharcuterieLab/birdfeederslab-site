@@ -17,43 +17,31 @@ Hawaii is different from every other state on this list. The birds you see in ba
 
 These introduced birds are the ones most often seen in Hawaii yards, parks and lanais.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| Zebra dove | Seed (discouraged) | Introduced; extremely common |
-| Spotted dove | Seed (discouraged) | Introduced |
-| [House sparrow](/birds/house-sparrow/) | Seed (discouraged) | Introduced |
-| [House finch](/birds/house-finch/) | Seed (discouraged) | Introduced; often reddish-orange in Hawaii |
-| Java sparrow | Seed (discouraged) | Introduced; pink bill, white cheeks |
-| Red-crested cardinal | Seed (discouraged) | Introduced; red head, gray back |
-| [Northern cardinal](/birds/northern-cardinal/) | Seed (discouraged) | Introduced |
-| Warbling white-eye | Fruit, nectar | Introduced; small green bird with a white eye-ring |
-| Common myna | Anything | Introduced; competes with native birds |
-| Saffron finch | Seed (discouraged) | Introduced; mostly Hawaii Island and Oahu |
-| Yellow-fronted canary | Seed (discouraged) | Introduced |
+::bird  ¦  ¦ Zebra dove ¦ seed (discouraged) ¦ Introduced; extremely common
+::bird  ¦  ¦ Spotted dove ¦ seed (discouraged) ¦ Introduced
+::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ seed (discouraged) ¦ Introduced
+::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ seed (discouraged) ¦ Introduced; often reddish-orange in Hawaii
+::bird  ¦  ¦ Java sparrow ¦ seed (discouraged) ¦ Introduced; pink bill, white cheeks
+::bird  ¦  ¦ Red-crested cardinal ¦ seed (discouraged) ¦ Introduced; red head, gray back
+::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ seed (discouraged) ¦ Introduced
+::bird  ¦  ¦ Warbling white-eye ¦ fruit, [nectar](/hummingbirds/hummingbird-nectar-recipe/) ¦ Introduced; small green bird with a white eye-ring
+::bird  ¦  ¦ Common myna ¦ anything ¦ Introduced; competes with native birds
+::bird  ¦  ¦ Saffron finch ¦ seed (discouraged) ¦ Introduced; mostly Hawaii Island and Oahu
+::bird  ¦  ¦ Yellow-fronted canary ¦ seed (discouraged) ¦ Introduced
 
 ## Winter visitors: the kōlea
 
 Hawaii's best-known winter visitor isn't a feeder bird. It's the kōlea, which flies thousands of miles from Alaska each fall and spends the winter on lawns, parks and golf courses.
 
-| Bird | Best foods | Notes |
-| --- | --- | --- |
-| Pacific golden-plover (kōlea) | Insects on lawns | August to April; never feed it |
+::bird  ¦  ¦ Pacific golden-plover (kōlea) ¦ insects on lawns ¦ August to April; never feed it
 
 ## Native birds to protect, not feed
 
 These native birds may be seen near homes, especially in upland areas. DLNR asks people to give them space and never feed them.
 
-| Bird | What to offer | Notes |
-| --- | --- | --- |
-| Nēnē (Hawaiian goose) | Never feed | The state bird; feeding it is illegal |
-| ʻApapane | Native flowers (ʻōhiʻa) | Upland forests |
-| Hawaiʻi ʻamakihi | Native flowers | Upland forests and some lowland yards |
-
-## Where you live in Hawaii matters
-
-- **Oahu (Honolulu):** almost entirely introduced birds in town: zebra doves, mynas, red-crested cardinals, Java sparrows and white-eyes. Native forest birds survive in the mountains.
-- **Hawaii Island:** saffron finches and yellow-fronted canaries in Kona; native honeycreepers in upland forests around Hawaii Volcanoes National Park.
-- **Maui and Kauai:** nēnē in some upland and coastal areas, and native forest birds at high elevations.
+::bird  ¦  ¦ Nēnē (Hawaiian goose) ¦ never feed ¦ The state bird; feeding it is illegal
+::bird  ¦  ¦ ʻApapane ¦ native flowers (ʻōhiʻa) ¦ Upland forests
+::bird  ¦  ¦ Hawaiʻi ʻamakihi ¦ native flowers ¦ Upland forests and some lowland yards
 
 ## Should you feed birds in Hawaii?
 
@@ -66,25 +54,39 @@ Better ways to enjoy birds in Hawaii:
 - **Keep cats indoors.** Outdoor and feral cats are a major threat to native birds.
 - **Watch and count.** Report sightings to eBird to help track native species.
 
+## Where you live in Hawaii matters
+
+::box tiles
+- **Oahu (Honolulu):** almost entirely introduced birds in town: zebra doves, mynas, red-crested cardinals, Java sparrows and white-eyes. Native forest birds survive in the mountains.
+- **Hawaii Island:** saffron finches and yellow-fronted canaries in Kona; native honeycreepers in upland forests around Hawaii Volcanoes National Park.
+- **Maui and Kauai:** nēnē in some upland and coastal areas, and native forest birds at high elevations.
+::endbox
+
 ## Hawaii rules on feeding birds
 
+::box tiles
 - **Never feed or attract the nēnē.** Hawaii's state bird is protected as an endangered species under state law and a threatened species under federal law. DLNR says attracting nēnē with food, no matter the intent, is illegal.
 - **Native wildlife is protected,** including on private land, under the federal Endangered Species Act and Hawaii Revised Statutes chapter 195D.
 - **Feeding feral birds can be a nuisance offense.** In 2013 the legislature passed HB619 (Act 269), which addresses feeding feral birds, including pigeons, to the point that they cause a nuisance on other people's property.
 - **County rules apply too.** Hawaii County, for example, now bans feeding feral animals on county property.
 
 Hawaii has no bears and no hummingbirds, so none of the mainland feeder rules about those apply.
+::endbox
 
 ## A year at Hawaii feeders
 
-| Season | What to expect | What to do |
-| --- | --- | --- |
-| Aug–Apr | Kōlea on lawns; nēnē nesting season in some areas (fall–winter) | Give nēnē space; never feed them |
-| Year-round | Introduced birds in yards; native birds in upland forests | Plant natives, add a birdbath, keep cats indoors |
+::season Aug–Apr ¦ Kōlea on lawns; nēnē nesting season in some areas (fall–winter) ¦ Give nēnē space; never feed them
+::season Year-round ¦ Introduced birds in yards; native birds in upland forests ¦ Plant natives, add a birdbath, keep cats indoors
 
 ## See live counts for your area
 
-Two free Cornell Lab projects show what people in Hawaii are actually seeing right now. [eBird's Hawaii page](https://ebird.org/region/US-HI) has recent sightings and bar charts by week, and [Project FeederWatch's Top 25](https://feederwatch.org/explore/top-25-birds/) ranks the most reported feeder birds by state and province. If you'd like to add your own counts, see [how to join Project FeederWatch](/seasons/project-feederwatch/).
+Two free Cornell Lab projects show what people in Hawaii are reporting right now.
+
+::box chip-links
+- [eBird: recent Hawaii sightings](https://ebird.org/region/US-HI)
+- [FeederWatch Top 25 feeder birds](https://feederwatch.org/explore/top-25-birds/)
+- [Add your own counts](/seasons/project-feederwatch/)
+::endbox
 
 ## Questions
 
