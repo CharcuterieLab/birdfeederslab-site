@@ -66,11 +66,14 @@ Mealworms are a supplement, not a diet. NABS warns they're **low in calcium**, a
 - **Refrigerate** to slow them down and keep them in the larval stage.
 - **Dried:** store sealed, cool and dry.
 
+See also: [the best dried mealworms](/best/dried-mealworms/).
+
 ## What to buy
 
-Our research-based mealworm feeder picks. See every option in [the best mealworm feeders for bluebirds](/best/mealworm-feeders/).
+Our research-based mealworm picks. See every option in [the best dried mealworms for birds](/best/dried-mealworms/).
 
-::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Best overall; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
+::pick name=Kaytee Dried Mealworms; badge=Dried mealworms; asin=TBD; for=Oven-dried mealworms for bluebirds and wrens
+::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Mealworm feeder; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
 ::pick name=Kettle Moraine Cedar Bluebird Mealworm Feeder; badge=Stops starlings; asin=TBD; for=Cedar mealworm feeder with small side holes that keep starlings out
 
 ## Questions

@@ -53,11 +53,14 @@ Hot pepper products make the most sense as **one layer** of a setup:
 - **Wear gloves** when handling coated seed, and wash your hands before touching your face.
 - **Watch your birds.** If visits drop after switching, the product may be too hot for your flock.
 
+See also: [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
+
 ## What to buy
 
-Alternatives to hot pepper seed, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+Our research-based picks. See every option in [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
 
-::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Cole's Hot Meats Bird Seed; badge=Hot pepper seed; asin=TBD; for=Sunflower hearts coated with habanero oil that squirrels avoid
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 ::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions

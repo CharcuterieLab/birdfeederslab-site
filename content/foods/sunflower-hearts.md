@@ -78,11 +78,14 @@ Offer only what birds will eat in **a day or two**, Cornell recommends. Without 
 - **Using hearts to fix a house sparrow problem.** Sparrows love them.
 - **Buying "no-mess" blends** without checking for millet and corn fillers.
 
+See also: [the best no-mess bird seed](/best/no-mess-bird-seed/).
+
 ## What to buy
 
 Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
 
 ::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
 ::pick name=Brome Squirrel Buster Mini; badge=Feeder for it; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
 
 ## Questions

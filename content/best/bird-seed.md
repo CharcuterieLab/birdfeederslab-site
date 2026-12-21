@@ -78,6 +78,8 @@ If you want one bag for many species, choose a mix **led by sunflower** and othe
 
 Our method: [how we choose](/how-we-choose/).
 
+See also: [the best no-mess bird seed](/best/no-mess-bird-seed/), [the best nyjer seed](/best/nyjer-seed/) and [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
+
 ## Questions
 
 ### What is the best all-around bird seed?

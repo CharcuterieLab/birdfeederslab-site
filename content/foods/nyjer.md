@@ -78,6 +78,8 @@ Fill a finch feeder **partway** so seed doesn't sit for weeks. Socks hold moistu
 - Keep it **sealed, cool and dry**. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 - Throw out seed that smells musty or looks dull and dusty.
 
+See also: [the best nyjer seed](/best/nyjer-seed/).
+
 ## What to buy
 
 Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).

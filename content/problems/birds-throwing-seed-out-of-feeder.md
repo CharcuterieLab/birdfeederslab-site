@@ -36,10 +36,10 @@ Some spilled seed isn't all bad. [Juncos](/birds/dark-eyed-junco/), [mourning do
 
 ## What to buy
 
-Seed birds don't toss, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+Seed birds don't toss, from our research-based picks. See every option in [the best no-mess bird seed](/best/no-mess-bird-seed/).
 
-::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 
