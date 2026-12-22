@@ -30,6 +30,14 @@ They're larger than most sparrows. White-crowned sparrows have black-and-white s
 
 Three slow, sad whistled notes going down, often remembered as *oh dear me*. They sing in late winter and spring before leaving.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What golden-crowned sparrows eat
 
 Seeds, buds, flowers, new leaves and some fruit in winter; insects in summer. They're known for nibbling **spring flower buds and seedlings**.
@@ -52,14 +60,6 @@ They breed in shrubby tundra and mountain thickets in Alaska and western Canada.
 ## Where to see it by state and province
 
 A winter visitor in [California](/states/california/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

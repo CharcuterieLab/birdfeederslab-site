@@ -17,6 +17,14 @@ In many yards, a heated birdbath draws more winter birds than a feeder. When pon
 
 Birds lose water every day through breathing and droppings, and seeds, the main winter food, are dry. They also need to **keep feathers clean**: clean, well-groomed feathers trap warm air much better than dirty ones.
 
+## What to buy
+
+Our research-based winter water picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Best value; asin=TBD; for=Heated birdbath that mounts three ways
+::pick name=K&H Super Ice Eliminator (80 W); badge=De-icer; asin=TBD; for=Drop-in de-icer for a birdbath you already own
+
 ## Can't birds just eat snow?
 
 They can and do. BirdNote describes waxwings catching snowflakes, chickadees drinking from dripping icicles and nuthatches and woodpeckers scooping up powdery snow. But the National Wildlife Federation notes that melting snow and ice **costs birds calories and body heat**, and The Nature Conservancy calls snow a last resort. In a dry cold snap with no snow, there may be no water at all.
@@ -38,14 +46,6 @@ They can and do. BirdNote describes waxwings catching snowflakes, chickadees dri
 ## Which birds use winter water
 
 Almost all of them: robins, bluebirds, cardinals, chickadees, juncos, finches, jays and starlings. Robins and bluebirds that winter in the North often show up mainly for water, not seed.
-
-## What to buy
-
-Our research-based winter water picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
-
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
-::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Best value; asin=TBD; for=Heated birdbath that mounts three ways
-::pick name=K&H Super Ice Eliminator (80 W); badge=De-icer; asin=TBD; for=Drop-in de-icer for a birdbath you already own
 
 ## Questions
 

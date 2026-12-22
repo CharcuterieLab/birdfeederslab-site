@@ -30,6 +30,14 @@ Pine warblers are a little larger and heavier-billed than most warblers. America
 
 A steady, musical trill, softer than a [chipping sparrow](/birds/chipping-sparrow/)'s, often sung from high in a pine, even in late winter.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## What pine warblers eat
 
 Insects and spiders taken from pine needles and bark, plus **pine seeds**. In winter they eat more seeds and some berries.
@@ -53,14 +61,6 @@ Year-round in pine forests across the Southeast, from Texas to Virginia and Flor
 ## Where to see it by state and province
 
 A winter visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/) and [South Carolina](/states/south-carolina/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

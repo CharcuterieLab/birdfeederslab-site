@@ -21,6 +21,14 @@ Sunflower hearts are the answer to the most common feeder complaint: the mess. T
 
 Both are sold as "hulled sunflower," "no-mess" or "no-waste" seed. Check the label: some no-mess blends add millet or corn.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
+::pick name=Brome Squirrel Buster Mini; badge=Feeder for it; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+
 ## Birds that eat them
 
 Project FeederWatch says any bird that eats sunflower in the shell will eat hulled sunflower.
@@ -79,14 +87,6 @@ Offer only what birds will eat in **a day or two**, Cornell recommends. Without 
 - **Buying "no-mess" blends** without checking for millet and corn fillers.
 
 See also: [the best no-mess bird seed](/best/no-mess-bird-seed/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
-::pick name=Brome Squirrel Buster Mini; badge=Feeder for it; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
 
 ## Questions
 

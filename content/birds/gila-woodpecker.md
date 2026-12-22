@@ -26,6 +26,14 @@ The [red-bellied woodpecker](/birds/red-bellied-woodpecker/) of the East looks s
 
 A loud, rolling *churr* and a sharp, repeated *pip*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+
 ## What Gila woodpeckers eat
 
 Insects, cactus fruit, berries, seeds, flower nectar, and sometimes eggs, nestlings and small lizards.
@@ -56,14 +64,6 @@ Year-round in the Sonoran Desert of southern Arizona, southeastern California, a
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 

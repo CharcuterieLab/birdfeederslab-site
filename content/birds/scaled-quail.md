@@ -26,6 +26,13 @@ Scaled quail would rather run than fly. Coveys dash across roads and dirt yards 
 
 A nasal, two-note *chip-churr*, often given when coveys are spread out.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What scaled quail eat
 
 Seeds of weeds, grasses and shrubs, green leaves, and insects, especially for chicks.
@@ -49,13 +56,6 @@ Year-round in grasslands and desert scrub of southeastern Arizona, New Mexico, s
 ## Where to see it by state and province
 
 A common feeder bird in [New Mexico](/states/new-mexico/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

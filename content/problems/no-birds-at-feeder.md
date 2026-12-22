@@ -13,6 +13,13 @@ sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feedin
 ---
 An empty feeder is frustrating, but there's almost always a reason, and most are easy to fix. Work down this list in order.
 
+## What to buy
+
+A simple setup that brings birds back, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed most birds eat; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## 1. The feeder is new
 
 Any season works for a new feeder; see [when to put out bird feeders](/start/when-to-put-out-bird-feeders/).
@@ -65,13 +72,6 @@ Feeder traffic naturally drops in **late summer and early fall**, when seeds, fr
 See [how to attract birds to your yard](/start/how-to-attract-birds-to-your-yard/) for ten proven steps.
 
 Look at your yard from a bird's point of view. Yards with native plants, shrubs, trees and water draw more birds than bare lawns. A birdbath alone can bring in birds that later find the feeder.
-
-## What to buy
-
-A simple setup that brings birds back, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed most birds eat; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

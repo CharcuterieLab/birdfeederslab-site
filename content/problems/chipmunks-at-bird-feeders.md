@@ -20,6 +20,13 @@ Chipmunks are cute, until one carries off a pound of seed a day and starts tunne
 - **Dig burrows** near patios, walls and foundations, which can loosen soil
 - Are active mostly from **spring through fall**, and sleep through much of winter
 
+## What to buy
+
+Less spilled seed means fewer chipmunks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## How to keep chipmunks off bird feeders
 
 1. **Use a pole and baffle.** Mount feeders on a smooth pole with a [baffle](/feeders/bird-feeder-baffles/) at least 4 feet off the ground. Keep the pole 8 to 10 feet from decks, fences and shrubs they could jump from.
@@ -41,13 +48,6 @@ Chipmunks and mice can draw snakes too; see [do bird feeders attract snakes?](/p
 ## Should you trap chipmunks?
 
 Live-trapping and relocating chipmunks is stressful for them, often illegal without a permit and rarely helps because others move in. Removing the food source works better.
-
-## What to buy
-
-Less spilled seed means fewer chipmunks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

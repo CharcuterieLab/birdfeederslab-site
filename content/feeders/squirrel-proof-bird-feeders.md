@@ -24,6 +24,14 @@ A spring-loaded outer shroud or perch bar sits around the tube. When something h
 - **Weak spots:** a squirrel hanging from the roof or lid without touching the shroud; springs set too stiff; plastic lids that get chewed.
 - **Tip:** many let you adjust the weight setting, which can also keep out grackles and pigeons.
 
+## What to buy
+
+Our research-based squirrel-proof picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
+::pick name=Droll Yankees Yankee Flipper; badge=Spinning perch; asin=TBD; for=Motorized perch ring spins squirrels off
+
 ## Caged feeders
 
 An outer wire cage surrounds a tube. Small birds slip through the gaps; squirrels can't reach the seed.
@@ -62,14 +70,6 @@ Feeder already gnawed? See [squirrels chewing bird feeders](/problems/squirrels-
 Wondering about metal in winter? Bird feet don't stick to cold metal; see [can birds' feet freeze to metal perches?](/start/can-birds-feet-freeze-to-metal-perches/)
 
 Squirrels aren't the only raiders. For bigger animals, see [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) and [bears](/problems/bears-and-bird-feeders/). The full plan: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
-
-## What to buy
-
-Our research-based squirrel-proof picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
-::pick name=Droll Yankees Yankee Flipper; badge=Spinning perch; asin=TBD; for=Motorized perch ring spins squirrels off
 
 ## Questions
 

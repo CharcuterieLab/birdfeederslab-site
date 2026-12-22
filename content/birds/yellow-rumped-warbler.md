@@ -32,6 +32,14 @@ They're **small** (about chickadee-sized but longer) with a thin, pointed bill. 
 
 A sharp, flat *check* or *chup*, often the first clue one is around in winter.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What yellow-rumped warblers eat
 
 Insects all year, plus the waxy berries of **wax myrtle, bayberry, juniper and poison ivy** in winter. They also flycatch insects off water and lawns.
@@ -55,14 +63,6 @@ They breed in conifer forests across Canada, Alaska, the northern US and western
 ## Where to see it by state and province
 
 A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [California](/states/california/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [Nevada](/states/nevada/), [New Jersey](/states/new-jersey/), [New Mexico](/states/new-mexico/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

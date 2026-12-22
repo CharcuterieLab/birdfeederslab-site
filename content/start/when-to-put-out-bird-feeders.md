@@ -17,6 +17,13 @@ There's no wrong month to start feeding birds. But each season brings different 
 
 **September through November** is a great time to put up a new feeder. Winter birds like juncos, [white-throated sparrows](/birds/white-throated-sparrow/) and northern finches are arriving and looking for reliable food. Birds that find your feeder in fall will often stay all winter.
 
+## What to buy
+
+A simple starter setup. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Winter: when feeders matter most
 
 Short days, cold nights and frozen ground make winter the hardest season for birds. Feeders, especially with high-fat foods like [suet](/foods/suet/) and [black oil sunflower](/foods/black-oil-sunflower/), help them get through. Add water with a [heated birdbath](/seasons/heated-birdbaths/). See [winter bird feeding](/seasons/winter-bird-feeding/).
@@ -44,13 +51,6 @@ Year-round feeding is fine for birds, as long as feeders stay clean. Studies of 
 - **Sick birds:** take all feeders down for at least two weeks and clean them. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
 - **Persistent hawk or rats:** a short break of one to two weeks helps.
 - **If you keep poultry:** see [bird flu and bird feeders](/problems/bird-flu-and-bird-feeders/).
-
-## What to buy
-
-A simple starter setup. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

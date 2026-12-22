@@ -20,6 +20,14 @@ The red-bellied woodpecker is a medium-sized, noisy woodpecker that's common in 
 - Pale gray-buff face and underparts, with a **faint reddish wash on the belly** that's usually hidden
 - A rolling *kwirr* call
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+
 ## What red-bellied woodpeckers eat
 
 1. **[Suet](/foods/suet/)**
@@ -57,14 +65,6 @@ Year-round across the eastern United States, from Florida and Texas north to the
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 

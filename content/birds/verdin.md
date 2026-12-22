@@ -30,6 +30,13 @@ They're about the size of a chickadee.
 
 A surprisingly loud, clear *tschew*, plus fast chips. The song is three whistled notes.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## What verdins eat
 
 Insects and spiders gleaned from leaves and twigs, plus **berries, fruit and flower nectar**.
@@ -58,13 +65,6 @@ Year-round in the deserts of southern California, southern Nevada, Arizona, New 
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/) and [Nevada](/states/nevada/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

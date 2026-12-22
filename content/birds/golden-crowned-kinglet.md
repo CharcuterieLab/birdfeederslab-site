@@ -25,6 +25,12 @@ Golden-crowned kinglets are among the smallest songbirds in North America, yet t
 
 The **ruby-crowned kinglet** is similar in size but has a plain face with a bold **white eye-ring**, and the male's crown patch is red and usually hidden.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What kinglets eat
 
 Golden-crowned kinglets eat **tiny insects, spiders and insect eggs** picked from conifer needles, twigs and bark, even in deep winter. They hover to pluck food from branch tips.
@@ -47,12 +53,6 @@ Kinglets often travel in mixed flocks with [chickadees](/birds/black-capped-chic
 ## Where they live
 
 They breed in northern and mountain conifer forests across Canada, the northeastern US, the Appalachians and the West. In winter they spread across much of the US, wherever there are evergreens.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

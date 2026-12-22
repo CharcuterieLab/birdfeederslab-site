@@ -27,6 +27,13 @@ Male [house sparrows](/birds/house-sparrow/) have a gray crown, no cheek spot an
 
 Chirps like a house sparrow, a bit higher and harsher, plus a dry *tet-tet* in flight.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## What Eurasian tree sparrows eat
 
 Seeds of weeds and grains, plus insects in summer.
@@ -47,13 +54,6 @@ Native to Europe and Asia. In North America, they live year-round mainly in **ea
 ## Where to see it by state and province
 
 A common feeder bird in [Missouri](/states/missouri/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

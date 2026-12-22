@@ -23,6 +23,13 @@ Put up a nest box near a house, barn or busy feeder and there's a good chance a 
 
 If you aren't sure, don't touch the nest. Many native sparrows look similar, and their nests are protected. See [house sparrow](/birds/house-sparrow/) for ID help.
 
+## What to buy
+
+A box with a guard, from our research-based picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## Is it legal to remove house sparrow nests?
 
 In the United States, house sparrows and European starlings are non-native and not protected by the Migratory Bird Treaty Act, so their nests and eggs can be removed. NestWatch stresses that harming or harassing native birds is illegal, and its sparrow-control methods are only for these two species. South Dakota GFP lists rock pigeons and [Eurasian collared-doves](/birds/eurasian-collared-dove/) as the other unprotected exotic species there. Check your state or province for any local rules.
@@ -41,13 +48,6 @@ NestWatch admits a completely sparrow-proof nest box doesn't exist. What works b
 ## How to keep starlings out
 
 Starlings are bigger, so hole size does almost all the work. Purdue Extension says holes 1 1/2 inches or smaller keep starlings out. The 1 9/16-inch hole used for western and mountain bluebirds excludes almost all of them. If squirrels or woodpeckers chew the hole bigger, fix it with a metal hole guard.
-
-## What to buy
-
-A box with a guard, from our research-based picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
 
 ## Questions
 

@@ -21,6 +21,13 @@ If your feeder is empty in the morning, knocked down or pried open, and squirrel
 - Muddy hand-like **footprints** on decks or poles
 - Trash cans and seed bins raided
 
+## What to buy
+
+Gear that keeps raccoons off the pole, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## How to keep raccoons out of feeders
 
 A stovepipe baffle stops raccoons too: [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
@@ -42,13 +49,6 @@ A stovepipe baffle stops raccoons too: [homemade squirrel baffle](/diy/homemade-
 ## Raccoons and disease
 
 Raccoons can carry rabies and roundworm. Never hand-feed or corner one, and wear gloves when cleaning up droppings.
-
-## What to buy
-
-Gear that keeps raccoons off the pole, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
-
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

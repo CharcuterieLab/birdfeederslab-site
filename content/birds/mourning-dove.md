@@ -23,6 +23,13 @@ In the South and Southwest, compare the [white-winged dove](/birds/white-winged-
 - A whistling, whirring sound when they take off
 - The call: a low *coo-OO-oo, oo, oo*
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What mourning doves eat
 
 Mourning doves eat almost entirely **seeds**.
@@ -55,13 +62,6 @@ Across the United States, southern Canada and Mexico. Many are year-round reside
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Arkansas](/states/arkansas/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New Mexico](/states/new-mexico/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/) and [Wisconsin](/states/wisconsin/). A winter visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

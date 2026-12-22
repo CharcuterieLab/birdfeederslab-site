@@ -32,6 +32,13 @@ This is our schedule, built from three sources that agree on the basics:
 
 Where they differ, we went with the more frequent number.
 
+## What to buy
+
+Smaller feeders waste less nectar. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Small glass feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Easy to clean; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## Change it right away if
 
 - The nectar looks **cloudy, milky or stringy**
@@ -50,13 +57,6 @@ Pour the old nectar out, and rinse and scrub the feeder before refilling. Toppin
 - **Hang it in shade.** Cornell Lab notes that direct sun spoils nectar faster and can make bottle feeders leak. See [where to hang a hummingbird feeder](/hummingbirds/where-to-hang-a-hummingbird-feeder/).
 - **Keep a jar ready.** A batch of [homemade nectar](/hummingbirds/hummingbird-nectar-recipe/) in the fridge makes a change take two minutes.
 - **Pick a feeder that comes apart.** Saucer feeders and wide-mouth bottles are the quickest to clean. See [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-## What to buy
-
-Smaller feeders waste less nectar. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Small glass feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Easy to clean; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
 
 ## Questions
 

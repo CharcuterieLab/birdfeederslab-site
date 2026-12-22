@@ -30,6 +30,13 @@ If you see sick birds (fluffed up, lethargic, crusty eyes), clean more often and
 
 Hummingbird feeders need a clean every time you change the nectar. See [how to clean a hummingbird feeder](/hummingbirds/how-to-clean-a-hummingbird-feeder/) and the [nectar-change chart](/hummingbirds/how-often-to-change-hummingbird-nectar/).
 
+## What to buy
+
+Feeders that come apart for cleaning. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Easy to clean; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## What you need
 
 - A long-handled bottle brush and a small detail brush for ports
@@ -58,13 +65,6 @@ Hulls and spilled seed pile up under feeders and turn moldy, drawing [rodents](/
 - Ports are crusted or clogged
 - There's visible mold, or droppings on the perches
 - Nectar is cloudy or has black specks
-
-## What to buy
-
-Feeders that come apart for cleaning. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Easy to clean; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
 
 ## Questions
 

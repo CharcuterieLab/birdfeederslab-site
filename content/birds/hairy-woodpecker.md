@@ -21,6 +21,14 @@ The hairy woodpecker is the downy woodpecker's larger look-alike. It's widesprea
 - **Clean white outer tail feathers**, with no black spots
 - A sharp, loud *peek* call
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+
 ## Hairy vs downy woodpecker
 
 | | Hairy | [Downy](/birds/downy-woodpecker/) |
@@ -57,14 +65,6 @@ Year-round across most of the US, Canada and into Central America, in forests, w
 ## Where to see it by state and province
 
 A common feeder bird in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Connecticut](/states/connecticut/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 

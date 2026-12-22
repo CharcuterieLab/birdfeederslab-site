@@ -27,6 +27,13 @@ All three have **pink** on the wings, rump and belly, a **black or yellow bill**
 
 Buzzy, chirping *cheew* notes given by feeding and flying flocks.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## What rosy-finches eat
 
 Seeds of alpine plants and insects blown onto snowfields in summer. In winter they eat weed and grass seeds, often on bare, windswept ground.
@@ -49,13 +56,6 @@ They breed on alpine tundra, cliffs and snowfields in the western mountains, Ala
 ## Where to see it by state and province
 
 A winter visitor in [Colorado](/states/colorado/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

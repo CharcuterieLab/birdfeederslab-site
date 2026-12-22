@@ -24,6 +24,14 @@ Love them or not, European starlings are among the most common birds in North Am
 
 Starlings are often confused with [grackles](/birds/common-grackle/) (longer tails, pale eyes) and [red-winged blackbirds](/birds/red-winged-blackbird/).
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
+
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## How starlings came to North America
 
 About 100 starlings were released in **Central Park, New York City, in 1890 and 1891** by a group that wanted to introduce European birds to America. They spread across the continent within about 60 years and are now among the most numerous birds on the continent, from Alaska to Mexico.
@@ -50,14 +58,6 @@ In fall and winter, starlings gather in huge roosts. At dusk, thousands may swir
 ## Where to see it by state and province
 
 A common feeder bird in [Prince Edward Island](/provinces/prince-edward-island/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
-
-::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
-::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
-::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

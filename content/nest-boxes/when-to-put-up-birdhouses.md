@@ -23,6 +23,14 @@ Birds shop for nest sites well before they lay eggs, so the best time to put up 
 
 The South and North dates come from Cornell Lab's NestWatch. NC State Extension says to mount boxes by February in North Carolina, and a National Wildlife Federation naturalist in the mid-Atlantic told people to have boxes up no later than March 1.
 
+## What to buy
+
+Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
+
 ## Who starts looking first
 
 - **[Eastern bluebirds](/birds/eastern-bluebird/)** get serious about nest sites in February and March in much of their range, a Cornell Lab biologist told the National Wildlife Federation. In South Carolina, bluebird nesting runs February through September, according to Clemson Extension.
@@ -45,14 +53,6 @@ Usually not. Bluebirds can raise up to three broods a year in the South, and Cle
 ## Can I leave birdhouses up all winter?
 
 Yes. Boxes for year-round birds can stay up through winter, Purdue Extension says, and chickadees, bluebirds and wrens may [roost in them on cold nights](/seasons/roosting-boxes/). Alabama Extension even suggests leaving the last brood's nesting material in bluebird boxes over winter for insulation, then cleaning and repairing the boxes in February.
-
-## What to buy
-
-Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
-::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
 
 ## Questions
 

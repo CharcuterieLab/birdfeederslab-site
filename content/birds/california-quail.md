@@ -30,6 +30,13 @@ California quail are the state bird of California and a common sight in western 
 
 A loud three-note *chi-CA-go*. Coveys keep in touch with soft clucks.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What California quail eat
 
 Seeds, leaves, flowers and berries, plus insects in summer. They'll nibble new garden plants.
@@ -53,13 +60,6 @@ Year-round from southern British Columbia, Washington, Oregon and Idaho south th
 ## Where to see it by state and province
 
 A common feeder bird in [Idaho](/states/idaho/), [Nevada](/states/nevada/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

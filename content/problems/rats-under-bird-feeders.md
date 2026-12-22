@@ -22,6 +22,13 @@ Rodents under feeders can also draw snakes; see [do bird feeders attract snakes?
 - **Droppings** and gnawed hulls
 - Rodents seen at **dusk or night**, or seed vanishing overnight
 
+## What to buy
+
+Less spilled seed means fewer rats. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## How to stop rats and mice at bird feeders
 
 1. **Use no-mess seed.** [Sunflower hearts](/foods/sunflower-hearts/) and hulled no-waste blends leave almost nothing behind. Avoid mixes with milo, wheat and red millet that birds kick out. See [why birds throw seed](/problems/birds-throwing-seed-out-of-feeder/).
@@ -44,13 +51,6 @@ Rodenticides don't stop at rats. Hawks, owls, foxes, cats and dogs that eat pois
 ## Health precautions
 
 Rodent droppings can carry diseases. Wear gloves when cleaning under feeders, wet down droppings before sweeping, and wash your hands well.
-
-## What to buy
-
-Less spilled seed means fewer rats. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=No-shell seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

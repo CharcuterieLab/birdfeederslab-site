@@ -23,6 +23,14 @@ Other blue visitors: [blue birds at the feeder](/birds/blue-birds-at-feeders/).
 - Often perches upright on wires, fence posts and low branches, then **drops to the ground** to grab insects
 - Song: a soft, warbling *chur-lee, chur-lee*
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best dried mealworms for birds](/best/dried-mealworms/).
+
+::pick name=Kaytee Dried Mealworms; badge=Dried mealworms; asin=TBD; for=Oven-dried mealworms for bluebirds and wrens
+::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Mealworm feeder; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+
 ## What eastern bluebirds eat
 
 In spring and summer bluebirds eat mostly **insects**: beetles, grasshoppers, crickets and caterpillars. In fall and winter they shift to **fruit and berries**, such as dogwood, holly, sumac, juniper, hackberry and wild grape.
@@ -59,14 +67,6 @@ For hole sizes, placement, tree swallows and [house sparrows](/birds/house-sparr
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Florida](/states/florida/), [Indiana](/states/indiana/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [Vermont](/states/vermont/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best dried mealworms for birds](/best/dried-mealworms/).
-
-::pick name=Kaytee Dried Mealworms; badge=Dried mealworms; asin=TBD; for=Oven-dried mealworms for bluebirds and wrens
-::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Mealworm feeder; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
 
 ## Questions
 

@@ -31,6 +31,14 @@ The [American goldfinch](/birds/american-goldfinch/) is bigger; breeding males a
 
 A long, jumbled warble that often copies other birds. Calls are plaintive whistles, like *tee-yee*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## What lesser goldfinches eat
 
 Seeds of sunflowers, thistles, fiddleneck and other plants, plus buds and some insects.
@@ -54,14 +62,6 @@ Year-round in California, Arizona, New Mexico, Texas and much of Mexico. They al
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/), [California](/states/california/), [Idaho](/states/idaho/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

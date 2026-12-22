@@ -23,6 +23,14 @@ Capsaicin, the chemical that makes chili peppers hot, triggers a pain receptor i
 
 That's why hot pepper seed, suet and coatings are sold for feeders.
 
+## What to buy
+
+Our research-based picks. See every option in [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
+
+::pick name=Cole's Hot Meats Bird Seed; badge=Hot pepper seed; asin=TBD; for=Sunflower hearts coated with habanero oil that squirrels avoid
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## What the 2025 feeder study found
 
 Audubon reported on feeder trials run by biologist Gabriel Colbeck and students at Maryville University in Missouri. The results were not yet published.
@@ -54,14 +62,6 @@ Hot pepper products make the most sense as **one layer** of a setup:
 - **Watch your birds.** If visits drop after switching, the product may be too hot for your flock.
 
 See also: [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
-
-::pick name=Cole's Hot Meats Bird Seed; badge=Hot pepper seed; asin=TBD; for=Sunflower hearts coated with habanero oil that squirrels avoid
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

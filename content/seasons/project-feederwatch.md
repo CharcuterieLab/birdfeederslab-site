@@ -24,6 +24,13 @@ If you already watch your feeders every winter, Project FeederWatch turns that h
 
 You can also report mammals at your count site and note things like snow cover and feeder types.
 
+## What to buy
+
+Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
+::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+
 ## How much does it cost?
 
 The annual participation fee is **$18 for US residents**. **Canadians** participate by donating any amount to **Birds Canada**. The fee helps run the project, since it's funded mostly by participants.
@@ -52,13 +59,6 @@ FeederWatch data have helped scientists track:
 - Keep a **notebook and binoculars** by the window.
 - Use the free **Merlin Bird ID** app if you're stuck; see [how to identify backyard birds](/start/how-to-identify-backyard-birds/).
 - Count only birds attracted by your **feeders, plantings or water**, not birds flying over.
-
-## What to buy
-
-Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
-
-::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
-::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
 
 ## Questions
 

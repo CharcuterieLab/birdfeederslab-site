@@ -21,6 +21,13 @@ The 5-7-9 rule is the most-shared squirrel tip online. It's easy to remember and
 | **7** | At least 7 feet from any launch point | Trees, fences, roofs, decks, sheds, railings |
 | **9** | At least 9 feet below overhanging branches | Squirrels drop onto feeders from above |
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Where the rule comes from
 
 The rule is repeated on many retailer and home sites, usually with no source. One UK feeder company says it looked for primary research behind the numbers and couldn't find any. We couldn't either.
@@ -67,13 +74,6 @@ Few yards have a perfect spot. If you can't get the distance:
 - Switch to [safflower](/foods/safflower/), which many squirrels ignore.
 
 More options: [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
-
-## What to buy
-
-Gear that stops squirrels, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
-
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

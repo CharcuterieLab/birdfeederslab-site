@@ -13,6 +13,14 @@ sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feedin
 ---
 Feeding birds is one of the easiest hobbies to start and one of the easiest to get wrong. The good news: a beginner setup that works costs less than most people expect, and you only need to get three things right: the feeder, the food and the spot.
 
+## What to buy
+
+A simple starter setup, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Starter feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Starter seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Step 1: Pick one good feeder
 
 On a budget or feeding with kids? Start with a [homemade feeder](/diy/diy-bird-feeder-ideas/).
@@ -79,14 +87,6 @@ See [the best bird feeders](/best/bird-feeders/) and [the best bird seed](/best/
 Prices vary by region and store; buying seed in larger bags usually costs less per pound.
 
 Once birds find you, see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/) and our [best bird feeders by type](/best/bird-feeders/).
-
-## What to buy
-
-A simple starter setup, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Starter feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Starter seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

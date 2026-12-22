@@ -31,6 +31,13 @@ Hummingbird food is just sugar water. The ratio is what matters, and so does kee
 | 1/2 cup | 2 cups | 18 oz |
 | 1 cup | 4 cups | 36 oz, a week's supply in the fridge |
 
+## What to buy
+
+Feeders for your nectar, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Do you have to boil the water?
 
 No. Hot tap water dissolves the sugar fine. Cornell Lab suggests boiling only when you make a large batch to keep in the fridge, and Audubon's recipe uses boiling water. Boiling helps the sugar dissolve and keeps the stored batch fresher, but it doesn't make the nectar safe once it's sitting outside. Only changing it on time does that.
@@ -61,13 +68,6 @@ Plain, clear, ready-to-use nectar is fine if you'd rather not mix it. Skip red-c
 ## Other birds that drink nectar
 
 Orioles, house finches, [downy woodpeckers](/birds/downy-woodpecker/) and even some warblers will drink sugar water if they can perch. That's normal. Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
-
-## What to buy
-
-Feeders for your nectar, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

@@ -22,6 +22,13 @@ Regular suet softens and drips in the heat. No-melt suet solves most of that, wh
 
 Labels say "no-melt," "suet dough," "summer suet" or "high melt point."
 
+## What to buy
+
+Our research-based picks. See every option in [the best suet cakes](/best/suet-cakes/).
+
+::pick name=Pine Tree Farms Never Melt Suet Insect Cake (12 pack); badge=No-melt suet; asin=TBD; for=No-melt suet cakes for warm weather
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Birds that eat no-melt suet
 
 The same birds as regular [suet](/foods/suet/), plus a few that like the crumbly texture:
@@ -55,13 +62,6 @@ Cornell cautions that homemade cakes with corn and peanuts can grow harmful bact
 ## Store-bought options
 
 Look for cakes labeled no-melt or dough, with **rendered beef suet** high on the ingredient list. Plug and nugget forms are easy to serve in small amounts.
-
-## What to buy
-
-Our research-based picks. See every option in [the best suet cakes](/best/suet-cakes/).
-
-::pick name=Pine Tree Farms Never Melt Suet Insect Cake (12 pack); badge=No-melt suet; asin=TBD; for=No-melt suet cakes for warm weather
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

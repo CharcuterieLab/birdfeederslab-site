@@ -28,6 +28,13 @@ Which seed draws which bird? See [the bird seed chart](/foods/bird-seed-chart/).
 | Fine [cracked corn](/foods/cracked-corn/) (a little) | Doves, juncos, ground birds |
 | [Nyjer](/foods/nyjer/) | Finches (better on its own) |
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Best mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Common fillers
 
 In the Fish and Wildlife Service study by Aelred Geis, these were **rarely attractive** when sunflower or white millet was available:
@@ -71,13 +78,6 @@ Cornell's winter feeding guide calls a standard mix of sunflower, milo, millet, 
 3. **Nyjer** in a finch feeder, if you want goldfinches
 
 Mixes work best on **ground and platform feeders**, where ground birds clean up what others drop. For tested brands, see [the best bird seed](/best/bird-seed/). For foods to avoid entirely, see [what not to feed birds](/start/what-not-to-feed-birds/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Best mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

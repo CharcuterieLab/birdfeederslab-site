@@ -29,6 +29,14 @@ For more, see [small brown birds at the feeder](/birds/small-brown-birds-at-feed
 
 The [white-throated sparrow](/birds/white-throated-sparrow/) has a plain gray breast and a white throat patch. [Fox sparrows](/birds/fox-sparrow/) are larger and redder, with arrow-shaped spots. Savannah sparrows have finer streaks, a shorter tail and often a yellow eyebrow.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What song sparrows eat
 
 In spring and summer they eat mostly **insects**, such as beetles, caterpillars and grasshoppers. In fall and winter they switch to **seeds and fruit** from weeds and grasses.
@@ -60,14 +68,6 @@ Song sparrows breed across most of Canada and the northern and western US. They 
 ## Where to see it by state and province
 
 A common feeder bird in [British Columbia](/provinces/british-columbia/), [Nova Scotia](/provinces/nova-scotia/), [Oregon](/states/oregon/), [Prince Edward Island](/provinces/prince-edward-island/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

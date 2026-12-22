@@ -31,6 +31,14 @@ With its crisp black-and-white striped head, the white-crowned sparrow looks dre
 | Bill | Pink, orange or yellow | Dark gray |
 | Posture | Upright, elegant | Hunched |
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What white-crowned sparrows eat
 
 In winter they eat mostly **seeds** of grasses and weeds, plus buds and some berries. In summer they add insects.
@@ -56,14 +64,6 @@ A clear, whistled song that ends in a buzzy trill. Researchers have studied it f
 ## Where to see it by state and province
 
 A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

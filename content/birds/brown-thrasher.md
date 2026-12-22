@@ -27,6 +27,14 @@ They're bigger and slimmer than a wood thrush, which has round spots, a short ta
 
 Long runs of varied phrases, **usually sung twice** (mockingbirds repeat phrases three or more times; [gray catbirds](/birds/gray-catbird/) sing each once). The call is a loud, smacking *tchuck*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What brown thrashers eat
 
 Beetles, caterpillars and other insects they find by sweeping their bill through leaf litter, plus acorns, seeds and berries.
@@ -51,14 +59,6 @@ They breed across the eastern and central US and southern Canada, east of the Ro
 ## Where to see it by state and province
 
 A common feeder bird in [Georgia](/states/georgia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

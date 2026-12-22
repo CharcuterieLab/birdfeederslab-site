@@ -27,6 +27,13 @@ For many people in the North, the first *conk-la-reee!* of a red-winged blackbir
 
 The song is a gurgling *conk-la-reee!*, and the call is a sharp *check*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Safflower Seed; badge=Seed blackbirds skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## What red-winged blackbirds eat
 
 In spring and summer they eat mostly **insects**: caterpillars, beetles, dragonflies and more. In fall and winter they switch to **seeds and grain**, including weeds, corn, rice and other crops.
@@ -54,13 +61,6 @@ If redwings and other blackbirds are crowding out smaller birds:
 4. Remove perch ledges or use tube feeders with short perches.
 
 Flocks usually move on once the easy food is gone.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Safflower Seed; badge=Seed blackbirds skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

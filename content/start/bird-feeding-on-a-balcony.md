@@ -17,6 +17,14 @@ You don't need a backyard to feed birds. A balcony, deck or even one window can 
 
 Many apartments, condos and HOAs have rules about bird feeders, usually because of mess, pigeons or rodents. Read your lease or ask management before you start. A tidy setup with no-mess food is usually welcome.
 
+## What to buy
+
+Picks that fit a balcony. See every option in [the best bird feeders for balconies and apartments](/best/bird-feeders-for-balconies/).
+
+::pick name=Urban Deco 3-Tier Deck Railing Bird Feeder; badge=Railing feeder; asin=TBD; for=Railing clamp feeder with two seed trays and a bath
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
+::pick name=Lyric Sunflower Kernels; badge=No-mess seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## The best feeders for balconies
 
 1. **[Window feeders](/feeders/window-feeders/)**: stick to the glass with suction cups. Great views, no hardware, and safest for window collisions.
@@ -50,14 +58,6 @@ Avoid cheap mixes, millet and cracked corn, which attract pigeons and [house spa
 ## Which birds visit balconies?
 
 Most common: house finches, goldfinches, chickadees, sparrows, cardinals and nuthatches. Lower floors near trees get the most variety. On high floors, expect fewer species. Pigeons can become a problem; switching to safflower and a small caged feeder helps.
-
-## What to buy
-
-Picks that fit a balcony. See every option in [the best bird feeders for balconies and apartments](/best/bird-feeders-for-balconies/).
-
-::pick name=Urban Deco 3-Tier Deck Railing Bird Feeder; badge=Railing feeder; asin=TBD; for=Railing clamp feeder with two seed trays and a bath
-::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
-::pick name=Lyric Sunflower Kernels; badge=No-mess seed; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

@@ -23,6 +23,12 @@ Raccoons, cats, snakes, squirrels and chipmunks all raid nest boxes. A box sitti
 | Squirrels and chipmunks | Climb, chew the hole bigger | Baffle; metal hole guard |
 | House sparrows, house wrens | Fly in | Placement and hole size, not baffles |
 
+## What to buy
+
+Our research-based predator guard pick. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## 1. Mount on a metal pole, not a tree or post
 
 NestWatch recommends mounting nest boxes on a metal pole with a baffle, not on trees or fence posts, to deter raccoons and chipmunks. It also says to mount boxes high enough and far enough from trees that cats can't leap onto them. A smooth pole on its own isn't enough; raccoons and snakes can climb many poles.
@@ -59,12 +65,6 @@ Don't put boxes next to brush piles, NestWatch advises, and keep tall grass and 
 ## If a predator gets in
 
 If a predator raids a box, it will likely come back. Add a baffle or Noel guard before the next nesting, or move the box. Clean out the box once you're sure the nest is no longer active.
-
-## What to buy
-
-Our research-based predator guard pick. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
 
 ## Questions
 

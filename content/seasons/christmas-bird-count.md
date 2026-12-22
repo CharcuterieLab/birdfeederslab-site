@@ -17,6 +17,13 @@ The Christmas Bird Count is the longest-running community bird survey in the wor
 
 The **127th Audubon Christmas Bird Count** runs **December 14, 2026 through January 5, 2027**. Each local count happens on a **single day** within that window, chosen by the count's organizer.
 
+## What to buy
+
+Gear for count day. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
+::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=8x42 binoculars with a wide, bright view
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+
 ## What is the Christmas Bird Count?
 
 It started on Christmas Day in 1900, when ornithologist Frank Chapman proposed counting birds instead of the holiday "side hunt," a tradition of shooting as many birds as possible. That first year, 27 people counted birds at 25 locations.
@@ -45,13 +52,6 @@ If your home is **inside a count circle**, you may be able to be a **feeder coun
 - How many **hours** you watched
 
 Get ready by stocking feeders with [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) and millet for ground birds a few days before. See [feeding birds in December](/seasons/feeding-birds-in-december/).
-
-## What to buy
-
-Gear for count day. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
-
-::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=8x42 binoculars with a wide, bright view
-::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
 
 ## Questions
 

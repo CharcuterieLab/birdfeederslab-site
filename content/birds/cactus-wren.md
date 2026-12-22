@@ -27,6 +27,12 @@ The [curve-billed thrasher](/birds/curve-billed-thrasher/) is grayer with faint 
 
 A harsh, low, repeated *char-char-char-char*, like an engine turning over.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What cactus wrens eat
 
 Mostly insects and spiders (beetles, ants, grasshoppers), plus cactus fruit, seeds and some small lizards. They get much of their water from food.
@@ -55,12 +61,6 @@ Year-round in deserts of Southern California, southern Nevada, southwestern Utah
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

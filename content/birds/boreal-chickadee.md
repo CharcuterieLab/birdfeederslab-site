@@ -26,6 +26,14 @@ The [black-capped chickadee](/birds/black-capped-chickadee/) has a black cap and
 
 A slow, nasal, wheezy *chick-a-dee-dee*, often described as sounding like a black-capped chickadee with a sore throat.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What boreal chickadees eat
 
 Insects, spiders and their eggs, plus conifer seeds. In fall they cache food in bark and lichen to eat through the long winter.
@@ -49,14 +57,6 @@ Year-round across the boreal forest of Alaska and Canada, and in the far norther
 ## Where to see it by state and province
 
 A common feeder bird in [Alaska](/states/alaska/) and [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

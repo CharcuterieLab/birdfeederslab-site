@@ -32,6 +32,14 @@ Up close, the common grackle is surprisingly beautiful, glossed with purple, blu
 | [European starling](/birds/european-starling/) | Short | Dark | Spotted in winter, yellow bill in spring |
 | [Red-winged blackbird](/birds/red-winged-blackbird/) | Medium | Dark | Males have red shoulder patches |
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
+
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## What grackles eat
 
 Grackles are true **omnivores**:
@@ -53,14 +61,6 @@ Grackles are **native** and protected under the Migratory Bird Treaty Act. Thoug
 ## Where to see it by state and province
 
 A common feeder bird in [Florida](/states/florida/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
-
-::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
-::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

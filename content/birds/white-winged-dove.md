@@ -31,6 +31,13 @@ If the doves at your feeder have bright white bars on their wings, they're white
 | Face | Blue eye-ring, cheek mark | Plain face, small cheek spot |
 | Call | *Who-cooks-for-you* | Soft, mournful *coo-OO-oo* |
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## What white-winged doves eat
 
 **Seeds and grain** of all kinds, plus **fruit**. In the desert, they're famous for feeding on the nectar, pollen and fruit of the **saguaro cactus**, which they help pollinate.
@@ -50,13 +57,6 @@ White-winged doves used to breed mainly in the deserts of Arizona, southern Texa
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/), [Louisiana](/states/louisiana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
 
 ## Questions
 

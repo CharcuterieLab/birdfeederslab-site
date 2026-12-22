@@ -28,6 +28,14 @@ A suet feeder brings in the birds seed can't: woodpeckers, nuthatches, wrens and
 
 Cornell describes suet feeders as wire cages or wood (real or fake) for smearing suet. You can drill holes in a small log and fill them with rendered suet yourself.
 
+## What to buy
+
+Our research-based suet feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+
 ## Which birds use suet feeders
 
 Cornell lists woodpeckers, nuthatches, chickadees, titmice, starlings and jays, plus sometimes [Carolina wrens](/birds/carolina-wren/) and [pine warblers](/birds/pine-warbler/). The University of Florida adds bluebirds, cardinals and wrens as regulars at suet cages.
@@ -70,14 +78,6 @@ More on the food itself: [suet for birds](/foods/suet/). Make your own: [homemad
 - Check plastic-coated cages for cracks and chew damage.
 
 Want specific models? See [the best suet feeders](/best/suet-feeders/).
-
-## What to buy
-
-Our research-based suet feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Birds Choice Recycled Single-Cake Tail-Prop Suet Feeder; badge=Most durable; asin=TBD; for=Recycled-plastic suet feeder with a tail prop that lasts for years
-::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 
 ## Questions
 

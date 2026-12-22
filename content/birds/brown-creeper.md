@@ -28,6 +28,12 @@ Both climb tree trunks, but they move in opposite directions:
 - **Brown creepers** go **up**, spiraling around the trunk, then fly down to the base of the next tree.
 - **[Nuthatches](/birds/white-breasted-nuthatch/)** often go **headfirst down** the trunk.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What brown creepers eat
 
 They probe bark crevices for **insects, insect eggs, larvae and spiders**. In winter they also eat a little seed and fat.
@@ -50,12 +56,6 @@ Creepers build a hammock-shaped nest **behind a loose flap of bark** on a dead o
 ## Where they live
 
 They breed in mature forests across Canada, the northern US and western mountains, and spread across most of the US in winter, wherever there are large trees.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

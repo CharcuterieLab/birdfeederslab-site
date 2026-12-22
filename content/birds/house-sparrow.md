@@ -31,6 +31,13 @@ Both are **stocky**, with a thick, conical bill and a fairly short tail. They ho
 
 Native sparrows such as the [song sparrow](/birds/song-sparrow/) are streakier, slimmer and more secretive, and rarely live around buildings the way house sparrows do. Female house sparrows are often mistaken for female [house finches](/birds/house-finch/), which have streaky breasts and curved bills.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## History in North America
 
 House sparrows were released in **Brooklyn, New York, in 1851 and 1852**, and later in other cities. They spread rapidly, helped by grain spilled from horse feed and farms, and now live from southern Canada to South America. In recent decades their numbers have declined in parts of North America and Europe.
@@ -54,13 +61,6 @@ See [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/) fo
 ## Where to see it by state and province
 
 A common feeder bird in [Alberta](/provinces/alberta/), [Hawaii](/states/hawaii/), [Manitoba](/provinces/manitoba/), [Oklahoma](/states/oklahoma/), [Saskatchewan](/provinces/saskatchewan/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

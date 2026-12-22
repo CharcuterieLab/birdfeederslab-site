@@ -20,6 +20,13 @@ Most North American hummingbirds spend the winter in Mexico and Central America.
 - **Gulf Coast and Florida:** wintering hummingbirds are reported regularly in Texas, Louisiana, Mississippi, Alabama and Florida.
 - **The rest of the East:** rare, but late birds show up every year at feeders as far north as the Mid-Atlantic and beyond.
 
+## What to buy
+
+A small feeder is easy to swap when it freezes. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Small glass feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## A winter hummingbird in the East is probably not a ruby-throat
 
 FeederWatch says [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) are rare in winter outside extreme southern Florida, and that winter hummingbirds in the Southeast are more likely to be [rufous hummingbirds](/birds/rufous-hummingbird/). Hummingbird banders there catch dozens each winter, along with black-chinned, calliope and other western species. If one visits you, take photos and contact a local bird club; banders often want to confirm the species.
@@ -51,13 +58,6 @@ Nectar spoils more slowly in the cold. Birds Connect Seattle suggests cleaning w
 Where hummingbirds winter regularly, yes: Audubon says year-round feeding is fine as long as feeders are clean. Anna's hummingbirds also eat insects and survive cold nights by going into torpor, a deep overnight energy-saving state; Cornell Lab notes their body temperature can drop from about 107°F to about 48°F. A reliable feeder on an icy morning helps them refuel.
 
 If you start feeding a wintering bird, try to keep going until spring, especially through cold snaps.
-
-## What to buy
-
-A small feeder is easy to swap when it freezes. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Small glass feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
 
 ## Questions
 

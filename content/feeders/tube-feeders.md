@@ -20,6 +20,14 @@ The tube feeder is the most common feeder in North American yards for good reaso
 
 Seed sits in a clear tube and flows down to a series of ports. Each port has a short perch below it. Birds land, take a seed and either eat it there or fly off with it. Cornell notes the design keeps seed out of the weather, and birds can't foul the seed with droppings the way they can on an open tray.
 
+## What to buy
+
+Our research-based tube feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget tube; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Stokes Select Finch Feeder; badge=For finches; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Birds that use tube feeders
 
 | Bird | How often |
@@ -71,14 +79,6 @@ Step-by-step: [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 For specific models, see the [best bird feeders](/best/bird-feeders/).
 
 See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
-
-## What to buy
-
-Our research-based tube feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Best tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Brome Squirrel Buster Mini; badge=Budget tube; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
-::pick name=Stokes Select Finch Feeder; badge=For finches; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

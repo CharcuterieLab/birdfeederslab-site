@@ -23,6 +23,13 @@ Your baffle works all day. No gray squirrels get near the feeder. Yet every morn
 
 They eat nuts, seeds, fruit, fungi and insects, and occasionally eggs and nestlings.
 
+## What to buy
+
+Feeders that close on heavier animals, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Signs you have flying squirrels
 
 - Feeder **empties overnight**, but no gray squirrels get to it by day.
@@ -51,13 +58,6 @@ Pole baffles stop animals **climbing up**. Flying squirrels **glide in from abov
 ## Or enjoy them
 
 Many feeder owners decide the seed is a fair price. Flying squirrels are gentle, rarely seen and fun to watch. A light on the feeder and a dark room give you a nightly show.
-
-## What to buy
-
-Feeders that close on heavier animals, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

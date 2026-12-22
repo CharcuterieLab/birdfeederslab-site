@@ -21,6 +21,14 @@ Many feeder watchers notice a rush of birds in the hours before snow arrives. Bi
 4. **Put a feeder somewhere sheltered**: under a roof overhang, beneath a dense evergreen, or under a weather dome, so at least one stays usable.
 5. **Top up the [heated birdbath](/seasons/heated-birdbaths/)**.
 
+## What to buy
+
+Stock up before the storm. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+
 ## During the storm
 
 - Birds shelter in dense evergreens, brush piles and roost boxes, then dart out to feed during lulls.
@@ -40,14 +48,6 @@ Many feeder watchers notice a rush of birds in the hours before snow arrives. Bi
 A brush pile, a stand of evergreens or a [roosting box](/seasons/roosting-boxes/) gives birds somewhere to wait out wind and snow. Put feeders within a short flight of that shelter.
 
 For a normal week, see [how often to fill bird feeders](/start/how-often-to-fill-bird-feeders/).
-
-## What to buy
-
-Stock up before the storm. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
 
 ## Questions
 

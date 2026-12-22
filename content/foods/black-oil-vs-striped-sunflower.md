@@ -25,6 +25,13 @@ Both come from sunflowers, but they're different varieties. Black oil sunflower 
 | House sparrows, blackbirds | Eat it | Harder for them |
 | Waste | Fewer, lighter hulls | More, bulkier hulls |
 
+## What to buy
+
+Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Why black oil is the better default
 
 More birds can eat it, and each seed carries more fat, which is what birds need in cold weather. The Cornell Lab and Project FeederWatch both name black oil sunflower as the seed that attracts the widest range of feeder birds. See [black oil sunflower](/foods/black-oil-sunflower/).
@@ -39,13 +46,6 @@ Even then, [safflower](/foods/safflower-vs-sunflower/) is often a better way to 
 ## Skip the shells entirely
 
 [Sunflower hearts](/foods/sunflower-hearts/) are hulled sunflower: every bird can eat them and there's no mess under the feeder. They cost more per pound but nothing is wasted.
-
-## What to buy
-
-Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

@@ -26,6 +26,13 @@ They're bigger than a [northern mockingbird](/birds/northern-mockingbird/), whic
 
 The call is a sharp *whit-WHEET*. The song is a long, varied series of warbles and whistles.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What curve-billed thrashers eat
 
 Insects, spiders, snails and other small animals they dig up with the bill, plus seeds, cactus fruit and berries.
@@ -50,13 +57,6 @@ Year-round in desert scrub and towns from southern Arizona and New Mexico to wes
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/) and [New Mexico](/states/new-mexico/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

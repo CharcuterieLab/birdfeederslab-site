@@ -20,6 +20,13 @@ Safflower is the seed people switch to when something else is eating everything.
 
 Safflower comes from *Carthamus tinctorius*, a plant grown for cooking oil and birdseed. The seed is white, slightly pointed and has a **thicker shell than black oil sunflower**, so small-billed birds have a harder time cracking it.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper for it; asin=TBD; for=Weight-activated perch bar on a classic hopper
+
 ## Birds that eat it (and birds that don't)
 
 | Bird | How much they want it |
@@ -78,13 +85,6 @@ When those aren't problems, black oil sunflower attracts more species.
 Store it like any seed: **sealed, cool and dry**, in a metal can. Throw out anything musty or clumped. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 
 See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper for it; asin=TBD; for=Weight-activated perch bar on a classic hopper
 
 ## Questions
 

@@ -32,6 +32,13 @@ They're **warbler-like in shape**: small and slim with a thin, slightly curved b
 
 A fast, jumbled, chattering song with whistles mixed in.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
+
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
+
 ## What orchard orioles eat
 
 Insects (caterpillars, beetles, grasshoppers), plus nectar and ripe fruit, especially mulberries.
@@ -57,13 +64,6 @@ They breed across the eastern and central US, from the Great Plains to the Atlan
 ## Where to see it by state and province
 
 A spring and summer visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/) and [Oklahoma](/states/oklahoma/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
-
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
-::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
 
 ## Questions
 

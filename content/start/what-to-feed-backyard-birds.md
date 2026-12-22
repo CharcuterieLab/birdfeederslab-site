@@ -26,6 +26,14 @@ Different birds eat different foods, but you don't need a pantry full of them. T
 7. **[Sunflower hearts](/foods/sunflower-hearts/)**: no shells, no mess, loved by finches.
 8. **[Mealworms](/foods/mealworms/)** and **fruit**: for bluebirds, [robins](/birds/american-robin/), wrens and [mockingbirds](/birds/northern-mockingbird/).
 
+## What to buy
+
+Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Lyric Sunflower Kernels; badge=No-mess; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Food chart by bird
 
 The full version, with 21 birds and 7 seeds: [the bird seed chart](/foods/bird-seed-chart/).
@@ -61,14 +69,6 @@ That setup feeds most of the birds in the chart above.
 - **Moldy or damp** seed (see [moldy bird seed](/problems/moldy-bird-seed/))
 
 Full list: [what not to feed birds](/start/what-not-to-feed-birds/).
-
-## What to buy
-
-Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Lyric Sunflower Kernels; badge=No-mess; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

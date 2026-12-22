@@ -26,6 +26,13 @@ The common ground-dove is similar in size but has a short tail and scales only o
 
 A two-note *no-hope*, repeated over and over. Their wings make a dry rattle on takeoff.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What Inca doves eat
 
 Seeds of grasses and weeds, waste grain and seed at feeders. They feed on the ground, often in pairs or small groups.
@@ -52,13 +59,6 @@ Year-round in towns, farms and parks of southern Arizona, southern New Mexico, T
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

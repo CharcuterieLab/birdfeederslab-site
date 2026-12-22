@@ -25,6 +25,13 @@ If you see a big brown woodpecker hopping across your lawn, it's almost certainl
 
 Flickers come in two main forms. **Yellow-shafted** flickers of the East and North have **golden-yellow** feathers under the wings and tail and a red patch on the nape. **Red-shafted** flickers of the West have **salmon-red** underwings. Where the two meet on the Great Plains, mixed birds are common.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## What northern flickers eat
 
 Flickers eat more **ants** than any other North American bird, licking them up with a long, sticky, barbed tongue. They also take beetles, other insects, and in fall and winter plenty of **berries and seeds**, such as dogwood, poison ivy, sumac and wild grape.
@@ -53,13 +60,6 @@ Flickers excavate nest holes in dead or soft trees, and they'll use a **nest box
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Mexico](/states/new-mexico/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

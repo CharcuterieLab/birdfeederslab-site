@@ -27,6 +27,14 @@ Redpolls are the toughest little birds you're likely to see at a feeder. They we
 
 [Pine siskins](/birds/pine-siskin/) are streaky too, but they have no red cap and show yellow in the wings. [House finches](/birds/house-finch/) and [purple finches](/birds/purple-finch/) are bigger, with red spread over the head and breast rather than a small cap. Hoary redpolls are paler and frostier. In 2024 the American Ornithological Society merged common and hoary redpolls into a single species now called simply the **redpoll**, but most birders and field guides still use "common redpoll" for the familiar form.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## What common redpolls eat
 
 In the wild, redpolls eat tiny seeds, especially from **birch and alder** catkins, plus grasses and weeds. In summer they also eat insects.
@@ -65,14 +73,6 @@ Like siskins, redpolls crowd onto feeders and can catch **salmonella**.
 ## Where to see it by state and province
 
 A winter visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Vermont](/states/vermont/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

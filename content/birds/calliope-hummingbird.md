@@ -27,6 +27,13 @@ Calliope hummingbirds are tiny, even by hummingbird standards. They weigh about 
 
 They're smaller than [rufous hummingbirds](/birds/rufous-hummingbird/), whose females have more orange in the tail. See [types of hummingbirds](/hummingbirds/types-of-hummingbirds/) for more look-alikes.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## What calliope hummingbirds eat
 
 Flower nectar and small insects and spiders. They often feed low on flowers, since bigger hummingbirds chase them off higher perches.
@@ -47,13 +54,6 @@ They breed in mountain meadows and open forests from British Columbia and Albert
 ## Where to see it by state and province
 
 A spring and summer visitor in [British Columbia](/provinces/british-columbia/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

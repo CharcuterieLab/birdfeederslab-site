@@ -24,6 +24,13 @@ Full species profile: [house sparrow](/birds/house-sparrow/).
 
 Native sparrows like the [song sparrow](/birds/song-sparrow/) are streakier, more secretive, and rarely flock at feeders the same way.
 
+## What to buy
+
+Seed and feeders house sparrows like less, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Why house sparrows are a problem
 
 - They **crowd feeders** and eat large amounts of cheap seed.
@@ -48,13 +55,6 @@ House sparrows learn fast, so expect some to stick around. The aim is fewer of t
 - Because they're non-native, you can legally **remove house sparrow nests**. Native birds' nests must be left alone.
 
 More in [house sparrows in nest boxes](/nest-boxes/house-sparrows-in-nest-boxes/).
-
-## What to buy
-
-Seed and feeders house sparrows like less, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Wagner's Safflower Seed; badge=Seed sparrows skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Stokes Select Finch Feeder; badge=Nyjer tube; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

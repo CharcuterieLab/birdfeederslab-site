@@ -21,6 +21,14 @@ The white-breasted nuthatch is the bird that seems to defy gravity. It creeps he
 - **Chestnut** under the tail
 - A nasal, repeated *yank-yank* call
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What nuthatches eat at feeders
 
 1. **[Black oil sunflower](/foods/black-oil-sunflower/)** and sunflower chips
@@ -61,14 +69,6 @@ The [red-breasted nuthatch](/birds/red-breasted-nuthatch/) is smaller, with a **
 ## Where to see it by state and province
 
 A common feeder bird in [Alberta](/provinces/alberta/), [Arkansas](/states/arkansas/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

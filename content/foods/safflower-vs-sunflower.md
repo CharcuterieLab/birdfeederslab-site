@@ -25,6 +25,13 @@ These are the two seeds people ask about most. They aren't really competitors: o
 | Typical cost | Lower | Higher |
 | Feeders | Tube, hopper, tray | Hopper, tray, tube with large ports |
 
+## What to buy
+
+Our research-based picks for each. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Choose black oil sunflower if...
 
 - You're **starting out** and want the most birds
@@ -46,13 +53,6 @@ The Cornell Lab notes that safflower is eaten by many birds but avoided by grack
 - **Mix** them half and half for a few weeks, then shift toward safflower if pests are the problem
 - Put **sunflower** in a squirrel-proof feeder and **safflower** on the open tray
 - When you first switch, birds may ignore safflower for a week or two. Mixing it in helps them learn it's food.
-
-## What to buy
-
-Our research-based picks for each. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

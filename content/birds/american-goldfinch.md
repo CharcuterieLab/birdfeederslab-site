@@ -20,6 +20,14 @@ Goldfinches are the bird many people put up their first finch feeder for. In sum
 - **Winter birds**: both sexes turn **dull olive-brown or buffy**, with black wings and **pale wing bars**, often just a hint of yellow at the throat (see [yellow birds at the feeder](/birds/yellow-birds-at-feeders/))
 - A bouncing, roller-coaster flight with a *po-ta-to-chip* call
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Why they change color
 
 American goldfinches **molt twice a year**: once in late winter and spring into bright breeding colors, and again in fall into drab winter plumage. A feeder full of "plain brown birds" with black wings in December may well be goldfinches.
@@ -57,14 +65,6 @@ Across most of the US and southern Canada. Northern birds move south in winter, 
 ## Where to see it by state and province
 
 A common feeder bird in [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Utah](/states/utah/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [Washington](/states/washington/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). A winter visitor in [Alabama](/states/alabama/), [Arizona](/states/arizona/), [Arkansas](/states/arkansas/), [California](/states/california/), [Florida](/states/florida/), [Georgia](/states/georgia/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [Oklahoma](/states/oklahoma/), [South Carolina](/states/south-carolina/) and [Texas](/states/texas/). A spring and summer visitor in [Manitoba](/provinces/manitoba/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

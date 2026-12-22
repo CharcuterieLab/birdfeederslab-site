@@ -31,6 +31,14 @@ In the forests of the West, the jay at your feeder isn't a blue jay; it's a Stel
 
 Where the ranges meet, such as in the Rockies, blue and Steller's jays occasionally hybridize.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
+
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What Steller's jays eat
 
 They're omnivores: **pine seeds, acorns, nuts, berries, insects**, and sometimes **eggs and nestlings** of other birds. Like other jays, they **cache food** to eat later.
@@ -54,14 +62,6 @@ Year-round in conifer and mixed forests from southern Alaska down the Pacific Co
 ## Where to see it by state and province
 
 A common feeder bird in [Alaska](/states/alaska/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
-
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

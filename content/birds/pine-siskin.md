@@ -24,6 +24,14 @@ Pine siskins are the wild cards of winter feeding. Some years you won't see one.
 
 Female [house finches](/birds/house-finch/) are also streaky and brown, but they're bigger, with a thick curved bill and no yellow. Winter [goldfinches](/birds/american-goldfinch/) are plain olive-buff, not streaked.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## What pine siskins eat
 
 In the wild, siskins eat small seeds from conifer cones, alder, birch and weeds such as dandelions and thistle. At feeders they go for:
@@ -55,14 +63,6 @@ Siskins crowd tightly onto feeders, which makes them especially vulnerable to **
 ## Where to see it by state and province
 
 A winter visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New Mexico](/states/new-mexico/), [New York](/states/new-york/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Prince Edward Island](/provinces/prince-edward-island/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Vermont](/states/vermont/), [Virginia](/states/virginia/), [Washington](/states/washington/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

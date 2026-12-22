@@ -26,6 +26,14 @@ They're a little smaller than a [black-capped chickadee](/birds/black-capped-chi
 
 A fast, high, hoarse *tsick-a-dee-dee*, buzzier than other chickadees. They don't have a whistled song.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What chestnut-backed chickadees eat
 
 Mostly insects and spiders gleaned from conifer needles, plus conifer seeds and berries. Like other chickadees, they **cache** food for winter.
@@ -49,14 +57,6 @@ Year-round along the Pacific Coast from southern Alaska through British Columbia
 ## Where to see it by state and province
 
 A common feeder bird in [Alaska](/states/alaska/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

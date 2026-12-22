@@ -24,6 +24,14 @@ Full species profile: [European starling](/birds/european-starling/).
 
 Starlings were brought to New York City in 1890 and now number in the tens of millions across North America. They compete with bluebirds, woodpeckers and other cavity nesters for nest holes. Because they're **non-native**, they aren't protected by the Migratory Bird Treaty Act, but the methods below focus on making feeders unappealing rather than harming them.
 
+## What to buy
+
+Feeders and seed starlings struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
+
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## 7 ways to keep starlings off feeders
 
 1. **Use an upside-down suet feeder.** The suet hangs under a roof, so birds must cling below it. Woodpeckers, nuthatches and chickadees manage easily; starlings struggle. See [suet feeders](/feeders/suet-feeders/).
@@ -41,14 +49,6 @@ Starling flocks are biggest from late fall through winter. They often move on wi
 ## Protect nest boxes from starlings
 
 Bluebird and other nest boxes with an entrance hole of **1.5 inches or smaller** keep starlings out. Starlings need about 1.75 inches or more.
-
-## What to buy
-
-Feeders and seed starlings struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
-
-::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
-::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
-::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

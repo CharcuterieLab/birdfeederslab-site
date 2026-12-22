@@ -26,6 +26,13 @@ Small, brown and loud, the house wren is one of the most common backyard nesting
 
 The [Carolina wren](/birds/carolina-wren/) is larger and **rich rusty-brown**, with a **bold white eyebrow** and a loud *teakettle* song. It stays year-round in the East and visits suet feeders. The house wren is plainer and grayer-brown, and leaves the North for winter.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
+
 ## What house wrens eat
 
 Mostly **insects and spiders**: caterpillars, beetles, grasshoppers and flies. They rarely use seed feeders but may take [mealworms](/foods/mealworms/) or suet.
@@ -53,13 +60,6 @@ They breed across most of the US and southern Canada and winter in the southern 
 ## Where to see it by state and province
 
 A spring and summer visitor in [Alberta](/provinces/alberta/), [Illinois](/states/illinois/), [Iowa](/states/iowa/), [Manitoba](/provinces/manitoba/), [Minnesota](/states/minnesota/), [New Jersey](/states/new-jersey/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/) and [Saskatchewan](/provinces/saskatchewan/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
-::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
 
 ## Questions
 

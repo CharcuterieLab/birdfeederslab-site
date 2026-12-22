@@ -21,6 +21,13 @@ You open the seed bin and small moths flutter out, or the seed is laced with sil
 
 Eggs are often already in seed when you buy it, especially in warm months, and hatch in storage.
 
+## What to buy
+
+Sealed storage and clean seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
+
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Is buggy bird seed safe for birds?
 
 Yes. The insects won't harm birds, and many birds will eat the larvae as a bonus. But heavily infested seed has less nutrition, may clump and mold, and can spread pests into your house. Toss seed that's caked with webbing or musty.
@@ -43,13 +50,6 @@ See [how to store bird seed](/foods/how-to-store-bird-seed/) for more.
 - Vacuum shelves, corners and cracks, then wipe them down.
 - Use **pheromone moth traps** to catch the adult males and monitor the problem.
 - Store pantry foods in sealed containers.
-
-## What to buy
-
-Sealed storage and clean seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
-
-::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Plain sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

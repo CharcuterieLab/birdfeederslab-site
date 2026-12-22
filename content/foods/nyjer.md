@@ -22,6 +22,13 @@ If you want goldfinches, nyjer is the classic seed. It's small, expensive and fu
 - **Imported and heat-treated.** The USDA requires imported nyjer to be heat-sterilized so it won't sprout or spread weed seeds. The Wild Bird Feeding Institute says the treatment is 248°F (120°C) for 15 minutes.
 - **Why the rules:** Audubon reports that contamination with dodder, a parasitic weed, led the USDA to require sterilization in the 1980s and tighten the rules in the 1990s.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## Birds that eat it
 
 | Bird | How much they want it |
@@ -79,13 +86,6 @@ Fill a finch feeder **partway** so seed doesn't sit for weeks. Socks hold moistu
 - Throw out seed that smells musty or looks dull and dusty.
 
 See also: [the best nyjer seed](/best/nyjer-seed/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

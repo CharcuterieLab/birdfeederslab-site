@@ -45,6 +45,14 @@ Pick the birds you want, then read across to find the seeds they go for. The cha
 
 House sparrows, starlings, grackles and cowbirds are included so you can see which seeds draw them. If they're a problem, see [bully birds at feeders](/problems/keep-starlings-off-bird-feeders/).
 
+## What to buy
+
+Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+
 ## How we built this chart
 
 - **The core data** comes from the largest published feeder food study, by Aelred Geis of the US Fish and Wildlife Service. Volunteers in Maryland recorded more than 179,000 bird visits to test feeders from 1977 to 1979, with foods offered side by side and spilled seed measured.
@@ -79,14 +87,6 @@ For mixes, see [bird seed mixes](/foods/bird-seed-mixes/), and for brands, [the 
 ## Regional differences
 
 The core study was done in Maryland, and the authors expected preferences to be similar nationwide. One known exception: in the West, Cornell found [Steller's jays](/birds/stellers-jay/), [curve-billed thrashers](/birds/curve-billed-thrasher/) and [Gambel's quail](/birds/gambels-quail/) preferred milo to sunflower. Western feeders may get more use from milo than eastern ones.
-
-## What to buy
-
-Our research-based seed picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
 
 ## Questions
 

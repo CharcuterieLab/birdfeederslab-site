@@ -19,6 +19,13 @@ More than a dozen hummingbird species nest in the US and Canada, but most yards 
 
 **Fall and winter surprises:** western hummingbirds stray east every fall. Project FeederWatch says a hummingbird in the Southeast in winter is more likely a [rufous](/birds/rufous-hummingbird/) than a ruby-throat. Black-chinned and [calliope hummingbirds](/birds/calliope-hummingbird/) also turn up. Cornell Lab calls the rufous the western hummingbird most often found in the East.
 
+## What to buy
+
+Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Pacific Coast (California to British Columbia)
 
 - **[Anna's hummingbird](/birds/annas-hummingbird/):** year-round and common, including through winter in the Pacific Northwest.
@@ -52,13 +59,6 @@ Southern Arizona, New Mexico and west Texas have the most species. Audubon lists
 | Black-chinned | Black throat with a thin purple band | White throat, green back | West and Texas |
 
 Females and young birds are hard to tell apart, even for experts. Location and season narrow it down a lot. The Merlin app and your [state or province page](/states/) help too.
-
-## What to buy
-
-Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

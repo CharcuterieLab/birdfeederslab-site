@@ -25,6 +25,14 @@ Seeing a pileated woodpecker land on your suet feeder is unforgettable. It's a h
 
 The ivory-billed woodpecker, which looked similar, is believed extinct; any big black-and-white woodpecker you see is almost certainly a pileated.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+
 ## What pileated woodpeckers eat
 
 - **Carpenter ants**, their main food, dug from dead trees, logs and stumps
@@ -52,14 +60,6 @@ Year-round in mature forests across the eastern US, southern and central Canada,
 ## Where to see it by state and province
 
 A common feeder bird in [Maine](/states/maine/), [Minnesota](/states/minnesota/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [Quebec](/provinces/quebec/) and [Vermont](/states/vermont/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 

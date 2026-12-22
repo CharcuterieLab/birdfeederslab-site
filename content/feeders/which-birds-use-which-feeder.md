@@ -42,6 +42,14 @@ Pick the birds you want, read across, and you'll see which feeders they'll actua
 | [European starling](/birds/european-starling/) | — | Some | Yes | Yes | — | Yes | — |
 | [Common grackle](/birds/common-grackle/) | — | Yes | Yes | Yes | — | Some | — |
 
+## What to buy
+
+One feeder of each main type, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## How we built this chart
 
 This is our summary of the feeder guides from the Cornell Lab of Ornithology, Audubon, the University of Florida and Mississippi State Extension. Cornell and Florida agree platform feeders attract the widest range of birds, and Florida notes hoppers attract everything tube feeders do plus larger birds like jays, cardinals, grosbeaks and woodpeckers. Birds vary by region and season, so treat it as a guide, not a rule.
@@ -66,14 +74,6 @@ For hummingbirds, see [saucer vs bottle hummingbird feeders](/hummingbirds/types
 The right feeder with the wrong seed still won't work. See [the bird seed chart](/foods/bird-seed-chart/) for which seed each bird prefers. For specific feeders, see [the best bird feeders](/best/bird-feeders/).
 
 For specific models of each type, see the [best bird feeders](/best/bird-feeders/).
-
-## What to buy
-
-One feeder of each main type, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

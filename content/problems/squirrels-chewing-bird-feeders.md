@@ -19,6 +19,14 @@ You go out to fill the feeder and find the ports gnawed into ragged holes, the l
 - **The food is inside.** Widening a port or chewing through a lid is the fastest route to seed.
 - **Plastic is easy.** Squirrels chew plastic all over yards: grill trays, garden edging, tool handles. Feeders are just one more target.
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Chew-proof metal feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget metal feeder; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Signs of squirrel damage
 
 - Ports chewed **wider or ragged**
@@ -56,14 +64,6 @@ Replace it, or at least the chewed parts, if:
 - **Ports are too wide** and seed pours out.
 
 Many brands sell replacement metal ports, perches and lids, which is cheaper than a new feeder.
-
-## What to buy
-
-Gear that stops squirrels, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Chew-proof metal feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Brome Squirrel Buster Mini; badge=Budget metal feeder; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

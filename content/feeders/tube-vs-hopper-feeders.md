@@ -26,6 +26,12 @@ Tubes and hoppers are the two most common feeders. Which is better depends on wh
 | Bully birds | Short perches limit big birds | Ledge welcomes everyone |
 | Squirrel-proof versions | Squirrel Buster tubes | Weight-activated hoppers |
 
+## Our picks for each
+
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Squirrel-proof tube with a cardinal ring, so cardinals can use it too
+::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a big hopper
+::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
+
 ## Choose a tube feeder if...
 
 - You want **small songbirds**: chickadees, titmice, nuthatches and finches
@@ -41,12 +47,6 @@ See [tube feeders](/feeders/tube-feeders/).
 - You also want jays, grosbeaks and doves
 
 See [hopper feeders](/feeders/hopper-feeders/).
-
-## Our picks for each
-
-::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Squirrel-proof tube with a cardinal ring, so cardinals can use it too
-::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Hopper; asin=TBD; for=Weight-activated perch bar on a big hopper
-::pick name=Woodlink Absolute II; badge=Big hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
 
 ## The best of both
 

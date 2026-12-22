@@ -32,6 +32,14 @@ Indigo buntings are **sparrow-sized**, with a short, cone-shaped, silvery bill. 
 
 A bright, fast song of paired notes, often remembered as *fire, fire, where, where, here, here*. Males sing all day from treetops and wires, even in the heat of summer.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## What indigo buntings eat
 
 Insects and spiders in summer, and seeds of grasses, weeds and dandelions. They also eat berries.
@@ -55,14 +63,6 @@ They breed across the eastern and central US and into southeastern Canada, with 
 ## Where to see it by state and province
 
 A spring and summer visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [North Carolina](/states/north-carolina/), [Pennsylvania](/states/pennsylvania/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Virginia](/states/virginia/), [West Virginia](/states/west-virginia/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

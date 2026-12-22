@@ -27,6 +27,13 @@ Cornell Lab gives its length as about 3.9 inches and its weight as 0.1 to 0.2 ou
 
 **Look-alikes:** [Costa's hummingbird](/birds/costas-hummingbird/) (desert Southwest) has a purple, not pink, head and throat. Female rufous and [Allen's hummingbirds](/birds/allens-hummingbird/) show orange on the sides and tail.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## Where Anna's hummingbirds live
 
 Year-round along the Pacific Coast. Project FeederWatch places them from Baja California to southern coastal British Columbia, and Audubon says their range has expanded north to British Columbia and east to Arizona in recent decades. Cornell Lab notes that in the early 1900s they nested only in northern Baja and Southern California; planted flowering trees and shrubs (and feeders) helped them spread.
@@ -70,13 +77,6 @@ Anna's hummingbirds nest early, often in winter and early spring. The female bui
 ## Where to see it by state and province
 
 A common feeder bird in [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Nevada](/states/nevada/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

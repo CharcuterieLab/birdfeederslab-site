@@ -22,6 +22,13 @@ An ant moat is a small cup that hangs between the hook and the feeder. Fill it w
 - **Empty and rinse it every few days** so mosquitoes can't breed in it, as Georgia's wildlife agency suggests.
 - **Check for bridges.** Ants can reach the feeder from a branch, wall or railing it touches. Hang it clear of everything.
 
+## What to buy
+
+Feeders with built-in pest protection. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Built-in ant moat; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=For orioles too; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+
 ## Bees, yellowjackets and wasps
 
 ### Use a saucer feeder
@@ -59,13 +66,6 @@ Sticky ports and spilled nectar bring insects back. See [how to clean a hummingb
 ## Other visitors
 
 Orioles, woodpeckers and house finches drinking from the feeder are welcome. So are the occasional moths at night. Bears are a different problem; in bear country, bring nectar feeders in at night or as your state wildlife agency advises. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
-
-## What to buy
-
-Feeders with built-in pest protection. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Built-in ant moat; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=For orioles too; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
 
 ## Questions
 

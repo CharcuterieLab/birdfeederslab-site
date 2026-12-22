@@ -30,6 +30,13 @@ If an oriole is hanging upside down on your hummingbird feeder in Southern Calif
 
 A rapid, jumbled, chattering song and a sharp, rising *wheet*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
+
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Nectar feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## What hooded orioles eat
 
 Insects, nectar and fruit. They often pierce flowers at the base to drink nectar, and they visit aloes, agaves and bottlebrush.
@@ -58,13 +65,6 @@ They breed in California, southern Nevada, Arizona, New Mexico and south Texas, 
 ## Where to see it by state and province
 
 A spring and summer visitor in [Arizona](/states/arizona/) and [California](/states/california/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
-
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Nectar feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

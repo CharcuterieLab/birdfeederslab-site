@@ -25,6 +25,13 @@ The brown-headed cowbird never builds a nest or raises its own young. Instead, i
 
 Cowbirds are smaller than [grackles](/birds/common-grackle/) and [red-winged blackbirds](/birds/red-winged-blackbird/), with a shorter tail. They often walk on the ground with the tail cocked up. The male's song is a liquid, gurgling *glug-glug-glee*.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Wagner's Safflower Seed; badge=Seed cowbirds skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## How nest parasitism works
 
 1. A female cowbird finds another bird's nest, often a warbler, vireo, sparrow or flycatcher.
@@ -47,13 +54,6 @@ Mostly **seeds and grain**, plus **insects** in summer. At feeders they take **m
 ## The law
 
 Cowbirds are **native** and protected under the Migratory Bird Treaty Act. **Removing their eggs or chicks from nests is illegal** without a federal permit.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Wagner's Safflower Seed; badge=Seed cowbirds skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
-::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

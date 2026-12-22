@@ -27,6 +27,13 @@ In mountain towns from Montana to New Mexico, the first sound of spring is often
 
 The [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) of the East looks similar but has a redder throat and a forked tail. Female [rufous hummingbirds](/birds/rufous-hummingbird/) have more orange. See [types of hummingbirds](/hummingbirds/types-of-hummingbirds/).
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## What broad-tailed hummingbirds eat
 
 Nectar from flowers like penstemon, scarlet gilia, paintbrush and columbine, plus small insects. Early arrivals also drink **sap from sapsucker wells**.
@@ -47,13 +54,6 @@ They breed in mountain meadows, open forests and canyons from the northern Rocki
 ## Where to see it by state and province
 
 A spring and summer visitor in [Arizona](/states/arizona/), [Colorado](/states/colorado/), [New Mexico](/states/new-mexico/), [Utah](/states/utah/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

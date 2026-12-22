@@ -18,6 +18,12 @@ Millet is the small, round, cream-colored seed in most mixes. On its own, white 
 
 Proso millet is a small grain. **White proso** is the variety birds prefer. **Red proso** and **golden millet** are often used in cheap mixes, but Cornell says most birds shun red millet and other fillers.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet-based mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Birds that eat it (and birds that don't)
 
 | Bird | How much they want it |
@@ -69,12 +75,6 @@ Cornell advises against millet if **cowbirds, blackbirds or house sparrows** are
 ## Storage
 
 Millet keeps well **sealed, cool and dry**. Watch for insects such as [Indian meal moths](/problems/bugs-in-bird-seed/), which like grain, and see [how to store bird seed](/foods/how-to-store-bird-seed/).
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet-based mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
 
 ## Questions
 

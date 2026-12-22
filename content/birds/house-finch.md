@@ -19,6 +19,14 @@ The house finch is one of the most common feeder birds in North America and one 
 - **Females**: plain gray-brown with blurry streaks and no strong face pattern.
 - A short, curved, seed-cracking bill.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+
 ## House finch vs purple finch
 
 For a full guide to the look-alike, see the [purple finch](/birds/purple-finch/), and for other red birds, [red birds at the feeder](/birds/red-birds-at-feeders/).
@@ -58,14 +66,6 @@ House finches are native to the West. Birds released in the New York area in the
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Alberta](/provinces/alberta/), [Arizona](/states/arizona/), [Arkansas](/states/arkansas/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Colorado](/states/colorado/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Hawaii](/states/hawaii/), [Idaho](/states/idaho/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Jersey](/states/new-jersey/), [New Mexico](/states/new-mexico/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Oregon](/states/oregon/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Carolina](/states/south-carolina/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Texas](/states/texas/), [Utah](/states/utah/), [Virginia](/states/virginia/), [Washington](/states/washington/), [West Virginia](/states/west-virginia/), [Wisconsin](/states/wisconsin/) and [Wyoming](/states/wyoming/). A winter visitor in [Florida](/states/florida/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 
 ## Questions
 

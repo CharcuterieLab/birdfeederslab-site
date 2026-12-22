@@ -20,6 +20,13 @@ A thud on the window is an awful sound. Window collisions are one of the biggest
 - **Panic flights:** birds flushed by a hawk or cat fly fast and low, often straight into glass.
 - **Territorial birds** in spring sometimes attack their own reflection. That's annoying but rarely fatal.
 
+## What to buy
+
+Window markings that bird groups recommend. See every option in [the best window decals and tape to stop bird strikes](/best/window-bird-collision-decals/).
+
+::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Dot tape; asin=TBD; for=Leaves a 2-by-2-inch grid of dots on the outside of the glass
+::pick name=ABC BirdTape; badge=Bird tape; asin=TBD; for=Translucent tape from American Bird Conservancy
+
 ## Feeder placement: the 3-foot and 30-foot rule
 
 - **Within 3 feet** of a window: birds leaving the feeder can't build up enough speed to be hurt. [Window feeders](/feeders/window-feeders/) on the glass itself are safest of all.
@@ -46,13 +53,6 @@ What doesn't work well: a single hawk silhouette or a few scattered stickers. Bi
 3. Don't give food or water.
 4. Check after **one to two hours**. Take the box outside and open it. If the bird flies off, great.
 5. If it can't fly or seems injured, contact a **licensed wildlife rehabilitator**.
-
-## What to buy
-
-Window markings that bird groups recommend. See every option in [the best window decals and tape to stop bird strikes](/best/window-bird-collision-decals/).
-
-::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Dot tape; asin=TBD; for=Leaves a 2-by-2-inch grid of dots on the outside of the glass
-::pick name=ABC BirdTape; badge=Bird tape; asin=TBD; for=Translucent tape from American Bird Conservancy
 
 ## Questions
 

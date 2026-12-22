@@ -27,6 +27,14 @@ The [white-breasted nuthatch](/birds/white-breasted-nuthatch/) is bigger with a 
 
 A squeaky, two-note *kew-dee*, like a rubber duck, given constantly as family groups move through the pines.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What brown-headed nuthatches eat
 
 Insects and spiders from pine bark and cones, plus **pine seeds**. They're one of the few birds known to use a tool: they use a flake of bark to pry up other bark and find insects.
@@ -50,14 +58,6 @@ Year-round in pine and pine-oak woods across the Southeast, from east Texas to D
 ## Where to see it by state and province
 
 A common feeder bird in [Alabama](/states/alabama/), [Georgia](/states/georgia/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/), [South Carolina](/states/south-carolina/) and [Virginia](/states/virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

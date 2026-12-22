@@ -24,6 +24,13 @@ Peanuts bring in some of the most entertaining feeder birds: jays grabbing three
 
 FeederWatch notes chickadees, nuthatches and titmice **do better with shelled peanuts**, while jays take several whole ones at a time to cache.
 
+## What to buy
+
+Our research-based peanut feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Brome Squirrel Buster Peanut; badge=Shelled peanuts; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanuts in the shell; asin=TBD; for=Wreath that jays pull whole peanuts from
+
 ## Birds that eat them
 
 | Bird | How much they want it |
@@ -75,13 +82,6 @@ Some people give squirrels their own peanuts; see [feeding squirrels away from b
 
 - **Cost:** $$ to $$$ per pound.
 - **Waste:** low, but in-shell peanuts leave shells, and jays carry many away to bury.
-
-## What to buy
-
-Our research-based peanut feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Brome Squirrel Buster Peanut; badge=Shelled peanuts; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanuts in the shell; asin=TBD; for=Wreath that jays pull whole peanuts from
 
 ## Questions
 

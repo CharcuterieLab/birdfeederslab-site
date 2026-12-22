@@ -24,6 +24,13 @@ A pole is the backbone of a feeding station. Set it up right once and squirrels,
 - **Baffle-ready:** a smooth section, or a mount, where a cylinder baffle can sit.
 - **Arms and hooks** for several feeders, plus a spot for a seed tray.
 
+## What to buy
+
+Our research-based pole picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
+
+::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Heavy-duty pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Pole types
 
 | Type | Best for | Watch out for |
@@ -56,13 +63,6 @@ More placement tips: [where to put a bird feeder](/start/where-to-put-a-bird-fee
 4. **Hang feeders** above the baffle, out of reach from the baffle top.
 5. **Add a seed tray** to catch spills and keep the ground cleaner.
 6. **Watch for a few days** to see whether squirrels find a route, then adjust.
-
-## What to buy
-
-Our research-based pole picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
-
-::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Heavy-duty pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

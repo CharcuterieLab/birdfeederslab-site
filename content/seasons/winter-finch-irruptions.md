@@ -19,6 +19,14 @@ These birds breed in the boreal and northern forests of Canada and Alaska and de
 
 Each fall, a **Winter Finch Forecast** for North America uses reports of cone and seed crops to predict which species may move south.
 
+## What to buy
+
+Be ready for finches, from our research-based picks. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## Birds to watch for
 
 | Bird | Look for | Feeder food |
@@ -44,14 +52,6 @@ Big flocks crowding feeders spread disease. Pine siskins in particular have suff
 2. **Clean everything** with a 1-to-9 bleach solution; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 3. **Rake up seed and hulls** under feeders.
 4. Rehang feeders spread apart.
-
-## What to buy
-
-Be ready for finches, from our research-based picks. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

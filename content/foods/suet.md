@@ -22,6 +22,14 @@ Technically, suet is the hard fat around beef or mutton kidneys and loins. Corne
 - **Rendered suet:** fat that's been melted and strained to remove impurities. It's what most store-bought cakes are made of.
 - **Suet cakes:** rendered suet mixed with seeds, nuts, fruit or dried insects, pressed into a block.
 
+## What to buy
+
+Our research-based suet picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
+
 ## Birds that eat suet
 
 | Bird | How much they want it |
@@ -79,14 +87,6 @@ One cake at a time is plenty for most yards. Replace it when it's gone or looks 
 Homemade suet is easy and cheap; see the [homemade suet recipe](/diy/homemade-suet-recipe/). Cornell cautions that corn and peanuts in homemade cakes can grow harmful bacteria, so refrigerate cakes until you use them.
 
 **Never use bacon grease.** Cornell says bacon contains nitrosamines, which form at high frying temperatures and can cause cancer, and the risk outweighs the fact that birds will eat it.
-
-## What to buy
-
-Our research-based suet picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 
 ## Questions
 

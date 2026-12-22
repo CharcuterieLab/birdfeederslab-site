@@ -23,6 +23,13 @@ If a bird in your yard sings a long string of different songs, repeating each ph
 
 Similar birds: the [gray catbird](/birds/gray-catbird/) is darker slate-gray with a black cap; the loggerhead shrike has a bold black mask and a hooked bill.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+
 ## The great mimic
 
 Mockingbirds can also recognize individual people; see [do birds recognize the person who feeds them?](/start/do-birds-recognize-the-person-who-feeds-them/)
@@ -53,13 +60,6 @@ Year-round across most of the US, especially the South, and into Mexico. They've
 ## Where to see it by state and province
 
 A common feeder bird in [Arkansas](/states/arkansas/), [Florida](/states/florida/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [South Carolina](/states/south-carolina/) and [Tennessee](/states/tennessee/). A spring and summer visitor in [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
 
 ## Questions
 

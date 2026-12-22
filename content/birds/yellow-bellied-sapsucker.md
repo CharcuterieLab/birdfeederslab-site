@@ -27,6 +27,13 @@ Ever noticed tidy rows of small holes ringing a tree trunk? That's the work of a
 
 The [red-bellied woodpecker](/birds/red-bellied-woodpecker/) has red on the back of the head and a zebra-barred back but no white wing stripe. [Downy](/birds/downy-woodpecker/) and [hairy](/birds/hairy-woodpecker/) woodpeckers have a white stripe down the middle of the back.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
+
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+
 ## Sap wells
 
 Sapsuckers drill **rows of small, shallow holes** in the bark of trees such as birch, maple, hickory, apple and hemlock. They lap up the sugary sap with a brush-tipped tongue and eat insects drawn to it. Hummingbirds, warblers and other birds also feed at sapsucker wells.
@@ -53,13 +60,6 @@ They breed in forests across Canada, the northeastern US and the Appalachians, a
 ## Where to see it by state and province
 
 A winter visitor in [Georgia](/states/georgia/), [Kentucky](/states/kentucky/), [Maryland](/states/maryland/), [Pennsylvania](/states/pennsylvania/), [Tennessee](/states/tennessee/) and [Virginia](/states/virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar feeder; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
 
 ## Questions
 

@@ -27,6 +27,12 @@ Want to build one? See the [homemade squirrel baffle](/diy/homemade-squirrel-baf
 | **Wrap-around** | Clamps onto an existing pole | Squirrels | Easy to add later |
 | **Hanging dome** | On the wire above a hanging feeder | Squirrels dropping from above | Also keeps off rain |
 
+## What to buy
+
+Our research-based baffle pick. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+
 ## Size matters
 
 - **Cylinders:** the National Wildlife Federation recommends at least **6 inches wide and 18 inches long**.
@@ -57,12 +63,6 @@ A baffle only stops climbing. If a squirrel can jump to the feeder from a tree, 
 5. **Greasing the pole instead.** It harms birds; see [squirrel deterrents that don't work](/problems/squirrel-deterrents-that-dont-work/).
 
 Still losing? See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/) and [the best squirrel baffles](/best/squirrel-baffles/).
-
-## What to buy
-
-Our research-based baffle pick. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
-
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
 
 ## Questions
 

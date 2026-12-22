@@ -30,6 +30,14 @@ Both sexes have a **massive, two-toned bill** (dark above, pale below). Females 
 
 A rich, rising and falling run of whistles, like a robin in a hurry. The call is a sharp *pik*. Both males and females sing.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What black-headed grosbeaks eat
 
 Insects and spiders, seeds and berries. They're one of the few birds that can eat monarch butterflies in Mexico in winter without getting sick.
@@ -54,14 +62,6 @@ They breed from southern British Columbia across the western US to the western G
 ## Where to see it by state and province
 
 A spring and summer visitor in [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

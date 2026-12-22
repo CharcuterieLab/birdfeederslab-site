@@ -24,6 +24,14 @@ Where the distances come from: [the 5-7-9 rule for squirrels](/problems/5-7-9-ru
 
 Get those four right and most yards are squirrel-free at that feeder.
 
+## What to buy
+
+Gear that stops squirrels, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## Choosing a baffle
 
 Specific models: [the best squirrel baffles](/best/squirrel-baffles/) and [the best bird feeder poles](/best/bird-feeder-poles/).
@@ -87,14 +95,6 @@ Related fixes: [squirrels climbing the pole](/problems/stop-squirrels-climbing-b
 - **Squirrel still getting on?** Watch from inside to find the launch point. It's usually a branch overhead, a fence rail or the baffle being too low.
 - **Squirrel climbing past the baffle?** It's too small, too low or mounted too far below the feeder.
 - **Seed on the ground draws them in.** Use a seed tray or hulled seed to cut spillage.
-
-## What to buy
-
-Gear that stops squirrels, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Wagner's Safflower Seed; badge=Seed squirrels skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

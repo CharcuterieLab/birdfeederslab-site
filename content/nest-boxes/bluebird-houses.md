@@ -23,6 +23,14 @@ Bluebirds are the reason many people put up their first nest box. They nest in c
 
 The North American Bluebird Society (NABS) says a 1 9/16-inch round hole works for all three bluebirds, and should be used where western and mountain bluebird ranges overlap. Bigger than that and [European starlings](/birds/european-starling/) can get in.
 
+## What to buy
+
+Our research-based bluebird house picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Eastern bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Western and mountain; asin=TBD; for=Cedar box with a 1 9/16-inch hole for western and mountain bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## The box itself
 
 - **Floor:** at least 4 by 4 inches for eastern bluebirds. The New York State Bluebird Society says western and mountain bluebird boxes should be at least 5 by 5 inches for their larger clutches.
@@ -66,14 +74,6 @@ Bluebirds start looking in February and March. Have boxes up by February in the 
 - **Clean out each nest after the young fledge** so the pair can start the next brood. See [how to clean a birdhouse](/nest-boxes/how-to-clean-a-birdhouse/).
 - **Offer [mealworms](/foods/mealworms/)** in a dish near the box, especially in cold snaps.
 - **Add a water source** nearby.
-
-## What to buy
-
-Our research-based bluebird house picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Eastern bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Western and mountain; asin=TBD; for=Cedar box with a 1 9/16-inch hole for western and mountain bluebirds
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
 
 ## Questions
 

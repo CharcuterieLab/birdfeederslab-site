@@ -13,6 +13,14 @@ sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/fee
 ---
 Trees aren't actually the best place to hang feeders anyway: squirrels climb right down to them. A pole or bracket in the open often works better. Here are seven options.
 
+## What to buy
+
+Our research-based picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
+
+::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Feeder pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
+
 ## 1. Feeder pole (best overall)
 
 A [bird feeder pole](/feeders/bird-feeder-poles/) is a metal pole pushed or set into the ground, often with arms for several feeders.
@@ -60,14 +68,6 @@ A ready-made pole system with a base, several arms, a seed tray and sometimes a 
 ## Placement still matters
 
 Wherever you hang it, follow [where to put a bird feeder](/start/where-to-put-a-bird-feeder/): about 5 feet up, about 10 feet from shrubs and jump-off points, and either within 3 feet or more than 30 feet from windows.
-
-## What to buy
-
-Our research-based picks. See every option in [the best bird feeder poles](/best/bird-feeder-poles/).
-
-::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Feeder pole; asin=TBD; for=Thick steel pole with a twist-in ground socket
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
 
 ## Questions
 

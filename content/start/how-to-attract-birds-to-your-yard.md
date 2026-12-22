@@ -13,6 +13,14 @@ sources: National Audubon Society: Native Plants|https://www.audubon.org/native-
 ---
 A feeder alone brings some birds. A yard that gives birds everything they need brings many more, including species that never touch seed. Here are ten steps, roughly in order of impact.
 
+## What to buy
+
+A simple setup, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
+
 ## 1. Start with the right food
 
 [Black oil sunflower](/foods/black-oil-sunflower/) in a hopper or tube feeder attracts the most species. See [what to feed backyard birds](/start/what-to-feed-backyard-birds/).
@@ -65,14 +73,6 @@ Start with the [birdhouse hole size chart](/nest-boxes/nest-box-sizes/) and [whe
 ## 10. Keep it clean and consistent
 
 [Clean feeders](/start/how-to-clean-a-bird-feeder/) every week or two and keep them filled. Birds learn reliable food sources.
-
-## What to buy
-
-A simple setup, from our research-based picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Farm Innovators All Seasons 3-in-1 Heated Birdbath (75 W); badge=Birdbath; asin=TBD; for=Heated birdbath that mounts three ways
 
 ## Questions
 

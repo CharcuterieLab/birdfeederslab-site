@@ -29,6 +29,13 @@ Black oil sunflower ("oilers") is a small sunflower seed with a thin, all-black 
 
 Cornell's tip: if [house sparrows](/birds/house-sparrow/) or blackbirds take over your black oil feeder, switching to striped sunflower is one way to shift the balance back.
 
+## What to buy
+
+Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Brome Squirrel Buster Plus; badge=Feeder for it; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## Birds that eat it (and birds that don't)
 
 | Bird | How much they want it |
@@ -92,13 +99,6 @@ Fill feeders with what your birds empty in a few days. In-shell seed stays fresh
 - **Putting it out with no squirrel plan.** It disappears fast.
 
 See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/) and [black oil vs striped sunflower](/foods/black-oil-vs-striped-sunflower/).
-
-## What to buy
-
-Our research-based sunflower picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Brome Squirrel Buster Plus; badge=Feeder for it; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

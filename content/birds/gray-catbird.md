@@ -23,6 +23,13 @@ Hear a cat mewing from deep in a hedge? Look closer: it's probably a gray catbir
 
 The [northern mockingbird](/birds/northern-mockingbird/) is paler gray with white wing patches; the catbird is darker and has no white.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
+
+::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Songs and calls
 
 - **Call:** a nasal, cat-like **mew**
@@ -55,13 +62,6 @@ Catbirds breed across much of the US and southern Canada, except the Southwest. 
 ## Where to see it by state and province
 
 A winter visitor in [Florida](/states/florida/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Illinois](/states/illinois/), [Maine](/states/maine/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [Nova Scotia](/provinces/nova-scotia/), [Ohio](/states/ohio/), [Ontario](/provinces/ontario/), [Prince Edward Island](/provinces/prince-edward-island/), [Rhode Island](/states/rhode-island/) and [West Virginia](/states/west-virginia/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
-
-::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

@@ -30,6 +30,13 @@ The bill is long and straight-edged. House finch males are redder on the chest w
 
 A long, rich, warbling song that often includes copied notes from other birds.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What Cassin's finches eat
 
 Conifer seeds, buds, berries and some insects. They also eat salt and minerals from the ground.
@@ -52,13 +59,6 @@ Year-round in open conifer forests of the Rocky Mountains, Great Basin ranges, S
 ## Where to see it by state and province
 
 A common feeder bird in [Montana](/states/montana/) and [Wyoming](/states/wyoming/). A winter visitor in [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

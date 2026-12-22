@@ -31,6 +31,14 @@ They're **robin-sized** with a long tail and a **short, stubby, dark bill** (muc
 
 The call is a soft, whistled *tee-tee-tew*. The song is a sweet, rambling warble.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What pine grosbeaks eat
 
 Buds, seeds and fruit of conifers and other trees, especially spruce, pine, maple and ash, plus mountain-ash berries and crabapples. They eat insects in summer.
@@ -53,14 +61,6 @@ They live year-round in the boreal forest across Alaska and Canada and in high-e
 ## Where to see it by state and province
 
 A winter visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Montana](/states/montana/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [North Dakota](/states/north-dakota/), [Nova Scotia](/provinces/nova-scotia/), [Ontario](/provinces/ontario/), [Quebec](/provinces/quebec/), [Saskatchewan](/provinces/saskatchewan/), [Vermont](/states/vermont/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

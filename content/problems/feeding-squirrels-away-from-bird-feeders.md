@@ -23,6 +23,13 @@ Squirrels go for the easiest food. If they have a full squirrel feeder on one si
 
 On its own, a squirrel feeder doesn't keep squirrels off unprotected bird feeders. They'll eat at both.
 
+## What to buy
+
+Protect the bird feeder side, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+
 ## What to put out
 
 - **Dried ear corn** on a spike or corn holder. It keeps squirrels busy.
@@ -52,13 +59,6 @@ Keep it fresh and dry, and never put out moldy food. Corn and peanuts shouldn't 
 2. **A squirrel feeder** at the far side of the yard near trees.
 3. **Seed trays** under bird feeders to cut spillage, which feeds rodents.
 4. **Only as much squirrel food as they eat in a day.**
-
-## What to buy
-
-Protect the bird feeder side, from our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
-
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Brome Squirrel Buster Plus; badge=Squirrel-proof feeder; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 
 ## Questions
 

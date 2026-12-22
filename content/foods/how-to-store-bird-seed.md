@@ -30,6 +30,13 @@ Extension entomologists recommend **tightly closed glass, metal or heavy plastic
 - **Clean the can** between batches to remove dust and any moth eggs.
 - **Corn:** Cornell advises not buying corn in plastic bags, which hold moisture.
 
+## What to buy
+
+Our research-based storage pick. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
+
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Where to keep it
 
 - **Cool and dry:** a garage, shed or basement, not a hot attic or a sunny porch.
@@ -73,13 +80,6 @@ The most common seed pest is the **Indian meal moth**, a small moth with copper-
 - Throw out badly infested seed in a sealed bag outdoors.
 
 Clean feeders matter as much as clean seed: see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
-
-## What to buy
-
-Our research-based storage pick. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
-
-::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

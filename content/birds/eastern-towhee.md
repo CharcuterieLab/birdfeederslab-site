@@ -30,6 +30,14 @@ Towhees are **large sparrows**, nearly robin-sized (the [fox sparrow](/birds/fox
 
 The call is a rising *chewink!* or *tow-hee!*, which gave the bird its name. The song is often remembered as *drink-your-teeeea*: two sharp notes and a trill.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## The double-scratch
 
 Towhees feed by hopping forward and then **kicking backward with both feet at once**, flipping leaves to uncover food. It makes a surprising amount of noise and is often the best clue that one is nearby.
@@ -54,14 +62,6 @@ Towhees rarely use hanging feeders. Instead:
 ## Where eastern towhees live
 
 Eastern towhees live in forest edges, thickets, overgrown fields and brushy yards across the eastern US. Many stay year-round in the Southeast and mid-Atlantic. Birds that breed in the North and upper Midwest migrate south for winter. In the West, the similar **[spotted towhee](/birds/spotted-towhee/)** replaces them; it has white spots on its back and wings.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

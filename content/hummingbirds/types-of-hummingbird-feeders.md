@@ -26,6 +26,14 @@ Hummingbirds will drink from almost any feeder with fresh nectar. The difference
 | See nectar level | Sometimes (clear base) | Yes | Yes |
 | Best for | Most yards | Busy yards with many birds | Close viewing, small spaces |
 
+## What to buy
+
+Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Glass bottle; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window; asin=TBD; for=Window-mount hummingbird feeder
+
 ## Saucer feeders
 
 Cornell Lab notes saucer-type feeders with ports in the top are fairly bee- and wasp-proof, and many have a moat in the center for ants. With nothing upside down, there's no vacuum to fail, so they don't drip. Two parts, both easy to wipe, make the every-few-days cleaning quick. For most people, a saucer is the best first feeder.
@@ -64,14 +72,6 @@ Cornell Lab recommends feeders your hummingbirds empty every day or two, and say
 - **Nectar sold with red dye**
 
 See [the best hummingbird feeders](/best/hummingbird-feeders/) for specific picks.
-
-## What to buy
-
-Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Saucer; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Glass bottle; asin=TBD; for=Small glass bottle feeder that is easy to scrub
-::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window; asin=TBD; for=Window-mount hummingbird feeder
 
 ## Questions
 

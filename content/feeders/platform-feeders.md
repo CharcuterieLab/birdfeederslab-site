@@ -26,6 +26,14 @@ If you want to see the most kinds of birds, a platform feeder is the place to st
 
 Build one yourself: see the [DIY platform bird feeder](/diy/diy-platform-bird-feeder/).
 
+## What to buy
+
+Our research-based platform feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=TBD; for=Recycled-plastic tray with a draining screen floor
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground feeding; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Tray mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+
 ## Height decides who comes
 
 The University of Florida notes platforms close to the ground attract doves, juncos, blackbirds, towhees and sparrows, while higher platforms attract many of the birds that visit tube and hopper feeders.
@@ -70,14 +78,6 @@ Wet seed sprouts and molds on a solid tray within days. Full steps: [how to clea
 ## Platform vs hopper
 
 A platform draws more species; a [hopper](/feeders/hopper-feeders/) keeps seed drier and needs less cleaning. Many yards use a hopper for daily feeding and a small tray for treats.
-
-## What to buy
-
-Our research-based platform feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=TBD; for=Recycled-plastic tray with a draining screen floor
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground feeding; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Tray mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
 
 ## Questions
 

@@ -30,6 +30,14 @@ They're large sparrows with long tails. Eastern towhees have plain backs with no
 
 The call is a rising, catlike *mew* or *zhreee*. The song is a short buzzy trill, sometimes with a note or two in front.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What spotted towhees eat
 
 Seeds, insects, spiders, acorns and berries, mostly taken on the ground.
@@ -53,14 +61,6 @@ They live year-round along the Pacific Coast and in much of the Southwest and Gr
 ## Where to see it by state and province
 
 A common feeder bird in [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [Utah](/states/utah/) and [Washington](/states/washington/). A winter visitor in [Kansas](/states/kansas/) and [Oklahoma](/states/oklahoma/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

@@ -28,6 +28,14 @@ In 2016 the western scrub-jay was split into the **California scrub-jay** (Pacif
 
 Compared with the crested [Steller's jay](/birds/stellers-jay/), scrub-jays live in lower, more open habitats such as oak woodland, chaparral and suburbs.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
+
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What California scrub-jays eat
 
 - **Acorns**, a staple in fall and winter
@@ -54,14 +62,6 @@ Year-round along the Pacific Coast from Washington through California into Baja 
 ## Where to see it by state and province
 
 A common feeder bird in [California](/states/california/) and [Oregon](/states/oregon/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
-
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

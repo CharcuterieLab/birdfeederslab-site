@@ -31,6 +31,13 @@ The **Baltimore oriole** male has an all-black head; the two meet and hybridize 
 
 A short series of rich whistles and harsh notes. Females sing too. The call is a dry rattle.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
+
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
+::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
+
 ## What Bullock's orioles eat
 
 Caterpillars, beetles, grasshoppers and other insects, plus fruit and flower nectar.
@@ -56,13 +63,6 @@ They breed across the western US and into southern British Columbia and Alberta,
 ## Where to see it by state and province
 
 A spring and summer visitor in [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Montana](/states/montana/), [Nebraska](/states/nebraska/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best oriole feeders](/best/oriole-feeders/).
-
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Oriole feeder; asin=TBD; for=Nectar, jelly and an orange in one feeder, with an ant moat
-::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Jelly feeder; asin=TBD; for=Covered jelly jar that keeps jelly fresh
 
 ## Questions
 

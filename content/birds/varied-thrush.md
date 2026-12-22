@@ -30,6 +30,14 @@ They're the size of a robin and feed the same way, hopping on the ground.
 
 A single long, buzzy, eerie whistle on one pitch, then a pause and another on a different pitch. It's one of the classic sounds of wet northwestern forests.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## What varied thrushes eat
 
 Insects, earthworms and other invertebrates in summer, plus **acorns, seeds and berries** in winter (madrone, snowberry, mountain-ash and others).
@@ -54,14 +62,6 @@ They breed in mature, damp conifer forests from Alaska through British Columbia 
 ## Where to see it by state and province
 
 A winter visitor in [Alaska](/states/alaska/), [British Columbia](/provinces/british-columbia/), [Oregon](/states/oregon/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

@@ -33,6 +33,14 @@ A [tube feeder](/feeders/tube-feeders/) is a clear tube with small perches and p
 
 **Which to pick?** If you most want cardinals, get a hopper. If you want lots of small, busy birds, get a tube. Either one will bring birds.
 
+## What to buy
+
+Our research-based beginner picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Brome Squirrel Buster Mini; badge=Budget; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Fill it with one food
 
 Which food for which birds: [the bird seed chart](/foods/bird-seed-chart/).
@@ -58,14 +66,6 @@ Or make your own: see [DIY bird feeder ideas](/diy/diy-bird-feeder-ideas/).
 - **Later:** a [finch feeder](/feeders/finch-feeders/) for goldfinches, a [platform feeder](/feeders/platform-feeders/) for ground birds, or a [window feeder](/feeders/window-feeders/) for close-up views.
 
 Ready to buy? See our research-based [best bird feeders](/best/bird-feeders/).
-
-## What to buy
-
-Our research-based beginner picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Brome Squirrel Buster Mini; badge=Budget; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

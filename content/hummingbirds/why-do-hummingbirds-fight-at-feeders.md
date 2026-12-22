@@ -24,6 +24,13 @@ Who fights most:
 - **[Anna's hummingbirds](/birds/annas-hummingbird/)**, especially males; Birds Connect Seattle notes they may not share a feeder
 - **Migrants in late summer**, when lots of birds compete for the same feeders
 
+## What to buy
+
+Add a second or bigger feeder. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Second feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=First Nature 32 oz Hummingbird Feeder; badge=Big capacity; asin=TBD; for=Big-capacity feeder for busy summer yards
+
 ## How to stop one bird hogging the feeder
 
 ### Add more feeders, out of sight of each other
@@ -57,13 +64,6 @@ Small feeders are also easier to keep fresh. See [how often to change nectar](/h
 ## Is the fighting dangerous?
 
 Mostly not. Chases, dives and chattering are the norm, and the birds rarely make contact. The chasing bird spends a lot of energy guarding, and the others usually sneak sips when it's distracted.
-
-## What to buy
-
-Add a second or bigger feeder. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Second feeder; asin=TBD; for=Small glass bottle feeder that is easy to scrub
-::pick name=First Nature 32 oz Hummingbird Feeder; badge=Big capacity; asin=TBD; for=Big-capacity feeder for busy summer yards
 
 ## Questions
 

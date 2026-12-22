@@ -21,6 +21,13 @@ Most of what we know comes from studies of **[black-capped chickadees](/birds/bl
 - **No dependence.** When feeders that had been up for **25 years** were taken down, the chickadees that used them survived just as well as birds that never had feeders. A 2021 review in the *Journal of Avian Biology* notes this is still the only experiment to test feeder dependence directly.
 - **But feeders save lives in bad winters.** Chickadees with feeder access had **69%** over-winter survival, compared with **37%** for birds without (1988). The difference showed up mainly in cold spells: the National Wildlife Federation reports that below about **10°F**, feeder seed nearly doubled survival.
 
+## What to buy
+
+Feeders that hold enough for a few days away. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+
+::pick name=Woodlink Absolute II; badge=Big-capacity hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## When stopping matters most
 
 Taking a feeder down in October or April is very unlikely to hurt birds. The risky time is **the middle of a hard freeze or snowstorm**, when birds have used up their fat overnight and natural food is buried. Then a familiar feeder going empty means a bird has to find a new food source fast.
@@ -36,13 +43,6 @@ Taking a feeder down in October or April is very unlikely to hurt birds. The ris
 ## If you're going away
 
 A big feeder, like a hopper or a large tube, can hold several days of seed. Add a [suet feeder](/foods/suet/), fill both before you leave, and birds will be fine for a long weekend. For longer trips in a harsh winter, ask a neighbor.
-
-## What to buy
-
-Feeders that hold enough for a few days away. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
-
-::pick name=Woodlink Absolute II; badge=Big-capacity hopper; asin=TBD; for=Big-capacity hopper with weight-set perches
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

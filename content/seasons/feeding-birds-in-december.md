@@ -23,6 +23,13 @@ December is when backyard feeding gets busy. Winter visitors have arrived, insec
 | [White proso millet](/foods/white-proso-millet/) | Feeds ground birds | Juncos, sparrows, doves |
 | [Nyjer](/foods/nyjer/) | For winter finches | Goldfinches, siskins, redpolls |
 
+## What to buy
+
+Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+
 ## Birds to expect in December
 
 Across much of the US and southern Canada:
@@ -48,13 +55,6 @@ Holiday projects for the birds: decorate a [Christmas tree for the birds](/diy/c
 Audubon's **Christmas Bird Count** runs each year from mid-December to early January. Volunteers count every bird in set circles on a single day, and some counts include feeder watchers who tally birds from home. Search for a count near you on Audubon's site, or read our guide to the [Christmas Bird Count](/seasons/christmas-bird-count/).
 
 [Project FeederWatch](/seasons/project-feederwatch/), run by the Cornell Lab and Birds Canada, also runs through winter if you'd like to count birds at your own feeders.
-
-## What to buy
-
-Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
-
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 
 ## Questions
 

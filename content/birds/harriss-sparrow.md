@@ -30,6 +30,14 @@ They're bigger than a [white-crowned sparrow](/birds/white-crowned-sparrow/), wi
 
 A series of clear, slow whistles on one pitch, sometimes heard in spring before they leave.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## What Harris's sparrows eat
 
 Seeds of grasses and weeds, plus berries and insects in summer.
@@ -52,14 +60,6 @@ They breed only in northern Canada along the edge of the tundra. In winter they 
 ## Where to see it by state and province
 
 A winter visitor in [Arkansas](/states/arkansas/), [Kansas](/states/kansas/), [Nebraska](/states/nebraska/), [Oklahoma](/states/oklahoma/) and [South Dakota](/states/south-dakota/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

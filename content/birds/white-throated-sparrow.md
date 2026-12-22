@@ -20,6 +20,14 @@ White-throated sparrows are the sparrows that scratch noisily in the leaves unde
 - A small **yellow spot** between the eye and the bill
 - Rusty-brown streaked back
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## The song
 
 A slow, clear whistle often written as *Oh sweet Canada-Canada-Canada* or, in parts of the US, *Old Sam Peabody-Peabody-Peabody*. You may hear it in late winter and spring before they head north.
@@ -47,14 +55,6 @@ White-throated sparrows **breed across Canada** and the northern US forests. In 
 ## Where to see it by state and province
 
 A winter visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [Nova Scotia](/provinces/nova-scotia/) and [Prince Edward Island](/provinces/prince-edward-island/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

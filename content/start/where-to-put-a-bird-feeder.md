@@ -13,6 +13,13 @@ sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feedin
 ---
 The same feeder can be packed or ignored depending on where you hang it. Birds want food they can reach safely, with a quick escape route; you want to see them, keep squirrels off and avoid window strikes. These rules balance all of that.
 
+## What to buy
+
+Our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
+
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
+::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
+
 ## Rule 1: Put it where you'll see it
 
 You'll enjoy a feeder you can watch from the kitchen table far more than one at the back of the yard, and you'll notice sooner when it's empty or dirty. Start from your favorite window and work outward.
@@ -60,13 +67,6 @@ For nectar feeders, see [where to hang a hummingbird feeder](/hummingbirds/where
 4. Under 3 feet or over 30 feet from windows
 5. Out of the worst wind
 6. Easy for you to reach for refills and cleaning
-
-## What to buy
-
-Our research-based picks. See every option in [the best squirrel baffles](/best/squirrel-baffles/).
-
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Long torpedo baffle that stops squirrels climbing the pole
-::pick name=Nature's Hangout Window Bird Feeder; badge=Window feeder; asin=TBD; for=Suction-cup window feeder for close views
 
 ## Questions
 

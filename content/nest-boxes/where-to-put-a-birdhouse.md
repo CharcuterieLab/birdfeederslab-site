@@ -15,6 +15,13 @@ Where you put a nest box decides who uses it and whether the eggs survive. The s
 
 ::diagram src=/images/diagrams/birdhouse-placement.png; alt=Diagram: where to put a birdhouse, showing a box on a metal pole with a baffle 5 to 10 feet up, facing east away from prevailing wind, with bluebird boxes 3 to 6 feet up in open grass, wren and chickadee boxes near shrubs, pairs 15 to 25 feet apart, and away from feeders and trees cats can jump from; caption=Where to put a birdhouse. Free to share with a link back.
 
+## What to buy
+
+Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
+
+::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
+::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+
 ## 1. Match the habitat to the bird
 
 Each species looks for a certain kind of place. NestWatch's advice is to match the box to the bird's habitat.
@@ -60,13 +67,6 @@ A useful trick: tree swallows and bluebirds will nest near each other while driv
 - **Feeders draw crowds,** including [house sparrows](/birds/house-sparrow/), squirrels and hawks. Put nest boxes well away from busy feeding stations.
 - **Avoid areas treated with pesticides or herbicides,** NestWatch advises; nestlings are raised on insects.
 - **Avoid brush piles** right next to the box, which give snakes and cats cover.
-
-## What to buy
-
-Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
-
-::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
 
 ## Questions
 

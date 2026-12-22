@@ -27,6 +27,14 @@ They're about the size of a [blue jay](/birds/blue-jay/) with a much longer tail
 
 A loud, rapid, harsh *chek-chek-chek*, plus whines and whistles.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
+
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What black-billed magpies eat
 
 Almost anything: insects (including ticks they pick off cattle and deer), small rodents, eggs and nestlings, carrion, grain, seeds, berries and pet food or scraps.
@@ -52,14 +60,6 @@ They live year-round from Alaska and western Canada south through the Rocky Moun
 ## Where to see it by state and province
 
 A common feeder bird in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Manitoba](/provinces/manitoba/), [Montana](/states/montana/), [Nevada](/states/nevada/), [North Dakota](/states/north-dakota/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Utah](/states/utah/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
-
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

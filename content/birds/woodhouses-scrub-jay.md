@@ -27,6 +27,14 @@ California scrub-jays, along the Pacific Coast, are brighter blue with a crisp b
 
 A harsh, raspy *shreep* and a series of rough *check* notes.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
+
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
+::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## What Woodhouse's scrub-jays eat
 
 Insects, pinyon pine nuts, acorns, seeds, fruit, and sometimes eggs and small animals. They **cache** thousands of pinyon nuts and acorns each fall and help plant new trees.
@@ -52,14 +60,6 @@ Year-round from southeastern Oregon, Idaho and Wyoming south through Nevada, Uta
 ## Where to see it by state and province
 
 A common feeder bird in [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
-
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
-::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Black oil sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

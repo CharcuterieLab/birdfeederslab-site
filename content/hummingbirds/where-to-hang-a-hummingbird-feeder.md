@@ -13,6 +13,13 @@ sources: Cornell Lab of Ornithology: Feeding Hummingbirds|https://www.allaboutbi
 ---
 Hummingbirds aren't fussy about feeder height or which side of the house it's on. What matters is that the nectar stays fresh, the birds feel safe, and you'll actually keep it clean. That points to a few simple rules.
 
+## What to buy
+
+Feeders for any spot, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window feeder; asin=TBD; for=Window-mount hummingbird feeder
+
 ## 1. Light shade
 
 Cornell Lab says to keep hummingbird feeders out of direct sun, which spoils the nectar faster and can make bottle feeders leak as the air inside expands. Morning sun and afternoon shade, or the dappled shade under a tree's edge, is ideal. In winter, a little sun can help keep nectar from freezing; see [hummingbirds in winter](/hummingbirds/hummingbirds-in-winter/).
@@ -47,13 +54,6 @@ Seed feeders bring squirrels, bigger birds and spilled seed. Hummingbirds do bet
 - **Deck or porch bracket**: convenient for refills
 - **Window mount** with suction cups: safest for windows and the best view
 - **Tree branch** with an S-hook: add an [ant moat](/hummingbirds/ants-and-bees-at-hummingbird-feeders/) if ants find it
-
-## What to buy
-
-Feeders for any spot, from our research-based picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window feeder; asin=TBD; for=Window-mount hummingbird feeder
 
 ## Questions
 

@@ -17,6 +17,13 @@ The Great Backyard Bird Count (GBBC) is the easiest bird count to join. There's 
 
 The **30th annual Great Backyard Bird Count** runs **Friday, February 12 through Monday, February 15, 2027**. February is also **National Bird-Feeding Month** in the US, which makes it a great time to count at your feeders.
 
+## What to buy
+
+Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
+
+::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
+
 ## What is the GBBC?
 
 Launched in **1998** by the Cornell Lab of Ornithology and National Audubon Society, it was the first online community science project to collect bird data and show results in near real time. Birds Canada is now a partner too. Each February, people around the world count birds over four days, creating a snapshot of where birds are in late winter. Recent counts have drawn hundreds of thousands of participants and recorded thousands of species.
@@ -45,13 +52,6 @@ If you already use eBird or Merlin, any lists you submit during the four days co
 Use January to learn your regular visitors so counting is easy. See [feeding birds in January](/seasons/feeding-birds-in-january/) for what to put out.
 
 See also: [feeding birds in February](/seasons/feeding-birds-in-february/).
-
-## What to buy
-
-Gear that makes counting easier. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
-
-::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
-::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
 
 ## Questions
 

@@ -21,6 +21,13 @@ If your feeder is empty by noon and the ground below is covered in seed, your bi
 4. **Stale or damp seed.** Birds may toss seed that's old or moldy.
 5. **Bully birds** and squirrels knock seed out while feeding.
 
+## What to buy
+
+Seed birds don't toss, from our research-based picks. See every option in [the best no-mess bird seed](/best/no-mess-bird-seed/).
+
+::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## How to stop birds throwing seed
 
 1. **Offer single seeds** in separate feeders: [black oil sunflower](/foods/black-oil-sunflower/) in one, [nyjer](/foods/nyjer/) or [safflower](/foods/safflower/) in another. Birds have nothing to dig through.
@@ -33,13 +40,6 @@ If your feeder is empty by noon and the ground below is covered in seed, your bi
 ## Let ground birds help
 
 Some spilled seed isn't all bad. [Juncos](/birds/dark-eyed-junco/), [mourning doves](/birds/mourning-dove/), [song sparrows](/birds/song-sparrow/) and towhees prefer to feed on the ground and will clean up millet and sunflower bits. Just keep the area clean so seed doesn't pile up and attract [rats](/problems/rats-under-bird-feeders/) or mold.
-
-## What to buy
-
-Seed birds don't toss, from our research-based picks. See every option in [the best no-mess bird seed](/best/no-mess-bird-seed/).
-
-::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=No-mess blend; asin=TBD; for=Shell-free blend: no hulls under the feeder, nothing sprouts
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

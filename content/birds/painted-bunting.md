@@ -30,6 +30,13 @@ The female is the only bright green small songbird with a thick, cone-shaped bil
 
 A sweet, quick, warbling song sung from a hidden perch in a thicket.
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+
 ## What painted buntings eat
 
 Grass and weed seeds most of the year, plus insects and spiders when nesting.
@@ -57,13 +64,6 @@ They like brushy fields, woodland edges, thickets and towns with shrubs.
 ## Where to see it by state and province
 
 A winter visitor in [Florida](/states/florida/). A spring and summer visitor in [Arkansas](/states/arkansas/), [Georgia](/states/georgia/), [Kansas](/states/kansas/), [Louisiana](/states/louisiana/), [Mississippi](/states/mississippi/), [North Carolina](/states/north-carolina/), [Oklahoma](/states/oklahoma/), [South Carolina](/states/south-carolina/) and [Texas](/states/texas/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
 
 ## Questions
 

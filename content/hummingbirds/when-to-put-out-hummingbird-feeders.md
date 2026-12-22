@@ -29,6 +29,13 @@ Hummingbirds arrive hungry after migrating, often before many flowers are open. 
 
 These are typical years. A cold spring can hold birds back, and a warm one brings them early. Treat the table as a starting point and adjust to what you see.
 
+## What to buy
+
+Have a feeder ready before they arrive. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+
 ## East of the Rockies: one hummingbird
 
 The [ruby-throated hummingbird](/birds/ruby-throated-hummingbird/) is the only hummingbird that breeds in the East. Audubon says it arrives on the Gulf Coast in numbers by early March and spreads north over the next two months, reaching the northern states and southern provinces by late April or early May. Males usually come about a week before females.
@@ -64,13 +71,6 @@ Putting a feeder out too early doesn't hurt anything except a little sugar. The 
 3. **Hang it where you can see it,** in light shade and near cover. See [where to hang a hummingbird feeder](/hummingbirds/where-to-hang-a-hummingbird-feeder/).
 4. **Plant early bloomers.** Red columbine and trumpet honeysuckle flower early. See [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 5. **Bear country:** in places where bears wake up in spring, check your state's rules first; some ask you to bring nectar feeders in at night or wait. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
-
-## What to buy
-
-Have a feeder ready before they arrive. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
 
 ## Questions
 

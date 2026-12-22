@@ -13,6 +13,14 @@ sources: Audubon: Hummingbird Feeding FAQs|https://www.audubon.org/magazine/humm
 ---
 Hummingbirds find yards by sight, scouting for red and orange flowers. Give them a feeder plus flowers that bloom through the season, and they'll keep coming back. Many return to the same yards year after year.
 
+## What to buy
+
+Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
+::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
+::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window feeder; asin=TBD; for=Window-mount hummingbird feeder
+
 ## 1. Hang a feeder early
 
 Put it up about a week before hummingbirds usually arrive where you live (see [when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/)). Early birds that find food tend to stay and nest nearby.
@@ -55,14 +63,6 @@ Hummingbirds rest a lot between meals. Small trees, shrubs and thin bare twigs n
 ## 5. Add moving water
 
 Hummingbirds rarely use deep birdbaths, but they love a fine mist or a gentle drip, and some fly through sprinkler spray. A mister on a [birdbath](/start/water-for-birds/) or a dripping hose in a shallow dish works.
-
-## What to buy
-
-Our research-based hummingbird feeder picks. See every option in [the best hummingbird feeders](/best/hummingbird-feeders/).
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Best overall; asin=TBD; for=Saucer feeder that is easy to clean, with a built-in ant moat
-::pick name=Perky-Pet Pinch-Waist Glass Hummingbird Feeder (8 oz); badge=Budget glass; asin=TBD; for=Small glass bottle feeder that is easy to scrub
-::pick name=Aspects Jewel Box Window Hummingbird Feeder (8 oz); badge=Window feeder; asin=TBD; for=Window-mount hummingbird feeder
 
 ## Questions
 

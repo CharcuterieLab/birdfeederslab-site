@@ -44,6 +44,14 @@ Look for the big marks rather than every feather:
 
 What birds are likely where you live, this time of year? A red-capped finch in a Minnesota winter is likely a [redpoll](/birds/common-redpoll/); in a Texas summer, it's a [house finch](/birds/house-finch/).
 
+## What to buy
+
+Gear that helps with ID, from our research-based picks. See every option in [the best bird field guides](/best/bird-field-guides/).
+
+::pick name=Kaufman Field Guide to Birds of North America; badge=Beginner field guide; asin=TBD; for=Beginner-friendly field guide with photos
+::pick name=The Sibley Guide to Birds (2nd edition); badge=Complete field guide; asin=TBD; for=The most complete illustrated field guide
+::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
+
 ## Use sound
 
 Many birds are easier to hear than see. Learn a few common calls, such as the chickadee's *chick-a-dee-dee-dee* and the cardinal's *cheer cheer cheer*.
@@ -72,14 +80,6 @@ Sort by color: [red](/birds/red-birds-at-feeders/), [yellow](/birds/yellow-birds
 - [Downy](/birds/downy-woodpecker/) vs. [hairy woodpecker](/birds/hairy-woodpecker/)
 - [Black-capped](/birds/black-capped-chickadee/) vs. [Carolina chickadee](/birds/carolina-chickadee/)
 - [Pine siskin](/birds/pine-siskin/) vs. winter [goldfinch](/birds/american-goldfinch/)
-
-## What to buy
-
-Gear that helps with ID, from our research-based picks. See every option in [the best bird field guides](/best/bird-field-guides/).
-
-::pick name=Kaufman Field Guide to Birds of North America; badge=Beginner field guide; asin=TBD; for=Beginner-friendly field guide with photos
-::pick name=The Sibley Guide to Birds (2nd edition); badge=Complete field guide; asin=TBD; for=The most complete illustrated field guide
-::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=Budget 8x42 binoculars
 
 ## Questions
 

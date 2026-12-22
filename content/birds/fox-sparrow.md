@@ -28,6 +28,14 @@ Fox sparrows vary so much that they're sometimes split into four groups:
 - **Slate-colored** (Rocky Mountains and Great Basin): gray head and back, rusty wings and tail
 - **Thick-billed** (California mountains): gray with a very large bill
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
+
 ## Fox sparrow vs. song sparrow
 
 The [song sparrow](/birds/song-sparrow/) is smaller and slimmer, with thinner streaks rather than big spots, and a striped face. Eastern fox sparrows are much redder.
@@ -59,14 +67,6 @@ They breed in Alaska, across northern Canada and in western mountains. In winter
 ## Where to see it by state and province
 
 A winter visitor in [British Columbia](/provinces/british-columbia/), [New Jersey](/states/new-jersey/), [Oregon](/states/oregon/), [Rhode Island](/states/rhode-island/) and [Washington](/states/washington/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Lyric Sunflower Kernels; badge=Sunflower hearts; asin=TBD; for=Hulled sunflower: no shells under the feeder
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Seed mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Ground tray; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 
 ## Questions
 

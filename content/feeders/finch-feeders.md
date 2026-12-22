@@ -26,6 +26,14 @@ A finch feeder gives small finches their own table, away from bigger birds. Corn
 
 The University of Florida describes the two common types as a tube with much smaller ports and a fine mesh "thistle sock." Mississippi State Extension notes whether the perch sits above or below the port changes which birds use a tube.
 
+## What to buy
+
+Our research-based finch feeder picks. See every option in [the best finch feeders](/best/finch-feeders/).
+
+::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Best overall; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Birds Choice Magnet Mesh Clever Clean Nyjer Feeder (12 in); badge=Best mesh; asin=TBD; for=All-metal mesh tube finches can cling to anywhere
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+
 ## Birds that use finch feeders
 
 Cornell and Audubon list:
@@ -62,14 +70,6 @@ Stale or wet seed is the main reason finches abandon a feeder.
 - **Many ports** for big flocks in [irruption winters](/seasons/winter-finch-irruptions/).
 - **A base that comes off** for cleaning.
 - **A cheap sock** for trying nyjer before buying a tube.
-
-## What to buy
-
-Our research-based finch feeder picks. See every option in [the best finch feeders](/best/finch-feeders/).
-
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Best overall; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Birds Choice Magnet Mesh Clever Clean Nyjer Feeder (12 in); badge=Best mesh; asin=TBD; for=All-metal mesh tube finches can cling to anywhere
-::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
 
 ## Questions
 

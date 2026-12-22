@@ -19,6 +19,14 @@ Grackles arrive like a storm: dozens of big, glossy birds landing at once, fling
 - **[Brown-headed cowbird](/birds/brown-headed-cowbird/):** smaller, with a stubby finch-like bill. Males are black with a brown head; females are plain gray-brown. Cowbirds lay their eggs in other birds' nests.
 - **[Red-winged blackbird](/birds/red-winged-blackbird/):** males black with red shoulder patches; females streaky brown.
 
+## What to buy
+
+Feeders and seed grackles struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
+
+::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
+::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
+::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
+
 ## 7 ways to keep grackles off feeders
 
 1. **Switch to [safflower](/foods/safflower/).** Grackles and cowbirds mostly ignore it; cardinals, chickadees, titmice and finches eat it.
@@ -34,14 +42,6 @@ Some people also offer cheap cracked corn far from the main feeders, to draw bla
 ## When grackles are worst
 
 Flocks peak in **early spring**, as blackbirds migrate north and gather before nesting, and again in **late summer and fall**. In much of the South, mixed blackbird flocks stay all winter. Most flocks move on in a week or two if the easy food disappears.
-
-## What to buy
-
-Feeders and seed grackles struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
-
-::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
-::pick name=Brome Squirrel Buster Plus; badge=Closes for big birds; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
-::pick name=Wagner's Safflower Seed; badge=Seed grackles skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 
 ## Questions
 

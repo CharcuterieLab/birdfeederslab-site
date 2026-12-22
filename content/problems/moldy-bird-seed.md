@@ -23,6 +23,13 @@ Rain, snow, fog and wet weather can turn the seed in your feeder into a moldy br
 
 Peanuts, corn and nyjer are especially prone to mold. [Nyjer](/foods/nyjer/) in mesh socks soaks up rain quickly.
 
+## What to buy
+
+Dry storage and fresh seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
+
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Fresh sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Why moldy seed is dangerous
 
 - **Aspergillosis:** a fungal infection of the lungs and air sacs, caused by breathing mold spores. It's often fatal.
@@ -44,13 +51,6 @@ Peanuts, corn and nyjer are especially prone to mold. [Nyjer](/foods/nyjer/) in 
 - **Shake or tap** feeders after a storm to check for clumping.
 - **Store seed** in a cool, dry, sealed metal or plastic container and use it within a few months. See [how to store bird seed](/foods/how-to-store-bird-seed/).
 - Buy **smaller bags** if you don't use seed quickly.
-
-## What to buy
-
-Dry storage and fresh seed, from our research-based picks. See every option in [the best bird seed storage containers](/best/bird-seed-storage-containers/).
-
-::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Seed storage can; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Fresh sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

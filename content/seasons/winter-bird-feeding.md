@@ -28,6 +28,14 @@ For a year-round food chart by bird, see [what to feed backyard birds](/start/wh
 | [White proso millet](/foods/white-proso-millet/) | Juncos, sparrows, doves | Feeds the ground birds |
 | [Nyjer](/foods/nyjer/) | Goldfinches, siskins, redpolls | High-oil food for finches |
 
+## What to buy
+
+Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
+
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+
 ## Keep feeders full at the right times
 
 1. **Before storms.** Birds feed heavily ahead of snow and cold snaps.
@@ -64,14 +72,6 @@ Cold snaps empty feeders fast; see [how often to fill bird feeders](/start/how-o
 On the Pacific Coast, in the desert Southwest and along the Gulf Coast, hummingbirds can visit all winter. See [hummingbirds in winter](/hummingbirds/hummingbirds-in-winter/).
 
 See also: [how birds survive cold nights](/seasons/how-birds-survive-cold-nights/), [do birds need water in winter?](/seasons/do-birds-need-water-in-winter/) and [should you stop feeding birds in winter?](/seasons/should-you-stop-feeding-birds-in-winter/).
-
-## What to buy
-
-Our research-based winter picks. See every option in [heated birdbath vs birdbath de-icer](/best/heated-birdbath-vs-de-icer/).
-
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 
 ## Questions
 

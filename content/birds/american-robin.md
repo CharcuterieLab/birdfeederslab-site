@@ -22,6 +22,13 @@ Robins are famous as a sign of spring, but plenty of them never really leave. In
 - Runs across lawns, stops, tilts its head, then grabs a worm
 - Song: a cheerful, caroling *cheerily, cheer-up, cheerio*
 
+## What to buy
+
+Our research-based picks for feeding this bird. See every option in [the best bird baths](/best/bird-baths/).
+
+::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Shallow bird bath with a solar fountain
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
+
 ## What robins eat
 
 **Spring and summer:** earthworms, beetle grubs, caterpillars and other insects.
@@ -56,13 +63,6 @@ See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting she
 ## Where to see it by state and province
 
 A common feeder bird in [Delaware](/states/delaware/). A winter visitor in [Texas](/states/texas/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Michigan](/states/michigan/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
-
-## What to buy
-
-Our research-based picks for feeding this bird. See every option in [the best bird baths](/best/bird-baths/).
-
-::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Shallow bird bath with a solar fountain
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Heated deck-mount birdbath that keeps water open below freezing
 
 ## Questions
 

@@ -23,6 +23,13 @@ About 200 species, many of them songbirds, hummingbirds, hawks and shorebirds, s
 
 Surprisingly, a Cornell radar study found birds that winter in the tropics **return in spring at a higher rate** (about 76%) than birds that winter in the US (about 64%).
 
+## What to buy
+
+Food for the birds that stay, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
+
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+
 ## Short-distance migrants: a few states south
 
 Many birds move only far enough to find food:
@@ -46,13 +53,6 @@ Some northern birds come south only in years when food runs short up north: [pin
 - **Keep feeding in winter:** your regulars are year-round birds plus winter arrivals
 - **Take nectar and jelly feeders down** once orioles and hummingbirds leave (in most of the US), and put them back up in spring
 - See [winter bird feeding](/seasons/winter-bird-feeding/) for what to offer
-
-## What to buy
-
-Food for the birds that stay, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
-
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Questions
 
