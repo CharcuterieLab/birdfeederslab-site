@@ -3,13 +3,13 @@ title: "Hawaii Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Hawaii"
 card: "Hawaii"
 description: "Which backyard birds visit feeders in Hawaii, why most are introduced species, and why Hawaii DLNR asks people not to feed wild birds and to protect native ones."
-imageAlt: "Illustration: common backyard feeder birds of Hawaii around a feeder"
+imageAlt: "Map of the main Hawaiian islands"
 cluster: west
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "The birds at Hawaii backyard feeders are almost all introduced species: zebra and spotted doves, house sparrows, house finches, Java sparrows, red-crested and northern cardinals, warbling white-eyes, common mynas, saffron finches and yellow-fronted canaries. Hawaii's native forest birds rarely visit feeders, and the state Department of Land and Natural Resources (DLNR) asks people not to feed wild animals. Feeding the nēnē, the state bird, is illegal."
 facts: State bird=Nēnē (Hawaiian goose; illegal to feed) | Top feeder birds=Zebra dove, house sparrow, house finch, red-crested cardinal | Best all-round seed=None recommended (DLNR discourages feeding) | Hummingbirds=None in Hawaii | Watch out for=Feeding protected native birds; nuisance feeding laws
 related: /states/california/, /start/is-feeding-birds-good-or-bad/, /start/water-for-birds/, /states/alaska/
-sources: Hawaii DLNR: Protect Hawaiian species: don't feed wild animals|https://dlnr.hawaii.gov/wildlife/feeding/; Hawaii DLNR: Protect Hawaiian Species flyer (PDF)|https://dlnr.hawaii.gov/wildlife/files/2023/12/Protect-Hawaiian-Species-Dont-Feed-Wild-Animals.pdf; Hawaii DLNR: Protect native animals by keeping them wild (2023)|https://dlnr.hawaii.gov/?p=28340; Hawaii Legislature: HB619 (2013), feral birds; common nuisance (Act 269)|https://www.legiscan.com/HI/text/HB619/id/696353; Hawaii Administrative Rules 13-124 Exhibit 4: Introduced wild birds established in the wild|https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-tit-13-subtit-5-pt-2-ch-124-exh-4
+sources: Hawaii DLNR: Protect Hawaiian species: don't feed wild animals|https://dlnr.hawaii.gov/wildlife/feeding/; Hawaii DLNR: Protect Hawaiian Species flyer (PDF)|https://dlnr.hawaii.gov/wildlife/files/2023/12/Protect-Hawaiian-Species-Dont-Feed-Wild-Animals.pdf; Hawaii DLNR: Protect native animals by keeping them wild (2023)|https://dlnr.hawaii.gov/?p=28340; Hawaii Legislature: HB619 (2013), feral birds; common nuisance (Act 269)|https://www.legiscan.com/HI/text/HB619/id/696353; Hawaii Administrative Rules 13-124 Exhibit 4: Introduced wild birds established in the wild|https://www.law.cornell.edu/regulations/hawaii/Haw-Code-R-tit-13-subtit-5-pt-2-ch-124-exh-4; USDA PLANTS: ʻŌhiʻa lehua range|https://plants.usda.gov/plant-profile/MEPO5
 ---
 Hawaii is different from every other state on this list. The birds you see in backyards and at feeders, from [zebra doves](/birds/zebra-dove/) to [red-crested cardinals](/birds/red-crested-cardinal/), were almost all brought to the islands by people. Hawaii's native birds evolved nowhere else on Earth, many are endangered, and most live in upland forests far from feeders. That's why Hawaii's wildlife agency asks residents not to feed wild animals at all, and why this page is more about watching and protecting birds than feeding them.
 
@@ -29,6 +29,14 @@ These introduced birds are the ones most often seen in Hawaii yards, parks and l
 ::bird saffron-finch ¦ /birds/saffron-finch/ ¦ Saffron finch ¦ seed (discouraged) ¦ Introduced; mostly Hawaii Island and Oahu
 ::bird yellow-fronted-canary ¦ /birds/yellow-fronted-canary/ ¦ Yellow-fronted canary ¦ seed (discouraged) ¦ Introduced
 
+## What to buy for Hawaii birds
+
+Hawaii asks people not to feed wild birds, so these picks are for watching them and giving them water. See [the best binoculars](/best/binoculars-for-bird-watching/) and [the best bird baths](/best/bird-baths/).
+
+::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=A bright view of kōlea on the lawn and honeycreepers in the forest
+::pick name=Celestron Nature DX 8x42; badge=Budget binoculars; asin=TBD; for=A cheaper pair for the lanai or the trail
+::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Water instead of food: scrub it and change the water often so mosquitoes can't breed
+
 ## Winter visitors: the kōlea
 
 Hawaii's best-known winter visitor isn't a feeder bird. It's the kōlea, which flies thousands of miles from Alaska each fall and spends the winter on lawns, parks and golf courses.
@@ -43,6 +51,27 @@ These native birds may be seen near homes, especially in upland areas. DLNR asks
 ::bird apapane ¦ /birds/apapane/ ¦ ʻApapane ¦ native flowers (ʻōhiʻa) ¦ Upland forests
 ::bird hawaii-amakihi ¦ /birds/hawaii-amakihi/ ¦ Hawaiʻi ʻamakihi ¦ native flowers ¦ Upland forests and some lowland yards
 
+## Other birds you may see in Hawaii
+
+These birds share Hawaii's towns and open spaces. Watch them, but don't feed them.
+
+::box tiles
+- **White tern (manu-o-Kū):** pure white, nesting in city trees in Honolulu.
+- **Cattle egret:** white, following mowers and hunting insects on lawns.
+- **[Short-eared owl (pueo)](https://www.allaboutbirds.org/guide/Short-eared_Owl/):** the native owl, hunting by day over open country.
+- **Red junglefowl:** wild chickens in yards and parks, above all on Kauai.
+::endbox
+
+## Free printable Hawaii bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Hawaii checklist](/downloads/hawaii-bird-checklist.pdf)
+::endbox
+
 ## Should you feed birds in Hawaii?
 
 Hawaii's DLNR says no. Its message is "Protect Hawaiian species: don't feed wild animals." It explains that feeding native wildlife can be unhealthy for them, and feeding non-native species can harm agriculture, health and native ecosystems, because introduced birds compete with at-risk native species. DLNR even suggests that if you love birds, keeping a pet bird indoors is better than feeding wild birds outdoors.
@@ -56,11 +85,27 @@ Better ways to enjoy birds in Hawaii:
 
 ## Where you live in Hawaii matters
 
-::box tiles
+::map /images/states/maps/hawaii.svg ¦ Map of Hawaii with numbered areas: 1 Oahu, 2 Hawaii Island, 3 Maui and Kauai
+
+::box tiles numbered
 - **Oahu (Honolulu):** almost entirely introduced birds in town: zebra doves, mynas, red-crested cardinals, [Java sparrows](/birds/java-sparrow/) and white-eyes. Native forest birds survive in the mountains.
 - **Hawaii Island:** saffron finches and yellow-fronted canaries in Kona; native honeycreepers in upland forests around Hawaii Volcanoes National Park.
 - **Maui and Kauai:** nēnē in some upland and coastal areas, and native forest birds at high elevations.
 ::endbox
+
+## Native plants for Hawaii birds
+
+Five native plants that help Hawaii's own birds.
+
+::box tiles
+- **[ʻŌhiʻa lehua](https://plants.usda.gov/plant-profile/MEPO5)** (*Metrosideros polymorpha*): red pompom flowers, the main nectar source for [ʻapapane](/birds/apapane/) and other honeycreepers.
+- **[Māmane](https://plants.usda.gov/plant-profile/SOCH)** (*Sophora chrysophylla*): yellow flowers with nectar for ʻamakihi, best in dry, higher places.
+- **[Koa](https://plants.usda.gov/plant-profile/ACKO)** (*Acacia koa*): native forest tree whose bark and leaves hold insects for forest birds.
+- **[Naio](https://plants.usda.gov/plant-profile/MYSA)** (*Myoporum sandwicense*): small flowers and berries; hardy enough for coastal yards.
+- **ʻAʻaliʻi** (*Dodonaea viscosa*): tough native shrub that gives cover and handles wind and drought.
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). Buy ʻōhiʻa from a local nursery and don't move plants or wood between islands, because a fungal disease is killing these trees.
 
 ## Hawaii rules on feeding birds
 
@@ -100,8 +145,12 @@ Probably a red-crested cardinal, a South American bird introduced to Hawaii. It 
 
 ### Are there hummingbirds in Hawaii?
 
-No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the [ʻapapane](/birds/apapane/) drink nectar from native flowers instead.
+No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the ʻapapane drink nectar from native flowers instead.
 
 ### What is Hawaii's state bird?
 
 The nēnē, or Hawaiian goose. It's endangered under state law, and feeding or attracting it with food is illegal.
+
+### What native plants attract birds in Hawaii?
+
+Good choices include ʻŌhiʻa lehua, māmane, koa, naio and ʻAʻaliʻi. Together they offer berries, seeds, nectar, insects or shelter.

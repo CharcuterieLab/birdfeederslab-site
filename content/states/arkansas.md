@@ -3,15 +3,15 @@ title: "Arkansas Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Arkansas"
 card: "Arkansas"
 description: "Common backyard feeder birds in Arkansas by season, what to feed them, and Arkansas Game and Fish advice on bears and bird feeders."
-imageAlt: "Illustration: common backyard feeder birds of Arkansas around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Arkansas: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Indigo bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Arkansas's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, white-breasted nuthatch, red-bellied and downy woodpeckers, house finch and mourning dove, with goldfinches, juncos and white-throated sparrows in winter. It's illegal to feed bears in Arkansas outside bear season, and the AGFC says to put bird feeders away when a nuisance bear is around."
 facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the Ozarks and Ouachitas
 related: /states/missouri/, /states/oklahoma/, /states/tennessee/, /problems/bears-and-bird-feeders/
-sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx
+sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/), plus winter goldfinches and sparrows.
+Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, Carolina chickadees, titmice and Carolina wrens, plus winter goldfinches and sparrows.
 
 ## Most common backyard birds in Arkansas
 
@@ -29,6 +29,28 @@ These birds live in Arkansas all year and visit feeders in most parts of the sta
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
+
+## What to buy for Arkansas birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Arkansas. The 1 1/2-inch hole keeps starlings out
+
+Bears live in parts of Arkansas, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-arkansas) before you hang one.
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -50,6 +72,31 @@ Summer brings hummingbirds, buntings and orioles.
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Common in summer
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Parts of Arkansas in summer
 ::bird orchard-oriole ¦ /birds/orchard-oriole/ ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
+
+## Arkansas yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Barred owl](https://www.allaboutbirds.org/guide/Barred_Owl/):** asks "who cooks for you?" from wooded areas.
+- **[Eastern phoebe](https://www.allaboutbirds.org/guide/Eastern_Phoebe/):** wags its tail and nests on porches and under decks.
+- **[American robin](/birds/american-robin/):** runs and stops on lawns, hunting worms; eats berries in winter.
+- **[Scissor-tailed flycatcher](https://www.allaboutbirds.org/guide/Scissor-tailed_Flycatcher/):** a tail longer than its body, on fence wires in summer.
+- **[Black vulture](https://www.allaboutbirds.org/guide/Black_Vulture/):** short tail and quick flaps, often in groups.
+::endbox
+
+## Free printable Arkansas bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Arkansas checklist](/downloads/arkansas-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/arkansas.webp; alt=Chart of 12 birds to know in Arkansas: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, White-breasted nuthatch, Red-bellied woodpecker, Downy woodpecker, American goldfinch, Dark-eyed junco, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Arkansas, and what they eat. Free to share with a link back.
 
 ## What to feed in Arkansas
 
@@ -75,26 +122,47 @@ How many of the 23 birds on this page eat each food:
 [Open the Arkansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch,junco)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Arkansas's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in Arkansas matters
 
-::box tiles
+::map /images/states/maps/arkansas.svg ¦ Map of Arkansas with numbered areas: 1 The Ozarks, 2 The Ouachitas and Hot Springs area, 3 Central Arkansas, 4 The Delta
+
+::box tiles numbered
 - **The Ozarks (northwest and north-central, including Fayetteville and Bentonville):** forest birds and many of the state's bears; young bears have even turned up on the University of Arkansas campus.
 - **The Ouachitas and Hot Springs area:** pine woods with brown-headed nuthatches and [pine warblers](/birds/pine-warbler/), and bears.
 - **Central Arkansas (Little Rock):** the classic mix; bears are less common but do wander in.
 - **The Delta (east):** farmland birds, big winter sparrow and blackbird flocks, and a smaller bear population in the river bottoms.
 ::endbox
+
+## Native plants for Arkansas birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Arkansas.
+
+::box tiles
+- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
+- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
+- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
+- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
+- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Arkansas
+
+Most yard birds in Arkansas nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+
+::months 3-8 ¦ 4-6
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | Digs its own hole in a dead tree or limb |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Arkansas
 
@@ -133,6 +201,7 @@ Two free Cornell Lab projects show what people in Arkansas are reporting right n
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Southeast guide](/states/southeast/)
 - [Missouri](/states/missouri/)
 - [Tennessee](/states/tennessee/)
 - [Mississippi](/states/mississippi/)
@@ -159,3 +228,11 @@ The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects
 ### What should I do if a bear gets into my bird feeder in Arkansas?
 
 Put away bird feeders, deer feeders, pet food and trash, and wait at least 10 days before putting feeders back.
+
+### When do birds nest in Arkansas?
+
+Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Arkansas?
+
+Good choices include white oak, flowering dogwood, American beautyberry, purple coneflower and cardinal flower. Together they offer berries, seeds, nectar, insects or shelter.

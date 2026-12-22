@@ -3,15 +3,15 @@ title: "Delaware Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Delaware"
 card: "Delaware"
 description: "Common backyard feeder birds in Delaware by season, what to feed them, and tips from Delaware extension and DNREC for healthy feeders."
-imageAlt: "Illustration: common backyard feeder birds of Delaware around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Delaware: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Delaware's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Delaware has no bear rules, so you can feed all year; just keep feeders clean."
 facts: State bird=Blue Hen chicken | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Songbird illness alerts from DNREC
 related: /states/maryland/, /states/new-jersey/, /states/pennsylvania/, /birds/carolina-chickadee/
-sources: DNREC: Lifting advisory on bird feeders and baths as songbird mortality decreases (2021)|https://news.delaware.gov/?p=165580; University of Delaware Cooperative Extension: Winterizing your garden (2024)|https://udel.edu/academics/colleges/canr/news/2024/october/winterizing-your-garden; Delaware Cooperative Extension (Master Gardeners): Feeding the birds in winter|https://delawaremastergardener.blogspot.com/2011/12/feeding-birds-in-winter.html; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
+sources: DNREC: Lifting advisory on bird feeders and baths as songbird mortality decreases (2021)|https://news.delaware.gov/?p=165580; University of Delaware Cooperative Extension: Winterizing your garden (2024)|https://udel.edu/academics/colleges/canr/news/2024/october/winterizing-your-garden; Delaware Cooperative Extension (Master Gardeners): Feeding the birds in winter|https://delawaremastergardener.blogspot.com/2011/12/feeding-birds-in-winter.html; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small state, and its feeders get the Mid-Atlantic mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) all year, plus juncos and sparrows in winter. The state bird is the Blue Hen, a chicken, and Delaware has no bear rules to worry about.
+Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small state, and its feeders get the Mid-Atlantic mix: cardinals, Carolina chickadees, titmice and Carolina wrens all year, plus juncos and sparrows in winter. The state bird is the Blue Hen, a chicken, and Delaware has no bear rules to worry about.
 
 ## Most common backyard birds in Delaware
 
@@ -29,6 +29,26 @@ These birds live in Delaware all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird american-robin ¦ /birds/american-robin/ ¦ American robin ¦ fruit, mealworms ¦ Many stay all winter
+
+## What to buy for Delaware birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -50,6 +70,31 @@ Summer brings hummingbirds, orioles and bluebirds.
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes in open areas
 ::bird gray-catbird ¦ /birds/gray-catbird/ ¦ Gray catbird ¦ fruit ¦ Shrubby yards
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
+
+## Delaware yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Osprey](https://www.allaboutbirds.org/guide/Osprey/):** fish hawk that nests on poles and platforms by the water.
+- **[Northern mockingbird](/birds/northern-mockingbird/):** sings copied songs from rooftops, sometimes all night.
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Black vulture](https://www.allaboutbirds.org/guide/Black_Vulture/):** short tail and quick flaps, often in groups.
+- **[Eastern screech-owl](https://www.allaboutbirds.org/guide/Eastern_Screech-Owl/):** a soft whinny or trill at night; will use a nest box.
+- **[Chimney swift](https://www.allaboutbirds.org/guide/Chimney_Swift/):** chattering "flying cigar" over towns in the warm months.
+::endbox
+
+## Free printable Delaware bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Delaware checklist](/downloads/delaware-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/delaware.webp; alt=Chart of 12 birds to know in Delaware: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Delaware, and what they eat. Free to share with a link back.
 
 ## What to feed in Delaware
 
@@ -75,25 +120,46 @@ How many of the 23 birds on this page eat each food:
 [Open the Delaware Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Delaware's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in Delaware matters
 
-::box tiles
+::map /images/states/maps/delaware.svg ¦ Map of Delaware with numbered areas: 1 New Castle County, 2 Kent County, 3 Sussex County and the beaches
+
+::box tiles numbered
 - **New Castle County (Wilmington and the Piedmont):** woodland birds, [Baltimore orioles](/birds/baltimore-oriole/) and the most variety.
 - **Kent County (Dover):** farmland and bayshore birds; big winter sparrow flocks.
 - **Sussex County and the beaches:** pine woods with brown-headed nuthatches in the south, coastal wintering birds and milder winters.
 ::endbox
+
+## Native plants for Delaware birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Delaware.
+
+::box tiles
+- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
+- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
+- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
+- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
+- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Delaware
+
+Most yard birds in Delaware nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+
+::months 4-8 ¦ 5-7
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Delaware tips: keep feeders clean and consistent
 
@@ -126,6 +192,7 @@ Two free Cornell Lab projects show what people in Delaware are reporting right n
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Northeast guide](/states/northeast/)
 - [Maryland](/states/maryland/)
 - [Pennsylvania](/states/pennsylvania/)
 - [New Jersey](/states/new-jersey/)
@@ -149,3 +216,11 @@ Carolina chickadees. [Black-capped chickadees](/birds/black-capped-chickadee/) l
 ### What is the best bird seed in Delaware?
 
 Black oil sunflower. Add suet in winter, nyjer for goldfinches and millet for juncos and sparrows.
+
+### When do birds nest in Delaware?
+
+Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Delaware?
+
+Good choices include white oak, highbush blueberry, common winterberry, American holly and trumpet honeysuckle. Together they offer berries, seeds, nectar, insects or shelter.

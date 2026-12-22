@@ -3,15 +3,15 @@ title: "Georgia Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Georgia"
 card: "Georgia"
 description: "Common backyard feeder birds in Georgia by season, what to feed them, and Georgia DNR BearWise advice on taking feeders down when bears are active."
-imageAlt: "Illustration: common backyard feeder birds of Georgia around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Georgia: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Brown-headed nuthatch, Ruby-throated hummingbird, Painted bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Georgia's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, brown-headed and white-breasted nuthatches, red-bellied and downy woodpeckers, blue jay, house finch, mourning dove and eastern bluebird, with goldfinches, white-throated sparrows and chipping sparrows in winter. The Georgia DNR asks residents to remove bird feeders when bears are active."
 facts: State bird=Brown thrasher | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October | Watch out for=Bears in the north and metro Atlanta
 related: /states/north-carolina/, /states/florida/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
-sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring Sightings Not Unusual|https://georgiawildlife.com/black-bears-georgia-spring-sightings-not-unusual; Georgia State Parks: Be Ready for Black Bear Sightings This Spring|https://gastateparks.org/be-ready-black-bear-sightings-spring-be-bearwise-and-know-what-do; CBS Atlanta: Bear in Sandy Springs as Georgia DNR urges residents to remove bird feeders|https://www.cbsnews.com/atlanta/news/black-bear-caught-on-camera-roaming-sandy-springs-neighborhood-as-georgia-dnr-urges-residents-to-remove-bird-feeders/; Albany Herald (Georgia DNR release): It's the time of the year to become BearWise|https://albanyherald.com/?p=261112; Albany Herald (Georgia DNR release): Georgia black bear population estimated at 4,100|https://albanyherald.com/?p=215871; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; Cornell Lab: Brown Thrasher|https://www.allaboutbirds.org/guide/Brown_Thrasher/
+sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring Sightings Not Unusual|https://georgiawildlife.com/black-bears-georgia-spring-sightings-not-unusual; Georgia State Parks: Be Ready for Black Bear Sightings This Spring|https://gastateparks.org/be-ready-black-bear-sightings-spring-be-bearwise-and-know-what-do; CBS Atlanta: Bear in Sandy Springs as Georgia DNR urges residents to remove bird feeders|https://www.cbsnews.com/atlanta/news/black-bear-caught-on-camera-roaming-sandy-springs-neighborhood-as-georgia-dnr-urges-residents-to-remove-bird-feeders/; Albany Herald (Georgia DNR release): It's the time of the year to become BearWise|https://albanyherald.com/?p=261112; Albany Herald (Georgia DNR release): Georgia black bear population estimated at 4,100|https://albanyherald.com/?p=215871; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; Cornell Lab: Brown Thrasher|https://www.allaboutbirds.org/guide/Brown_Thrasher/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny [brown-headed nuthatch](/birds/brown-headed-nuthatch/), a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
+Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny brown-headed nuthatch, a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
 
 ## Most common backyard birds in Georgia
 
@@ -30,6 +30,26 @@ These birds live in Georgia all year and visit feeders in most parts of the stat
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards; uses nest boxes
 ::bird brown-thrasher ¦ /birds/brown-thrasher/ ¦ Brown thrasher ¦ suet, mealworms ¦ The state bird; feeds on the ground
+
+## What to buy for Georgia birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Georgia. The 1 1/2-inch hole keeps starlings out
+
+Bears live in parts of Georgia, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-georgia) before you hang one.
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+::endbox
 
 ## Winter visitors
 
@@ -52,6 +72,31 @@ Spring and summer bring hummingbirds and buntings. [Painted buntings](/birds/pai
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal Georgia in summer
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
 ::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Spring migrants at sunflower feeders
+
+## Georgia yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Northern mockingbird](/birds/northern-mockingbird/):** sings copied songs from rooftops, sometimes all night.
+- **[Eastern phoebe](https://www.allaboutbirds.org/guide/Eastern_Phoebe/):** wags its tail and nests on porches and under decks.
+- **[Barred owl](https://www.allaboutbirds.org/guide/Barred_Owl/):** asks "who cooks for you?" from wooded areas.
+- **[Red-shouldered hawk](https://www.allaboutbirds.org/guide/Red-shouldered_Hawk/):** loud, repeated "kee-yah" from trees near water.
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Black vulture](https://www.allaboutbirds.org/guide/Black_Vulture/):** short tail and quick flaps, often in groups.
+::endbox
+
+## Free printable Georgia bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Georgia checklist](/downloads/georgia-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/georgia.webp; alt=Chart of 12 birds to know in Georgia: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Brown-headed nuthatch, White-breasted nuthatch, Red-bellied woodpecker, Downy woodpecker, American goldfinch, White-throated sparrow, Ruby-throated hummingbird, Painted bunting; caption=12 birds to know in Georgia, and what they eat. Free to share with a link back.
 
 ## What to feed in Georgia
 
@@ -77,23 +122,46 @@ How many of the 25 birds on this page eat each food:
 [Open the Georgia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Georgia's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-::endbox
-
 ## Where you live in Georgia matters
 
-::box tiles
+::map /images/states/maps/georgia.svg ¦ Map of Georgia with numbered areas: 1 North Georgia mountains, 2 Metro Atlanta and the Piedmont, 3 Coastal plain and coast
+
+::box tiles numbered
 - **North Georgia mountains:** juncos (some all year at high elevations), purple finches, white-breasted nuthatches and the state's densest bears.
 - **Metro Atlanta and the Piedmont:** the classic Georgia mix. Young bears now regularly wander into north metro suburbs in late spring and summer.
 - **Coastal plain and coast:** brown-headed nuthatches in the pines, painted buntings in summer, and bears around the Okefenokee and coastal swamps.
 ::endbox
+
+## Native plants for Georgia birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Georgia.
+
+::box tiles
+- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
+- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
+- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
+- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
+- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Georgia
+
+Most yard birds in Georgia nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+
+::months 3-8 ¦ 4-6
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
+| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | Digs its own hole in a dead tree or limb |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Georgia
 
@@ -131,6 +199,7 @@ Two free Cornell Lab projects show what people in Georgia are reporting right no
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Southeast guide](/states/southeast/)
 - [Florida](/states/florida/)
 - [Alabama](/states/alabama/)
 - [Tennessee](/states/tennessee/)
@@ -156,3 +225,11 @@ Probably the brown-headed nuthatch, a Southeastern pine-woods bird that comes to
 ### When do hummingbirds come back to Georgia?
 
 Usually in March, with the first arrivals in South Georgia. Put sugar water up by early to mid-March.
+
+### When do birds nest in Georgia?
+
+Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Georgia?
+
+Good choices include white oak, flowering dogwood, American beautyberry, trumpet honeysuckle and American holly. Together they offer berries, seeds, nectar, insects or shelter.

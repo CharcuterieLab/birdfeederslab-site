@@ -3,15 +3,15 @@ title: "Indiana Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Indiana"
 card: "Indiana"
 description: "Common backyard feeder birds in Indiana by season, what to feed them, and Indiana tips on winter feeding, finches and keeping feeder birds healthy."
-imageAlt: "Illustration: common backyard feeder birds of Indiana around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Indiana: Northern cardinal, Carolina chickadee, Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Indiana's most common feeder birds are the northern cardinal (the state bird), Carolina and black-capped chickadees, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with dark-eyed juncos and American tree sparrows in winter. Black oil sunflower and suet feed most of them, and Indiana has no bear rules to worry about."
 facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, titmouse, nuthatch | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October | Winter arrivals=Juncos, tree sparrows, white-throated sparrows
 related: /states/illinois/, /states/ohio/, /states/michigan/, /birds/northern-cardinal/
-sources: Purdue Extension (Got Nature?): Winter Bird Feeding|https://www.purdue.edu/fnr/extension/winter-bird-feeding; Indiana DNR: Songbird deaths|https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/wildlife-diseases-in-indiana/songbird-deaths/; Purdue Extension: IN DNR shares how to keep your backyard birds healthy|https://www.purdue.edu/fnr/extension/in-dnr-shares-tips-to-keep-your-backyard-birds-healthy/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/
+sources: Purdue Extension (Got Nature?): Winter Bird Feeding|https://www.purdue.edu/fnr/extension/winter-bird-feeding; Indiana DNR: Songbird deaths|https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/wildlife-diseases-in-indiana/songbird-deaths/; Purdue Extension: IN DNR shares how to keep your backyard birds healthy|https://www.purdue.edu/fnr/extension/in-dnr-shares-tips-to-keep-your-backyard-birds-healthy/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets [black-capped chickadees](/birds/black-capped-chickadee/) and southern Indiana gets [Carolina chickadees](/birds/carolina-chickadee/). Winter is the main feeding season, and there are no bear rules to plan around.
+Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets [black-capped chickadees](/birds/black-capped-chickadee/) and southern Indiana gets Carolina chickadees. Winter is the main feeding season, and there are no bear rules to plan around.
 
 ## Most common backyard birds in Indiana
 
@@ -29,6 +29,26 @@ These birds live in Indiana all year and visit feeders in most parts of the stat
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Mostly central and southern Indiana
+
+## What to buy for Indiana birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and black-capped chickadees. Shutters close under a squirrel's weight
+::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -51,6 +71,31 @@ Summer brings hummingbirds, orioles and bright migrants.
 ::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Migrants at sunflower feeders
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Field edges
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
+
+## Indiana yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[American robin](/birds/american-robin/):** runs and stops on lawns, hunting worms; eats berries in winter.
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Red-tailed hawk](https://www.allaboutbirds.org/guide/Red-tailed_Hawk/):** big hawk on roadside poles, or circling high overhead.
+- **[Eastern screech-owl](https://www.allaboutbirds.org/guide/Eastern_Screech-Owl/):** a soft whinny or trill at night; will use a nest box.
+- **[Killdeer](https://www.allaboutbirds.org/guide/Killdeer/):** nests on open gravel and fakes a broken wing to lead you away.
+- **[Sandhill crane](https://www.allaboutbirds.org/guide/Sandhill_Crane/):** tall and gray in fields and open yards, with a rolling bugle.
+::endbox
+
+## Free printable Indiana bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Indiana checklist](/downloads/indiana-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/indiana.webp; alt=Chart of 12 birds to know in Indiana: Northern cardinal, Carolina chickadee, Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Indiana, and what they eat. Free to share with a link back.
 
 ## What to feed in Indiana
 
@@ -77,25 +122,46 @@ Purdue Extension's advice: if you can only pick one food to start, offer black o
 [Open the Indiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Indiana's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in Indiana matters
 
-::box tiles
+::map /images/states/maps/indiana.svg ¦ Map of Indiana with numbered areas: 1 Northern Indiana, 2 Central Indiana, 3 Southern Indiana
+
+::box tiles numbered
 - **Northern Indiana (South Bend, Fort Wayne, the Calumet):** black-capped chickadees, lake-effect snow near Lake Michigan, and the best chance of redpolls and siskins.
 - **Central Indiana (Indianapolis):** where black-capped and Carolina chickadees meet; huge winter goldfinch and junco flocks.
 - **Southern Indiana (the hills and the Ohio River):** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), more forest birds and milder winters.
 ::endbox
+
+## Native plants for Indiana birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Indiana.
+
+::box tiles
+- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
+- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
+- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
+- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
+- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Indiana
+
+Most yard birds in Indiana nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+
+::months 3-8 ¦ 5-7
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Indiana tips: winter feeding and healthy feeders
 
@@ -130,6 +196,7 @@ Two free Cornell Lab projects show what people in Indiana are reporting right no
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Midwest guide](/states/midwest/)
 - [Michigan](/states/michigan/)
 - [Ohio](/states/ohio/)
 - [Kentucky](/states/kentucky/)
@@ -141,7 +208,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is the state bird of Indiana?
 
-The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
+The northern cardinal. It's at feeders all year and loves black oil sunflower and safflower.
 
 ### What is the best bird seed in Indiana?
 
@@ -154,3 +221,11 @@ Not for bears. But if you see sick birds with swollen or crusty eyes, take feede
 ### Does Indiana have black-capped or Carolina chickadees?
 
 Both. Black-capped chickadees live in northern Indiana and Carolina chickadees in central and southern Indiana.
+
+### When do birds nest in Indiana?
+
+Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Indiana?
+
+Good choices include white oak, flowering dogwood, common hackberry, purple coneflower and red columbine. Together they offer berries, seeds, nectar, insects or shelter.

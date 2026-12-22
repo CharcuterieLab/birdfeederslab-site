@@ -315,9 +315,13 @@
     "group": "learn",
     "title": "Backyard Birds by State and Province",
     "h1": "Backyard birds by state and province",
-    "intro": "The feeder birds you can expect where you live, season by season: what to feed, how birds change across the state, and local rules such as when to take feeders down for bears. New states are added every few weeks.",
+    "intro": "The feeder birds you can expect where you live, season by season: what to feed, how birds change across the state, and local rules such as when to take feeders down for bears. All 50 states and 10 provinces have a page, each with a map, native plants, nesting months and a free printable checklist.",
     "description": "Common backyard feeder birds by state and province: which birds visit in each season, what to feed them, and local rules on bears and feeders.",
     "clusters": [
+      {
+        "id": "regions",
+        "name": "Regional guides"
+      },
       {
         "id": "northeast",
         "name": "Northeast"

@@ -156,6 +156,23 @@ function markdown(src) {
       out.push(`<ol class="seasons">${rows.map(([when, expect, todo], k) => `<li class="season s${k + 1}"><strong class="season-when">${inline(when)}</strong><span class="season-label">Expect</span><p>${inline(expect)}</p><span class="season-label">Do</span><p>${inline(todo)}</p></li>`).join('')}</ol>`);
       continue;
     }
+    // "::map /images/states/maps/ohio.svg ¦ alt text" (made by states-source/visuals.py)
+    const mp = line.match(/^::map\s+(\S+)\s*¦\s*(.*)$/);
+    if (mp) {
+      flush();
+      const dim = fs.existsSync(path.join(ROOT, 'public', mp[1])) ? (fs.readFileSync(path.join(ROOT, 'public', mp[1]), 'utf8').match(/width="(\d+)" height="(\d+)"/) || []) : [];
+      out.push(`<figure class="statemap"><img src="${esc(mp[1])}" alt="${esc(mp[2])}"${dim[1] ? ` width="${dim[1]}" height="${dim[2]}"` : ''} loading="lazy"></figure>`);
+      continue;
+    }
+    // "::months 3-8 ¦ 4-6": nesting season strip, first-last month ¦ busiest months
+    const mo = line.match(/^::months\s+(\d+)-(\d+)\s*¦\s*(\d+)-(\d+)\s*$/);
+    if (mo) {
+      flush();
+      const [a, z, p, q] = mo.slice(1).map(Number);
+      const M = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      out.push(`<div class="months" role="img" aria-label="Nesting season: ${M[a - 1]} to ${M[z - 1]}, busiest ${M[p - 1]} to ${M[q - 1]}">${M.map((m, i) => `<span class="${i + 1 >= p && i + 1 <= q ? 'peak' : i + 1 >= a && i + 1 <= z ? 'on' : ''}">${m.slice(0, 3)}</span>`).join('')}</div><p class="months-key"><span class="on"></span>Nesting <span class="peak"></span>Busiest months</p>`);
+      continue;
+    }
     const pk = line.match(/^::pick\s+(.*)$/);
     if (pk) {
       flush();
@@ -426,7 +443,7 @@ function renderArticle(p) {
   const html = rawHtml.replace(/%%PAGEURL%%/g, encodeURIComponent(abs(p.url))).replace(/%%ABS:([^%]+)%%/g, (m, u) => encodeURIComponent(abs(u)));
   const diagramImg = (p.body.match(/^::diagram\s+.*?src=([^;\s]+)/m) || [])[1] || '';
   const yearH = headings.find((h) => /^A year at /.test(h.text));
-  const nowBox = p.hub.slug === 'states' ? nowHtml(p.body, { name: fm.card || pageTitle(p), inline, esc, anchor: yearH && yearH.id, buildMonth: +BUILD_DATE.slice(5, 7) }) : '';
+  const nowBox = p.hub.slug === 'states' ? nowHtml(p.body, { name: fm.place || fm.card || pageTitle(p), inline, esc, anchor: yearH && yearH.id, buildMonth: +BUILD_DATE.slice(5, 7) }) : '';
   const facts = (fm.facts || '').split('|').map((x) => x.split('=').map((s) => s.trim())).filter((x) => x.length === 2 && x[0]);
   const related = (fm.related || '').split(',').map((s) => s.trim()).filter(Boolean).map((u) => byUrl.get(u)).filter(Boolean);
   const siblings = pages.filter((q) => q !== p && q.hub === p.hub && q.fm.cluster === fm.cluster && !related.includes(q)).slice(0, 3);
@@ -504,7 +521,7 @@ ${hub.faqs?.length ? `<section class="wrap hub-faq"><h2>Questions</h2>${hub.faqs
 
 // ---------- home ----------
 function renderHome() {
-  const latest = [...pages].sort((a, b) => (b.fm.updated || '').localeCompare(a.fm.updated || '')).slice(0, 6);
+  const latest = pages.filter((p) => p.hub.slug !== 'states' || p.fm.cluster === 'regions').sort((a, b) => (b.fm.updated || '').localeCompare(a.fm.updated || '')).slice(0, 6);
   const featured = ['/problems/keep-squirrels-off-bird-feeders/', '/start/how-to-start-feeding-birds/', '/seasons/winter-bird-feeding/'].map((u) => byUrl.get(u)).filter(Boolean);
   const homeImg = findImage('home/hero');
   const schema = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url, description: site.description }];

@@ -3,15 +3,15 @@ title: "Kansas Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Kansas"
 card: "Kansas"
 description: "Common backyard feeder birds in Kansas by season, including Harris's sparrows, what to feed them, and Kansas Wildlife and Parks tips."
-imageAlt: "Illustration: common backyard feeder birds of Kansas around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Kansas: Northern cardinal, Black-capped chickadee, Carolina chickadee, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Kansas's most common feeder birds are the northern cardinal, black-capped chickadee, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, house finch, American goldfinch and mourning and Eurasian collared-doves, with dark-eyed juncos, Harris's sparrows and American tree sparrows in winter. Kansas Wildlife and Parks recommends sunflower seed and advises avoiding milo unless you want house sparrows."
 facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Cardinal, chickadee, nuthatch, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (east) | Winter arrivals=Juncos, Harris's and tree sparrows
 related: /states/oklahoma/, /states/missouri/, /states/nebraska/, /states/colorado/
-sources: Kansas Department of Wildlife and Parks: Bird Feeders|https://ksoutdoors.com/Services/Wildlife-Diversity/Bird-Feeders; Kansas Department of Wildlife and Parks: Kansas Bird Feeders (PDF)|https://ftp.ksoutdoors.com/content/download/984/4832/file/KSbrdFders.pdf; K-State Research and Extension: Backyard birds need food, water during winter (2023)|https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-backyard-birds.html; Kansas Fish and Game (1981): Guide to a Winter Windowsill, who's at the Kansas birdfeeders (PDF)|https://history.ksoutdoors.com/content/download/6908/30151/file/1981%20-%20JF%20-%20Guide%20to%20a%20Winter%20Windowsill%20-%20who%27s%20at%20the%20Kansas%20birdfeeders.pdf; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/
+sources: Kansas Department of Wildlife and Parks: Bird Feeders|https://ksoutdoors.com/Services/Wildlife-Diversity/Bird-Feeders; Kansas Department of Wildlife and Parks: Kansas Bird Feeders (PDF)|https://ftp.ksoutdoors.com/content/download/984/4832/file/KSbrdFders.pdf; K-State Research and Extension: Backyard birds need food, water during winter (2023)|https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-backyard-birds.html; Kansas Fish and Game (1981): Guide to a Winter Windowsill, who's at the Kansas birdfeeders (PDF)|https://history.ksoutdoors.com/content/download/6908/30151/file/1981%20-%20JF%20-%20Guide%20to%20a%20Winter%20Windowsill%20-%20who%27s%20at%20the%20Kansas%20birdfeeders.pdf; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and [blue jays](/birds/blue-jay/) are everywhere, and winter brings one of the state's signature birds, the [Harris's sparrow](/birds/harriss-sparrow/), which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
+Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and blue jays are everywhere, and winter brings one of the state's signature birds, the [Harris's sparrow](/birds/harriss-sparrow/), which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
 
 ## Most common backyard birds in Kansas
 
@@ -30,6 +30,26 @@ These birds live in Kansas all year and visit feeders in most parts of the state
 ::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
 ::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Eastern Kansas
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
+
+## What to buy for Kansas birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, black-capped chickadees and Carolina chickadees. Shutters close under a squirrel's weight
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for mourning doves, Harris's sparrows and dark-eyed juncos. Use it in a low tray
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -51,6 +71,31 @@ Summer brings orioles, buntings and, in the east, hummingbirds.
 ::bird bullocks-oriole ¦ /birds/bullocks-oriole/ ¦ Bullock's oriole ¦ orange halves, [sugar water](/hummingbirds/hummingbird-nectar-recipe/) ¦ Western Kansas
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ South-central Kansas in summer
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Eastern Kansas
+
+## Kansas yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Scissor-tailed flycatcher](https://www.allaboutbirds.org/guide/Scissor-tailed_Flycatcher/):** a tail longer than its body, on fence wires in summer.
+- **[Western meadowlark](https://www.allaboutbirds.org/guide/Western_Meadowlark/):** yellow chest and a bubbling song from fence posts.
+- **[American robin](/birds/american-robin/):** runs and stops on lawns, hunting worms; eats berries in winter.
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Common nighthawk](https://www.allaboutbirds.org/guide/Common_Nighthawk/):** buzzy "peent" overhead on summer evenings.
+- **[Red-tailed hawk](https://www.allaboutbirds.org/guide/Red-tailed_Hawk/):** big hawk on roadside poles, or circling high overhead.
+::endbox
+
+## Free printable Kansas bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Kansas checklist](/downloads/kansas-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/kansas.webp; alt=Chart of 12 birds to know in Kansas: Northern cardinal, Black-capped chickadee, Carolina chickadee, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, House finch, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Kansas, and what they eat. Free to share with a link back.
 
 ## What to feed in Kansas
 
@@ -77,25 +122,46 @@ Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk wo
 [Open the Kansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Kansas's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in Kansas matters
 
-::box tiles
-- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), Baltimore orioles and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/).
+::map /images/states/maps/kansas.svg ¦ Map of Kansas with numbered areas: 1 Eastern Kansas, 2 Central Kansas, 3 Western Kansas
+
+::box tiles numbered
+- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Baltimore orioles](/birds/baltimore-oriole/) and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/).
 - **Central Kansas (Wichita, Salina):** a mix of eastern and western birds; big winter flocks of Harris's sparrows and juncos.
 - **Western Kansas:** prairie and high-plains birds, Bullock's orioles, white-crowned sparrows and fewer woodland species.
 ::endbox
+
+## Native plants for Kansas birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Kansas.
+
+::box tiles
+- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
+- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
+- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
+- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
+- **[Eastern redcedar](https://plants.usda.gov/plant-profile/JUVI)** (*Juniperus virginiana*): blue winter berries for waxwings and robins; thick shelter in wind and snow.
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Kansas
+
+Most yard birds in Kansas nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+
+::months 3-8 ¦ 5-7
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Kansas tips: wind, cold and fillers
 
@@ -130,6 +196,7 @@ Two free Cornell Lab projects show what people in Kansas are reporting right now
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Midwest guide](/states/midwest/)
 - [Nebraska](/states/nebraska/)
 - [Missouri](/states/missouri/)
 - [Oklahoma](/states/oklahoma/)
@@ -154,3 +221,11 @@ Milo. Kansas Wildlife and Parks says to avoid it unless you want to attract hous
 ### Do I need to take down bird feeders in Kansas?
 
 Not for bears. Take them down only if you see sick birds, then clean them before refilling.
+
+### When do birds nest in Kansas?
+
+Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Kansas?
+
+Good choices include bur oak, common hackberry, chokecherry, Maximilian sunflower and Eastern redcedar. Together they offer berries, seeds, nectar, insects or shelter.

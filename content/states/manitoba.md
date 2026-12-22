@@ -3,14 +3,14 @@ title: "Manitoba Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Manitoba"
 card: "Manitoba"
 description: "Common backyard feeder birds in Manitoba by season, what to feed them, and Manitoba's advice to remove bird feeders from April to November."
-imageAlt: "Illustration: common backyard feeder birds of Manitoba around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Manitoba: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Common redpoll"
 cluster: canada
 folder: provinces
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Manitoba's most common feeder birds include the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, black-billed magpie, house finch and house sparrow, with common redpolls, pine and evening grosbeaks and Bohemian waxwings in winter. The province says bird feeders are one of the most common causes of bear conflicts and asks people to remove them from April to November."
 facts: Provincial bird=Great grey owl (not a feeder bird) | Top feeder birds=Chickadee, nuthatches, blue jay, redpolls | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, summer | Watch out for=Black bears; feeders down April–November
 related: /provinces/saskatchewan/, /provinces/ontario/, /states/minnesota/, /problems/bears-and-bird-feeders/
-sources: Government of Manitoba: Black bear advisory (June 2020)|https://news.gov.mb.ca/news/print,index.html?item=48522; Government of Manitoba: Province reminds Manitobans to be bear smart (2016)|https://news.gov.mb.ca/news/print,index.html?item=38050; CBC: Black bear rescuer urges people to put bird feeders away|https://amp.cbc.ca/lite/story/1.5647085; Manitoba Co-operator: Feeding birds (Farmit Manitoba)|https://www.manitobacooperator.ca/tag/bird-feeding/feed
+sources: Government of Manitoba: Black bear advisory (June 2020)|https://news.gov.mb.ca/news/print,index.html?item=48522; Government of Manitoba: Province reminds Manitobans to be bear smart (2016)|https://news.gov.mb.ca/news/print,index.html?item=38050; CBC: Black bear rescuer urges people to put bird feeders away|https://amp.cbc.ca/lite/story/1.5647085; Manitoba Co-operator: Feeding birds (Farmit Manitoba)|https://www.manitobacooperator.ca/tag/bird-feeding/feed; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Manitoba winter feeders are a small, hardy crowd: chickadees, nuthatches, woodpeckers, jays and magpies, joined in good years by redpolls, grosbeaks and waxwings. Black bears live in the forests around Winnipeg's east side, the Interlake and the north, and the province has said plainly that bird feeders are one of the most common causes of bear conflicts.
 
@@ -27,6 +27,28 @@ These birds live in much of Manitoba all year and visit feeders in towns and yar
 ::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Southern Manitoba
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Winnipeg and towns
 ::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
+
+## What to buy for Manitoba birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For house finches and common redpolls
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
+::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Manitoba freezes, for birds that eat seed and birds that don't
+
+Bears live in parts of Manitoba, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-manitoba) before you hang one.
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -48,6 +70,31 @@ The province suggests birdhouses, birdbaths and bird-friendly plants in summer i
 ::bird rose-breasted-grosbeak ¦ /birds/rose-breasted-grosbeak/ ¦ Rose-breasted grosbeak ¦ native shrubs ¦ Southern Manitoba
 ::bird house-wren ¦ /birds/house-wren/ ¦ House wren ¦ [mealworms](/foods/mealworms/) ¦ Nest boxes
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ native flowers ¦ Spring to fall
+
+## Manitoba yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[American robin](/birds/american-robin/):** runs and stops on lawns, hunting worms; eats berries in winter.
+- **[Barn swallow](https://www.allaboutbirds.org/guide/Barn_Swallow/):** fork-tailed, skimming low over grass in the warm months; mud nests under eaves.
+- **[Canada goose](https://www.allaboutbirds.org/guide/Canada_Goose/):** grazes lawns near ponds; don't feed it.
+- **[Tree swallow](https://www.allaboutbirds.org/guide/Tree_Swallow/):** shiny blue above, white below; uses nest boxes near open water or fields.
+- **[Eastern kingbird](https://www.allaboutbirds.org/guide/Eastern_Kingbird/):** black and white, chasing much bigger birds off its patch.
+- **[Bald eagle](https://www.allaboutbirds.org/guide/Bald_Eagle/):** near rivers, lakes and coasts, and more common than it used to be.
+::endbox
+
+## Free printable Manitoba bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Manitoba checklist](/downloads/manitoba-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/manitoba.webp; alt=Chart of 12 birds to know in Manitoba: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Black-billed magpie, House finch, Common redpoll, Pine grosbeak, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Manitoba, and what they eat. Free to share with a link back.
 
 ## What to feed in Manitoba
 
@@ -74,25 +121,46 @@ Manitoba Co-operator's bird writer calls black oil sunflower the best food to of
 [Open the Manitoba Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,grosbeak)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Manitoba's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in Manitoba matters
 
-::box tiles
+::map /images/states/maps/manitoba.svg ¦ Map of Manitoba with numbered areas: 1 Winnipeg and the Red River Valley, 2 Eastern Manitoba and the Whiteshell, 3 The Interlake, Parkland and north
+
+::box tiles numbered
 - **Winnipeg and the Red River Valley:** jays, chickadees, house finches and big waxwing flocks; bears are uncommon in the city.
 - **Eastern Manitoba and the Whiteshell (Pinawa, Lac du Bonnet):** boreal edge birds and many black bears.
 - **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, [Canada jays](/birds/canada-jay/) and bears.
 ::endbox
+
+## Native plants for Manitoba birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Manitoba.
+
+::box tiles
+- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
+- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
+- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
+- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
+- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
+::endbox
+
+Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Manitoba
+
+Canada's nesting calendar runs from mid-April to late August around Winnipeg, from late April farther north, and from early May near Thompson.
+
+::months 4-8 ¦ 5-7
+
+| Bird | Where it nests |
+| --- | --- |
+| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
+| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+| [Black-billed magpie](/birds/black-billed-magpie/) | Big domed pile of sticks in a tree |
+
+Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Manitoba
 
@@ -128,6 +196,7 @@ Two free Cornell Lab projects show what people in Manitoba are reporting right n
 Feeder birds change across borders. Compare:
 
 ::box chip-links
+- [Canada guide](/states/canada/)
 - [Saskatchewan](/provinces/saskatchewan/)
 - [Ontario](/provinces/ontario/)
 - [North Dakota](/states/north-dakota/)
@@ -152,3 +221,11 @@ The great grey owl, a large forest owl that doesn't visit feeders.
 ### What is the best bird seed for Manitoba?
 
 Black oil sunflower, plus suet and nyjer in winter.
+
+### When do birds nest in Manitoba?
+
+Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Manitoba?
+
+Good choices include bur oak, Saskatoon serviceberry, chokecherry, red-osier dogwood and Maximilian sunflower. Together they offer berries, seeds, nectar, insects or shelter.

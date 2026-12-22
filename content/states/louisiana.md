@@ -3,15 +3,15 @@ title: "Louisiana Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Louisiana"
 card: "Louisiana"
 description: "Common backyard feeder birds in Louisiana by season, including winter hummingbirds, what to feed them, and LDWF Bear Wise advice on feeders."
-imageAlt: "Illustration: common backyard feeder birds of Louisiana around a feeder"
+imageAlt: "Illustrated chart of backyard birds in Louisiana: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Painted bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "Louisiana's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, mourning and white-winged doves, red-bellied and downy woodpeckers and house finches, with goldfinches, chipping sparrows, pine warblers and wintering hummingbirds in the cold months. LDWF asks people in bear areas to take down bird feeders, or hang them at least 10 feet high and pick up spilled seed."
 facts: State bird=Brown pelican (not a feeder bird) | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=All year in the south; ruby-throats March to October | Watch out for=Louisiana black bears in the Atchafalaya and Tensas areas
 related: /states/texas/, /states/alabama/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
-sources: Louisiana Department of Wildlife and Fisheries: Louisiana Bear Wise|https://www.wlf.louisiana.gov/page/louisiana-bear-wise; Louisiana Department of Wildlife and Fisheries: Louisiana black bear|https://www.wlf.louisiana.gov/page/louisiana-black-bear; LDWF: Bearwise.org offers resources to prevent conflicts|https://www.wlf.louisiana.gov/news/bearwiseorg-offers-resources-to-prevent-conflicts-and-resolve-bear-problems; US Fish and Wildlife Service: Louisiana black bear post-delisting fact sheet (PDF)|https://fws.gov/sites/default/files/documents/2024-08/louisiana_black_bear_post-delisting_fact_sheet.pdf; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/
+sources: Louisiana Department of Wildlife and Fisheries: Louisiana Bear Wise|https://www.wlf.louisiana.gov/page/louisiana-bear-wise; Louisiana Department of Wildlife and Fisheries: Louisiana black bear|https://www.wlf.louisiana.gov/page/louisiana-black-bear; LDWF: Bearwise.org offers resources to prevent conflicts|https://www.wlf.louisiana.gov/news/bearwiseorg-offers-resources-to-prevent-conflicts-and-resolve-bear-problems; US Fish and Wildlife Service: Louisiana black bear post-delisting fact sheet (PDF)|https://fws.gov/sites/default/files/documents/2024-08/louisiana_black_bear_post-delisting_fact_sheet.pdf; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Louisiana feeders are at their best in winter, when goldfinches, sparrows and warblers arrive and some yards host hummingbirds all season. The rest of the year belongs to cardinals, [Carolina wrens](/birds/carolina-wren/), titmice and doves. Louisiana also has its own bear: the Louisiana black bear, the state mammal, which lives in the Atchafalaya Basin, the Tensas River area and along the coast.
+Louisiana feeders are at their best in winter, when goldfinches, sparrows and warblers arrive and some yards host hummingbirds all season. The rest of the year belongs to cardinals, Carolina wrens, titmice and doves. Louisiana also has its own bear: the Louisiana black bear, the state mammal, which lives in the Atchafalaya Basin, the Tensas River area and along the coast.
 
 ## Most common backyard birds in Louisiana
 
@@ -29,6 +29,27 @@ These birds live in Louisiana all year and visit feeders in most parts of the st
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ Common; rarely eats seed
+
+## What to buy for Louisiana birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For rufous hummingbirds and ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
+
+Bears live in parts of Louisiana, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-louisiana) before you hang one.
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+::endbox
 
 ## Winter visitors
 
@@ -50,6 +71,31 @@ Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), b
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Southwest and coastal Louisiana in summer
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
 ::bird orchard-oriole ¦ /birds/orchard-oriole/ ¦ Orchard oriole ¦ orange halves, jelly ¦ Statewide in summer
+
+## Louisiana yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Red-shouldered hawk](https://www.allaboutbirds.org/guide/Red-shouldered_Hawk/):** loud, repeated "kee-yah" from trees near water.
+- **[Barred owl](https://www.allaboutbirds.org/guide/Barred_Owl/):** asks "who cooks for you?" from wooded areas.
+- **[Black vulture](https://www.allaboutbirds.org/guide/Black_Vulture/):** short tail and quick flaps, often in groups.
+- **[White ibis](https://www.allaboutbirds.org/guide/White_Ibis/):** small flocks probing lawns with long curved bills.
+- **[Barn swallow](https://www.allaboutbirds.org/guide/Barn_Swallow/):** fork-tailed, skimming low over grass in the warm months; mud nests under eaves.
+::endbox
+
+## Free printable Louisiana bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the Louisiana checklist](/downloads/louisiana-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/louisiana.webp; alt=Chart of 12 birds to know in Louisiana: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Mourning dove, Eurasian collared-dove, Red-bellied woodpecker, American goldfinch, Chipping sparrow, Ruby-throated hummingbird, Painted bunting; caption=12 birds to know in Louisiana, and what they eat. Free to share with a link back.
 
 ## What to feed in Louisiana
 
@@ -75,24 +121,46 @@ How many of the 23 birds on this page eat each food:
 [Open the Louisiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,dove,redbellied,goldfinch)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for Louisiana's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Oriole feeders](/best/oriole-feeders/)
-::endbox
-
 ## Where you live in Louisiana matters
 
-::box tiles
+::map /images/states/maps/louisiana.svg ¦ Map of Louisiana with numbered areas: 1 North Louisiana, 2 Central Louisiana and the Atchafalaya Basin, 3 New Orleans and the coast
+
+::box tiles numbered
 - **North Louisiana (Shreveport, Monroe):** purple finches and juncos in some winters, and bears in the Tensas River area.
 - **Central Louisiana and the Atchafalaya Basin (Alexandria, Lafayette, Baton Rouge):** the classic mix, plus Louisiana black bears in and near the basin.
 - **New Orleans and the coast:** mild winters, the best wintering hummingbird yards, and bears in some coastal parishes.
 ::endbox
+
+## Native plants for Louisiana birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Louisiana.
+
+::box tiles
+- **[Southern live oak](https://plants.usda.gov/plant-profile/QUVI)** (*Quercus virginiana*): evergreen cover all year, plus insects for warblers, wrens and titmice.
+- **[Yaupon holly](https://plants.usda.gov/plant-profile/ILVO)** (*Ilex vomitoria*): winter berries for robins, bluebirds, mockingbirds and waxwings; evergreen cover.
+- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
+- **[Turk's cap](https://plants.usda.gov/plant-profile/MAAR14)** (*Malvaviscus arboreus*): red flowers for hummingbirds from late spring to fall, even in shade.
+- **[Coralbean](https://plants.usda.gov/plant-profile/ERHE4)** (*Erythrina herbacea*): red spring spikes for the first hummingbirds (seeds are poisonous).
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in Louisiana
+
+Most yard birds in Louisiana nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+
+::months 3-8 ¦ 4-6
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
+| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
+| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
+| [White-winged dove](/birds/white-winged-dove/) | Twig platform in a shade tree |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Louisiana
 
@@ -124,6 +192,7 @@ Two free Cornell Lab projects show what people in Louisiana are reporting right 
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Southeast guide](/states/southeast/)
 - [Texas](/states/texas/)
 - [Arkansas](/states/arkansas/)
 - [Mississippi](/states/mississippi/)
@@ -147,3 +216,11 @@ If you live near Louisiana black bears, LDWF says to take down bird and squirrel
 ### What is the best bird seed in Louisiana?
 
 Black oil sunflower. Add safflower if grackles or doves take over, nyjer in winter for goldfinches and millet for painted buntings.
+
+### When do birds nest in Louisiana?
+
+Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in Louisiana?
+
+Good choices include southern live oak, yaupon holly, American beautyberry, Turk's cap and coralbean. Together they offer berries, seeds, nectar, insects or shelter.

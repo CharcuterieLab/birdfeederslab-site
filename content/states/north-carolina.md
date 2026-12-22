@@ -3,13 +3,13 @@ title: "North Carolina Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of North Carolina"
 card: "North Carolina"
 description: "Common backyard feeder birds in North Carolina by season and region, what to feed them, and NC Wildlife advice on bird feeders and bears."
-imageAlt: "Illustration: common backyard feeder birds of North Carolina around a feeder"
+imageAlt: "Illustrated chart of backyard birds in North Carolina: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Rose-breasted grosbeak, Dark-eyed junco"
 cluster: southeast
-updated: 2026-12-13
+updated: 2026-12-22
 answer: "North Carolina's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted and brown-headed nuthatches, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. The NC Wildlife Resources Commission says to remove bird feeders when bears are active."
 facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the mountains, coast and now the Piedmont
 related: /states/georgia/, /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/carolina-chickadee/
-sources: NC Wildlife Resources Commission: Bears in Residential Areas|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/bears-residential-areas; NC Wildlife Resources Commission: Black bear caught on video in Charlotte (May 2026)|https://www.ncwildlife.gov/news/press-releases/2026/05/21/black-bear-caught-video-charlotte; NC Wildlife Resources Commission: NCWRC Will Not Trap or Relocate Bears|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/wrc-will-not-trap-or-relocate-bears; WLOS: Emergency rule targets bear feeding in Buncombe County|https://wlos.com/features/bear-week/buncombe-county-black-bear-feeding-ban-emergency-rule-north-carolina-wildlife; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/
+sources: NC Wildlife Resources Commission: Bears in Residential Areas|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/bears-residential-areas; NC Wildlife Resources Commission: Black bear caught on video in Charlotte (May 2026)|https://www.ncwildlife.gov/news/press-releases/2026/05/21/black-bear-caught-video-charlotte; NC Wildlife Resources Commission: NCWRC Will Not Trap or Relocate Bears|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/wrc-will-not-trap-or-relocate-bears; WLOS: Emergency rule targets bear feeding in Buncombe County|https://wlos.com/features/bear-week/buncombe-county-black-bear-feeding-ban-emergency-rule-north-carolina-wildlife; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 North Carolina runs from the Outer Banks to mountain peaks over 6,000 feet, and its feeders change with the landscape. The cardinal is the state bird and visits feeders everywhere. Bears are the big local issue: they live in the mountains and on the coastal plain, and the NC Wildlife Resources Commission now reports them in Piedmont cities like Charlotte too.
 
@@ -29,6 +29,27 @@ These birds live in North Carolina all year and visit feeders in most parts of t
 ::bird american-goldfinch ¦ /birds/american-goldfinch/ ¦ American goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year; more in winter
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
+
+## What to buy for North Carolina birds
+
+Three research-based picks matched to the birds on this page.
+
+::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
+::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in North Carolina. The 1 1/2-inch hole keeps starlings out
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+
+Bears live in parts of North Carolina, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-north-carolina) before you hang one.
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 
@@ -51,6 +72,31 @@ Spring and summer bring hummingbirds and buntings. [Rose-breasted grosbeaks](/bi
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Southern coast in summer
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
+
+## North Carolina yard birds that skip feeders
+
+Seed won't bring these birds in, but you're likely to see or hear them around the yard or overhead.
+
+::box tiles
+- **[Northern mockingbird](/birds/northern-mockingbird/):** sings copied songs from rooftops, sometimes all night.
+- **[Eastern phoebe](https://www.allaboutbirds.org/guide/Eastern_Phoebe/):** wags its tail and nests on porches and under decks.
+- **[Barred owl](https://www.allaboutbirds.org/guide/Barred_Owl/):** asks "who cooks for you?" from wooded areas.
+- **[American robin](/birds/american-robin/):** runs and stops on lawns, hunting worms; eats berries in winter.
+- **[Purple martin](https://www.allaboutbirds.org/guide/Purple_Martin/):** big dark swallow that nests in martin houses people put up.
+- **[Chimney swift](https://www.allaboutbirds.org/guide/Chimney_Swift/):** chattering "flying cigar" over towns in the warm months.
+::endbox
+
+## Free printable North Carolina bird checklist
+
+One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+
+::box cta
+**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+
+[Get the North Carolina checklist](/downloads/north-carolina-bird-checklist.pdf)
+::endbox
+
+::diagram src=/images/states/charts/north-carolina.webp; alt=Chart of 12 birds to know in North Carolina: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Brown-headed nuthatch, Downy woodpecker, Red-bellied woodpecker, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Rose-breasted grosbeak; caption=12 birds to know in North Carolina, and what they eat. Free to share with a link back.
 
 ## What to feed in North Carolina
 
@@ -76,24 +122,46 @@ How many of the 24 birds on this page eat each food:
 [Open the North Carolina Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
 ::endbox
 
-**Shopping for feeders?** Our research-based picks for North Carolina's birds:
-
-::box chip-links
-- [Best bird feeders](/best/bird-feeders/)
-- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
-- [Best bird seed](/best/bird-seed/)
-- [Suet feeders](/best/suet-feeders/)
-- [Hummingbird feeders](/best/hummingbird-feeders/)
-- [Heated birdbaths](/best/heated-birdbaths/)
-::endbox
-
 ## Where you live in North Carolina matters
 
-::box tiles
+::map /images/states/maps/north-carolina.svg ¦ Map of North Carolina with numbered areas: 1 Mountains, 2 Piedmont, 3 Coastal plain and coast
+
+::box tiles numbered
 - **Mountains (Asheville, Boone and the Smokies):** juncos and red-breasted nuthatches all year at high elevations, rose-breasted grosbeaks in summer, and the most bears. Buncombe County has an emergency rule against feeding bears, including through bird feeders in bear-prone areas.
 - **Piedmont (Charlotte, the Triangle and the Triad):** the classic North Carolina mix plus brown-headed nuthatches in the pines. Bears now wander into Piedmont neighborhoods too.
 - **Coastal plain and coast:** brown-headed nuthatches, painted buntings near the southern coast, and a large black bear population.
 ::endbox
+
+## Native plants for North Carolina birds
+
+Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to North Carolina.
+
+::box tiles
+- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
+- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
+- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
+- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
+- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
+::endbox
+
+Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+
+## When birds nest in North Carolina
+
+Most yard birds in North Carolina nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+
+::months 3-8 ¦ 4-6
+
+| Bird | Where it nests |
+| --- | --- |
+| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
+| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
+| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
+| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
+| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
+| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
+
+Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in North Carolina
 
@@ -129,6 +197,7 @@ Two free Cornell Lab projects show what people in North Carolina are reporting r
 Feeder birds change across state lines. Compare:
 
 ::box chip-links
+- [Southeast guide](/states/southeast/)
 - [Virginia](/states/virginia/)
 - [Tennessee](/states/tennessee/)
 - [Georgia](/states/georgia/)
@@ -140,7 +209,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is North Carolina's state bird?
 
-The [northern cardinal](/birds/northern-cardinal/). It visits feeders across the state all year.
+The northern cardinal. It visits feeders across the state all year.
 
 ### Should I take my bird feeder down because of bears in North Carolina?
 
@@ -153,3 +222,11 @@ Usually not. NCWRC does not trap and relocate nuisance bears; it recommends remo
 ### Do juncos live in North Carolina all year?
 
 In the high mountains, yes. Elsewhere in the state they are winter visitors.
+
+### When do birds nest in North Carolina?
+
+Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
+
+### What native plants attract birds in North Carolina?
+
+Good choices include white oak, flowering dogwood, American beautyberry, trumpet honeysuckle and American holly. Together they offer berries, seeds, nectar, insects or shelter.
