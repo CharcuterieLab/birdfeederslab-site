@@ -11,7 +11,7 @@ I'm Chris. I built this site because good bird feeding advice is scattered acros
 
 - **Guides** to backyard birds, seeds and feeders, checked against trusted sources such as the Cornell Lab of Ornithology, Audubon, Project FeederWatch and Birds Canada.
 - **Fixes** for the problems every feeder owner runs into: squirrels, bully birds, mess and empty feeders.
-- **Best picks** for feeders, seed and gear, chosen with a published scoring method. See [how we choose products](/how-we-choose/).
+- **Best picks** for feeders, seed and gear, chosen with a published method. See [how we choose products](/how-we-choose/).
 
 ## How this site is written
 
@@ -19,6 +19,6 @@ I use AI tools to help research and draft pages. Every page is checked against n
 
 ## How the site makes money
 
-Some links go to Amazon and other retailers; if you buy, the site may earn a small commission at no extra cost to you. I also sell a few books and printables. Picks are ranked by our criteria, never by commission. Read the full [disclosure](/disclosure/).
+Some links go to Amazon and other retailers; if you buy, the site may earn a small commission at no extra cost to you. Picks are ranked by our criteria, never by commission. Read the full [disclosure](/disclosure/).
 
 Got a question or a feeder problem you'd like answered? Send it through the [contact page](/contact/).

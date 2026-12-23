@@ -5,7 +5,7 @@ card: "Gifts for bird lovers"
 description: "Research-based gift ideas for bird lovers and backyard birders: camera feeders, binoculars, squirrel-proof feeders, field guides, memberships and DIY gifts."
 imageAlt: "Illustration: wrapped gifts with binoculars, a field guide and a bird feeder beside a snowy window with a cardinal"
 cluster: gifts
-updated: 2026-12-20
+updated: 2026-12-23
 disclosure: yes
 answer: "The best gifts for bird lovers are things they'll use every day: a camera bird feeder for the gadget lover, a good pair of 8x42 binoculars, a squirrel-proof feeder for anyone fighting squirrels, or a regional field guide. For smaller budgets, give a heated birdbath, a window feeder, a Project FeederWatch membership or homemade bird seed ornaments. For birthdays, Valentine's Day and Mother's Day, the same ideas work year-round."
 facts: Big splurge=Camera bird feeder | Most useful=8x42 binoculars | For squirrel fighters=Squirrel Buster Plus | Bookworms=Regional field guide | Homemade=Bird seed wreath
@@ -21,7 +21,7 @@ Bird lovers are easy to shop for once you know what makes their hobby better: se
 The most exciting gift in bird watching right now. Every visitor shows up on their phone with a photo and, usually, a species guess. Check that their Wi-Fi reaches the yard, and watch for subscription fees. Our full guide: [best bird feeders with cameras](/best/bird-feeders-with-cameras/).
 
 ::pick name=Birdbuddy Home; badge=Easiest to use; asin=B0G2GKJD5H; for=The most polished app and dual solar panels
-::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=No subscription; asin=B0FKHB6646; for=Bird ID included for life on this version
+::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=No subscription; asin=B0FKHB6646; for=Automatic bird ID is free for life
 
 ### Good binoculars
 

@@ -75,7 +75,7 @@ The University of Florida notes that seed mixes often contain more unwanted seed
 
 Cornell's winter feeding guide calls a standard mix of sunflower, milo, millet, oats, wheat, flax and buckwheat often wasteful. For hanging feeders, the simplest setup is:
 
-1. **Black oil sunflower or hearts** in a tube or hopper
+1. **Black oil sunflower** in a tube or hopper, or **hearts** in a hopper or tray
 2. **White proso millet** on a low tray or the ground, for ground birds
 3. **Nyjer** in a finch feeder, if you want goldfinches
 

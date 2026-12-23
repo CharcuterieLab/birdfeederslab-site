@@ -5,9 +5,9 @@ card: "Feeding birds on a balcony"
 description: "How to feed birds from a balcony, apartment or condo: window and railing feeders, no-mess foods, keeping neighbors happy, and which birds will visit high up."
 imageAlt: "Illustration: a city apartment balcony with potted plants, a railing feeder and a window feeder with finches"
 cluster: setup
-updated: 2026-12-06
-answer: "You can feed birds from a balcony or apartment with a window feeder or a railing-mounted feeder. Use no-mess foods such as sunflower hearts, safflower or a no-melt suet cake so shells don't drop on neighbors below, add a seed tray, and include a small dish of water and a few potted plants for cover. Check building or HOA rules first. Chickadees, finches, sparrows and cardinals visit even upper floors."
-facts: Best feeders=Window, railing | Best food=Sunflower hearts, safflower | Must-have=Seed tray, no-mess food | Check first=Lease or HOA rules | Add=Water dish, potted plants
+updated: 2026-12-23
+answer: "You can feed birds from a balcony or apartment with a window feeder or a railing-mounted feeder. Use no-mess foods such as sunflower hearts, a hulled no-waste blend or a no-melt suet cake so shells don't drop on neighbors below, add a seed tray, and include a small dish of water and a few potted plants for cover. Check building or HOA rules first. Chickadees, finches, sparrows and cardinals visit even upper floors."
+facts: Best feeders=Window, railing | Best food=Sunflower hearts, hulled blends | Must-have=Seed tray, no-mess food | Check first=Lease or HOA rules | Add=Water dish, potted plants
 related: /feeders/window-feeders/, /foods/sunflower-hearts/, /start/where-to-put-a-bird-feeder/, /problems/birds-hitting-windows/
 sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/; American Bird Conservancy: Glass Collisions|https://abcbirds.org/glass-collisions/
 ---
@@ -39,8 +39,9 @@ Picks that fit a balcony. See every option in [the best bird feeders for balconi
 Shells and hulls blowing onto a neighbor's balcony cause most complaints. Choose:
 - **[Sunflower hearts](/foods/sunflower-hearts/)**: no shells at all
 - **No-mess blends** of hulled seeds and nuts
-- **[Safflower](/foods/safflower/)**: fewer pigeons and grackles
 - **[No-melt suet](/foods/no-melt-suet/)** cakes
+
+[Safflower](/foods/safflower/) draws fewer pigeons and grackles, but it has shells, so only use it with a seed tray.
 
 Avoid cheap mixes, millet and cracked corn, which attract pigeons and [house sparrows](/birds/house-sparrow/) and get [thrown everywhere](/problems/birds-throwing-seed-out-of-feeder/).
 

@@ -856,8 +856,8 @@
     "group": "buy",
     "title": "The Best Bird Feeders and Gear, Chosen by Research",
     "h1": "Best picks",
-    "intro": "Buyer guides ranked with a published scoring method: design, durability, cleaning, owner feedback and value.",
-    "description": "Research-based buyer guides for bird feeders, seed and gear, scored on design, durability, ease of cleaning, owner feedback and value.",
+    "intro": "Buyer guides ranked with a published method: design, durability, cleaning, owner feedback and value.",
+    "description": "Research-based buyer guides for bird feeders, seed and gear, compared on design, durability, ease of cleaning, owner feedback and value.",
     "clusters": [
       {
         "id": "by-type",

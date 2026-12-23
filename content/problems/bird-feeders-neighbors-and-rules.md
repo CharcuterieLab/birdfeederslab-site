@@ -9,7 +9,7 @@ updated: 2026-12-23
 answer: "Yes, sometimes. An HOA or lease can ban feeders, and some towns limit how many you have, how high they hang or how messy they get. Check your lease or HOA documents first, then your town's code under animals or nuisances. If someone complains, stay friendly, ask what's bothering them and fix the mess. Clean ground, shell-free seed and a feeder well inside your own yard settle most complaints."
 facts: Check first=Lease, HOA rules, town code | Search your code for=Bird feeding, nuisance, rodents | Most common complaint=Mess and rats | Common height rule=5 feet or more | Best peacekeeper=No-mess seed
 related: /start/bird-feeding-on-a-balcony/, /problems/rats-under-bird-feeders/, /problems/bird-droppings-on-deck/, /problems/pigeons-at-bird-feeders/
-sources: City of Chandler, Arizona: Bird feeding ordinance|https://www.chandleraz.gov/government/departments/city-clerks-office/city-code-and-charter/bird-feeding-ordinance; City of Virginia, Minnesota: Bird feeding code|https://codelibrary.amlegal.com/codes/virginia/latest/virginia_mn/0-0-0-2964; City of St. John's, Newfoundland: Fast facts on feeding wildlife|https://www.stjohns.ca/en/news/fast-facts-on-feeding-wildlife.aspx; CTV News: Windsor's bird feeder bylaw|https://windsor.ctvnews.ca/more-feeders-down-as-windsor-strives-to-be-bird-friendly-city-1.5892539; Ask Extension: Rats, bird feeders and an HOA|https://ask.extension.org/kb/faq.php?id=924349
+sources: City of Chandler, Arizona: Bird feeding ordinance|https://www.chandleraz.gov/government/departments/city-clerks-office/city-code-and-charter/bird-feeding-ordinance; City of Virginia, Minnesota: Bird feeding code|https://codelibrary.amlegal.com/codes/virginia/latest/virginia_mn/0-0-0-2964; City of St. John's, Newfoundland: Residential Property Standards By-Law (2025)|https://apps.stjohns.ca/bylaws.nsf/nwByLawNum/1672; CTV News: Windsor's bird feeder bylaw|https://windsor.ctvnews.ca/more-feeders-down-as-windsor-strives-to-be-bird-friendly-city-1.5892539; Ask Extension: Rats, bird feeders and an HOA|https://ask.extension.org/kb/faq.php?id=924349
 ---
 Few things take the joy out of feeding birds like a note on the door. Most of these problems are really about mess, and mess can be fixed. Here's how to find out where you stand and keep the peace.
 
@@ -31,7 +31,7 @@ These are real examples:
 
 - **Chandler, Arizona:** feeders at least 5 feet up, and the yard can't attract rodents (in force since July 2026)
 - **Virginia, Minnesota:** feeders at least 5 feet up, with limits on how much they hold
-- **St. John's, Newfoundland and Labrador:** no more than two feeders per property
+- **St. John's, Newfoundland and Labrador:** no more than two feeders on most properties, with more allowed on larger lots
 - **Windsor, Ontario:** a $215 fine was possible after complaints about messy feeders
 
 To find yours, search your town's website or code for **"bird feeding," "nuisance"** and **"rodents,"** or call the clerk's office.

@@ -5,11 +5,11 @@ card: "Hang a feeder without a tree"
 description: "No tree? Seven ways to hang a bird feeder: feeder poles, shepherd's hooks, deck brackets, eave hooks, window feeders and fence mounts, with pros and cons."
 imageAlt: "Illustration: a feeder pole with a baffle and two feeders standing in a small treeless yard near shrubs"
 cluster: setup
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "The best way to hang a bird feeder without a tree is a sturdy metal feeder pole set in the ground, with a baffle below the feeders to stop squirrels. Other good options are shepherd's hooks for light feeders, deck or railing brackets, hooks under roof eaves, fence-post mounts and window feeders. Place it about 10 feet from shrubs, fences and roofs so squirrels can't jump on."
 facts: Best option=Feeder pole with baffle | Light feeders=Shepherd's hook | Decks=Railing bracket | No yard=Window feeder | Spacing=About 10 feet from jump-off points
 related: /feeders/bird-feeder-poles/, /feeders/bird-feeder-baffles/, /start/where-to-put-a-bird-feeder/, /start/bird-feeding-on-a-balcony/
-sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/; National Audubon Society: How to Feed Birds|https://www.audubon.org/news/how-feed-birds
+sources: Project FeederWatch: Feeder Placement|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Where to Put Your Bird Feeder|https://www.allaboutbirds.org/news/where-to-put-your-bird-feeder/; Audubon: How to Stop Squirrels From Raiding Your Bird Feeders|https://www.audubon.org/magazine/how-stop-squirrels-raiding-your-bird-feeders
 ---
 Trees aren't actually the best place to hang feeders anyway: squirrels climb right down to them. A pole or bracket in the open often works better. Here are seven options.
 
@@ -26,7 +26,7 @@ Our research-based picks. See every option in [the best bird feeder poles](/best
 A [bird feeder pole](/feeders/bird-feeder-poles/) is a metal pole pushed or set into the ground, often with arms for several feeders.
 - **Pros:** sturdy, flexible placement, easy to add a [baffle](/feeders/bird-feeder-baffles/)
 - **Cons:** costs more; needs soil you can dig into
-- **Tip:** choose a pole at least 1 inch thick, set it 18 to 24 inches deep, and put a baffle about 4 to 5 feet up.
+- **Tip:** choose a pole at least 1 inch thick, set it 18 to 24 inches deep, and put a baffle on it with its top about 4 to 5 feet up.
 
 ## 2. Shepherd's hook
 
@@ -73,7 +73,7 @@ Wherever you hang it, follow [where to put a bird feeder](/start/where-to-put-a-
 
 ### How do I keep squirrels off a feeder pole?
 
-Add a wide cone or cylinder baffle about 4 to 5 feet up, and keep the pole about 10 feet from anything a squirrel can jump from. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
+Add a wide cone or cylinder baffle with its top about 4 to 5 feet up, and keep the pole about 10 feet from anything a squirrel can jump from. See [how to keep squirrels off bird feeders](/problems/keep-squirrels-off-bird-feeders/).
 
 ### Can I hang a bird feeder from my gutter?
 

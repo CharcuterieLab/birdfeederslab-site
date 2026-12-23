@@ -1,7 +1,7 @@
 ---
 title: "Affiliate Disclosure"
 h1: "Affiliate disclosure"
-description: "How Bird Feeders Lab earns money: affiliate links, Amazon Associates, books and printables."
+description: "How Bird Feeders Lab earns money: affiliate links, Amazon Associates and how we keep our recommendations independent."
 ---
 Bird Feeders Lab is reader-supported. Some links on this site are affiliate links: if you click one and buy something, we may earn a commission at no extra cost to you.
 
@@ -13,5 +13,3 @@ Bird Feeders Lab is reader-supported. Some links on this site are affiliate link
 - Our picks are research-based, not hands-on tests, and each buying guide says so.
 - If a company ever sends us a product or pays for placement, the page says so.
 - A commission never changes the price you pay.
-
-We also sell our own books and printables, which are labeled as ours wherever they appear.

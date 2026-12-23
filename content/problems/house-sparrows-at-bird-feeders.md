@@ -5,13 +5,13 @@ card: "Too many house sparrows?"
 description: "How to identify house sparrows, why they take over feeders and nest boxes, and the foods and feeders that discourage them while still feeding native birds."
 imageAlt: "Illustration: a group of house sparrows on a platform feeder with a chickadee waiting on a branch"
 cluster: bully-birds
-updated: 2026-12-06
-answer: "House sparrows are non-native birds that crowd feeders and take over nest boxes. They love millet, cracked corn, milo and bread. To discourage them, switch to safflower, nyjer, sunflower hearts in tube feeders and suet in upside-down feeders; stop ground and platform feeding; and use nest boxes and placement that favor bluebirds and chickadees."
+updated: 2026-12-23
+answer: "House sparrows are non-native birds that crowd feeders and take over nest boxes. They love millet, cracked corn, milo and bread. To discourage them, switch to safflower, nyjer and suet in upside-down feeders; stop ground and platform feeding; and use nest boxes and placement that favor bluebirds and chickadees."
 facts: Status=Non-native, not protected | Love=Millet, corn, bread | Foods they like less=Safflower, nyjer | Feeders=Tube with short perches | Nest boxes=Monitor and use the right hole size
 related: /problems/keep-starlings-off-bird-feeders/, /foods/safflower/, /foods/white-proso-millet/, /birds/song-sparrow/
 sources: Cornell Lab of Ornithology: House Sparrow|https://www.allaboutbirds.org/guide/House_Sparrow/; Cornell Lab NestWatch: Managing House Sparrows and European Starlings|https://nestwatch.org/learn/all-about-birdhouses/managing-house-sparrows-and-european-starlings/; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
-House sparrows are among the most common birds in towns and cities, and a flock of 20 or 30 can dominate a feeder. They're not true sparrows at all but Old World weaver finches, brought to North America in the 1850s.
+House sparrows are among the most common birds in towns and cities, and a flock of 20 or 30 can dominate a feeder. They belong to the Old World sparrow family, not the same family as native American sparrows, and were brought to North America in the 1850s.
 
 ## How to identify a house sparrow
 
@@ -44,7 +44,7 @@ Seed and feeders house sparrows like less, from our research-based picks. See ev
 3. **Use tube feeders with short perches** or no perches, rather than hoppers and platforms.
 4. **Feed suet in upside-down feeders.**
 5. **Stop ground feeding** and clean up spilled seed.
-6. **Try sunflower hearts in a tube feeder**: they're popular with house sparrows too, so watch your results.
+6. **Skip [sunflower hearts](/foods/sunflower-hearts/)** while sparrows are a problem. House sparrows love them.
 
 House sparrows learn fast, so expect some to stick around. The aim is fewer of them and more room for native birds.
 

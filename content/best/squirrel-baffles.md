@@ -5,10 +5,10 @@ card: "Best squirrel baffles"
 description: "Research-based picks for the best squirrel baffles: wrap-around cones, torpedo baffles for poles, wide baffles for big squirrels and domes for hanging feeders."
 imageAlt: "Illustration: a squirrel looking up at a wide metal cone baffle on a feeder pole with a cardinal feeding above"
 cluster: by-problem
-updated: 2026-12-07
+updated: 2026-12-23
 disclosure: yes
 answer: "For most feeder poles, the Woodlink Audubon 18-inch Wrap-Around Squirrel Baffle is the easiest effective pick, because it wraps around a pole without taking the pole apart. The Woodlink Audubon Torpedo Baffle is a sleek steel cylinder that also slows raccoons. For big or determined squirrels, go wider with a 24-inch wrap-around. For a feeder hanging from a branch, use a dome baffle above it."
-facts: Best overall=Woodlink 18-inch Wrap-Around | Best torpedo=Woodlink Audubon Torpedo | Big squirrels=24-inch wrap-around | Hanging feeders=Dome baffle above | Height=4 to 5 feet up
+facts: Best overall=Woodlink 18-inch Wrap-Around | Best torpedo=Woodlink Audubon Torpedo | Big squirrels=24-inch wrap-around | Hanging feeders=Dome baffle above | Height=Top 4 to 5 feet up
 related: /feeders/bird-feeder-baffles/, /problems/keep-squirrels-off-bird-feeders/, /best/bird-feeder-poles/, /best/squirrel-proof-bird-feeders/
 sources: Home Depot: Woodlink 18 in. Wrap Around Squirrel Baffle|https://homedepot.com/p/reviews/Woodlink-18-in-Wrap-Around-Squirrel-Baffler-BLBAF18/203074700/3; Lowe's: Woodlink Torpedo Squirrel Baffle|https://www.lowes.com/pd/Woodlink-Torpedo-Squirrel-Baffle/1000717098; Today's Homeowner: Best Squirrel Baffles|https://todayshomeowner.com/pest-control/reviews/best-squirrel-baffles/; Walmart: Erva 24-inch Wrap-Around Baffle|https://www.walmart.com/ip/Audubon-15-38-H-x-6-W-x-6-D-Squirrel-Baffle-Birdfeeder-Pole/16461680
 ---
@@ -57,7 +57,7 @@ If your feeder hangs from a tree, a **dome baffle** above it stops squirrels fro
 
 Squirrels still getting up? See [how to stop squirrels climbing a feeder pole](/problems/stop-squirrels-climbing-bird-feeder-pole/), or build a [homemade squirrel baffle](/diy/homemade-squirrel-baffle/).
 
-1. **Height:** the bottom of a pole baffle should be about **4 to 5 feet** off the ground.
+1. **Height:** the top of a pole baffle should be about **4 to 5 feet** off the ground, just below the feeder.
 2. **Distance:** keep the pole about **10 feet** from trees, fences, roofs and decks.
 3. **Check from the squirrel's view:** look for any branch, chair or railing within jumping range.
 4. **Clean up spilled seed** so squirrels aren't drawn to the area.
@@ -72,7 +72,7 @@ Both work well on poles. Wrap-around cones are easier to install; torpedo baffle
 
 ### How high should a squirrel baffle be?
 
-About 4 to 5 feet off the ground, measured from the bottom edge of the baffle.
+About 4 to 5 feet off the ground, measured to the top of the baffle.
 
 ### Why are squirrels still getting past my baffle?
 

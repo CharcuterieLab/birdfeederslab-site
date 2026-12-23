@@ -5,8 +5,8 @@ card: "Harris's sparrow"
 description: "How to identify Harris's sparrows, the big black-bibbed sparrows that winter in the Great Plains, what they eat and how to attract them to your feeders."
 imageAlt: "Illustration: a Harris's sparrow with a pink bill and black bib on the ground under a feeder"
 cluster: sparrows-juncos
-updated: 2026-12-20
-answer: "Harris's sparrows are the largest sparrows in North America. Adults have a black crown, face and bib, a gray face and a pink bill; first-winter birds have less black and buffy faces. They breed only in the far north of Canada and winter in the southern Great Plains, from Nebraska to Texas. At feeders they eat millet, sunflower hearts and cracked corn on the ground near brush."
+updated: 2026-12-23
+answer: "Harris's sparrows are the largest sparrows in North America. Adults have a black crown, face and bib, gray cheeks (buffy in winter) and a pink bill; first-winter birds have less black and buffy faces. They breed only in the far north of Canada and winter in the southern Great Plains, from Nebraska to Texas. At feeders they eat millet, sunflower hearts and cracked corn on the ground near brush."
 facts: Top foods=Millet, sunflower hearts, cracked corn | Feeder=Ground or platform near brush | Look=Black bib, pink bill | Season=October to April | Range=Great Plains in winter
 related: /birds/white-crowned-sparrow/, /birds/white-throated-sparrow/, /foods/white-proso-millet/, /feeders/platform-feeders/
 sources: Cornell Lab of Ornithology: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; Audubon Guide to North American Birds: Harris's Sparrow|https://www.audubon.org/field-guide/bird/harriss-sparrow; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/

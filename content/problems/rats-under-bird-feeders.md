@@ -5,11 +5,11 @@ card: "Rats under your bird feeder?"
 description: "Why rats and mice gather under bird feeders and how to get rid of them safely: seed trays, no-mess seed, cleanup, secure storage and why to avoid poison."
 imageAlt: "Illustration: a clean feeding station with a seed tray under the feeders and no spilled seed below"
 cluster: mammals
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "Rats and mice come for the seed that falls under feeders. To stop them, cut the spill: use no-mess foods such as sunflower hearts, add a seed-catcher tray, feed only what birds finish in a day, and rake up hulls and seed. Stop ground feeding, store seed in metal cans and move feeders away from buildings and woodpiles. Avoid rat poison, which also kills hawks, owls and pets that eat poisoned rodents."
 facts: Cause=Spilled seed | Best food=No-mess sunflower hearts | Add=Seed-catcher tray | Clean up=Daily or every few days | Avoid=Rat poison
 related: /foods/sunflower-hearts/, /foods/how-to-store-bird-seed/, /problems/birds-throwing-seed-out-of-feeder/, /feeders/bird-feeder-poles/
-sources: Centers for Disease Control and Prevention: Rodents|https://www.cdc.gov/rodents/; Audubon: Rodenticides|https://www.audubon.org/news/how-rat-poison-harms-birds; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
+sources: Centers for Disease Control and Prevention: How to Seal Up to Prevent Rodents|https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html; Audubon: Poisons Used to Kill Rodents Have Safer Alternatives|https://www.audubon.org/magazine/poisons-used-kill-rodents-have-safer-alternatives; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
 A pile of spilled seed under a feeder is a free buffet for rats and mice. Once they find it, they'll dig burrows nearby and come every night. The fix isn't to stop feeding birds; it's to stop feeding the ground.
 

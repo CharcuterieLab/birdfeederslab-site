@@ -5,11 +5,11 @@ card: "What to feed backyard birds"
 description: "A simple guide to what wild birds eat at feeders: the best seeds, suet, nuts, fruit and mealworms, with a chart of which foods attract which backyard birds."
 imageAlt: "Illustration: small piles of sunflower seed, nyjer, millet, peanuts, suet and mealworms on a wooden board"
 cluster: setup
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "The best all-around bird food is black oil sunflower seed, which most feeder birds eat. Add suet for woodpeckers and wrens, nyjer for goldfinches, white millet on the ground for juncos and doves, peanuts for jays and woodpeckers, and mealworms or fruit for bluebirds and robins. Avoid cheap mixes full of milo, wheat and red millet, and never feed bread or salty food."
 facts: Best all-around=Black oil sunflower | Woodpeckers=Suet, peanuts | Finches=Nyjer, sunflower hearts | Ground birds=White millet | Bluebirds=Mealworms, fruit
 related: /foods/black-oil-sunflower/, /foods/suet/, /start/what-not-to-feed-birds/, /foods/bird-seed-mixes/
-sources: Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; National Audubon Society: What to Feed Birds|https://www.audubon.org/news/what-feed-birds
+sources: Project FeederWatch: Common Feeder Foods|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Audubon: The Audubon Guide to Winter Bird Feeding|https://www.audubon.org/magazine/audubon-guide-winter-bird-feeding
 ---
 Different birds eat different foods, but you don't need a pantry full of them. Two or three good foods cover almost every common backyard bird.
 

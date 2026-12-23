@@ -5,11 +5,11 @@ card: "Where to put a birdhouse"
 description: "How high to mount a birdhouse, which way it should face, how far apart to space boxes, and why a pole with a baffle beats a tree or fence post."
 imageAlt: "Illustration: a nest box on a metal pole with a baffle at the edge of an open lawn"
 cluster: placement
-updated: 2026-12-14
+updated: 2026-12-23
 answer: "Put a birdhouse in the habitat its bird prefers, on a metal pole with a predator baffle rather than a tree or fence post. Most small songbird boxes go 5 to 10 feet up; bluebird boxes go 3 to 6 feet up in the open. Face the hole away from prevailing wind, often east. Space boxes for the same species well apart, but you can pair two boxes 15 to 25 feet apart to give bluebirds and tree swallows each a home."
 facts: Best mount=Metal pole with a baffle | Most songbirds=5 to 10 ft up | Bluebirds=3 to 6 ft up, in the open | Facing=Away from prevailing wind, often east | Pairs=15 to 25 ft apart
 related: /nest-boxes/nest-box-sizes/, /nest-boxes/when-to-put-up-birdhouses/, /nest-boxes/keep-predators-out-of-birdhouses/, /nest-boxes/bluebird-houses/
-sources: Cornell Lab NestWatch: Nest box placement|https://nestwatch.org/learn/all-about-birdhouses/nest-box-placement/; Cornell Lab NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; Tennessee Wildlife Resources Agency: Eastern bluebird nest box|https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/eastern-bluebird-nest-box.html; Cornell Lab NestWatch: House wrens in bluebird boxes|https://test.nestwatch.org/learn/how-to-nestwatch/faqs/what-should-i-do-if-house-wrens-nest-in-a-box-i-put-up-for-bluebirds/; Sialis: House wrens, discouraging|https://www.sialis.org/?p=2234; North American Bluebird Society: Getting started with bluebirds (PDF via USACE)|https://www.swf-wc.usace.army.mil/granger/Brochures/Getting%20Started%20With%20Bluebirds.pdf
+sources: Cornell Lab NestWatch: Nest box placement|https://nestwatch.org/learn/all-about-birdhouses/nest-box-placement/; Cornell Lab NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/; NC State Extension: Building songbird boxes|https://content.ces.ncsu.edu/building-songbird-boxes; Tennessee Wildlife Resources Agency: Eastern bluebird nest box|https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/eastern-bluebird-nest-box.html; Sialis: House wrens, discouraging|https://www.sialis.org/?p=2234; North American Bluebird Society: Getting started with bluebirds (PDF via USACE)|https://www.swf-wc.usace.army.mil/granger/Brochures/Getting%20Started%20With%20Bluebirds.pdf
 ---
 Where you put a nest box decides who uses it and whether the eggs survive. The same box can raise bluebirds in an open lawn, wrens at a brushy edge, or nothing at all if a raccoon can reach it.
 
@@ -31,7 +31,7 @@ Each species looks for a certain kind of place. NestWatch's advice is to match t
 - **[House wrens](/birds/house-wren/) and [Carolina wrens](/birds/carolina-wren/):** shrubby edges and gardens.
 - **Prothonotary warblers:** wooded wetlands, with the box over or near water.
 
-If you don't want house wrens in a bluebird box, NestWatch suggests placing boxes far from shrubs or woods; Sialis recommends at least 50 feet, and preferably 200 to 300 feet, from brushy, heavily wooded areas.
+If you don't want house wrens in a bluebird box, keep it well away from shrubs and woods. Sialis recommends at least 50 feet, and preferably 200 to 300 feet, from brushy, heavily wooded areas.
 
 ## 2. Mount it on a pole, not a tree
 

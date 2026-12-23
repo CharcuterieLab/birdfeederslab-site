@@ -5,11 +5,11 @@ card: "12 DIY bird feeder ideas"
 description: "Twelve easy homemade bird feeder ideas, from pine cone and orange feeders to a wooden platform, with what each attracts and safety tips for DIY feeders."
 imageAlt: "Illustration: a collection of homemade feeders, a pine cone, orange cup, teacup, seed wreath and wooden tray, on a winter branch"
 cluster: build
-updated: 2026-12-07
+updated: 2026-12-23
 answer: "Easy DIY bird feeders include pine cones spread with peanut butter and seed, orange cup feeders, bird seed ornaments and wreaths, plastic bottle and milk carton feeders, teacup feeders, log suet feeders and a simple wooden platform. Keep any homemade feeder safe: use natural twine instead of thin string or wire, add drainage, use bird-safe ingredients, and clean or replace it every week or two."
 facts: Easiest=Pine cone, orange cup | Kids=Ornaments, bottle, carton | Gifts=Wreath, teacup, ornaments | To build=Wooden platform | Safety=Natural twine, drainage, cleaning
 related: /diy/pine-cone-bird-feeder/, /diy/homemade-suet-recipe/, /diy/diy-platform-bird-feeder/, /start/best-bird-feeder-for-beginners/
-sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: Four Do-It-Yourself Birdfeeders|https://www.audubon.org/news/four-do-it-yourself-birdfeeders
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeding-birds/feeder-types/; Audubon: Four Do-It-Yourself Birdfeeders|https://www.audubon.org/news/four-do-it-yourself-birdfeeders
 ---
 Homemade feeders are fun, cheap and a great way to get kids interested in birds. Here are twelve ideas, from 5-minute crafts to a weekend build.
 

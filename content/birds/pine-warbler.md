@@ -5,9 +5,9 @@ card: "Pine warbler"
 description: "How to identify pine warblers, the yellow warbler that eats suet and seed in winter, where they live and how to attract them to your feeders."
 imageAlt: "Illustration: a yellow pine warbler clinging to a suet feeder hung from a pine"
 cluster: warblers
-updated: 2026-12-20
+updated: 2026-12-23
 answer: "Pine warblers are yellow-green songbirds with white wing bars that live in pine forests of the eastern US. Unlike most warblers, they eat seeds, so they visit feeders, especially in winter in the Southeast. Offer suet, sunflower hearts, peanut butter mixes and mealworms near pine trees. Males are bright yellow below; females and young birds are duller, some almost gray."
-facts: Top foods=Suet, sunflower hearts, mealworms | Feeder=Suet cage, tube | Look=Yellow with white wing bars | Season=Year-round in the Southeast | Habitat=Pine woods
+facts: Top foods=Suet, sunflower hearts, mealworms | Feeder=Suet cage, small tray | Look=Yellow with white wing bars | Season=Year-round in the Southeast | Habitat=Pine woods
 related: /birds/yellow-rumped-warbler/, /birds/yellow-birds-at-feeders/, /foods/suet/, /foods/sunflower-hearts/
 sources: Cornell Lab of Ornithology: Pine Warbler|https://www.allaboutbirds.org/guide/Pine_Warbler/; Audubon Guide to North American Birds: Pine Warbler|https://www.audubon.org/field-guide/bird/pine-warbler; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/
 ---
@@ -51,7 +51,7 @@ At feeders:
 ## How to attract pine warblers
 
 - Hang a **[suet feeder](/feeders/suet-feeders/)** near pine trees
-- Offer **sunflower hearts** in a tube feeder
+- Offer **sunflower hearts** in a hopper or small tray, a day or two at a time
 - Keep **pines** in or near the yard; they rarely stray far from them
 
 ## Where pine warblers live

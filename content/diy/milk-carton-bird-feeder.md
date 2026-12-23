@@ -5,11 +5,11 @@ card: "Milk carton bird feeder"
 description: "How to make a bird feeder from a milk or juice carton: cut windows, add a perch and drainage, decorate safely, fill with seed and hang it in your yard."
 imageAlt: "Illustration: a decorated milk carton feeder with a stick perch hanging from a tree with a titmouse looking in"
 cluster: kids
-updated: 2026-12-07
+updated: 2026-12-23
 answer: "Rinse and dry a half-gallon milk or juice carton. Cut a window about 2 inches wide and 3 inches tall on two opposite sides, at least 2 inches above the bottom so seed stays in. Poke a stick or dowel through below each window as a perch, punch small drainage holes in the base, and hang the carton by a hole punched through the top fold. Fill it with sunflower seed."
 facts: Time=20 minutes | Carton=Half-gallon milk or juice | Windows=About 2 x 3 inches | Must add=Drainage holes | Best seed=Black oil sunflower
 related: /diy/plastic-bottle-bird-feeder/, /diy/diy-bird-feeder-ideas/, /feeders/hopper-feeders/, /foods/black-oil-sunflower/
-sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: How to Make a DIY Bird Feeder From Recycled Materials|https://www.audubon.org/news/how-make-diy-bird-feeder-recycled-materials
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeding-birds/feeder-types/; Audubon: How to Make a DIY Bird Feeder From Recycled Materials|https://www.audubon.org/news/how-make-diy-bird-feeder-recycled-materials
 ---
 A milk carton feeder is like a tiny [hopper feeder](/feeders/hopper-feeders/) with a built-in roof. It's a favorite school and scout project, and it really attracts birds.
 

@@ -5,12 +5,12 @@ card: "Best bird feeders"
 description: "Research-based picks for the best bird feeders by type: squirrel-proof, tube, hopper, platform, finch, suet, window and camera feeders, with who each is for."
 imageAlt: "Illustration: a feeding station with a tube, hopper, finch and suet feeder visited by many backyard birds"
 cluster: by-type
-updated: 2026-12-07
+updated: 2026-12-23
 disclosure: yes
 answer: "The best bird feeder for most yards is the Brome Squirrel Buster Plus: it feeds cardinals and small birds, holds 5.1 pounds of seed and keeps squirrels out. For a classic tube, the Droll Yankees Classic with its tool-free Ring Pull base is the long-time favorite. For bigger birds, the Perky-Pet Squirrel-Be-Gone II hopper holds about 8 pounds. Add a finch feeder for goldfinches and a tail-prop suet feeder for woodpeckers."
 facts: Best overall=Brome Squirrel Buster Plus | Best tube=Droll Yankees Classic | Best hopper=Perky-Pet Squirrel-Be-Gone II | Best finch=Stokes Select Finch Feeder | Best first add-on=Suet feeder
 related: /start/best-bird-feeder-for-beginners/, /best/squirrel-proof-bird-feeders/, /best/bird-seed/, /start/where-to-put-a-bird-feeder/
-sources: Bob Vila: Best Bird Feeders|https://www.bobvila.com/lawn-and-garden/best-bird-feeder/; Reviewed: Best Bird Feeders|https://www.reviewed.com/home-outdoors/reviews/best-bird-feeders; Brome Bird Care: Squirrel Buster Plus|https://store.bromebirdcare.com/products/squirrel-buster-plus; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/
+sources: Bob Vila: Best Bird Feeders|https://www.bobvila.com/lawn-and-garden/best-bird-feeder/; Reviewed: Best Bird Feeders|https://www.reviewed.com/home-outdoors/reviews/best-bird-feeders; Brome Bird Care: Squirrel Buster Plus|https://store.bromebirdcare.com/products/squirrel-buster-plus; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeding-birds/feeder-types/
 ---
 There's no single perfect feeder, because different birds eat in different ways. This page gives our top pick in each type and links to the full guide for each. New to feeding birds? Start with [the best bird feeder for beginners](/start/best-bird-feeder-for-beginners/).
 

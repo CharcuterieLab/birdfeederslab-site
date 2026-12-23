@@ -5,11 +5,11 @@ card: "Plastic bottle bird feeder"
 description: "How to make a bird feeder from a plastic soda bottle and wooden spoons: step-by-step instructions, the right seed, drainage holes and safety tips."
 imageAlt: "Illustration: a recycled plastic bottle feeder with wooden spoon perches and a goldfinch and chickadee feeding"
 cluster: kids
-updated: 2026-12-07
+updated: 2026-12-23
 answer: "Wash and dry a 1- or 2-liter plastic bottle. An adult cuts two small holes on opposite sides, then pushes a wooden spoon through so the bowl sticks out on one side; repeat a few inches lower at a right angle. Widen the hole above each spoon bowl slightly so seed trickles out, poke tiny drainage holes in the bottom, fill with sunflower hearts or a no-filler mix, and hang it by the neck with twine."
 facts: Time=20 to 30 minutes | Perches=Wooden spoons or dowels | Best seed=Sunflower hearts, mixed seed | Must add=Drainage holes | Clean=Every week or two
 related: /diy/milk-carton-bird-feeder/, /diy/diy-bird-feeder-ideas/, /feeders/tube-feeders/, /start/how-to-clean-a-bird-feeder/
-sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Audubon: How to Make a DIY Bird Feeder From Recycled Materials|https://www.audubon.org/news/how-make-diy-bird-feeder-recycled-materials
+sources: Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeding-birds/feeder-types/; Audubon: How to Make a DIY Bird Feeder From Recycled Materials|https://www.audubon.org/news/how-make-diy-bird-feeder-recycled-materials
 ---
 A plastic bottle feeder is a homemade version of a [tube feeder](/feeders/tube-feeders/), and a great way to reuse a bottle. Kids can decorate it and fill it; an adult should handle the cutting.
 

@@ -5,11 +5,11 @@ card: "Tube vs hopper feeders"
 description: "Tube vs hopper bird feeders compared: which birds use each, seed types, squirrel resistance, cleaning, and which to buy first for your yard."
 imageAlt: "Illustration: a tube feeder with goldfinches beside a hopper feeder with cardinals"
 cluster: types
-updated: 2026-12-20
+updated: 2026-12-23
 answer: "Get a tube feeder if you want chickadees, finches, titmice and nuthatches and less waste: small perches favor small birds, and seed stays dry. Get a hopper feeder if you want cardinals, grosbeaks, jays and doves too: the wide ledge fits bigger birds and holds a lot of seed. Hoppers are harder to clean and let more seed get wet. Many yards end up with one of each."
 facts: Best for small birds=Tube | Best for cardinals and big birds=Hopper | Easier to clean=Tube | Holds more seed=Hopper | Squirrel-proof options=Both (weight-activated)
 related: /feeders/tube-feeders/, /feeders/hopper-feeders/, /feeders/which-birds-use-which-feeder/, /best/bird-feeders/
-sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeders|https://feederwatch.org/learn/feeders/
+sources: Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Project FeederWatch: Feeders|https://feederwatch.org/learn/feeding-birds/feeder-types/
 ---
 Tubes and hoppers are the two most common feeders. Which is better depends on which birds you want and how much upkeep you'll do.
 
@@ -19,7 +19,7 @@ Tubes and hoppers are the two most common feeders. Which is better depends on wh
 | --- | --- | --- |
 | Shape | Hollow tube with ports and short perches | House-shaped box with a ledge |
 | Birds | Chickadees, finches, titmice, nuthatches, siskins | All of those plus cardinals, grosbeaks, jays, doves |
-| Seed | Sunflower, sunflower hearts, mixes; nyjer in finch tubes | Sunflower, safflower, mixes |
+| Seed | Sunflower, mixes; nyjer in finch tubes | Sunflower, sunflower hearts, safflower, mixes |
 | Keeps seed dry | Better | Worse (seed can get wet and clump) |
 | Cleaning | Easier, especially with a removable base | Harder |
 | Capacity | 1 to 5 lb | Often 5 lb or more |

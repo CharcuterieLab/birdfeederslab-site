@@ -5,11 +5,11 @@ card: "Best first bird feeder"
 description: "Which bird feeder to buy first: why a hopper or tube feeder with black oil sunflower is the best start, what features matter, and what to add next."
 imageAlt: "Illustration: a simple wooden hopper feeder with a cardinal and chickadees in a small backyard"
 cluster: setup
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "For most beginners, the best first feeder is a sturdy hopper or tube feeder filled with black oil sunflower seed. Hoppers suit cardinals and other larger birds; tubes suit chickadees, titmice and finches. Look for metal or thick plastic, a roof or weather guard, drainage holes, and a design that opens easily for cleaning. Add a suet feeder second and a birdbath third."
 facts: Best first feeder=Hopper or tube | Best first food=Black oil sunflower | Must-haves=Easy to clean, drainage | Add second=Suet feeder | Add third=Birdbath
 related: /start/how-to-start-feeding-birds/, /feeders/hopper-feeders/, /feeders/tube-feeders/, /foods/black-oil-sunflower/
-sources: Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeders/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; National Audubon Society: How to Feed Birds|https://www.audubon.org/news/how-feed-birds
+sources: Project FeederWatch: Feeder Types|https://feederwatch.org/learn/feeding-birds/feeder-types/; Cornell Lab: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder/; Audubon: The Audubon Guide to Winter Bird Feeding|https://www.audubon.org/magazine/audubon-guide-winter-bird-feeding
 ---
 Walk into any store and you'll see dozens of feeders. You don't need a fancy one. You need one that holds the right food, keeps it dry and is easy to clean. Here's how to choose.
 

@@ -5,11 +5,11 @@ card: "Bugs in your bird seed?"
 description: "What the moths, webbing and weevils in bird seed are, whether buggy seed is safe for birds, and how to store seed so pantry pests stay out of your house."
 imageAlt: "Illustration: a sealed metal can of bird seed in a cool garage, with a scoop resting on the lid"
 cluster: insects
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "Bugs in bird seed are usually Indian meal moths (small moths, larvae and silky webbing) or grain weevils. The insects themselves won't hurt birds, and birds will happily eat them, but infested seed loses nutrition and pests can spread into your kitchen. Store seed outside the house in sealed metal cans, buy only what you'll use in a month or two, freeze new bags for several days if pests are a problem, and empty and clean the container between bags."
 facts: Common pests=Indian meal moths, weevils | Safe for birds=Yes, the bugs are harmless | Best storage=Sealed metal can outside the house | Freeze=Several days to kill eggs | Buy=1 to 2 months' worth
 related: /foods/how-to-store-bird-seed/, /problems/moldy-bird-seed/, /problems/rats-under-bird-feeders/, /foods/sunflower-hearts/
-sources: University of Minnesota Extension: Pantry Pests|https://extension.umn.edu/insects-infest-food/pantry-pests; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Project FeederWatch Handbook (PDF)|https://cdn.feederwatch.org/wp-content/uploads/2013/09/Handbook.pdf
+sources: University of Minnesota Extension: Pantry Pests|https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/pantry-pests-insects-found-in-stored-food; Project FeederWatch|https://feederwatch.org/learn/feeding-birds/; Project FeederWatch Handbook (PDF)|https://cdn.feederwatch.org/wp-content/uploads/2013/09/Handbook.pdf
 ---
 You open the seed bin and small moths flutter out, or the seed is laced with silky webbing. Bird seed is a natural magnet for pantry pests. They're harmless to birds, but they can be a real nuisance in your home.
 

@@ -5,9 +5,9 @@ card: "How to clean a bird feeder"
 description: "How often to clean bird feeders and the simple bleach-soak method that kills germs: a step-by-step routine for seed, suet and hummingbird feeders."
 imageAlt: "Illustration: a tube bird feeder taken apart, scrubbed and drying in the sun"
 cluster: care
-updated: 2026-12-01
+updated: 2026-12-23
 answer: "Clean seed and suet feeders every week or two, and more often in wet weather or heavy use. Empty the feeder, scrub out old seed and droppings, soak the parts for 10 minutes in 1 part bleach to 9 parts water, rinse well and let everything dry completely before refilling."
-facts: Seed and suet feeders=Every 1 to 2 weeks | Hummingbird feeders=Every refill, at least every 2 days | Bleach soak=1 part bleach to 9 parts water | Soak time=10 minutes
+facts: Seed and suet feeders=Every 1 to 2 weeks | Hummingbird feeders=Every nectar change, from daily to twice a week | Bleach soak=1 part bleach to 9 parts water | Soak time=10 minutes
 related: /start/how-to-start-feeding-birds/, /start/where-to-put-a-bird-feeder/, /problems/no-birds-at-feeder/
 sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/
 ---
@@ -23,7 +23,7 @@ Project FeederWatch's guidance:
 | --- | --- |
 | Seed feeders (tube, hopper, platform) | Every week or two; more often in wet weather or heavy use |
 | Suet feeders | Every week or two, and swap out suet that smells rancid |
-| Hummingbird feeders | Every time you refill, and at least every couple of days |
+| Hummingbird feeders | Every time you change the nectar: daily at 90°F and up, every 2 to 3 days in the 70s and 80s, twice a week when cooler |
 | Birdbaths | Change water every couple of days; scrub about weekly |
 
 If you see sick birds (fluffed up, lethargic, crusty eyes), clean more often and consider taking feeders down for a week or two so birds disperse.
