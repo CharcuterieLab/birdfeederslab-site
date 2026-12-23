@@ -3,7 +3,7 @@ title: "Oklahoma Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Oklahoma"
 card: "Oklahoma"
 description: "Common backyard feeder birds in Oklahoma by season, including Harris's sparrows in winter, what to feed them, and ODWC advice on feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Black-chinned hummingbird, Harris's sparrow"
+imageAlt: "Illustrated chart of backyard birds in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Black-crested titmouse, Carolina wren, Ruby-throated hummingbird, Black-chinned hummingbird, Harris's sparrow"
 cluster: southwest
 updated: 2026-12-22
 answer: "Oklahoma's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, house finch, mourning and Eurasian collared-doves, red-bellied and downy woodpeckers, with juncos, Harris's sparrows, white-crowned sparrows and goldfinches in winter. In eastern Oklahoma bear country, ODWC suggests taking bird feeders down for summer and early fall."
