@@ -31,8 +31,8 @@ A rattling *prrrrt* and a sharp, two-part *pit-it*.
 Our research-based picks for feeding this bird. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
-::pick name=Brome Squirrel Buster Peanut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+::pick name=Brome Squirrel Buster Nut; badge=Peanut feeder; asin=TBD; for=Squirrel-proof nut feeder with a tail prop and two meshes
+::pick name=C&S High Energy Suet (12 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## What Nuttall's woodpeckers eat
 

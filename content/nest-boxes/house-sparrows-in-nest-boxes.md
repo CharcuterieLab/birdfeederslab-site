@@ -28,7 +28,7 @@ If you aren't sure, don't touch the nest. Many native sparrows look similar, and
 A box with a guard, from our research-based picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Predator guard; asin=TBD; for=Steel pole baffle that stops climbing squirrels and slows raccoons
 
 ## Is it legal to remove house sparrow nests?
 

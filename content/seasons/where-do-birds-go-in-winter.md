@@ -28,7 +28,7 @@ Surprisingly, a Cornell radar study found birds that winter in the tropics **ret
 Food for the birds that stay, from our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
 
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+::pick name=C&S High Energy Suet (12 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 
 ## Short-distance migrants: a few states south
 

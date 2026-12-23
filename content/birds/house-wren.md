@@ -30,7 +30,7 @@ The [Carolina wren](/birds/carolina-wren/) is larger and **rich rusty-brown**, w
 
 Our research-based picks for feeding this bird. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
 
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Predator guard; asin=TBD; for=Steel pole baffle that stops climbing squirrels and slows raccoons
 ::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Birdhouse with inside and entrance cameras, solar power, no subscription
 
 ## What house wrens eat

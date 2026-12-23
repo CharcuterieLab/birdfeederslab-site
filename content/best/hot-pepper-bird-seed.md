@@ -17,8 +17,8 @@ If squirrels empty your feeders and you can't use a baffle (say, the feeder hang
 ## Quick picks
 
 ::pick name=Cole's Hot Meats Bird Seed; badge=Best overall; asin=B0034DITBM; for=Sunflower hearts coated with habanero chili oil; works in any feeder
-::pick name=Cole's Blazing Hot Blend Bird Seed; badge=Best blend; asin=TBD; for=Mixed seed treated with the same habanero oil
-::pick name=Cole's Flaming Squirrel Seed Sauce; badge=Treat your own seed; asin=TBD; for=Hot chili concentrate you mix into seed you already have
+::pick name=Cole's Blazing Hot Blend Bird Seed; badge=Best blend; asin=B005DQHHJI; for=Mixed seed treated with the same habanero oil
+::pick name=Cole's Flaming Squirrel Seed Sauce; badge=Treat your own seed; asin=B00416S4YS; for=Hot chili concentrate you mix into seed you already have
 
 ## Does it work?
 

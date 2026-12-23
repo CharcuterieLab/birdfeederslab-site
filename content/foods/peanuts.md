@@ -28,7 +28,7 @@ FeederWatch notes chickadees, nuthatches and titmice **do better with shelled pe
 
 Our research-based peanut feeder picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
-::pick name=Brome Squirrel Buster Peanut; badge=Shelled peanuts; asin=TBD; for=Squirrel-proof shelled peanut feeder with a big tail prop
+::pick name=Brome Squirrel Buster Nut; badge=Shelled peanuts; asin=TBD; for=Squirrel-proof nut feeder with a tail prop and two meshes
 ::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanuts in the shell; asin=TBD; for=Wreath that jays pull whole peanuts from
 
 ## Birds that eat them

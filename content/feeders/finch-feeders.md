@@ -30,8 +30,8 @@ The University of Florida describes the two common types as a tube with much sma
 
 Our research-based finch feeder picks. See every option in [the best finch feeders](/best/finch-feeders/).
 
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Best overall; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
-::pick name=Birds Choice Magnet Mesh Clever Clean Nyjer Feeder (12 in); badge=Best mesh; asin=TBD; for=All-metal mesh tube finches can cling to anywhere
+::pick name=Birds Choice Magnet Mesh Nyjer Feeder (2 cup); badge=Best overall; asin=TBD; for=All-steel mesh tube finches can cling to anywhere; the bottom comes off for cleaning
+::pick name=Stokes Select Finch Feeder; badge=Best budget; asin=TBD; for=Tube with small ports for nyjer and finches
 ::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
 
 ## Birds that use finch feeders

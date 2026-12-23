@@ -25,20 +25,20 @@ A hummingbird feeder is the classic spring bird gift. Saucer feeders are easiest
 
 Orioles arrive in late April and May and love oranges, grape jelly and nectar. See [how to attract orioles](/birds/how-to-attract-orioles/).
 
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=All-in-one; asin=TBD; for=Nectar, jelly and an orange half in one feeder
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=All-in-one; asin=B001R4KOL8; for=Nectar, jelly and an orange half in one feeder
 
 ## For the garden
 
 Water brings birds that never visit feeders. A shallow bath with a solar fountain is a pretty, practical gift. See [the best bird baths](/best/bird-baths/).
 
-::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Shallow bath with a solar fountain
+::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=B09LVCJRQM; for=Shallow bath with a solar fountain
 
 ## For watching nesting season
 
 A bluebird house, or a nest box camera that shows the eggs and chicks on her phone. Spring is the time to put them up. See [the best birdhouses](/best/bird-houses/) and [the best nest box cameras](/best/nest-box-cameras/).
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=TBD; for=Inside and entrance cameras, solar power
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=B0F3HZS2SL; for=Inside and entrance cameras, solar power
 
 ## A bigger gift
 

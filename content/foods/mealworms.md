@@ -23,8 +23,8 @@ They aren't worms. Mealworms are the larvae of a darkling beetle, a flightless i
 Our research-based mealworm picks. See every option in [the best dried mealworms for birds](/best/dried-mealworms/).
 
 ::pick name=Kaytee Dried Mealworms; badge=Dried mealworms; asin=TBD; for=Oven-dried mealworms for bluebirds and wrens
-::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Mealworm feeder; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
-::pick name=Kettle Moraine Cedar Bluebird Mealworm Feeder; badge=Stops starlings; asin=TBD; for=Cedar mealworm feeder with small side holes that keep starlings out
+::pick name=Kettle Moraine Cedar Bluebird Mealworm Feeder; badge=Mealworm feeder; asin=TBD; for=Cedar house with small side holes that let bluebirds in and keep most starlings out
+::pick name=Erva Bluebird Feeder with Barrier Guard; badge=Most durable; asin=TBD; for=Steel cage around a mealworm cup keeps bigger birds out
 
 ## Birds that eat mealworms
 

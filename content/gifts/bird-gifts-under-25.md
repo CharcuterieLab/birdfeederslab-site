@@ -18,20 +18,20 @@ Small gifts can make a big difference to a bird lover's yard. Every idea here us
 
 A field guide is the gift every new birder needs. The Cornell Lab says the Kaufman guide was designed for beginners. See [the best bird field guides](/best/bird-field-guides/).
 
-::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Photo-based guide designed for new birders
+::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=0618574239; for=Photo-based guide designed for new birders
 
 ## For blue jay fans
 
 A peanut wreath turns feeding jays into a show: they pull whole peanuts out one at a time. See [the best peanut feeders](/best/peanut-feeders/).
 
-::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut wreath; asin=TBD; for=Spiral wreath for whole peanuts
+::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut wreath; asin=B004EC3ZBG; for=Spiral wreath for whole peanuts
 
 ## For spring birds
 
 A small oriole feeder or bluebird dish costs little and brings big color. See [how to attract orioles](/birds/how-to-attract-orioles/).
 
 ::pick name=Birds Choice Flower Oriole Feeder (3 oz); badge=Oriole feeder; asin=TBD; for=Orange flower dish for jelly or fruit
-::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=TBD; for=Simple hanging dish for mealworms
+::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=B000LNQGTK; for=Simple hanging dish for mealworms
 
 ## Food they'll use up
 

@@ -17,7 +17,7 @@ A good pole keeps feeders where you can see them and squirrels can't reach them.
 ## Quick picks
 
 ::pick name=Squirrel Stopper Denali Squirrel-Proof Pole System; badge=Best squirrel-proof; asin=TBD; for=Pole system with a built-in baffle that stops climbing squirrels
-::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Best heavy-duty; asin=TBD; for=Thick steel pole with a twist-in ground socket for heavy feeders
+::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Best heavy-duty; asin=B0FKBZVRP7; for=Thick steel pole with a twist-in ground socket for heavy feeders
 ::pick name=Flanagan 92-Inch Bird Feeder Pole Kit with Baffle; badge=Best kit with baffle; asin=TBD; for=Tall pole kit that includes an 18-inch baffle
 ::pick name=Erva Super Tall Decorative Trio Hanger (99 in); badge=Most feeders; asin=B074VG2NZF; for=Three hangers on a 99-inch powder-coated steel pole
 ::pick name=Best Choice Products 91-Inch 4-Hook Bird Feeding Station; badge=Best budget; asin=TBD; for=Low-cost station with four hooks, a tray and a small bath

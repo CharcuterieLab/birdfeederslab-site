@@ -16,11 +16,11 @@ A field guide is still the fastest way to learn why two similar birds are differ
 
 ## Quick picks
 
-::pick name=The Sibley Guide to Birds (2nd edition); badge=Best overall; asin=TBD; for=Detailed paintings of every plumage, all of North America
-::pick name=Kaufman Field Guide to Birds of North America; badge=Best for beginners; asin=TBD; for=Photo guide designed for new birders, compact and color-tabbed
+::pick name=The Sibley Guide to Birds (2nd edition); badge=Best overall; asin=030795790X; for=Detailed paintings of every plumage, all of North America
+::pick name=Kaufman Field Guide to Birds of North America; badge=Best for beginners; asin=0618574239; for=Photo guide designed for new birders, compact and color-tabbed
 ::pick name=National Geographic Field Guide to the Birds of North America (7th edition); badge=Most complete; asin=TBD; for=Serious birders' favorite, with rarities and subspecies
-::pick name=The Sibley Field Guide to Birds of Eastern North America (2nd edition); badge=Best to carry (East); asin=TBD; for=Smaller regional Sibley for birding trips
-::pick name=The Sibley Field Guide to Birds of Western North America (2nd edition); badge=Best to carry (West); asin=TBD; for=Smaller regional Sibley for the West
+::pick name=The Sibley Field Guide to Birds of Eastern North America (2nd edition); badge=Best to carry (East); asin=0307957918; for=Smaller regional Sibley for birding trips
+::pick name=The Sibley Field Guide to Birds of Western North America (2nd edition); badge=Best to carry (West); asin=0307957926; for=Smaller regional Sibley for the West
 
 ## The Sibley Guide to Birds: best overall
 

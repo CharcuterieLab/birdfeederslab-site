@@ -28,7 +28,7 @@ The most exciting gift in bird watching right now. Every visitor shows up on the
 A good pair of 8x42 binoculars is the gift birders keep for decades. Full guide: [best binoculars for bird watching](/best/binoculars-for-bird-watching/).
 
 ::pick name=Vortex Diamondback HD 8x42; badge=Best overall; asin=TBD; for=Wide view, 5-foot close focus and a lifetime warranty
-::pick name=Nikon Monarch M5 8x42; badge=For glasses wearers; asin=TBD; for=Long eye relief and ED glass
+::pick name=Nikon Monarch M5 8x42; badge=For glasses wearers; asin=B09GV5J647; for=Long eye relief and ED glass
 
 ## Mid-range gifts
 
@@ -42,14 +42,14 @@ For anyone who complains about squirrels, this is the gift they'll thank you for
 
 Water draws birds that never visit feeders. In spring and summer, a bath with a solar fountain; in cold climates, a heated bath. See [the best bird baths](/best/bird-baths/) and [the best heated birdbaths](/best/heated-birdbaths/); a heated bath needs an outdoor outlet nearby.
 
-::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Spring and summer; asin=TBD; for=Shallow bath with a solar fountain
+::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Spring and summer; asin=B09LVCJRQM; for=Shallow bath with a solar fountain
 ::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Winter; asin=TBD; for=Heated deck-mount bath that tilts to clean
 
 ### A nest box camera
 
 Watching eggs hatch on a phone is a gift the whole family shares. Set it up by late winter, before nesting. See [the best nest box cameras](/best/nest-box-cameras/).
 
-::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=All-in-one; asin=TBD; for=Birdhouse with inside and entrance cameras and solar power
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=All-in-one; asin=B0F3HZS2SL; for=Birdhouse with inside and entrance cameras and solar power
 
 ### A feeding station
 
@@ -61,10 +61,10 @@ A sturdy pole with arms for several feeders and a baffle solves placement and sq
 
 Every birder needs one for their region. Popular choices:
 
-::pick name=The Sibley Field Guide to Birds of Eastern North America (2nd edition); badge=East; asin=TBD; for=Detailed paintings of every plumage, in a size for the field
-::pick name=The Sibley Field Guide to Birds of Western North America (2nd edition); badge=West; asin=TBD; for=The western companion
+::pick name=The Sibley Field Guide to Birds of Eastern North America (2nd edition); badge=East; asin=0307957918; for=Detailed paintings of every plumage, in a size for the field
+::pick name=The Sibley Field Guide to Birds of Western North America (2nd edition); badge=West; asin=0307957926; for=The western companion
 ::pick name=Peterson Field Guide to Birds of North America (2nd edition); badge=Whole continent; asin=TBD; for=Classic arrows pointing to each key field mark
-::pick name=Kaufman Field Guide to Birds of North America; badge=Beginners; asin=TBD; for=Photo-based and easy for new birders
+::pick name=Kaufman Field Guide to Birds of North America; badge=Beginners; asin=0618574239; for=Photo-based and easy for new birders
 
 More choices in [the best bird field guides](/best/bird-field-guides/).
 

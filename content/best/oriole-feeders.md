@@ -16,8 +16,8 @@ Orioles eat three things at feeders: grape jelly, orange halves and sugar-water 
 
 ## Quick picks
 
-::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Best overall; asin=TBD; for=Nectar, four jelly trays and an orange spike in one feeder, with a built-in ant moat and bee guards
-::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Best jelly feeder; asin=TBD; for=An upside-down jar keeps jelly covered and fresh; takes most standard jelly jars
+::pick name=Birds Choice Oriole-Fest Feeder (12 oz); badge=Best overall; asin=B001R4KOL8; for=Nectar, four jelly trays and an orange spike in one feeder, with a built-in ant moat and bee guards
+::pick name=Perky-Pet Oriole Jelly Feeder (32 oz, model 253); badge=Best jelly feeder; asin=B00FFEBEV0; for=An upside-down jar keeps jelly covered and fresh; takes most standard jelly jars
 ::pick name=Perky-Pet Top-Fill Glass Oriole Feeder (22 oz); badge=Best nectar feeder; asin=TBD; for=Wide-mouth glass bottle that fills from the top, five ports with long perches, plus a jelly cup and orange spike
 ::pick name=Birds Choice Recycled Oriole Feeder (SNOF); badge=Best built to last; asin=TBD; for=Recycled poly lumber that won't crack or fade, two removable jelly cups and orange spikes
 ::pick name=Birds Choice Flower Oriole Feeder (3 oz); badge=Best budget; asin=TBD; for=A small, inexpensive orange flower that holds jelly or fruit

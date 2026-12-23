@@ -28,7 +28,7 @@ Starlings were brought to New York City in 1890 and now number in the tens of mi
 
 Feeders and seed starlings struggle with, from our research-based picks. See every option in [the best caged bird feeders](/best/caged-bird-feeders/).
 
-::pick name=Woodlink Audubon Squirrel-Resistant Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
+::pick name=Kingsyard Caged Tube Feeder; badge=Caged feeder; asin=TBD; for=Wire cage lets small birds in and keeps starlings, grackles and gray squirrels out
 ::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Upside-down suet; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 ::pick name=Wagner's Safflower Seed; badge=Seed starlings skip; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 

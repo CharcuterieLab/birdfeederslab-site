@@ -16,7 +16,7 @@ Birds hit windows because glass reflects sky and trees, or looks like a clear pa
 
 ## Quick picks
 
-::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Best overall; asin=TBD; for=Leaves a 2-by-2-inch grid of small dots on the glass; long-lasting outdoors
+::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Best overall; asin=B0CZM9D29V; for=Leaves a 2-by-2-inch grid of small dots on the glass; long-lasting outdoors
 ::pick name=ABC BirdTape; badge=Runner-up; asin=TBD; for=Translucent tape in stripes or 2-inch squares from American Bird Conservancy
 
 ## Feather Friendly DIY tape: best overall

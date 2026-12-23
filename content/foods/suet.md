@@ -26,7 +26,7 @@ Technically, suet is the hard fat around beef or mutton kidneys and loins. Corne
 
 Our research-based suet picks. See every option in [the best bird feeders for woodpeckers](/best/bird-feeders-for-woodpeckers/).
 
-::pick name=C&S High Energy Suet (8 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
+::pick name=C&S High Energy Suet (12 pack); badge=Suet cakes; asin=TBD; for=Five-ingredient suet cakes that fit standard suet cages
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Nature's Way Cedar Upside-Down Suet Feeder; badge=Stops starlings; asin=TBD; for=Upside-down suet: woodpeckers can cling, starlings struggle
 

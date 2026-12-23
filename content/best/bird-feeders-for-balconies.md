@@ -16,7 +16,7 @@ You don't need a yard to feed birds. On a balcony, the main rules are: **no dril
 
 ## Quick picks
 
-::pick name=Urban Deco 3-Tier Deck Railing Bird Feeder; badge=Best overall; asin=TBD; for=Clamps to the railing; two seed trays plus a bath
+::pick name=Urban Deco 3-Tier Deck Railing Bird Feeder; badge=Best overall; asin=B0H3ZSBD24; for=Clamps to the railing; two seed trays plus a bath
 ::pick name=Kingsyard Clamp-On Deck Bird Feeder; badge=Best tray; asin=TBD; for=Single recycled-plastic tray that clamps onto a railing
 ::pick name=Stokes Select Deck Pole (36 in reach); badge=Best for hanging feeders; asin=TBD; for=Railing clamp arm to hang any feeder away from the rail
 ::pick name=Nature's Hangout Window Bird Feeder; badge=No railing; asin=TBD; for=Suction-cup window feeder for close views

@@ -36,7 +36,7 @@ Our research-based birdhouse picks. See every option in [the best birdhouses and
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
 ::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Recycled plastic; asin=TBD; for=Recycled-plastic bluebird house that won't rot
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Predator guard; asin=TBD; for=Steel pole baffle that stops climbing squirrels and slows raccoons
 
 ## What to avoid
 

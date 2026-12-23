@@ -28,7 +28,7 @@ Other blue visitors: [blue birds at the feeder](/birds/blue-birds-at-feeders/).
 Our research-based picks for feeding this bird. See every option in [the best dried mealworms for birds](/best/dried-mealworms/).
 
 ::pick name=Kaytee Dried Mealworms; badge=Dried mealworms; asin=TBD; for=Oven-dried mealworms for bluebirds and wrens
-::pick name=Droll Yankees Seed Saver Domed Feeder (10 in, clear); badge=Mealworm feeder; asin=TBD; for=Domed dish that keeps mealworms dry; lower the dome to keep big birds out
+::pick name=Kettle Moraine Cedar Bluebird Mealworm Feeder; badge=Mealworm feeder; asin=TBD; for=Cedar house with small side holes that let bluebirds in and keep most starlings out
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
 
 ## What eastern bluebirds eat

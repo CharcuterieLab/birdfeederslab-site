@@ -16,7 +16,7 @@ A nest box camera lets you watch eggs, chicks and fledging day without opening t
 
 ## Quick picks
 
-::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Best all-in-one; asin=TBD; for=Inside and entrance cameras, solar power, bird recognition, no subscription for nesting AI
+::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Best all-in-one; asin=B0F3HZS2SL; for=Inside and entrance cameras, solar power, bird recognition, no subscription for nesting AI
 ::pick name=Green Feathers Wi-Fi Bird Box Camera; badge=Best to add to your box; asin=TBD; for=Tiny HD Wi-Fi camera with audio for any birdhouse; no subscription
 
 ## Birdfy Nest: best all-in-one

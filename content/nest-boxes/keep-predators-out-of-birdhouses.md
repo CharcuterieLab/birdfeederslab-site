@@ -27,7 +27,7 @@ Raccoons, cats, snakes, squirrels and chipmunks all raid nest boxes. A box sitti
 
 Our research-based predator guard pick. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
 
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Predator guard; asin=TBD; for=Steel pole baffle that stops climbing squirrels and slows raccoons
 
 ## 1. Mount on a metal pole, not a tree or post
 

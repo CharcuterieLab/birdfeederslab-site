@@ -36,7 +36,7 @@ A bright, fast song of paired notes, often remembered as *fire, fire, where, whe
 
 Our research-based picks for feeding this bird. See every option in [the best finch feeders](/best/finch-feeders/).
 
-::pick name=Droll Yankees Onyx Clever Clean Nyjer Feeder (18 in); badge=Finch feeder; asin=TBD; for=Metal nyjer tube with a twist-off base for easy cleaning
+::pick name=Birds Choice Magnet Mesh Nyjer Feeder (2 cup); badge=Finch feeder; asin=TBD; for=All-steel mesh tube finches can cling to anywhere; the bottom comes off for cleaning
 ::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
 ::pick name=Stokes Select Finch Feeder; badge=Budget finch feeder; asin=TBD; for=Tube with small ports for nyjer and finches
 

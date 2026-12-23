@@ -20,7 +20,7 @@ Where you put a nest box decides who uses it and whether the eggs survive. The s
 Our research-based birdhouse picks. See every option in [the best birdhouses and nest boxes](/best/bird-houses/).
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=For bluebirds; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
-::pick name=PMCA Adjustable Pole Guard A; badge=Predator guard; asin=TBD; for=Pole guard that stops snakes and raccoons climbing to the nest
+::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Predator guard; asin=TBD; for=Steel pole baffle that stops climbing squirrels and slows raccoons
 
 ## 1. Match the habitat to the bird
 
