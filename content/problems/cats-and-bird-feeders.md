@@ -19,6 +19,8 @@ Feeders concentrate birds in one place, and ground-feeding birds such as juncos,
 
 ## Keep your own cats indoors
 
+Has a cat caught a bird? It needs help even if it looks fine. See [what to do with an injured bird](/problems/injured-bird-what-to-do/).
+
 The single most effective step is keeping pet cats inside or giving them a safe outdoor enclosure (a "catio"). Indoor cats also live longer, safer lives, away from cars, disease and predators. A window perch near the feeder gives them hours of entertainment.
 
 ## Set up feeders to protect birds

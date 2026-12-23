@@ -31,6 +31,8 @@ Nectar feeders draw bears too. See [when to put out hummingbird feeders](/hummin
 
 ## If a bear visits your feeder
 
+Feeder drained with no damage? That's more likely [deer](/problems/deer-at-bird-feeders/).
+
 1. **Take all feeders down** right away and leave them down for the season.
 2. **Clean up** every bit of spilled seed and hulls.
 3. Store seed, suet and pet food **indoors** in sealed containers.

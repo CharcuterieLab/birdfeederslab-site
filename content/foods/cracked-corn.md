@@ -40,6 +40,8 @@ Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
 
 ## What else it attracts
 
+See how to handle [pigeons](/problems/pigeons-at-bird-feeders/) and [deer](/problems/deer-at-bird-feeders/).
+
 Cornell lists a long set of unwanted visitors: house sparrows, cowbirds, starlings, geese, bears, raccoons and deer. Add squirrels and, if corn piles up, [rats and mice](/problems/rats-under-bird-feeders/). If [grackles](/problems/keep-grackles-off-bird-feeders/) or [house sparrows](/problems/house-sparrows-at-bird-feeders/) are a problem, cut the corn first. See [no birds at your feeder](/problems/no-birds-at-feeder/) for other fixes.
 
 ## How to offer it

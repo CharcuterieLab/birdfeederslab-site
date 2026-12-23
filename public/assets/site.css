@@ -533,3 +533,6 @@ label.sf-hint { display: block; }
 @media print { .path-next, .path-strip { display: none; } }
 .step ul a i { font-style: normal; white-space: nowrap; }
 @media (min-width: 640px) { .seasons:has(> .season:nth-child(4):last-child) { grid-template-columns: 1fr 1fr; } }
+.hub-help { margin: 22px 0 26px; }
+.hub-help h2 { font-size: 24px; margin: 0 0 12px; }
+@media (max-width: 640px) { .hub-help .help-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .hub-help .help-grid a { padding: 12px; } .hub-help .help-grid strong { font-size: 15.5px; line-height: 1.3; } .hub-help .help-grid span { display: none; } }

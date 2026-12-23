@@ -4,7 +4,7 @@ h1: "Moldy bird seed"
 card: "Moldy bird seed"
 description: "How to tell if bird seed is moldy or spoiled, why mold and aflatoxins are dangerous to birds, what to do with wet seed and how to keep feeders and seed dry."
 imageAlt: "Illustration: clumped, wet seed in the bottom of a tube feeder next to fresh dry seed in a scoop"
-cluster: health
+cluster: mess
 updated: 2026-12-06
 answer: "Moldy seed is clumped, discolored, fuzzy, or smells musty or sour. Mold can make birds sick with aspergillosis, a respiratory infection, and some molds on peanuts and corn produce aflatoxins, which damage the liver. Throw out any wet or moldy seed, clean and dry the feeder, fill feeders with only a few days' worth of seed, use feeders with drainage and weather guards, and store seed in a cool, dry, sealed container."
 facts: Signs=Clumps, fuzz, musty smell | Risks=Aspergillosis, aflatoxins | Riskiest foods=Peanuts, corn, nyjer | Fill=Only a few days' worth | Storage=Cool, dry, sealed

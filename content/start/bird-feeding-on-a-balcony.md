@@ -15,6 +15,8 @@ You don't need a backyard to feed birds. A balcony, deck or even one window can 
 
 ## Check the rules first
 
+More on leases, HOAs and town rules: [bird feeders, neighbors and local rules](/problems/bird-feeders-neighbors-and-rules/).
+
 Many apartments, condos and HOAs have rules about bird feeders, usually because of mess, pigeons or rodents. Read your lease or ask management before you start. A tidy setup with no-mess food is usually welcome.
 
 ## What to buy

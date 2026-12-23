@@ -55,6 +55,8 @@ Flickers live across nearly all of the US, much of Canada and into Mexico. North
 
 ## Nesting
 
+Flickers also drum on gutters and dig into siding. See [how to stop a woodpecker pecking your house](/problems/woodpecker-pecking-house/).
+
 Flickers excavate nest holes in dead or soft trees, and they'll use a **nest box** packed with wood shavings for them to dig out. They sometimes drum on metal gutters and chimney caps in spring to announce territory, which can be loud.
 
 ## Where to see it by state and province

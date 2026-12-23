@@ -15,6 +15,8 @@ If your feeder is empty in the morning, knocked down or pried open, and squirrel
 
 ## Signs of raccoons
 
+Feeder empty but not damaged? It may be [deer](/problems/deer-at-bird-feeders/).
+
 - Feeders **emptied overnight**
 - Hooks bent, lids pried off, tube feeders on the ground
 - Suet cages opened and suet gone

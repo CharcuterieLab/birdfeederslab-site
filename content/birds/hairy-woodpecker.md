@@ -54,6 +54,8 @@ A **suet cage with a tail prop**: a longer back panel lets this bigger woodpecke
 
 ## Where hairy woodpeckers live
 
+If one is hammering on your walls, see [woodpecker pecking the house](/problems/woodpecker-pecking-house/).
+
 Year-round across most of the US, Canada and into Central America, in forests, woodlots and wooded suburbs. They prefer areas with larger trees than downies do.
 
 ## How to attract hairy woodpeckers

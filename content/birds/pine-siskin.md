@@ -55,6 +55,8 @@ Pine siskins are nomads. They follow seed crops across the continent, and when n
 
 ## Keep siskin flocks healthy
 
+A fluffed-up, oddly tame siskin may have [salmonella](/problems/salmonella-in-birds/).
+
 Siskins crowd tightly onto feeders, which makes them especially vulnerable to **salmonella**. Sick birds look fluffed up, lethargic and easy to approach.
 1. [Clean feeders](/start/how-to-clean-a-bird-feeder/) every week or two in irruption years, with a 1:9 bleach solution, rinsed and fully dried.
 2. Rake up or move feeders away from piles of spilled seed and droppings.

@@ -4,10 +4,10 @@ h1: "How to stop birds hitting windows"
 card: "Stop birds hitting windows"
 description: "Why birds fly into windows, where to put feeders to prevent collisions, which window markers and screens work, and what to do for a stunned bird."
 imageAlt: "Illustration: a window with dot-pattern decals reflecting trees, with a chickadee at a nearby feeder"
-cluster: health
-updated: 2026-12-06
+cluster: houses
+updated: 2026-12-23
 answer: "Birds hit windows because glass reflects trees and sky or looks like an open path. In the US, collisions kill hundreds of millions of birds every year. To prevent them, place feeders either within 3 feet of a window or more than 30 feet away, and break up reflections with closely spaced markers on the outside of the glass: dot decals, tape or paint spaced no more than 2 inches apart, or exterior screens and netting."
-facts: Feeder distance=Under 3 feet or over 30 feet | Marker spacing=2 inches apart or less | Apply markers=Outside of the glass | Single hawk decals=Don't work well | Stunned bird=Quiet, dark box, 1 to 2 hours
+facts: Feeder distance=Under 3 feet or over 30 feet | Marker spacing=2 inches apart or less | Apply markers=Outside of the glass | Single hawk decals=Don't work well | Stunned bird=Dark, quiet box, then call a rehabilitator
 related: /feeders/window-feeders/, /start/where-to-put-a-bird-feeder/, /problems/hawks-at-bird-feeders/, /start/how-to-start-feeding-birds/
 sources: American Bird Conservancy: Glass Collisions|https://abcbirds.org/glass-collisions/; Cornell Lab of Ornithology: Why Birds Hit Windows|https://www.allaboutbirds.org/news/why-birds-hit-windows-and-how-you-can-help-prevent-it/; U.S. Fish and Wildlife Service: Threats to Birds|https://www.fws.gov/library/collections/threats-birds
 ---
@@ -48,17 +48,19 @@ What doesn't work well: a single hawk silhouette or a few scattered stickers. Bi
 
 ## What to do for a stunned bird
 
-1. Gently place it in a **small cardboard box** with air holes and a soft cloth.
-2. Keep it somewhere **quiet, dark and warm**, away from pets and kids.
+1. Put it in a **small cardboard box or paper bag** with air holes and a soft cloth.
+2. Keep it somewhere **dark, quiet and warm**, away from pets and kids.
 3. Don't give food or water.
-4. Check after **one to two hours**. Take the box outside and open it. If the bird flies off, great.
-5. If it can't fly or seems injured, contact a **licensed wildlife rehabilitator**.
+4. **Call a wildlife rehabilitator,** even if it perks up. Injuries from a window strike often don't show.
+5. If you can't reach anyone, wait about an hour. Then open the box outdoors near shrubs, away from windows, and let it leave by itself.
+
+Full steps, warning signs and who to call: [what to do with an injured bird](/problems/injured-bird-what-to-do/).
 
 ## Questions
 
 ### Why does a bird keep attacking my window?
 
-It's usually a male robin, cardinal or bluebird defending its territory from its reflection in spring. Cover the outside of that window for a few weeks.
+It's usually a male robin, cardinal or bluebird fighting its own reflection in spring. Cover the outside of that window. See [how to stop a bird attacking your window](/problems/bird-attacking-window/).
 
 ### Do window decals really work?
 

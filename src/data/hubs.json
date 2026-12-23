@@ -619,11 +619,19 @@
     "nav": "Problems",
     "name": "Problems & Pests",
     "group": "solve",
-    "title": "Bird Feeder Problems and Pests: Squirrels, Bully Birds and More",
+    "title": "Bird Feeder Problems Solved: Pests, Sick Birds and Mess",
     "h1": "Bird feeder problems, solved",
-    "intro": "Fixes for squirrels, bully birds, predators, pests, mess and empty feeders, starting with what works and skipping what doesn't.",
-    "description": "How to fix common bird feeder problems: squirrels, bully birds, hawks, raccoons, insects, mess, and feeders the birds ignore.",
+    "intro": "Fixes for squirrels, bully birds, pests and mess, plus what to do when a bird is hurt, sick, stuck indoors or pecking your house.",
+    "description": "How to fix bird feeder problems: squirrels, bully birds, pests, mess and neighbors, plus help with injured, sick or trapped birds and woodpeckers on the house.",
     "clusters": [
+      {
+        "id": "houses",
+        "name": "Birds and your house"
+      },
+      {
+        "id": "health",
+        "name": "Sick and injured birds"
+      },
       {
         "id": "squirrels",
         "name": "Squirrels"
@@ -638,26 +646,77 @@
       },
       {
         "id": "mammals",
-        "name": "Raccoons, bears and rodents"
+        "name": "Raccoons, bears, deer and rodents"
       },
       {
         "id": "insects",
         "name": "Insects"
       },
       {
-        "id": "health",
-        "name": "Health and hygiene"
-      },
-      {
         "id": "why",
         "name": "Why is this happening?"
+      },
+      {
+        "id": "mess",
+        "name": "Mess and neighbors"
       }
     ],
     "faqs": [
       {
         "q": "What is the most reliable way to stop squirrels?",
         "a": "Mount the feeder on a pole away from anything a squirrel can jump from, and put a wide baffle on the pole below it. Placement plus a baffle beats any single squirrel-proof feeder."
+      },
+      {
+        "q": "What should I do first if I find an injured bird?",
+        "a": "Put it in a small box or paper bag with air holes, somewhere dark, quiet and warm. Give no food or water, and call a wildlife rehabilitator."
+      },
+      {
+        "q": "Should I take my feeders down if I see a sick bird?",
+        "a": "Yes. Take down feeders and birdbaths for at least two weeks, clean them with 1 part bleach to 9 parts water, and rake up the ground underneath."
       }
+    ],
+    "helpTitle": "Need an answer right now?",
+    "help": [
+      [
+        "I found an injured bird",
+        "/problems/injured-bird-what-to-do/",
+        "What to do in the first hour"
+      ],
+      [
+        "A bird hit my window",
+        "/problems/injured-bird-what-to-do/#if-it-hit-a-window",
+        "Box, dark, quiet, then call"
+      ],
+      [
+        "A bird is stuck in my house",
+        "/problems/bird-trapped-in-house/",
+        "Get it out in six steps"
+      ],
+      [
+        "A bird looks sick",
+        "/problems/sick-birds-at-feeder/",
+        "Match the signs"
+      ],
+      [
+        "A woodpecker is pecking my house",
+        "/problems/woodpecker-pecking-house/",
+        "Stop it today"
+      ],
+      [
+        "A bird keeps attacking my window",
+        "/problems/bird-attacking-window/",
+        "It's fighting its reflection"
+      ],
+      [
+        "Something empties the feeder at night",
+        "/problems/deer-at-bird-feeders/",
+        "Deer, or one of these others"
+      ],
+      [
+        "A neighbor complained",
+        "/problems/bird-feeders-neighbors-and-rules/",
+        "What to say and what to fix"
+      ]
     ]
   },
   {

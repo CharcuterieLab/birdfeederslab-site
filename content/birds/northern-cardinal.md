@@ -64,6 +64,8 @@ Cardinals don't migrate. They live year-round across the eastern and central Uni
 
 ## Cardinals and windows
 
+For a quick fix, see [bird attacking your window or car mirror](/problems/bird-attacking-window/).
+
 In spring, male cardinals sometimes attack their own reflection in windows or car mirrors, defending territory against a "rival." It's harmless but persistent; covering the outside of the glass for a few weeks usually stops it.
 
 ## Where to see it by state and province

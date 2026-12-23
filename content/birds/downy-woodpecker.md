@@ -57,6 +57,8 @@ In the wild they eat insects, larvae and insect eggs, including larvae inside pl
 
 ## How to attract downy woodpeckers
 
+Is one pecking the siding instead? See [how to stop a woodpecker pecking your house](/problems/woodpecker-pecking-house/).
+
 1. **Hang suet near trees.** Downies move along trunks and branches; a feeder on their route is found fast.
 2. **Keep it going in winter**, when insects are scarce. See [winter bird feeding](/seasons/winter-bird-feeding/).
 3. **Leave dead limbs** and snags where they're safe; downies forage and excavate nest cavities in dead wood.

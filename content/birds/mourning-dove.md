@@ -47,6 +47,8 @@ Doves gulp seed rapidly and store it in a pouch in the throat called the **crop*
 
 ## How to feed doves
 
+Chunky gray birds taking over? Those are [pigeons](/problems/pigeons-at-bird-feeders/).
+
 1. **Scatter seed on the ground** near shrubs or use a **low platform**.
 2. Use wide **platform** or **[hopper](/feeders/hopper-feeders/)** feeders with big ledges if you feed higher up.
 3. Keep ground-feeding areas clean, and don't put out more than birds eat in a day or two.

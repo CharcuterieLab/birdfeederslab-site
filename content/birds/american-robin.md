@@ -56,6 +56,8 @@ The best robin food is a yard full of fruiting native shrubs and trees: winterbe
 
 ## Nesting
 
+A robin that keeps hitting the same window is fighting its reflection. See [how to stop it](/problems/bird-attacking-window/).
+
 Robins build mud-lined cup nests on branches, ledges and porch lights, and often raise two or three broods a year. They don't use enclosed nest boxes but will use a nesting shelf.
 
 See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting shelf sizes.

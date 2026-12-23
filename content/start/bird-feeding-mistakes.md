@@ -15,6 +15,8 @@ Nearly everyone who feeds birds has made most of these. None of them is hard to 
 
 ## 1. Not cleaning the feeder
 
+Seen a sick bird? [Match the signs here](/problems/sick-birds-at-feeder/).
+
 **Why it matters:** wet seed grows mold, and droppings pass disease from bird to bird.
 
 **The fix:** clean seed and suet feeders at least **every two weeks**, and more often in wet weather. Use the [10-minute bleach soak](/start/how-to-clean-a-bird-feeder/), rinse and let everything dry.

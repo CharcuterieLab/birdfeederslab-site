@@ -36,6 +36,8 @@ Our research-based picks for feeding this bird. See every option in [the best bi
 
 ## Sap wells
 
+Is one working on your tree? See [rows of small holes in your tree](/problems/sapsucker-holes-in-trees/).
+
 Sapsuckers drill **rows of small, shallow holes** in the bark of trees such as birch, maple, hickory, apple and hemlock. They lap up the sugary sap with a brush-tipped tongue and eat insects drawn to it. Hummingbirds, warblers and other birds also feed at sapsucker wells.
 
 ### Do sapsuckers damage trees?

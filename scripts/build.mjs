@@ -531,6 +531,7 @@ function renderHub(hub) {
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
   ${hubImg ? `<figure class="hub-img"><img src="${hubImg}"${imgAttrs(hubImg)} alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
+  ${!hub.path && hub.help ? `<div class="start-help hub-help"><h2>${esc(hub.helpTitle || 'Find your situation')}</h2><div class="help-grid">${hub.help.map(([t, u, d]) => `<a href="${u}"><strong>${esc(t)}</strong><span>${esc(d)}</span></a>`).join('')}</div></div>` : ''}
   ${hub.path ? '</section>' + pathHub(hub) : `<div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
     ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}

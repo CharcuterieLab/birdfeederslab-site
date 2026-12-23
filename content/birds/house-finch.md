@@ -51,6 +51,8 @@ Almost all of them: [tube feeders](/feeders/tube-feeders/), [hoppers](/feeders/h
 
 ## House finch eye disease
 
+Full guide: [signs of house finch eye disease and what to do](/problems/house-finch-eye-disease/). Warty lumps instead? See [avian pox](/problems/avian-pox/).
+
 House finches are especially prone to **mycoplasmal conjunctivitis**, which causes red, swollen, crusty eyes and spreads at crowded feeders. If you see a finch with crusty eyes:
 
 1. **Clean all feeders** with a 1-to-9 bleach solution; see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
