@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - A **[heated birdbath](/best/heated-birdbaths/)** brings more birds than almost any food in a frozen New York winter.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has New York's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has New York's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the New York Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,bluebird)
+[Open the New York Seed Finder](/seed-finder/?state=new-york)
 ::endbox
 
 ## Where you live in New York matters

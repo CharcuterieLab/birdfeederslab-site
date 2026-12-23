@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - **[Sunflower hearts](/foods/sunflower-hearts/)** in spring if you feed at all in bear country. The Game Commission suggests hull-less seed and bringing feeders in every night.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Pennsylvania's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Pennsylvania's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Pennsylvania Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,redbellied,cardinal,bluejay,goldfinch,junco)
+[Open the Pennsylvania Seed Finder](/seed-finder/?state=pennsylvania)
 ::endbox
 
 ## Where you live in Pennsylvania matters

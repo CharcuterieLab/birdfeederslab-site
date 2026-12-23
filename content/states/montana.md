@@ -130,9 +130,9 @@ Feed in winter, after bears have denned.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the cold.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Montana's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Montana's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Montana Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco,grosbeak)
+[Open the Montana Seed Finder](/seed-finder/?state=montana)
 ::endbox
 
 ## Where you live in Montana matters

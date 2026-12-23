@@ -121,9 +121,9 @@ How many of the 24 birds on this page eat each food:
 - **Water.** A shallow birdbath in the shade is the best bird magnet in the desert.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Arizona's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Arizona's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Arizona Seed Finder](/seed-finder/?birds=housefinch,goldfinch,dove,junco,cardinal)
+[Open the Arizona Seed Finder](/seed-finder/?state=arizona)
 ::endbox
 
 ## Where you live in Arizona matters

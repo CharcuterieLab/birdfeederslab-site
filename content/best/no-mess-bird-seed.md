@@ -16,7 +16,7 @@ Regular seed leaves a carpet of hulls under the feeder, kills the grass and spro
 
 ## Quick picks
 
-::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=Best overall; asin=TBD; for=Finely cut, shell-free kernels and nuts small birds can eat; no filler
+::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=Best overall; asin=B00AHLW8WU; for=Finely cut, shell-free kernels and nuts small birds can eat; no filler
 ::pick name=Lyric Delite High Protein No Waste Mix; badge=Best high-protein; asin=TBD; for=Sunflower kernels, peanuts, pistachios, pecans and pumpkin seeds
 ::pick name=Kaytee Waste Free Blend; badge=Best value; asin=TBD; for=Hulled seed blend that's fully edible and won't sprout
 ::pick name=Wagner's Gourmet Waste Free Wild Bird Food; badge=Runner-up; asin=TBD; for=High-protein, high-fat shell-free blend

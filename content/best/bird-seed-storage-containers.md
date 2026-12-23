@@ -16,7 +16,7 @@ Seed left in its bag draws mice, rats, squirrels and moths, and it soaks up mois
 
 ## Quick picks
 
-::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Best overall; asin=TBD; for=Chew-proof steel with a clamp-down locking lid
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Best overall; asin=B08463DGFM; for=Chew-proof steel with a clamp-down locking lid
 ::pick name=Birds Choice Galvanized Steel Seed Can (10 gal); badge=Best large; asin=TBD; for=Holds about 50 lb of seed; watertight, wind-resistant lid
 ::pick name=Gamma2 Vittles Vault Outback (35 lb); badge=Best airtight; asin=TBD; for=Screw-on gasket lid keeps seed fresh indoors
 

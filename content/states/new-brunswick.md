@@ -122,9 +122,9 @@ How many of the 21 birds on this page eat each food:
 - **[Peanuts](/foods/peanuts/)** for chickadees, nuthatches and jays.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has New Brunswick's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has New Brunswick's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the New Brunswick Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,purplefinch,junco)
+[Open the New Brunswick Seed Finder](/seed-finder/?state=new-brunswick)
 ::endbox
 
 ## Where you live in New Brunswick matters

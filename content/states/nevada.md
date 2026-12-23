@@ -124,9 +124,9 @@ How many of the 24 birds on this page eat each food:
 - **Water.** In the desert, a shaded birdbath is the best bird magnet you can offer.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Nevada's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Nevada's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Nevada Seed Finder](/seed-finder/?birds=housefinch,goldfinch,dove,junco,chickadee,siskin)
+[Open the Nevada Seed Finder](/seed-finder/?state=nevada)
 ::endbox
 
 ## Where you live in Nevada matters

@@ -17,7 +17,7 @@ Peanuts are one of the highest-energy foods you can offer. The first choice is *
 ## Quick picks
 
 ::pick name=Brome Squirrel Buster Peanut; badge=Best for shelled peanuts; asin=TBD; for=Mesh tube with a big tail prop; closes on squirrels
-::pick name=Brome Squirrel Buster Nut; badge=Best for peanuts in the shell; asin=TBD; for=Squirrel-proof in-shell peanut feeder for jays
+::pick name=Brome Squirrel Buster Nut; badge=Best for peanuts in the shell; asin=B08H5WK3QM; for=Squirrel-proof in-shell peanut feeder for jays
 ::pick name=Songbird Essentials Whole Peanut Wreath; badge=Best budget; asin=TBD; for=Spiral wire wreath that jays pull whole peanuts from
 
 ## Brome Squirrel Buster Peanut: best for shelled peanuts

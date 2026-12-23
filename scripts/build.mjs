@@ -13,31 +13,22 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 // Seed Finder: render its first screen at build time so the page doesn't jump when the script runs.
 // Runs public/assets/seed-finder.js against a tiny fake DOM; the live script then re-renders the same markup.
-let seedFinderHtml = null;
 function prerenderSeedFinder(embed) {
-  if (seedFinderHtml === null) {
-    try {
-      const code = fs.readFileSync(path.join(ROOT, 'public/assets/seed-finder.js'), 'utf8');
-      const node = () => ({ innerHTML: '', textContent: '', hidden: false, dataset: {}, setAttribute() {}, addEventListener() {}, scrollIntoView() {} });
-      const out = node(), jump = node();
-      const root = { ...node(), querySelector: (q) => (q === '[data-out]' ? out : q === '.sf-jump' ? jump : null), querySelectorAll: () => [], contains: () => false };
-      const sandbox = {
-        document: { getElementById: (id) => (id === 'seed-finder' ? root : null), createElement: () => node() },
-        window: { innerWidth: 1200, addEventListener() {} },
-        location: { search: '', pathname: '/seed-finder/', href: '' },
-        history: { replaceState() {} }, navigator: {}, URLSearchParams,
-      };
-      vm.runInNewContext(code, sandbox, { filename: 'seed-finder.js' });
-      seedFinderHtml = root.innerHTML
-        .replace('<div data-out></div>', `<div data-out>${out.innerHTML}</div>`);
-      if (!seedFinderHtml.includes('sf-grid')) throw new Error('unexpected markup');
-    } catch (e) {
-      console.warn('Seed Finder prerender skipped:', e.message);
-      seedFinderHtml = '';
-    }
+  const js = fs.readFileSync(path.join(ROOT, 'public/assets/seed-finder.js'), 'utf8');
+  const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/seed-finder.json'), 'utf8'));
+  data.products = {};
+  for (const [k, p] of Object.entries(JSON.parse(fs.readFileSync(path.join(ROOT, 'src/data/seed-finder-products.json'), 'utf8')))) {
+    if (k.startsWith('_')) continue;
+    if (!fs.readFileSync(path.join(ROOT, 'content', p.best.replace(/^\/|\/$/g, '') + '.md'), 'utf8').includes(`name=${p.name};`)) throw new Error(`Seed Finder product not on ${p.best}: ${p.name}`);
+    data.products[k] = { n: p.name, u: amazonUrl(ASIN_BY_NAME.get(p.name)), best: p.best };
   }
-  if (!seedFinderHtml) return embed;
-  return embed.replace(/(<div id="seed-finder" class="seed-finder">)/, `$1${seedFinderHtml}`);
+  const json = JSON.stringify(data).replace(/</g, '\\u003c');
+  // First screen as plain HTML, so nothing jumps when the script starts.
+  const root = { innerHTML: '' };
+  vm.runInNewContext(js, { document: { getElementById: (id) => (id === 'seed-finder' ? root : { textContent: json }) }, location: { search: '' }, URLSearchParams }, { filename: 'seed-finder.js' });
+  if (!root.innerHTML.includes('sf-grid')) throw new Error('Seed Finder prerender failed');
+  return embed.replace(/(<div id="seed-finder" class="seed-finder">)/, () => `<div id="seed-finder" class="seed-finder">${root.innerHTML}`)
+    .replace('<script src="/assets/seed-finder.js"', () => `<script type="application/json" id="sf-data">${json}</script>\n<script src="/assets/seed-finder.js?v=${ASSET_V('seed-finder.js')}"`);
 }
 const DIST = path.join(ROOT, 'dist');
 const ASSET_V = (f) => crypto.createHash('md5').update(fs.readFileSync(path.join(ROOT, 'public/assets', f))).digest('hex').slice(0, 8);
@@ -559,7 +550,7 @@ function renderHome() {
       <a href="/seed-finder/?birds=goldfinch,siskin">Goldfinches</a>
       <a href="/seed-finder/?birds=downy,redbellied">Woodpeckers</a>
       <a href="/seed-finder/?birds=bluebird,wren">Bluebirds</a>
-      <a href="/seed-finder/?birds=chickadee,titmouse,nuthatch">Chickadees</a>
+      <a href="/seed-finder/?birds=rthu">Hummingbirds</a>
       <a href="/seed-finder/?birds=dove,junco,songsparrow,wtsp">Ground birds</a>
     </div>
   </div>

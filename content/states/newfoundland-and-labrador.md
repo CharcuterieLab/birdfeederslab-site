@@ -118,9 +118,9 @@ How many of the 19 birds on this page eat each food:
 - **[White millet](/foods/white-proso-millet/)** on a tray for juncos.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Newfoundland and Labrador's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Newfoundland and Labrador's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Newfoundland and Labrador Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,goldfinch,purplefinch,siskin,junco)
+[Open the Newfoundland and Labrador Seed Finder](/seed-finder/?state=newfoundland-and-labrador)
 ::endbox
 
 ## Where you live in Newfoundland and Labrador matters

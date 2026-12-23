@@ -126,9 +126,9 @@ How many of the 25 birds on this page eat each food:
 - **Water.** In Utah's dry climate a birdbath brings in as many birds as seed.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Utah's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Utah's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Utah Seed Finder](/seed-finder/?birds=housefinch,goldfinch,siskin,chickadee,junco,dove,downy)
+[Open the Utah Seed Finder](/seed-finder/?state=utah)
 ::endbox
 
 ## Where you live in Utah matters

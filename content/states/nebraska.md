@@ -122,9 +122,9 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 - **Water.** Nebraska Game and Parks calls a birdbath or other water source one of the best ways to attract birds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Nebraska's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Nebraska's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Nebraska Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,bluejay,goldfinch,junco,treesparrow,siskin)
+[Open the Nebraska Seed Finder](/seed-finder/?state=nebraska)
 ::endbox
 
 ## Where you live in Nebraska matters

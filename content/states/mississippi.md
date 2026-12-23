@@ -123,9 +123,9 @@ How many of the 23 birds on this page eat each food:
 - **Sugar water through winter** on the coast for wintering hummingbirds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Mississippi's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Mississippi's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Mississippi Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,nuthatch,redbellied,goldfinch)
+[Open the Mississippi Seed Finder](/seed-finder/?state=mississippi)
 ::endbox
 
 ## Where you live in Mississippi matters

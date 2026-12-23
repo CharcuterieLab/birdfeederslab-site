@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - **Sugar water** all year west of the Cascades; keep it from freezing in cold snaps.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Oregon's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Oregon's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Oregon Seed Finder](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,songsparrow,downy)
+[Open the Oregon Seed Finder](/seed-finder/?state=oregon)
 ::endbox
 
 ## Where you live in Oregon matters

@@ -123,9 +123,9 @@ How many of the 24 birds on this page eat each food:
 - **Shelter from the wind.** Local experts say wind is one thing birds don't like, so place feeders near evergreens or a windbreak.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has South Dakota's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has South Dakota's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the South Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,treesparrow)
+[Open the South Dakota Seed Finder](/seed-finder/?state=south-dakota)
 ::endbox
 
 ## Where you live in South Dakota matters

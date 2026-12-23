@@ -123,9 +123,9 @@ How many of the 23 birds on this page eat each food:
 - **Native plants and water** from April to November, when DWR advises against feeders in bear country.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Virginia's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Virginia's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Virginia Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+[Open the Virginia Seed Finder](/seed-finder/?state=virginia)
 ::endbox
 
 ## Where you live in Virginia matters

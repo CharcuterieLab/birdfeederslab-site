@@ -123,9 +123,9 @@ How many of the 23 birds on this page eat each food:
 - **Sugar water all winter** in south Louisiana for wintering hummingbirds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Louisiana's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Louisiana's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Louisiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,bluejay,dove,redbellied,goldfinch)
+[Open the Louisiana Seed Finder](/seed-finder/?state=louisiana)
 ::endbox
 
 ## Where you live in Louisiana matters

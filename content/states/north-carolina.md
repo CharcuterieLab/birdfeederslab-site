@@ -124,9 +124,9 @@ How many of the 24 birds on this page eat each food:
 - **Native plants.** NC Wildlife encourages native plants as a natural alternative to feeders, especially where bears are a problem.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has North Carolina's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has North Carolina's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the North Carolina Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+[Open the North Carolina Seed Finder](/seed-finder/?state=north-carolina)
 ::endbox
 
 ## Where you live in North Carolina matters

@@ -124,9 +124,9 @@ Purdue Extension's advice: if you can only pick one food to start, offer black o
 - **[Peanuts](/foods/peanuts/)** for jays, titmice and woodpeckers.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Indiana's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Indiana's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Indiana Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+[Open the Indiana Seed Finder](/seed-finder/?state=indiana)
 ::endbox
 
 ## Where you live in Indiana matters

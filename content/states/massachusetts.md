@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - **Native plants and water** from spring to fall. MassWildlife points out that bird feeders also draw turkeys and coyotes.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Massachusetts's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Massachusetts's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Massachusetts Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp)
+[Open the Massachusetts Seed Finder](/seed-finder/?state=massachusetts)
 ::endbox
 
 ## Where you live in Massachusetts matters

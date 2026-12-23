@@ -16,9 +16,9 @@ Platform feeders, also called tray feeders, are open trays that almost every see
 
 ## Quick picks
 
-::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=TBD; for=Recycled-plastic tray with a draining metal screen floor, hung from steel cables
-::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Best for ground feeding; asin=TBD; for=Fold-down legs let it sit on the ground for doves and juncos, or hang it
-::pick name=Birds Choice Hanging Tray Feeder (10 x 10 in); badge=Best small tray; asin=TBD; for=Compact recycled-plastic hanging tray for small yards and decks
+::pick name=Woodlink Going Green Platform Feeder; badge=Best overall; asin=B002W8PVWK; for=Recycled-plastic tray with a draining metal screen floor, hung from steel cables
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Best for ground feeding; asin=B00GRT85BO; for=Fold-down legs let it sit on the ground for doves and juncos, or hang it
+::pick name=Birds Choice Hanging Tray Feeder (10 x 10 in); badge=Best small tray; asin=B001QEYJRY; for=Compact recycled-plastic hanging tray for small yards and decks
 
 ## Woodlink Going Green Platform Feeder: best overall
 

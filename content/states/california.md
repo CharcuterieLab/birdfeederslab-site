@@ -120,9 +120,9 @@ How many of the 20 birds on this page eat each food:
 - **Sugar water** all year for [Anna's hummingbirds](/birds/annas-hummingbird/). Change it every few days in warm weather.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has California's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has California's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the California Seed Finder](/seed-finder/?birds=housefinch,goldfinch,junco,dove,chickadee,nuthatch,downy)
+[Open the California Seed Finder](/seed-finder/?state=california)
 ::endbox
 
 ## Where you live in California matters

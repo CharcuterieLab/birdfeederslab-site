@@ -121,9 +121,9 @@ How many of the 22 birds on this page eat each food:
 - **Water.** The Iowa DNR's avian ecologist says adding different feeder types and a birdbath increases the number and variety of birds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Iowa's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Iowa's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Iowa Seed Finder](/seed-finder/?birds=goldfinch,cardinal,chickadee,nuthatch,downy,redbellied,bluejay,junco,treesparrow)
+[Open the Iowa Seed Finder](/seed-finder/?state=iowa)
 ::endbox
 
 ## Where you live in Iowa matters

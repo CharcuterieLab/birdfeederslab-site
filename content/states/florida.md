@@ -118,9 +118,9 @@ How many of the 19 birds on this page eat each food:
 - **[Hulled seed](/foods/sunflower-hearts/)** if you live in bear country. University of Florida Extension advises shelled seed because spilled shells attract bears.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Florida's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Florida's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Florida Seed Finder](/seed-finder/?birds=cardinal,bluejay,wren,titmouse,chickadee,redbellied,dove,goldfinch)
+[Open the Florida Seed Finder](/seed-finder/?state=florida)
 ::endbox
 
 ## Where you live in Florida matters

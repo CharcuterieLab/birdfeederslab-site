@@ -123,9 +123,9 @@ NDSU Extension's advice: make a commitment to feed all winter, or don't feed at 
 - **Water.** A thermostat-controlled heater keeps a birdbath open all winter.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has North Dakota's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has North Dakota's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the North Dakota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,housefinch,goldfinch,junco,siskin)
+[Open the North Dakota Seed Finder](/seed-finder/?state=north-dakota)
 ::endbox
 
 ## Where you live in North Dakota matters

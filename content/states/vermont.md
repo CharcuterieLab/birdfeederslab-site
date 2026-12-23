@@ -124,9 +124,9 @@ Feed from December to mid-March.
 - **[White millet](/foods/white-proso-millet/)** on a raised tray for juncos.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Vermont's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Vermont's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Vermont Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,bluejay,goldfinch,junco,siskin)
+[Open the Vermont Seed Finder](/seed-finder/?state=vermont)
 ::endbox
 
 ## Where you live in Vermont matters

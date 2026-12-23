@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - **Water.** In New Mexico's dry climate, a birdbath draws as many birds as seed.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has New Mexico's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has New Mexico's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the New Mexico Seed Finder](/seed-finder/?birds=housefinch,goldfinch,junco,dove,siskin,chickadee)
+[Open the New Mexico Seed Finder](/seed-finder/?state=new-mexico)
 ::endbox
 
 ## Where you live in New Mexico matters

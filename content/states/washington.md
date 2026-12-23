@@ -121,9 +121,9 @@ How many of the 21 birds on this page eat each food:
 - **Sugar water** all year west of the Cascades for [Anna's hummingbirds](/birds/annas-hummingbird/); keep it from freezing in cold snaps.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Washington's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Washington's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Washington Seed Finder](/seed-finder/?birds=chickadee,nuthatch,junco,housefinch,goldfinch,siskin,downy,songsparrow)
+[Open the Washington Seed Finder](/seed-finder/?state=washington)
 ::endbox
 
 ## Where you live in Washington matters

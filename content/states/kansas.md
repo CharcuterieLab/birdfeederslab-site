@@ -124,9 +124,9 @@ Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk wo
 - **Water.** K-State Extension notes that food is the resource birds lack most in winter, but water in a drought-prone state brings them in too.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Kansas's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Kansas's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Kansas Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+[Open the Kansas Seed Finder](/seed-finder/?state=kansas)
 ::endbox
 
 ## Where you live in Kansas matters

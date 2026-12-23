@@ -19,7 +19,7 @@ Cardinals are big, heavy-bodied birds that like to face forward while they eat. 
 ::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Cardinal ring perch, closes on squirrels, holds 5.1 lb
 ::pick name=Woodlink Absolute II; badge=Best hopper; asin=TBD; for=Big hopper with long perches and weight-set squirrel protection
 ::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Best value hopper; asin=TBD; for=Classic hopper with a weight-activated perch bar
-::pick name=Woodlink Going Green Platform Feeder; badge=Best tray; asin=TBD; for=Open tray cardinals land on easily; screen floor drains
+::pick name=Woodlink Going Green Platform Feeder; badge=Best tray; asin=B002W8PVWK; for=Open tray cardinals land on easily; screen floor drains
 ::pick name=Wagner's Safflower Seed; badge=Best seed; asin=TBD; for=Cardinals love it; squirrels and grackles mostly skip it
 
 ## Brome Squirrel Buster Plus: best overall

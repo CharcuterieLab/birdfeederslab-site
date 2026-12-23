@@ -125,9 +125,9 @@ Feed from about December 1 through March.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has New Hampshire's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has New Hampshire's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the New Hampshire Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,bluejay,goldfinch,purplefinch,junco)
+[Open the New Hampshire Seed Finder](/seed-finder/?state=new-hampshire)
 ::endbox
 
 ## Where you live in New Hampshire matters

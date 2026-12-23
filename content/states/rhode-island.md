@@ -122,9 +122,9 @@ How many of the 21 birds on this page eat each food:
 - **Store bird seed indoors,** in a building, as DEM advises.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Rhode Island's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Rhode Island's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Rhode Island Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wren)
+[Open the Rhode Island Seed Finder](/seed-finder/?state=rhode-island)
 ::endbox
 
 ## Where you live in Rhode Island matters

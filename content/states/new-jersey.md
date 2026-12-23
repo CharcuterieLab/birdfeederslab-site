@@ -125,9 +125,9 @@ How many of the 24 birds on this page eat each food:
 - **A spill tray.** NJ Fish & Wildlife asks people to clean up spilled seed and shells daily.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has New Jersey's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has New Jersey's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the New Jersey Seed Finder](/seed-finder/?birds=goldfinch,cardinal,chickadee,titmouse,nuthatch,downy,bluejay,junco,wtsp)
+[Open the New Jersey Seed Finder](/seed-finder/?state=new-jersey)
 ::endbox
 
 ## Where you live in New Jersey matters

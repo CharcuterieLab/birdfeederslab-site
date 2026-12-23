@@ -120,9 +120,9 @@ How many of the 19 birds on this page eat each food:
 - **A windbreak** near feeders and a [heated birdbath](/best/heated-birdbaths/).
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Saskatchewan's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Saskatchewan's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Saskatchewan Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,grosbeak)
+[Open the Saskatchewan Seed Finder](/seed-finder/?state=saskatchewan)
 ::endbox
 
 ## Where you live in Saskatchewan matters

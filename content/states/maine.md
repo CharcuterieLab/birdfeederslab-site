@@ -126,9 +126,9 @@ Feed from November 1 to April 1.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Maine's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Maine's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Maine Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,siskin,grosbeak)
+[Open the Maine Seed Finder](/seed-finder/?state=maine)
 ::endbox
 
 ## Where you live in Maine matters

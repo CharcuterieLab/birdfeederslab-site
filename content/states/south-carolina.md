@@ -121,9 +121,9 @@ How many of the 22 birds on this page eat each food:
 - **[Safflower](/foods/safflower/)** if grackles, starlings or squirrels take over.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has South Carolina's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has South Carolina's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the South Carolina Seed Finder](/seed-finder/?birds=wren,cardinal,chickadee,titmouse,nuthatch,redbellied,bluejay,goldfinch,bluebird)
+[Open the South Carolina Seed Finder](/seed-finder/?state=south-carolina)
 ::endbox
 
 ## Where you live in South Carolina matters

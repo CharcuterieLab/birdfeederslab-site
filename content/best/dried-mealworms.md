@@ -16,7 +16,7 @@ Dried mealworms bring in birds that ignore seed: bluebirds, wrens, robins and ot
 
 ## Quick picks
 
-::pick name=Kaytee Dried Mealworms; badge=Best overall; asin=TBD; for=100% oven-dried mealworms, no preservatives; 3.5 to 32 oz bags
+::pick name=Kaytee Dried Mealworms; badge=Best overall; asin=B004X77L2Q; for=100% oven-dried mealworms, no preservatives; 3.5 to 32 oz bags
 ::pick name=Happy Hen Treats Mealworm Frenzy; badge=Cleanest whole worms; asin=TBD; for=Whole worms with less dust and fewer broken pieces
 ::pick name=C&S Mealworm Delight No Melt Suet Dough (12 pack); badge=Best in suet; asin=TBD; for=No-melt suet dough with mealworms for woodpeckers, wrens and bluebirds
 

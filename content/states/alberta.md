@@ -125,9 +125,9 @@ How many of the 23 birds on this page eat each food:
 - **Fruit-bearing trees** for waxwings and grosbeaks (pick fruit before late summer in bear country).
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Alberta's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Alberta's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Alberta Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco,grosbeak)
+[Open the Alberta Seed Finder](/seed-finder/?state=alberta)
 ::endbox
 
 ## Where you live in Alberta matters

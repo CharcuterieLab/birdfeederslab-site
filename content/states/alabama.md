@@ -123,9 +123,9 @@ How many of the 23 birds on this page eat each food:
 - **Sugar water through winter** on the Gulf Coast for wintering hummingbirds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Alabama's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Alabama's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Alabama Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,redbellied,bluejay,goldfinch,bluebird)
+[Open the Alabama Seed Finder](/seed-finder/?state=alabama)
 ::endbox
 
 ## Where you live in Alabama matters

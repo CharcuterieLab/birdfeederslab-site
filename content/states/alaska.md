@@ -117,9 +117,9 @@ Feed from about late November to the end of March, only when bears are denned.
 - **Store seed indoors** in sealed containers, out of bears' reach.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Alaska's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Alaska's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Alaska Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,siskin,junco)
+[Open the Alaska Seed Finder](/seed-finder/?state=alaska)
 ::endbox
 
 ## Where you live in Alaska matters

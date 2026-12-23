@@ -125,9 +125,9 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 - **Skip the fillers.** The DNR advises against milo, wheat and cracked corn as filler because songbirds don't prefer them and they can attract [house sparrows](/birds/house-sparrow/).
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Ohio's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Ohio's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Ohio Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+[Open the Ohio Seed Finder](/seed-finder/?state=ohio)
 ::endbox
 
 ## Where you live in Ohio matters

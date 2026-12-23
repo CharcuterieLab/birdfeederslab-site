@@ -127,9 +127,9 @@ How many of the 25 birds on this page eat each food:
 - **Clean feeders often.** The BC SPCA treats many songbirds with infections linked to dirty feeders.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has British Columbia's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has British Columbia's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the British Columbia Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,siskin,junco)
+[Open the British Columbia Seed Finder](/seed-finder/?state=british-columbia)
 ::endbox
 
 ## Where you live in British Columbia matters

@@ -123,9 +123,9 @@ How many of the 21 birds on this page eat each food:
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Quebec's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Quebec's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Quebec Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,goldfinch,cardinal,junco,grosbeak)
+[Open the Quebec Seed Finder](/seed-finder/?state=quebec)
 ::endbox
 
 ## Where you live in Quebec matters

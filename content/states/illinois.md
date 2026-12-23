@@ -123,9 +123,9 @@ How many of the 25 birds on this page eat each food:
 - **Skip milo.** Illinois Extension notes that Illinois birds usually leave milo behind, so avoid mixes with a lot of it.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Illinois's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Illinois's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Illinois Seed Finder](/seed-finder/?birds=cardinal,chickadee,nuthatch,downy,redbellied,bluejay,goldfinch,junco,treesparrow)
+[Open the Illinois Seed Finder](/seed-finder/?state=illinois)
 ::endbox
 
 ## Where you live in Illinois matters

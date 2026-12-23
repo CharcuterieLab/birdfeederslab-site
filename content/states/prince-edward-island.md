@@ -118,9 +118,9 @@ How many of the 20 birds on this page eat each food:
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos and sparrows.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Prince Edward Island's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Prince Edward Island's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Prince Edward Island Seed Finder](/seed-finder/?birds=bluejay,chickadee,nuthatch,downy,goldfinch,junco)
+[Open the Prince Edward Island Seed Finder](/seed-finder/?state=prince-edward-island)
 ::endbox
 
 ## Where you live in Prince Edward Island matters

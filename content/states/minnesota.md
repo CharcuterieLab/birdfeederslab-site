@@ -124,9 +124,9 @@ How many of the 23 birds on this page eat each food:
 - **A [heated birdbath](/best/heated-birdbaths/)**: open water is scarce all winter.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Minnesota's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Minnesota's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Minnesota Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,bluejay,cardinal,goldfinch,junco,siskin,treesparrow)
+[Open the Minnesota Seed Finder](/seed-finder/?state=minnesota)
 ::endbox
 
 ## Where you live in Minnesota matters

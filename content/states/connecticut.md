@@ -125,9 +125,9 @@ Connecticut feeding is a winter activity, roughly December to mid-March.
 - **Store seed in a closed garage,** not a screened porch or shed a bear could break into.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Connecticut's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Connecticut's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Connecticut Seed Finder](/seed-finder/?birds=chickadee,titmouse,nuthatch,downy,cardinal,bluejay,goldfinch,junco,wtsp)
+[Open the Connecticut Seed Finder](/seed-finder/?state=connecticut)
 ::endbox
 
 ## Where you live in Connecticut matters

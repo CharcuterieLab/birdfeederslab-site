@@ -128,9 +128,9 @@ Feed from November to March, when bears are hibernating.
 - **A birdbath** in summer instead of feeders. Fish and Game calls it an effective way to attract birds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Idaho's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Idaho's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Idaho Seed Finder](/seed-finder/?birds=chickadee,housefinch,goldfinch,siskin,junco,nuthatch,downy)
+[Open the Idaho Seed Finder](/seed-finder/?state=idaho)
 ::endbox
 
 ## Where you live in Idaho matters

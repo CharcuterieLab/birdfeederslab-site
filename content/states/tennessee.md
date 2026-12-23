@@ -124,9 +124,9 @@ How many of the 23 birds on this page eat each food:
 - **[Mealworms](/foods/mealworms/)** for bluebirds, wrens and mockingbirds.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Tennessee's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Tennessee's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Tennessee Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,bluebird)
+[Open the Tennessee Seed Finder](/seed-finder/?state=tennessee)
 ::endbox
 
 ## Where you live in Tennessee matters

@@ -128,9 +128,9 @@ Feed mainly in winter.
 - **A catch pan** under every feeder to keep spilled seed off the ground.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Wyoming's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Wyoming's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Wyoming Seed Finder](/seed-finder/?birds=chickadee,nuthatch,downy,housefinch,goldfinch,siskin,junco)
+[Open the Wyoming Seed Finder](/seed-finder/?state=wyoming)
 ::endbox
 
 ## Where you live in Wyoming matters

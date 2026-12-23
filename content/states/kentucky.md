@@ -123,9 +123,9 @@ How many of the 22 birds on this page eat each food:
 - **[Mealworms](/foods/mealworms/)** for bluebirds and Carolina wrens.
 
 ::box cta
-**Plan your feeders in one minute.** The Seed Finder already has Kentucky's common feeder birds picked and shows the fewest foods that bring them all.
+**Plan your feeders in one minute.** The Seed Finder already has Kentucky's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
 
-[Open the Kentucky Seed Finder](/seed-finder/?birds=cardinal,chickadee,titmouse,wren,nuthatch,downy,redbellied,bluejay,goldfinch,junco)
+[Open the Kentucky Seed Finder](/seed-finder/?state=kentucky)
 ::endbox
 
 ## Where you live in Kentucky matters
