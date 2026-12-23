@@ -5,7 +5,7 @@ card: "Peanuts for birds"
 description: "Which birds eat peanuts, in-shell vs shelled vs peanut hearts, the best peanut feeders, and how to avoid moldy peanuts and aflatoxin."
 imageAlt: "Illustration: a blue jay and a titmouse at a peanut wreath feeder"
 cluster: seeds
-updated: 2026-12-13
+updated: 2026-12-23
 answer: "Peanuts are a top food for blue jays, titmice, chickadees, nuthatches and woodpeckers. Offer in-shell peanuts on a tray or wreath for jays, and shelled peanuts in a mesh feeder for smaller birds. Always use raw or plain roasted peanuts, never salted or coated, and keep them dry: peanuts can carry aflatoxin, a mold toxin, so put out small amounts and throw out anything moldy. Skip peanut hearts, which mostly draw starlings."
 facts: Top for=Blue jays, titmice, chickadees, nuthatches | In-shell=Jays, on trays and wreaths | Shelled=Small birds, in mesh feeders | Avoid=Salted, coated, moldy, peanut hearts | Cost=$$ to $$$ per pound
 related: /birds/blue-jay/, /birds/tufted-titmouse/, /foods/bird-seed-chart/, /foods/peanut-butter-for-birds/
@@ -21,6 +21,8 @@ Peanuts bring in some of the most entertaining feeder birds: jays grabbing three
 | **In-shell** | Blue jays, crows, woodpeckers | Tray, deck rail, wreath or window feeder |
 | **Shelled (kernels)** | Chickadees, titmice, nuthatches, woodpeckers, wrens | Mesh peanut feeder or small hopper |
 | **Peanut hearts** (small bits) | Mostly starlings | Skip them |
+
+For splits, pieces, raw or roasted and what the labels mean, see [types of peanuts, compared](/foods/types-of-peanuts-for-birds/).
 
 FeederWatch notes chickadees, nuthatches and titmice **do better with shelled peanuts**, while jays take several whole ones at a time to cache.
 

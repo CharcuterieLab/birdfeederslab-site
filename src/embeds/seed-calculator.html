@@ -1,0 +1,58 @@
+<style>
+.sc{border:1px solid #DCE3EC;border-radius:16px;background:#fff;padding:18px;margin:22px 0}
+.sc *{box-sizing:border-box}
+.sc-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.sc label{display:block;font-weight:600;font-size:16px}
+.sc select,.sc input[type=number]{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:16px;padding:11px 12px;min-height:46px;border:1.5px solid #B9C6D6;border-radius:10px;background:#fff;color:#14202E}
+.sc .sc-tick{display:flex;gap:10px;align-items:center;font-weight:500;min-height:46px;margin-top:4px}
+.sc .sc-tick input{width:22px;height:22px;accent-color:#1D4F91;flex:none}
+.sc-out{margin-top:18px;background:#E7EEF8;border-radius:12px;padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px}
+.sc-out div{min-width:0}.sc-out b{display:block;font:800 26px/1.15 'Bricolage Grotesque','Segoe UI',sans-serif;color:#153A6B}
+.sc-out span{font-size:15px;color:#273444}
+.sc-tip{margin:12px 0 0;font-size:16px}
+</style>
+<form class="sc" data-seed-calc onsubmit="return false">
+<div class="sc-in">
+<label>How busy are your feeders?<select data-k="busy"><option value="1">Quiet: a few birds at a time</option><option value="2" selected>Typical: 5 to 15 birds at a time</option><option value="4">Busy: several feeders, flocks</option></select></label>
+<label>What time of year?<select data-k="season"><option value="1.25">Winter</option><option value="1" selected>Spring or fall</option><option value="0.75">Summer</option></select></label>
+<label>Which food?<select data-k="food">
+<option value="boss" data-p="0.8" data-f="1" data-c="5" data-m="13">Black oil sunflower</option>
+<option value="hearts" data-p="2.5" data-f="0.7" data-m="4">Sunflower hearts</option>
+<option value="saf" data-p="1.4" data-f="1" data-m="13">Safflower</option>
+<option value="mix" data-p="1.2" data-f="1" data-m="13">Good seed mix</option>
+<option value="mil" data-p="1.3" data-f="0.5" data-m="13">White millet (on a tray)</option>
+<option value="nyj" data-p="2.8" data-f="0.25" data-m="6">Nyjer (finch feeder)</option></select></label>
+<label>Bag size<select data-k="bag"><option>5</option><option>10</option><option selected>20</option><option>40</option><option>50</option></select></label>
+<label>Price per pound ($)<input type="number" data-k="price" min="0" max="20" step="0.05" value="0.80" inputmode="decimal"></label>
+<label class="sc-tick"><input type="checkbox" data-k="pests"> Squirrels, doves or blackbirds eat there too</label>
+</div>
+<div class="sc-out" aria-live="polite">
+<div><b data-o="week">2 lb</b><span>a week</span></div>
+<div><b data-o="lasts">10 weeks</b><span>is how long the bag lasts</span></div>
+<div><b data-o="month">$7</b><span>a month</span></div>
+</div>
+<p class="sc-tip" data-o="tip">About 10 cups a week. This bag should stay fresh until it's gone.</p>
+</form>
+<script>
+(function(){
+  var f=document.querySelector('[data-seed-calc]');if(!f)return;
+  function g(k){return f.querySelector('[data-k='+k+']')}
+  function o(k,t){f.querySelector('[data-o='+k+']').textContent=t}
+  function n(x){return x<10?String(Math.round(x*10)/10):String(Math.round(x))}
+  function run(e){
+    var food=g('food'),d=food.options[food.selectedIndex].dataset;
+    if(e&&e.target===food)g('price').value=(+d.p).toFixed(2);
+    var w=+g('busy').value*+g('season').value*+d.f;
+    if(g('pests').checked)w*=1.5;
+    var bag=parseFloat(g('bag').value),wk=bag/w,p=Math.max(0,parseFloat(g('price').value)||0),m=w*52/12*p;
+    o('week',n(w)+' lb');
+    o('lasts',wk<1.5?'About '+Math.max(1,Math.round(wk*7))+' days':'About '+Math.round(wk)+' weeks');
+    o('month',m<1&&m>0?'Under $1':'$'+Math.round(m));
+    var t=d.c?'About '+Math.round(w*d.c)+' cups a week. ':'';
+    t+=wk>+d.m?'That bag is more than you need: this food is best used within about '+(+d.m>=12?'3 months':d.m+' weeks')+', sooner in summer. Buy a smaller one.':'This bag should stay fresh until it\'s gone, if you keep it cool and dry.';
+    if(g('pests').checked)t+=' A baffle could cut this by about a third.';
+    o('tip',t);
+  }
+  f.addEventListener('input',run);run();
+})();
+</script>

@@ -2,16 +2,16 @@
 title: "Bird Seed Chart: Which Seed Attracts Which Birds"
 h1: "Bird seed chart: which seed attracts which birds"
 card: "Bird seed chart"
-description: "A bird seed chart for 21 common feeder birds: which seeds each prefers, eats or ignores, based on US Fish and Wildlife Service and Cornell feeder studies."
+description: "A bird seed chart for 21 feeder birds, plus a seed ID chart with 16 seeds at real size on your screen or printed, so you can name what is in the bag."
 imageAlt: "Illustration: small piles of sunflower, safflower, nyjer, millet, peanuts and corn arranged in a row with feeder birds above them"
 cluster: seeds
-updated: 2026-12-13
+updated: 2026-12-23
 answer: "Black oil sunflower is the seed the most feeder birds prefer, followed by sunflower hearts. White proso millet is the top seed for ground birds like juncos, sparrows and doves, nyjer is mainly for small finches, safflower suits cardinals, and peanuts draw jays, titmice, chickadees and woodpeckers. Cracked corn is eaten mostly by doves, ground birds and blackbirds. Use the chart to match seed to the birds you want."
 facts: Most-preferred seed=Black oil sunflower | Ground birds=White proso millet | Finches=Nyjer, sunflower hearts | Cardinals=Safflower, sunflower | Main study=US Fish and Wildlife Service, 179,000+ visits
 related: /foods/black-oil-sunflower/, /foods/white-proso-millet/, /start/what-to-feed-backyard-birds/, /best/bird-seed/
-sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; US Fish and Wildlife Service news release: New report tells what to feed wild birds (1980)|https://www.fws.gov/sites/default/files/documents/historic-news-releases/1980/19801128.PDF; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; US Fish and Wildlife Service news release: New report tells what to feed wild birds (1980)|https://www.fws.gov/sites/default/files/documents/historic-news-releases/1980/19801128.PDF; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view; Physical properties of niger seed (2009)|https://agris.fao.org/search/en/records/65de4a5a7c7033e84bea7945; Physical properties of safflower seed (2005)|https://dergipark.org.tr/en/download/article-file/3062574; FAO: Seeds for bird food, proso millet and others (PDF)|https://www.fao.org/fileadmin/user_upload/ags/publications/y5831e00.pdf
 ---
-Pick the birds you want, then read across to find the seeds they go for. The chart covers the 7 seeds sold most often and 21 of the most common feeder birds in eastern and central North America.
+Pick the birds you want, then read across to find the seeds they go for. Got a mystery seed in your hand? Skip to [what seed is this?](#what-seed-is-this) The chart covers the 7 seeds sold most often and 21 of the most common feeder birds in eastern and central North America.
 
 > **Try the [Seed Finder](/seed-finder/):** pick the birds you want and get your seed and feeder plan in under a minute.
 
@@ -52,6 +52,35 @@ Our research-based seed picks. See every option in [the best bird seed](/best/bi
 ::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
 ::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals and chickadees eat it; squirrels, starlings and grackles mostly skip it
 ::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=Nyjer for goldfinches, siskins and redpolls
+
+## What seed is this?
+
+::diagram src=/images/diagrams/bird-seed-identification-chart.png; alt=Seed identification chart: 15 bird seeds drawn to the same scale with their names, sizes and who eats them; caption=Fifteen common seeds, all enlarged by the same amount.
+
+Want them at **life size**? Set your screen below with a quarter, or **[print the real-size chart (PDF)](/downloads/bird-seed-size-chart.pdf)** and keep it with your seed. Then hold a few seeds from your bag beside the pictures.
+
+::embed seed-size
+
+Sizes are typical ones, taken from published seed measurements where we could find them. Seeds vary from bag to bag, so go by color and shape first.
+
+**Three that get mixed up:**
+
+- **Milo or red millet?** Milo is dull and about as big as a BB. Red millet is shiny and much smaller.
+- **Black oil or striped sunflower?** Black oil is small and nearly all black. Striped is up to twice as long, with white lines.
+- **Safflower or a pale sunflower?** Safflower is white, smooth and rounder, with no stripes.
+
+If the bag is mostly the orange-labeled seeds, see [milo and other fillers](/foods/milo-and-fillers-in-bird-seed/).
+
+## What other foods attract
+
+| Food | Who it brings |
+| --- | --- |
+| [Suet](/foods/suet/) | Woodpeckers, nuthatches, chickadees, wrens |
+| [Mealworms](/foods/mealworms/) | Bluebirds, wrens, robins |
+| [Oranges](/foods/oranges-for-birds/) and [grape jelly](/foods/grape-jelly-for-birds/) | Orioles, catbirds, tanagers |
+| [Apples, raisins and berries](/foods/apples-raisins-and-berries-for-birds/) | Robins, bluebirds, waxwings, mockingbirds |
+| [Nectar](/foods/birds-that-drink-nectar/) | Hummingbirds, orioles, some woodpeckers |
+| [Eggshells](/foods/eggshells-grit-and-calcium-for-birds/) | Swallows, bluebirds, jays, nesting females |
 
 ## How we built this chart
 

@@ -65,6 +65,8 @@ Take the standard setup and add any of these:
 
 The camera is the biggest single item and the easiest to skip. Some also charge a monthly fee, so check [our camera feeder guide](/best/bird-feeders-with-cameras/) first.
 
+To compare foods with each other, see [what each food costs per month](/foods/what-bird-food-costs-per-month/).
+
 ## Why seed prices vary so much
 
 In December 2026 we saw 40-pound bags of black oil sunflower at Walmart from about **$22 to $61**. The seed is much the same. Brand, seller and shipping make up most of the gap, so it's worth checking two or three stores, including your local farm supply shop.

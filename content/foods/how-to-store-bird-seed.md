@@ -5,7 +5,7 @@ card: "How to store bird seed"
 description: "How to store bird seed: the best containers, where to keep them, how long each seed lasts, signs it's gone bad, and how to kill and prevent pantry moths."
 imageAlt: "Illustration: a metal seed can with a tight lid on a shed shelf"
 cluster: storage
-updated: 2026-12-13
+updated: 2026-12-23
 answer: "Store bird seed in a metal can with a tight lid, in a cool, dry place such as a garage or shed, off the floor. Metal keeps out mice and squirrels; a tight lid keeps out moisture and pantry moths. Buy only what you'll use in a month or two in warm weather. Throw out seed that's moldy, clumped or musty, and freeze new bags for about four days if moths are a problem."
 facts: Container=Metal can, tight lid | Where=Cool, dry, off the floor | Buy=1 to 2 months' worth in warm weather | Moths=Freeze 4 days at 0°F | Throw out=Moldy, clumped or musty seed
 related: /foods/black-oil-sunflower/, /problems/bugs-in-bird-seed/, /problems/moldy-bird-seed/, /start/how-to-clean-a-bird-feeder/
@@ -80,6 +80,8 @@ The most common seed pest is the **Indian meal moth**, a small moth with copper-
 - Throw out badly infested seed in a sealed bag outdoors.
 
 Clean feeders matter as much as clean seed: see [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
+
+Not sure how much to buy? The [seed calculator](/foods/how-much-bird-seed-do-i-need/) tells you how long a bag will last.
 
 ## Questions
 

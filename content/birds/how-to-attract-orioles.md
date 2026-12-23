@@ -5,7 +5,7 @@ card: "How to attract orioles"
 description: "How to attract orioles to your yard: when to put out feeders, how to serve oranges, grape jelly and nectar, which feeders and plants work, and what to avoid."
 imageAlt: "Illustration: a Baltimore oriole at an orange half and jelly cup beside a nectar feeder in a spring tree"
 cluster: attract
-updated: 2026-12-20
+updated: 2026-12-23
 answer: "To attract orioles, put out orange halves, a small dish of grape jelly and a nectar feeder about a week before they arrive: mid-April in the South, late April in the North and early March in the desert Southwest. Hang feeders in the open near tall trees, use orange-colored feeders, keep jelly and nectar fresh, and keep feeding into summer, when parents bring their young."
 facts: Foods=Orange halves, grape jelly, nectar, mealworms | When=About a week before arrival (March to early May) | Nectar=1 part sugar to 4 to 6 parts water | Where=Open spot near tall trees | Avoid=Red dye, moldy jelly, yellow feeders
 related: /best/oriole-feeders/, /birds/baltimore-oriole/, /birds/bullocks-oriole/, /diy/orange-bird-feeder/
@@ -37,7 +37,7 @@ A good rule: orioles turn up about the same time as the first [ruby-throated hum
 
 ### Oranges
 
-Cut oranges in half and push them onto a **spike, nail or branch**, cut side out. The bright color is part of the draw, so put them out first. Replace them every day or two once they dry out. See how to [make an orange feeder](/diy/orange-bird-feeder/).
+Cut oranges in half and push them onto a **spike, nail or branch**, cut side out. The bright color is part of the draw, so put them out first. Replace them every day or two once they dry out. See [how to serve oranges](/foods/oranges-for-birds/) or [make an orange feeder](/diy/orange-bird-feeder/).
 
 ### Grape jelly
 
@@ -47,7 +47,7 @@ Serve **plain grape jelly** in a small dish or a jelly feeder. Orioles love it, 
 - Use a **covered jelly feeder** if you can, so it doesn't spoil in rain
 - **Cut back in June**, when parents are feeding young, and offer mealworms instead
 
-Skip sugar-free jelly: artificial sweeteners give birds no energy.
+Skip sugar-free jelly: artificial sweeteners give birds no energy. More in [grape jelly for birds](/foods/grape-jelly-for-birds/).
 
 ### Oriole nectar
 

@@ -5,7 +5,7 @@ card: "Hummingbird nectar recipe"
 description: "How to make hummingbird food: 1 part white sugar to 4 parts water, no red dye, no honey. Batch sizes, whether to boil, storage and common mistakes."
 imageAlt: "Illustration: a ruby-throated hummingbird hovering at a red saucer feeder beside a measuring cup of sugar water"
 cluster: nectar
-updated: 2026-12-15
+updated: 2026-12-23
 answer: "Mix 1 part plain white table sugar with 4 parts water, such as 1/4 cup sugar in 1 cup of water, and stir until it's clear. Let it cool before filling the feeder. Don't add red dye, and never use honey, brown or raw sugar, or artificial sweeteners. Keep extra in the fridge. Audubon, the Smithsonian and Cornell Lab all give this same 1:4 recipe."
 facts: Ratio=1 part sugar to 4 parts water | Sugar=Plain white table sugar only | Water=Tap water is fine | Red dye=Never | Storage=Fridge, up to about 2 weeks
 related: /hummingbirds/how-often-to-change-hummingbird-nectar/, /hummingbirds/how-to-clean-a-hummingbird-feeder/, /hummingbirds/hummingbirds-in-winter/, /best/hummingbird-feeders/
@@ -67,7 +67,7 @@ Plain, clear, ready-to-use nectar is fine if you'd rather not mix it. Skip red-c
 
 ## Other birds that drink nectar
 
-Orioles, house finches, [downy woodpeckers](/birds/downy-woodpecker/) and even some warblers will drink sugar water if they can perch. That's normal. Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
+Orioles, house finches, [downy woodpeckers](/birds/downy-woodpecker/) and even some warblers will drink sugar water if they can perch. That's normal. See [which birds drink nectar](/foods/birds-that-drink-nectar/). Orioles prefer a larger, orange feeder; see the [orange bird feeder](/diy/orange-bird-feeder/) for a simple oriole setup.
 
 ## Questions
 

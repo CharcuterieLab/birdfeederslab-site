@@ -5,7 +5,7 @@ card: "How often to fill feeders"
 description: "How often to refill bird feeders, how much seed backyard birds eat, whether it's bad to let a feeder go empty, and how to budget for bird seed through winter."
 imageAlt: "Illustration: a person's hand pouring sunflower seed from a scoop into a half-empty tube feeder"
 cluster: care
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "Refill feeders when they're empty or nearly empty, which for a busy feeder may be every day or two in winter and once a week in summer. In wet weather, fill only a few days' worth so seed doesn't spoil. A feeder that runs empty for a day or two won't hurt birds: they get most of their food from natural sources and simply move on to other food. Try to keep feeders full before storms and cold snaps."
 facts: Winter=Every 1 to 3 days for busy feeders | Summer=About weekly | Wet weather=Fill only a few days' worth | Empty for a few days=Birds will be fine | Keep full=Before storms and cold snaps
 related: /start/how-to-clean-a-bird-feeder/, /seasons/feeding-birds-before-a-snowstorm/, /start/is-feeding-birds-good-or-bad/, /foods/how-to-store-bird-seed/
@@ -30,6 +30,8 @@ How fast your feeder empties depends on how many birds you have, the season, the
 Small birds burn energy fast, especially in cold weather. A [black-capped chickadee](/birds/black-capped-chickadee/) can need the equivalent of more than half its body weight in seeds on a very cold day. But feeders are only part of their diet. Classic chickadee research found feeder visitors got about a fifth to a quarter of their daily energy from feeders, finding the rest in the wild.
 
 For a rough budget: a typical suburban yard with one or two busy feeders might go through **a few pounds of sunflower a week in winter**, much more during irruptions or with blackbird or squirrel visitors.
+
+For your own yard, try the [seed calculator](/foods/how-much-bird-seed-do-i-need/).
 
 ## Is it bad to let a feeder go empty?
 

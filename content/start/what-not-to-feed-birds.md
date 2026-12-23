@@ -5,7 +5,7 @@ card: "What not to feed birds"
 description: "Foods that are bad for wild birds: bread, salty snacks, chocolate, avocado, moldy seed, milk, honey water and more, plus the myths (like rice) you can ignore."
 imageAlt: "Illustration: a kitchen counter with bread, chips and chocolate set aside, and a scoop of sunflower seed by a feeder"
 cluster: safety
-updated: 2026-12-06
+updated: 2026-12-23
 answer: "Don't feed wild birds bread and baked goods, salty or seasoned snacks, chocolate, avocado, milk, sugary foods, moldy or spoiled seed, raw dough, fruit pits and seeds from cherries and peaches, honey water, or cheap seed fillers like milo. Many are low in nutrition, some are toxic, and spoiled food spreads disease. Stick to sunflower, suet, nyjer, millet, peanuts, fruit and mealworms."
 facts: Toxic=Chocolate, avocado, caffeine | Low value=Bread, crackers, chips | Spoiled=Moldy seed, rancid nuts | Never in nectar=Honey, sweeteners, dye | Myth=Cooked rice is fine
 related: /start/what-to-feed-backyard-birds/, /start/can-birds-eat-bread/, /problems/moldy-bird-seed/, /foods/bird-seed-mixes/
@@ -33,9 +33,11 @@ Feeding birds kitchen leftovers feels generous, but many human foods do more har
 10. **Sugary foods**: candy, frosting, sweetened cereal.
 11. **Milk and dairy**: birds can't digest lactose.
 
+12. **Cooked oatmeal**: sets hard on a bird's beak. [Dry oats are fine](/foods/can-birds-eat-oats/).
+
 ## Spoiled food
 
-12. **Moldy, wet or rancid seed and nuts**: can cause aspergillosis and contain aflatoxins. See [moldy bird seed](/problems/moldy-bird-seed/).
+13. **Moldy, wet or rancid seed and nuts**: can cause aspergillosis and contain aflatoxins. See [moldy bird seed](/problems/moldy-bird-seed/).
 
 ## Never put these in hummingbird feeders
 
@@ -49,13 +51,13 @@ For the right mix, see the [hummingbird nectar recipe](/hummingbirds/hummingbird
 
 ## Myths you can ignore
 
-- **Cooked or uncooked rice** doesn't make birds explode. Plain rice is safe, though not very nutritious.
+- **Cooked or uncooked rice** doesn't make birds explode. Plain rice is safe, though not very nutritious. See [rice, pasta and other kitchen foods](/foods/can-birds-eat-rice-and-pasta/).
 - **Peanut butter** doesn't choke birds. Plain peanut butter, ideally mixed with cornmeal, is fine. See [peanut butter for birds](/foods/peanut-butter-for-birds/).
 - **Feeders don't stop birds from migrating.**
 
 ## What to feed instead
 
-[Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/), unsalted [peanuts](/foods/peanuts/), [mealworms](/foods/mealworms/) and fresh fruit. See [what to feed backyard birds](/start/what-to-feed-backyard-birds/).
+[Black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/), [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/), unsalted [peanuts](/foods/peanuts/), [mealworms](/foods/mealworms/) and [fresh fruit](/foods/apples-raisins-and-berries-for-birds/). See [what to feed backyard birds](/start/what-to-feed-backyard-birds/).
 
 ## Questions
 

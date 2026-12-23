@@ -33,7 +33,7 @@ Bird feeding has its own vocabulary, and nobody hands you a dictionary with the 
 | Word | What it means |
 | --- | --- |
 | **Black oil sunflower** | Small, thin-shelled, high-fat sunflower seed. The best single choice for most yards. Sometimes written BOSS. See [black oil sunflower](/foods/black-oil-sunflower/). |
-| **Filler** | Cheap grain, such as milo, wheat and oats, that bulks up a mix. Most feeder birds throw it out. |
+| **Filler** | Cheap grain, such as milo, wheat and oats, that bulks up a mix. Most feeder birds throw it out. See [fillers](/foods/milo-and-fillers-in-bird-seed/). |
 | **Hearts, chips and kernels** | Sunflower with the shell taken off. Hearts and kernels are whole; chips are broken pieces. See [sunflower hearts](/foods/sunflower-hearts/). |
 | **Hull** | The shell of a seed, and the mess under your feeder. |
 | **Mealworms** | Beetle larvae, sold live or dried. Bluebirds and wrens love them. See [mealworms](/foods/mealworms/). |

@@ -5,7 +5,7 @@ card: "Mealworms for birds"
 description: "Which birds eat mealworms, live vs. dried, how many to offer (about 100 a day for a nesting bluebird pair), the best feeders, calcium and storage."
 imageAlt: "Illustration: an eastern bluebird and a Carolina wren at a small glass dish of mealworms"
 cluster: insects
-updated: 2026-12-13
+updated: 2026-12-23
 answer: "Mealworms, the larvae of a darkling beetle, are one of the few foods that reliably draw bluebirds, and wrens, chickadees, nuthatches, robins and mockingbirds love them too. Offer them as a treat, once or twice a day in a smooth-sided dish or bluebird feeder. The North American Bluebird Society suggests about 100 a day for a pair feeding young, and live worms only for nestlings: dried worms have too little moisture."
 facts: Top for=Bluebirds, wrens, chickadees, nuthatches | Amount=About 100 a day for a nesting bluebird pair | Live vs dried=Live for nestlings; dried OK otherwise | Calcium=Low; dust with calcium powder | Feeder=Smooth dish or bluebird feeder
 related: /birds/eastern-bluebird/, /birds/carolina-wren/, /feeders/platform-feeders/, /foods/suet/
@@ -50,13 +50,15 @@ FeederWatch lists chickadees, titmice, wrens and nuthatches as fans, and calls m
 
 The North American Bluebird Society (NABS) says nestlings should get **only live mealworms**. Outside nesting season, dried worms are a cheaper option, and soaking them briefly in water can make them more appealing.
 
+For where to buy live ones, how to keep them for weeks and how to raise your own, see [live mealworms](/foods/live-mealworms/).
+
 ## How many to feed
 
 - **NABS:** offer mealworms in limited amounts, **once or twice a day**. About **100 a day**, split between morning and afternoon, should be enough for a pair feeding young.
 - **For adults only:** Sialis, a bluebird conservation site, suggests no more than about **15 per bird per day**.
 - **More in bad weather:** cold snaps and long rains are when extra food helps most.
 
-Mealworms are a supplement, not a diet. NABS warns they're **low in calcium**, and too many can lead to weak bones and egg-binding in females. Dust them with calcium powder (shake in a bag) or offer crushed, sterilized eggshell.
+Mealworms are a supplement, not a diet. NABS warns they're **low in calcium**, and too many can lead to weak bones and egg-binding in females. Dust them with calcium powder (shake in a bag) or offer [crushed, baked eggshell](/foods/eggshells-grit-and-calcium-for-birds/).
 
 ## Mealworm feeders
 

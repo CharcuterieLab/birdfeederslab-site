@@ -5,7 +5,7 @@ card: "Bird seed mixes"
 description: "How to tell a good bird seed mix from a cheap one: which seeds birds eat, which fillers they waste, how to read the label, and when a single seed is better."
 imageAlt: "Illustration: a good seed mix beside a cheap filler mix in two scoops"
 cluster: mixes
-updated: 2026-12-13
+updated: 2026-12-23
 answer: "A good mix is mostly black oil sunflower, sunflower hearts and white proso millet, with maybe peanuts and a little fine cracked corn. Cheap mixes are padded with milo, wheat, oats, red millet and flax, which a US Fish and Wildlife Service study found most feeder birds ignore. Birds toss the filler to get the sunflower, and the waste molds under the feeder. In most yards, separate foods in separate feeders beat any mix."
 facts: Good mix=Sunflower, hearts, white millet, peanuts | Filler=Milo, wheat, oats, red millet, flax | Read=Ingredients in order of weight | Best use=Ground and platform feeders | Often better=Single seeds in separate feeders
 related: /foods/black-oil-sunflower/, /foods/white-proso-millet/, /foods/bird-seed-chart/, /best/bird-seed/
@@ -37,7 +37,7 @@ Our research-based picks. See every option in [the best bird seed](/best/bird-se
 
 ## Common fillers
 
-New words on the bag? Our [plain-English glossary](/start/bird-feeding-glossary/) explains them.
+For pictures and how to spot each one, see [milo and other fillers](/foods/milo-and-fillers-in-bird-seed/). New words on the bag? Our [plain-English glossary](/start/bird-feeding-glossary/) explains them.
 
 In the Fish and Wildlife Service study by Aelred Geis, these were **rarely attractive** when sunflower or white millet was available:
 

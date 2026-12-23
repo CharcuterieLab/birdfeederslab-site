@@ -39,7 +39,7 @@ Robins have no beak for cracking seeds, so they almost never use seed feeders.
 
 ## How to feed robins
 
-1. **Fruit:** chopped apples, pears, berries, softened raisins and currants on a platform or the ground.
+1. **Fruit:** chopped apples, pears, berries, softened raisins and currants on a platform or the ground. See [how to serve each fruit](/foods/apples-raisins-and-berries-for-birds/).
 2. **[Mealworms](/foods/mealworms/)**, live or soaked dried ones, in a dish.
 3. **Suet nuggets** or crumbled no-melt suet.
 4. **Water:** a birdbath, especially a [heated one](/seasons/heated-birdbaths/) in freezing weather. See [water for birds](/start/water-for-birds/).

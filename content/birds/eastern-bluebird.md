@@ -38,7 +38,7 @@ In spring and summer bluebirds eat mostly **insects**: beetles, grasshoppers, cr
 At feeders they choose:
 1. **[Mealworms](/foods/mealworms/)**, live or dried (soak dried ones in warm water)
 2. **Suet nuggets** or crumbled no-melt suet (see [no-melt suet](/foods/no-melt-suet/))
-3. **Chopped fruit**: raisins, blueberries, chopped apple
+3. **[Chopped fruit](/foods/apples-raisins-and-berries-for-birds/)**: raisins, blueberries, chopped apple
 4. Occasionally **[sunflower hearts](/foods/sunflower-hearts/)**
 
 Offer mealworms in small amounts, a handful once or twice a day, so they stay a treat rather than the whole diet.

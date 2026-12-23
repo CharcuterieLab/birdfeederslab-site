@@ -340,8 +340,8 @@
     "group": "learn",
     "title": "Bird Seed Types and Foods: What to Feed Wild Birds",
     "h1": "Bird seed and foods, explained",
-    "intro": "Deep dives on every common bird food: which birds eat it, which feeder it works in, what it costs you in waste, and how to store it so it stays fresh.",
-    "description": "Every common bird seed and food explained: which birds eat it, the best feeder for it, how much waste it makes and how to store it.",
+    "intro": "Every common bird food, from sunflower to orange halves and eggshells: which birds eat it, how to serve it, how much you need and what it costs.",
+    "description": "Every bird food explained: seeds, suet, mealworms, fruit, nectar and kitchen foods. Which birds eat each, how much you need, what it costs and how to store it.",
     "clusters": [
       {
         "id": "seeds",
@@ -365,11 +365,11 @@
       },
       {
         "id": "scraps",
-        "name": "Kitchen scraps"
+        "name": "Kitchen foods"
       },
       {
         "id": "storage",
-        "name": "Buying and storage"
+        "name": "Amounts, cost and storage"
       }
     ],
     "faqs": [
@@ -380,7 +380,58 @@
       {
         "q": "How long does bird seed stay fresh?",
         "a": "Kept cool and dry in a sealed container, most seed stays good for several months. Nyjer and hulled seeds go stale faster, so buy those in smaller amounts."
+      },
+      {
+        "q": "Can I feed birds food from my kitchen?",
+        "a": "Some of it. Plain rice, dry oats, baked and crushed eggshells, apple chunks and soaked raisins are fine in small amounts. Never give birds cooked oatmeal, salty food, chocolate, avocado or anything moldy."
+      },
+      {
+        "q": "How much bird seed do I need?",
+        "a": "Most yards use about 1 to 2 pounds a week, so a 20-pound bag lasts a typical yard around 10 weeks. Busy yards can use 4 pounds a week or more."
       }
+    ],
+    "helpTitle": "What do you want to know?",
+    "help": [
+      [
+        "What seed is this?",
+        "/foods/bird-seed-chart/#what-seed-is-this",
+        "Match it at life size"
+      ],
+      [
+        "Which birds eat which seed?",
+        "/foods/bird-seed-chart/#the-chart",
+        "21 birds, 7 seeds"
+      ],
+      [
+        "Can birds eat this?",
+        "/foods/can-birds-eat-rice-and-pasta/#can-birds-eat-this-a-quick-list-for-the-sink",
+        "A quick list for the sink"
+      ],
+      [
+        "How much seed do I need?",
+        "/foods/how-much-bird-seed-do-i-need/",
+        "Try the calculator"
+      ],
+      [
+        "What will it cost?",
+        "/foods/what-bird-food-costs-per-month/",
+        "Each food, per month"
+      ],
+      [
+        "What brings orioles?",
+        "/foods/oranges-for-birds/",
+        "Start with an orange"
+      ],
+      [
+        "What brings bluebirds?",
+        "/foods/live-mealworms/",
+        "Live worms, bought or raised"
+      ],
+      [
+        "What are the red seeds they leave?",
+        "/foods/milo-and-fillers-in-bird-seed/",
+        "Milo and other fillers"
+      ]
     ]
   },
   {
