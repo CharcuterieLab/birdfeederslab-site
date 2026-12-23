@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Mississippi: Northern cardinal
 cluster: southeast
 updated: 2026-12-22
 answer: "Mississippi's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, brown-headed nuthatch, red-bellied and downy woodpeckers, house finch and mourning dove, with goldfinches, chipping sparrows and pine warblers in winter. MDWFP recommends storing bird feeders where bears are active."
-facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October; some winter on the coast | Watch out for=Bears in the southwest, southeast and Delta
+facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October; some winter on the coast | Watch out for=Bears in the southwest, southeast and Delta
+hero: hide
 related: /states/louisiana/, /states/alabama/, /states/arkansas/, /problems/bears-and-bird-feeders/
 sources: MDWFP: Bears in Springtime|https://www.mdwfp.com/media/news/wildlife-hunting/bears-in-springtime/; MDWFP: Living with bears / human-wildlife conflicts|https://www.mdwfp.com/wildlife-hunting/black-bear-program/living-with-bears-human-wildlife-conflicts/; Clarke County Tribune: MDWFP encourages residents to be BearWise this summer|https://www.clarkecountytrib.com/mdwfp-encourages-residents-be-bearwise-summer; MDWFP: Tracking success, black bear research|https://mdwfp.com/news/tracking-success-mdwfp-advances-black-bear-research; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Mississippi feeders have the classic Deep South lineup: cardinals, Carolina chickadees, titmice, Carolina wrens and brown-headed nuthatches in the pines. Winter brings goldfinches, sparrows and warblers, and the Gulf Coast gets wintering hummingbirds. Black bears, once nearly gone, are coming back in several parts of the state.
+Mississippi feeders have the classic Deep South lineup: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice, [Carolina wrens](/birds/carolina-wren/) and brown-headed nuthatches in the pines. Winter brings goldfinches, sparrows and warblers, and the Gulf Coast gets wintering hummingbirds. Black bears, once nearly gone, are coming back in several parts of the state.
 
 ## Most common backyard birds in Mississippi
 
@@ -30,15 +31,23 @@ These birds live in Mississippi all year and visit feeders in most parts of the 
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
-## What to buy for Mississippi birds
+## Best 3 bird feeders for Mississippi
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For rufous hummingbirds and ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Mississippi. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about March to October, some winter on the coast. Easy to clean, with a built-in ant moat
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and jays
+::endbox
 
 Bears live in parts of Mississippi, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-mississippi) before you hang one.
+
+## Best 3 bird seeds for Mississippi
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to rot under the feeder in heat and humidity. Buy small bags in summer
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Mississippi bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/mississippi.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Mississippi checklist](/downloads/mississippi-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/mississippi.webp; alt=Chart of 12 birds to know in Mississippi: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Brown-headed nuthatch, Red-bellied woodpecker, Downy woodpecker, American goldfinch, Chipping sparrow, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Mississippi, and what they eat. Free to share with a link back.
 
 ## What to feed in Mississippi
 
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Mississippi nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | Digs its own hole in a dead tree or limb |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ Some do, especially on the Gulf Coast. Leave a clean nectar feeder up through wi
 ### What is the best bird seed in Mississippi?
 
 Black oil sunflower. Add nyjer in winter for goldfinches and suet for woodpeckers and warblers.
-
-### When do birds nest in Mississippi?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Mississippi?
-
-Good choices include southern live oak, yaupon holly, American beautyberry, trumpet honeysuckle and coralbean. Together they offer berries, seeds, nectar, insects or shelter.

@@ -425,3 +425,15 @@ summary { font-weight: 600; cursor: pointer; font-size: 17px; }
 .months-key span { width: 14px; height: 14px; border-radius: 4px; background: #A9C4E6; }
 .months-key .peak { background: var(--blue); margin-left: 12px; }
 @media (max-width: 600px) { .months { grid-template-columns: repeat(6, 1fr); } }
+
+/* ---------- "Best 3" buy boxes on state pages (Dec 22) ---------- */
+.buy { counter-reset: pick; border: 2px solid var(--blue); border-radius: 16px; background: var(--white); margin: 14px 0 16px; overflow: hidden; }
+.buy .pick { counter-increment: pick; border: 0; border-radius: 0; margin: 0; padding: 14px 16px; flex-wrap: nowrap; }
+.buy .pick + .pick { border-top: 1px solid var(--line); }
+.buy .pick::before { content: counter(pick); flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--blue); color: #fff; font-weight: 800; line-height: 32px; text-align: center; }
+.buy .pick-badge { order: 0; flex: none; min-width: 84px; text-align: center; background: var(--tint); color: var(--blue); }
+@media (max-width: 700px) {
+  .buy .pick { display: grid; grid-template-columns: 32px 1fr; gap: 4px 12px; }
+  .buy .pick-badge { display: none; }
+  .buy .pick-btn { grid-column: 2; justify-self: start; margin-top: 6px; }
+}

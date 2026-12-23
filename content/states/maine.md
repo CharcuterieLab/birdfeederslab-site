@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Maine: Black-capped chickadee,
 cluster: northeast
 updated: 2026-12-22
 answer: "Maine's most common feeder birds are the black-capped chickadee (the state bird), red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and mourning dove, plus juncos, pine siskins, common redpolls and evening and pine grosbeaks in some winters. Maine IFW asks people to take bird feeders down between April 1 and November 1, when bears are most active."
-facts: State bird=Black-capped chickadee | Top feeder birds=Chickadee, nuthatches, woodpeckers, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Nov 1
+facts: State bird=Black-capped chickadee | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Nov 1
+hero: hide
 related: /states/massachusetts/, /states/new-york/, /birds/black-capped-chickadee/, /seasons/winter-finch-irruptions/
 sources: Maine IFW: Living with Black Bears|https://www.maine.gov/ifw/fish-wildlife/wildlife/living-with-wildlife/avoid-resolve-conflict/bears.html; Maine IFW: Remove backyard attractants (bear biologist)|https://www.maine.gov/ifw/news-events/single-release.html?id=619927; Maine IFW: Bear Conflicts brochure (PDF, 2021)|https://www1.maine.gov/ifw/docs/21-MDIFW-9-Bear-Conflicts-Reprint-2021.pdf; Bangor Daily News: Bears are out of their dens, time to move bird feeders indoors (2021)|https://bangordailynews.com/2021/04/02/outdoors/bears-are-out-of-their-dens-so-its-time-to-move-bird-feeders-indoors/; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Maine's state bird, the black-capped chickadee, is the star of every Maine feeder. Long winters bring nuthatches, woodpeckers, jays and, in good years, flocks of redpolls, siskins and grosbeaks from the north woods. Maine also has the largest black bear population in the eastern US, so feeding here is a winter activity.
+Maine's state bird, the [black-capped chickadee](/birds/black-capped-chickadee/), is the star of every Maine feeder. Long winters bring nuthatches, woodpeckers, jays and, in good years, flocks of redpolls, siskins and grosbeaks from the north woods. Maine also has the largest black bear population in the eastern US, so feeding here is a winter activity.
 
 ## Most common backyard birds in Maine
 
@@ -30,15 +31,23 @@ These birds live in Maine all year and visit feeders in most parts of the state.
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ More common than in most states
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
-## What to buy for Maine birds
+## Best 3 bird feeders for Maine
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and pileated woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, red-breasted nuthatches and white-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Maine freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Maine, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-maine) before you hang one.
+
+## Best 3 bird seeds for Maine
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 23 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Maine bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/maine.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Maine checklist](/downloads/maine-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/maine.webp; alt=Chart of 12 birds to know in Maine: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Northern cardinal, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Maine, and what they eat. Free to share with a link back.
 
 ## What to feed in Maine
 
@@ -153,15 +160,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Maine nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -224,11 +222,3 @@ Maine IFW says that isn't enough, because bears may visit feeders during the day
 ### What are the big pink-red birds at my Maine feeder in winter?
 
 Possibly pine grosbeaks, which come south in some winters. They eat sunflower seed and crabapples.
-
-### When do birds nest in Maine?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Maine?
-
-Good choices include paper birch, lowbush blueberry, common winterberry, staghorn sumac and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

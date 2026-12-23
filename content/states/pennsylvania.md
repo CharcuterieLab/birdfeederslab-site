@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Pennsylvania: Black-capped chi
 cluster: northeast
 updated: 2026-12-22
 answer: "Pennsylvania's most common feeder birds are chickadees (black-capped in the north, Carolina in the south), tufted titmice, white-breasted nuthatches, downy and red-bellied woodpeckers, northern cardinals, blue jays, American goldfinches, house finches and mourning doves, plus juncos and white-throated sparrows in winter. The Pennsylvania Game Commission recommends removing feeders when bears are active."
-facts: State bird=Ruffed grouse (not a feeder bird) | Top feeder birds=Chickadee, titmouse, nuthatch, cardinal | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears statewide
+facts: State bird=Ruffed grouse (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears statewide
+hero: hide
 related: /states/new-york/, /states/ohio/, /birds/carolina-chickadee/, /problems/bears-and-bird-feeders/
 sources: Pennsylvania Game Commission: Living with Pennsylvania Black Bears|https://pgc.pa.gov/Wildlife/WildlifeSpecies/BlackBear/Pages/LivingwithBlackBears.aspx; Pennsylvania Game Commission: Six Things You Can Do for Wildlife|https://pa.gov/agencies/pgc/about-us/get-involved/six-things-you-can-do-for-wildlife; Pennsylvania Game Commission: Five Things You Can Do for Wildlife (bird feeders)|https://www.pgc.pa.gov/InformationResources/GetInvolved/Pages/Five-Things-You-Can-Do-For-Wildlife.aspx; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see black-capped chickadees; in Philadelphia, Pittsburgh and the south you'll see [Carolina chickadees](/birds/carolina-chickadee/), and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
+Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see [black-capped chickadees](/birds/black-capped-chickadee/); in Philadelphia, Pittsburgh and the south you'll see [Carolina chickadees](/birds/carolina-chickadee/), and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
 
 ## Most common backyard birds in Pennsylvania
 
@@ -30,15 +31,23 @@ These birds live in Pennsylvania all year and visit feeders in most parts of the
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Mostly the southern half
 
-## What to buy for Pennsylvania birds
+## Best 3 bird feeders for Pennsylvania
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Pole baffle; asin=TBD; for=Stops squirrels and raccoons from climbing a feeder pole
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about late April to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Pennsylvania, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-pennsylvania) before you hang one.
+
+## Best 3 bird seeds for Pennsylvania
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Pennsylvania bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/pennsylvania.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Pennsylvania checklist](/downloads/pennsylvania-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/pennsylvania.webp; alt=Chart of 12 birds to know in Pennsylvania: Black-capped chickadee, Carolina chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Northern cardinal, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Pennsylvania, and what they eat. Free to share with a link back.
 
 ## What to feed in Pennsylvania
 
@@ -153,15 +160,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Pennsylvania nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -227,11 +225,3 @@ Black oil sunflower. Add suet and nyjer in winter, and white millet on the groun
 ### Is Pennsylvania's state bird a feeder bird?
 
 No. The ruffed grouse is a forest game bird that doesn't visit backyard feeders.
-
-### When do birds nest in Pennsylvania?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Pennsylvania?
-
-Good choices include white oak, flowering dogwood, common winterberry, wild bergamot and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

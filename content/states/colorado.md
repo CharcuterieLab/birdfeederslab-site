@@ -3,15 +3,16 @@ title: "Colorado Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Colorado"
 card: "Colorado"
 description: "Common backyard feeder birds in Colorado by season, from the Front Range to the mountains, and CPW advice: no bird feeders April 15 to November 15."
-imageAlt: "Illustrated chart of backyard birds in Colorado: House finch, Black-capped chickadee, Mountain chickadee, White-breasted nuthatch, Red-breasted nuthatch, Rufous hummingbird, Black-headed grosbeak, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Colorado: House finch, Black-capped chickadee, Mountain chickadee, White-breasted nuthatch, Red-breasted nuthatch, Broad-tailed hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
 updated: 2026-12-22
 answer: "Colorado's most common feeder birds include house finches, black-capped and mountain chickadees, dark-eyed juncos, white-breasted and red-breasted nuthatches, downy woodpeckers, northern flickers, blue jays and black-billed magpies on the Front Range, Steller's jays in the foothills, and American goldfinches and pine siskins. Colorado Parks and Wildlife (CPW) advises not hanging bird feeders from April 15 to November 15 because of bears."
-facts: State bird=Lark bunting (not a feeder bird) | Top feeder birds=House finch, chickadees, junco, nuthatches | Best all-round seed=Black oil sunflower | Hummingbirds=About April to September (broad-tailed) | Watch out for=Bears; no feeders April 15–Nov 15
+facts: State bird=Lark bunting (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to September (broad-tailed) | Watch out for=Bears; no feeders April 15–Nov 15
+hero: hide
 related: /states/utah/, /states/arizona/, /birds/stellers-jay/, /problems/bears-and-bird-feeders/
 sources: Colorado Parks and Wildlife: Spring is here and bear activity is increasing (April 2025)|https://cpw.state.co.us/news/04172025/spring-here-and-bear-activity-increasing-keep-food-sources-secured-reduce-conflicts; Colorado Parks and Wildlife: Protect your home from wildlife|https://cpw.state.co.us/protect-your-home-wildlife; Colorado Parks and Wildlife: Bears and Bird Feeders (PDF)|https://cpw.State.Co.Us/Documents/Education/LivingWithWildlife/Bears-and-Bird-Feeders.pdf; Aspen Times: Roaring Fork Valley needs to consider bird feeders bear feeders|https://aspentimes.com/news/roaring-fork-valley-needs-to-consider-bird-feeders-bear-feeders; Colorado Parks and Wildlife: Colorado saw more human-bear conflicts in 2024|https://cpw.state.co.us/news/02252025/colorado-saw-more-human-bear-conflicts-2024-cpw-provides-bear-media-kit-news-outlets; Cornell Lab: Broad-tailed Hummingbird|https://www.allaboutbirds.org/guide/Broad-tailed_Hummingbird/; Denver Audubon: Delay Tree Trimming to Protect Nests|https://denveraudubon.org/?p=14573; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Gambel oak range|https://plants.usda.gov/plant-profile/QUGA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Colorado feeders change with elevation. On the plains and the Front Range you get house finches, blue jays, magpies and big winter flocks of juncos. In the foothills and mountains you get [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/) and nuthatches, and in some mountain towns, winter flocks of [rosy-finches](/birds/rosy-finches/). Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
+Colorado feeders change with elevation. On the plains and the Front Range you get house finches, [blue jays](/birds/blue-jay/), magpies and big winter flocks of juncos. In the foothills and mountains you get [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/) and nuthatches, and in some mountain towns, winter flocks of [rosy-finches](/birds/rosy-finches/). Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
 
 ## Most common backyard birds in Colorado
 
@@ -32,15 +33,23 @@ These birds live in Colorado all year and visit feeders in most parts of the sta
 ::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Now common in towns
 ::bird spotted-towhee ¦ /birds/spotted-towhee/ ¦ Spotted towhee ¦ [white millet](/foods/white-proso-millet/) ¦ Shrubby yards
 
-## What to buy for Colorado birds
+## Best 3 bird feeders for Colorado
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For broad-tailed hummingbirds and rufous hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for mourning doves, spotted towhees and dark-eyed juncos. Use it in a low tray
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to September (broad-tailed). Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Colorado, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-colorado) before you hang one.
+
+## Best 3 bird seeds for Colorado
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 25 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 25 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as mourning doves and spotted towhees. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -90,15 +99,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Colorado bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/colorado.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Colorado checklist](/downloads/colorado-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/colorado.webp; alt=Chart of 12 birds to know in Colorado: House finch, Black-capped chickadee, Mountain chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Northern flicker, Blue jay, Dark-eyed junco, Pine siskin, Rufous hummingbird, Black-headed grosbeak; caption=12 birds to know in Colorado, and what they eat. Free to share with a link back.
 
 ## What to feed in Colorado
 
@@ -129,10 +136,10 @@ How many of the 25 birds on this page eat each food:
 ::map /images/states/maps/colorado.svg ¦ Map of Colorado with numbered areas: 1 Front Range cities, 2 Eastern plains, 3 Mountains and mountain towns, 4 Western Slope
 
 ::box tiles numbered
-- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, black-capped chickadees and big winter junco flocks. Bears regularly come into foothill neighborhoods.
+- **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, [black-capped chickadees](/birds/black-capped-chickadee/) and big winter junco flocks. Bears regularly come into foothill neighborhoods.
 - **Eastern plains:** prairie birds, blue jays, goldfinches and wintering sparrows; few bears.
 - **Mountains and mountain towns:** Steller's jays, mountain chickadees, pygmy nuthatches, Cassin's finches and, in some towns, winter rosy-finch flocks. Prime bear country.
-- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, [white-crowned sparrows](/birds/white-crowned-sparrow/) and lesser goldfinches.
+- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, white-crowned sparrows and lesser goldfinches.
 ::endbox
 
 ## Native plants for Colorado birds
@@ -154,15 +161,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Denver Audubon says trees along the Front Range are likely to hold nests from April 1 to August 15. High mountain yards run a few weeks later.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -226,16 +224,8 @@ The lark bunting, a grassland bird of the eastern plains that rarely visits feed
 
 ### What hummingbirds live in Colorado?
 
-Mostly [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/) in summer, with rufous hummingbirds passing through in July and August. In bear country, attract them with flowers rather than feeders.
+Mostly broad-tailed hummingbirds in summer, with rufous hummingbirds passing through in July and August. In bear country, attract them with flowers rather than feeders.
 
 ### Why does CPW say to hang feeders out of deer's reach?
 
 CPW notes that eating bird seed can cause digestive diseases in deer and can even be deadly for them.
-
-### When do birds nest in Colorado?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Colorado?
-
-Good choices include Gambel oak, chokecherry, golden currant, firecracker penstemon and Rocky Mountain juniper. Together they offer berries, seeds, nectar, insects or shelter.

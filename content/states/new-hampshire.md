@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in New Hampshire: Black-capped ch
 cluster: northeast
 updated: 2026-12-22
 answer: "New Hampshire's most common feeder birds are the black-capped chickadee, tufted titmouse, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and purple finch (the state bird), with juncos, pine siskins, redpolls and evening grosbeaks in some winters. NH Fish and Game asks residents to take feeders down by April 1, or by March 15 south of the White Mountains, and wait until about December 1 to put them back."
-facts: State bird=Purple finch | Top feeder birds=Chickadee, titmouse, nuthatches, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Dec 1
+facts: State bird=Purple finch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Dec 1
+hero: hide
 related: /states/maine/, /states/vermont/, /birds/purple-finch/, /problems/bears-and-bird-feeders/
 sources: NH Fish and Game: Black Bears in New Hampshire|https://www.wildlife.nh.gov/wildlife-and-habitat/black-bears-new-hampshire; NH Fish and Game: Be responsible with bear attractants this spring (March 2025)|https://nhfishgame.com/2025/03/27/be-responsible-with-bear-attractants-this-spring/; AP via WHDH: Time to take down bird feeders in New Hampshire|https://whdh.com/news/time-to-take-down-bird-feeders-in-new-hampshire/; NHPR: Taking down bird feeders will keep bears out of the yard|https://www.nhpr.org/post/its-time-again-officials-say-taking-down-bird-feeders-will-keep-bears-out-yard; AP via Washington Times: Bird feeders should be down April 1 (2016)|https://www.washingtontimes.com/news/2016/apr/2/officials-say-bird-feeders-should-be-down-april-1-/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in New Hampshire all year and visit feeders in most parts of th
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
-## What to buy for New Hampshire birds
+## Best 3 bird feeders for New Hampshire
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, tufted titmice and red-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and pileated woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when New Hampshire freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of New Hampshire, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-new-hampshire) before you hang one.
+
+## Best 3 bird seeds for New Hampshire
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 23 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable New Hampshire bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/new-hampshire.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the New Hampshire checklist](/downloads/new-hampshire-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/new-hampshire.webp; alt=Chart of 12 birds to know in New Hampshire: Black-capped chickadee, Tufted titmouse, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in New Hampshire, and what they eat. Free to share with a link back.
 
 ## What to feed in New Hampshire
 
@@ -152,15 +159,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in New Hampshire nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -223,11 +221,3 @@ Yes, intentionally feeding bears is illegal. Leaving bird feeders up isn't penal
 ### How many bears are in New Hampshire?
 
 More than 6,000, according to NH Fish and Game.
-
-### When do birds nest in New Hampshire?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in New Hampshire?
-
-Good choices include paper birch, highbush blueberry, common winterberry, red columbine and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

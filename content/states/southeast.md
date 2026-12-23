@@ -8,7 +8,8 @@ cluster: regions
 place: "the Southeast"
 updated: 2026-12-22
 answer: "The birds you can count on at Southeast feeders are northern cardinals, Carolina chickadees, tufted titmice, Carolina wrens, red-bellied woodpeckers, blue jays, house finches and mourning doves. Goldfinches are mostly winter birds in the Deep South. Hummingbirds arrive from late February on the Gulf Coast to April in Kentucky. Heat is the main challenge: seed, suet and nectar all spoil quickly."
-facts: Backbone birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Biggest change=Painted buntings near the coast | Winter arrivals=Goldfinches, chipping sparrows, juncos | Watch out for=Spoiled seed and nectar in summer heat
+facts: Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Biggest change=Painted buntings near the coast | Watch out for=Spoiled seed and nectar in summer heat
+hero: hide
 related: /states/florida/, /states/georgia/, /states/north-carolina/, /states/virginia/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,35 @@ We counted the year-round feeder birds on our 11 state pages for this region. Th
 ::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ All year in 6 of 11 states listed
 ::bird brown-headed-nuthatch ¦ /birds/brown-headed-nuthatch/ ¦ Brown-headed nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ All year in 6 of 11 states listed
 
-## What to buy for Southeast birds
+## Best 3 bird feeders for the Southeast
 
-Three research-based picks matched to the birds above.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in the Southeast. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and jays
+::endbox
 
 Bears live in parts of this region. Check your state's page for when to take feeders down.
+
+## Best 3 bird seeds for the Southeast
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to rot under the feeder in heat and humidity. Buy small bags in summer
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

@@ -3,11 +3,12 @@ title: "Nevada Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Nevada"
 card: "Nevada"
 description: "Common backyard feeder birds in Nevada by season, from Las Vegas to Reno and Tahoe, what to feed them, and NDOW advice on feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in Nevada: House finch, Lesser goldfinch, Mourning dove, Eurasian collared-dove, Anna's hummingbird, Black-chinned hummingbird, Rufous hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Nevada: House finch, Lesser goldfinch, Gambel's quail, California quail, White-winged dove, Black-chinned hummingbird, Calliope hummingbird, White-crowned sparrow"
 cluster: west
 updated: 2026-12-22
 answer: "Nevada's feeder birds depend on where you live. In Las Vegas: house finches, lesser goldfinches, Gambel's quail, doves, verdins and Anna's and Costa's hummingbirds. In Reno and Tahoe: mountain chickadees, Steller's jays, dark-eyed juncos, California quail, house finches and pine siskins. The Nevada Department of Wildlife urges people to remove bird feeders, including hummingbird feeders, where bears have been seen."
-facts: State bird=Mountain bluebird (rarely at feeders) | Top feeder birds=House finch, lesser goldfinch, quail, junco | Best all-round seed=Black oil sunflower | Hummingbirds=All year in Las Vegas (Anna's) | Watch out for=Bears in western Nevada and Tahoe
+facts: State bird=Mountain bluebird (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=All year in Las Vegas (Anna's) | Watch out for=Bears in western Nevada and Tahoe
+hero: hide
 related: /states/california/, /states/arizona/, /states/utah/, /problems/bears-and-bird-feeders/
 sources: KTVN 2 News: NDOW urges residents to remove bird feeders as bear activity picks up|https://www.2news.com/news/california/ndow-urges-residents-to-remove-bird-feeders-as-bear-activity-picks-up/article_76bfc7f5-4f31-4054-ab11-6567ad5e0547.html; California Department of Fish and Wildlife: Spring weather brings hungry bears to Tahoe region (Tahoe Interagency Bear Team)|https://wildlife.ca.gov/News/Archive/spring-weather-brings-hungry-bears-to-tahoe-region; California State Parks: Keep Tahoe Bears Wild (interagency release)|https://www.parks.ca.gov/NewsRelease/885; AP via News 3 LV: Don't feed the bears, but birds OK, Tahoe research shows|https://news3lv.com/news/offbeat/dont-feed-bears-birds-ok-tahoe-research-yellowstone-national-park-university-nevada-scientists-professor-vladimir-pravosudovs-chickadee-cognition-lab; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Desert willow range|https://plants.usda.gov/plant-profile/CHLI2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,23 @@ Which of these you see depends on whether you're in the southern desert or the w
 ::bird woodhouses-scrub-jay ¦ /birds/woodhouses-scrub-jay/ ¦ Woodhouse's scrub-jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Foothills and pinyon-juniper
 ::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Northern Nevada
 
-## What to buy for Nevada birds
+## Best 3 bird feeders for Nevada
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For Anna's hummingbirds and Costa's hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, lesser goldfinches and pine siskins
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for Gambel's quail, California quail and white-winged doves. Use it in a low tray
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so it suits a busy yard, with room for jays and grosbeaks
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: all year in Las Vegas (Anna's). Easy to clean, with a built-in ant moat
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
 Bears live in parts of Nevada, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-nevada) before you hang one.
+
+## Best 3 bird seeds for Nevada
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 24 birds on this page eat it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as Gambel's quail and California quail. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Nevada bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/nevada.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Nevada checklist](/downloads/nevada-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/nevada.webp; alt=Chart of 12 birds to know in Nevada: House finch, Lesser goldfinch, Mourning dove, Eurasian collared-dove, Anna's hummingbird, Mountain chickadee, Black-billed magpie, Dark-eyed junco, Pine siskin, Black-chinned hummingbird, Rufous hummingbird, Black-headed grosbeak; caption=12 birds to know in Nevada, and what they eat. Free to share with a link back.
 
 ## What to feed in Nevada
 
@@ -152,15 +159,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Timing depends on elevation. Las Vegas yards can have nests by late winter, like the low deserts next door in Arizona; Reno, Tahoe and Elko birds mostly nest from April through August.
 
 ::months 2-8 ¦ 4-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Lesser goldfinch](/birds/lesser-goldfinch/) | Cup of twigs in a tree or tall shrub |
-| [Gambel's quail](/birds/gambels-quail/) | On the ground under shrubs or tall grass |
-| [White-winged dove](/birds/white-winged-dove/) | Twig platform in a shade tree |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
-| [Eurasian collared-dove](/birds/eurasian-collared-dove/) | Twig platform in a tree near buildings |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ Yes. [Anna's hummingbirds](/birds/annas-hummingbird/) live in Las Vegas all year
 ### What birds come to feeders in Las Vegas?
 
 House finches, lesser goldfinches, Gambel's quail, mourning, white-winged and collared-doves, verdins and Anna's and Costa's hummingbirds, plus white-crowned sparrows and juncos in winter.
-
-### When do birds nest in Nevada?
-
-Mostly from February through August, and the busiest months are April to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Nevada?
-
-Good choices include desert willow, Utah serviceberry, golden currant, firecracker penstemon and skunkbush sumac. Together they offer berries, seeds, nectar, insects or shelter.

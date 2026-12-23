@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Michigan: Black-capped chickad
 cluster: midwest
 updated: 2026-12-22
 answer: "Michigan's most common feeder birds are the black-capped chickadee, white-breasted nuthatch, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, plus juncos, tree sparrows and, in some winters, redpolls, siskins and evening grosbeaks. In bear country (the Upper Peninsula and northern Lower Peninsula), the Michigan DNR advises removing feeders in spring, summer and fall."
-facts: State bird=American robin (rarely eats seed) | Top feeder birds=Chickadee, nuthatch, downy woodpecker, cardinal | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north
+facts: State bird=American robin (rarely eats seed) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north
+hero: hide
 related: /states/illinois/, /states/ohio/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Michigan DNR: Michigan is bear country, and here they come (March 2026)|https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/12/michigan-is-bear-country-and-here-they-come; Michigan DNR: As bears push further south in Michigan, here's how we can coexist|https://content.govdelivery.com/accounts/MIDNR/bulletins/3dacd45; Michigan DNR: Help keep Michigan black bears at a distance|https://content.govdelivery.com/accounts/MIDNR/bulletins/1a20e93; Michigan DNR: Bear-havior: Preventing problem bear behavior this spring|https://content.govdelivery.com/accounts/MIDNR/bulletins/3515a50; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in Michigan all year and visit feeders in most parts of the sta
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Mostly the southern half
 ::bird red-breasted-nuthatch ¦ /birds/red-breasted-nuthatch/ ¦ Red-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Conifers, especially up north
 
-## What to buy for Michigan birds
+## Best 3 bird feeders for Michigan
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, white-breasted nuthatches and blue jays. Shutters close under a squirrel's weight
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Michigan freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Michigan, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-michigan) before you hang one.
+
+## Best 3 bird seeds for Michigan
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 6 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Michigan bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/michigan.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Michigan checklist](/downloads/michigan-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/michigan.webp; alt=Chart of 12 birds to know in Michigan: Black-capped chickadee, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Northern cardinal, American goldfinch, House finch, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Michigan, and what they eat. Free to share with a link back.
 
 ## What to feed in Michigan
 
@@ -112,7 +119,7 @@ How many of the 23 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes recommends hoppers with safflower, sunflower or cracked corn for cardinals and blue jays.
+- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes recommends hoppers with safflower, sunflower or cracked corn for cardinals and [blue jays](/birds/blue-jay/).
 - **[White millet](/foods/white-proso-millet/)** on the ground for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
@@ -129,7 +136,7 @@ How many of the 23 birds on this page eat each food:
 ::box tiles numbered
 - **Southern Lower Peninsula (Detroit, Grand Rapids, Lansing):** cardinals, tufted titmice, red-bellied woodpeckers and [Carolina wrens](/birds/carolina-wren/) creeping north. Bears are rare but are pushing south into mid-Michigan.
 - **Northern Lower Peninsula:** a mix of southern and northern birds, more red-breasted nuthatches and purple finches, and about 2,000 bears.
-- **Upper Peninsula:** boreal birds, evening grosbeaks and [pine grosbeaks](/birds/pine-grosbeak/) in irruption years, fewer cardinals, and most of Michigan's bears (about 10,000).
+- **Upper Peninsula:** boreal birds, evening grosbeaks and pine grosbeaks in irruption years, fewer cardinals, and most of Michigan's bears (about 10,000).
 ::endbox
 
 ## Native plants for Michigan birds
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Michigan nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -221,11 +219,3 @@ Mostly in the Upper Peninsula and the north, in winters when they irrupt south. 
 ### What should I feed birds in Michigan in winter?
 
 Black oil sunflower and suet, plus nyjer for goldfinches and redpolls, and white millet on the ground for juncos and tree sparrows.
-
-### When do birds nest in Michigan?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Michigan?
-
-Good choices include Northern red oak, Allegheny serviceberry, common winterberry, red columbine and wild bergamot. Together they offer berries, seeds, nectar, insects or shelter.

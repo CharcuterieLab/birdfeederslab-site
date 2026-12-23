@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Minnesota: Black-capped chicka
 cluster: midwest
 updated: 2026-12-22
 answer: "Minnesota's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, plus juncos, redpolls, pine siskins and, some winters, evening and pine grosbeaks. The Minnesota DNR says to remove bird feeders when bears are active, typically late March to early November."
-facts: State bird=Common loon (not a feeder bird) | Top feeder birds=Chickadee, nuthatches, woodpeckers, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north and the outer suburbs
+facts: State bird=Common loon (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north and the outer suburbs
+hero: hide
 related: /states/wisconsin/, /states/michigan/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Minnesota DNR: Bears and homes|https://dnr.state.mn.us/livingwith_wildlife/bears/homes.html; Minnesota DNR: Prevent conflicts with bears this spring by being BearWise (March 2026)|https://www.dnr.state.mn.us/news/2026/03/23/prevent-conflicts-bears-spring-being-bearwise; Minnesota DNR: Prevent conflicts with bears this spring (2024, "bird feeders can become bear feeders")|https://dnr.state.mn.us/news/2024/03/25/prevent-conflicts-bears-spring-being-bearwise; MPR News: Bear biologist explains population trends as hibernation ends (2025)|https://www.mprnews.org/episode/2025/04/23/its-a-great-time-to-be-a-bear-biologist-explains-population-trends-as-hibernation-ends; KAXE: Be wise about bears, DNR reminds Minnesotans (2023)|https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2023-05-10/be-wise-about-bears-dnr-reminds-minnesotans; Minnesota DNR: Bird feeding tips|https://dnr.state.mn.us/birdfeeding; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in Minnesota all year and visit feeders in most parts of the st
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Southern half; spreading north
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards; comes to suet
 
-## What to buy for Minnesota birds
+## Best 3 bird feeders for Minnesota
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, white-breasted nuthatches and red-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Minnesota freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Four kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Minnesota, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-minnesota) before you hang one.
+
+## Best 3 bird seeds for Minnesota
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 6 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Minnesota bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/minnesota.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Minnesota checklist](/downloads/minnesota-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/minnesota.webp; alt=Chart of 12 birds to know in Minnesota: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Northern cardinal, American goldfinch, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Minnesota, and what they eat. Free to share with a link back.
 
 ## What to feed in Minnesota
 
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Minnesota nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -224,11 +222,3 @@ Probably common redpolls. They come south from the Arctic in irruption years and
 ### Are there bears in the Twin Cities?
 
 The DNR says bears are sighted around the outer-ring suburbs of the Twin Cities, and there's a small population in southeastern Minnesota's bluff country.
-
-### When do birds nest in Minnesota?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Minnesota?
-
-Good choices include bur oak, Allegheny serviceberry, nannyberry, red columbine and wild bergamot. Together they offer berries, seeds, nectar, insects or shelter.

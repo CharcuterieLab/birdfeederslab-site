@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Wisconsin: Black-capped chicka
 cluster: midwest
 updated: 2026-12-22
 answer: "Wisconsin's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, with juncos, tree sparrows and, in some winters, redpolls, siskins and evening grosbeaks. Under Wisconsin DNR rules, bird feeders that deer, bears or elk are using must be enclosed or raised so they can't reach them."
-facts: State bird=American robin (rarely eats seed) | Top feeder birds=Chickadee, nuthatch, downy woodpecker, cardinal | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears up north; deer feeding bans
+facts: State bird=American robin (rarely eats seed) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears up north; deer feeding bans
+hero: hide
 related: /states/michigan/, /states/illinois/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Wisconsin DNR: Help slow the spread of CWD; follow baiting and feeding bans (bird feeding devices)|https://dnr.wisconsin.gov/newsroom/release/50376; Wisconsin Administrative Code NR 19.60: Feeding of wild animals|https://docs.legis.wisconsin.gov/document/administrativecode/subch.%20II%20of%20ch.%20NR%2019; Wisconsin DNR: Avoid baiting and feeding deer (2024)|https://dnr.wisconsin.gov/newsroom/release/98896; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in Wisconsin all year and visit feeders in most parts of the st
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Southern and central Wisconsin
 ::bird tufted-titmouse ¦ /birds/tufted-titmouse/ ¦ Tufted titmouse ¦ [black oil sunflower](/foods/black-oil-sunflower/), [peanuts](/foods/peanuts/) ¦ Southern Wisconsin
 
-## What to buy for Wisconsin birds
+## Best 3 bird feeders for Wisconsin
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, house finches and common redpolls
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Wisconsin freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Wisconsin, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-wisconsin) before you hang one.
+
+## Best 3 bird seeds for Wisconsin
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 6 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Wisconsin bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/wisconsin.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Wisconsin checklist](/downloads/wisconsin-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/wisconsin.webp; alt=Chart of 12 birds to know in Wisconsin: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Northern cardinal, American goldfinch, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Wisconsin, and what they eat. Free to share with a link back.
 
 ## What to feed in Wisconsin
 
@@ -112,7 +119,7 @@ How many of the 23 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[Suet](/foods/suet/)** from November to March.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes suggests hoppers with safflower, sunflower or cracked corn for cardinals and blue jays.
+- **[Safflower](/foods/safflower/)** and **[cracked corn](/foods/cracked-corn/)** in a hopper. Audubon Great Lakes suggests hoppers with safflower, sunflower or cracked corn for cardinals and [blue jays](/birds/blue-jay/).
 - **[White millet](/foods/white-proso-millet/)** on a raised tray, not the ground, for juncos and tree sparrows.
 - **A [heated birdbath](/best/heated-birdbaths/)** for the long freeze.
 
@@ -140,7 +147,7 @@ Feeders help adult birds, but most songbirds raise their young on insects, and n
 - **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
 - **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
 - **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
+- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when ruby-throated hummingbirds arrive in spring; seeds for finches.
 - **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
 ::endbox
 
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Wisconsin nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -218,11 +216,3 @@ Mostly in the north woods, in winters when they irrupt south. Black oil sunflowe
 ### What should I feed birds in a Wisconsin winter?
 
 Black oil sunflower and suet, plus nyjer for goldfinches and redpolls, and white millet on a raised tray for juncos and tree sparrows.
-
-### When do birds nest in Wisconsin?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Wisconsin?
-
-Good choices include bur oak, Allegheny serviceberry, common winterberry, red columbine and wild bergamot. Together they offer berries, seeds, nectar, insects or shelter.

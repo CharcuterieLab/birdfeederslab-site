@@ -8,7 +8,8 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Quebec's most common feeder birds are the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal (in the south), mourning dove and dark-eyed junco, with redpolls, siskins, pine and evening grosbeaks in some winters. Quebec's wildlife ministry asks people to remove bird feeders during the periods when black bears are around."
-facts: Provincial bird=Snowy owl (not a feeder bird) | Top feeder birds=Chickadee, nuthatches, blue jay, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=An estimated 70,000–75,000 black bears
+facts: Provincial bird=Snowy owl (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=An estimated 70,000–75,000 black bears
+hero: hide
 related: /provinces/ontario/, /provinces/new-brunswick/, /states/vermont/, /problems/bears-and-bird-feeders/
 sources: Gouvernement du Québec: Cohabiter avec l'ours noir (PDF, in French)|https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/ours-noir-cohabiter.pdf; Gouvernement du Québec: Vivre en sécurité avec l'ours noir (in French)|https://www.quebec.ca/nouvelles/actualites/details/vivre-en-securite-avec-lours-noir-834; Gouvernement du Québec: Plan de gestion de l'ours noir (in French)|https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/gestion-especes-fauniques/plans-gestion/ours-noir; MFFP: Spatial and temporal distribution of nuisance black bear reports in Quebec (PDF, in French)|https://mffp.gouv.qc.ca/documents/faune/distribution-signalements-ours-noirs-2015.pdf; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -29,15 +30,23 @@ These birds live in southern Quebec all year and visit feeders in most of the se
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southern Quebec
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
-## What to buy for Quebec birds
+## Best 3 bird feeders for Quebec
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, red-breasted nuthatches and white-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and pileated woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Quebec freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: Ruby-throated, about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Quebec, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-quebec) before you hang one.
+
+## Best 3 bird seeds for Quebec
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 21 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 21 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Quebec bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/quebec.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Quebec checklist](/downloads/quebec-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/quebec.webp; alt=Chart of 12 birds to know in Quebec: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Northern cardinal, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Quebec, and what they eat. Free to share with a link back.
 
 ## What to feed in Quebec
 
@@ -150,15 +157,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from mid-April to late August along the St. Lawrence, and starts in late April or May farther north.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ The province estimates 70,000 to 75,000.
 ### What does the chickadee eat at Quebec feeders?
 
 Black oil sunflower, suet and peanuts are its favourites.
-
-### When do birds nest in Quebec?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Quebec?
-
-Good choices include paper birch, Allegheny serviceberry, American mountain ash, red columbine and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

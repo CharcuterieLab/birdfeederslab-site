@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in North Carolina: Northern cardi
 cluster: southeast
 updated: 2026-12-22
 answer: "North Carolina's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted and brown-headed nuthatches, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. The NC Wildlife Resources Commission says to remove bird feeders when bears are active."
-facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the mountains, coast and now the Piedmont
+facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the mountains, coast and now the Piedmont
+hero: hide
 related: /states/georgia/, /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/carolina-chickadee/
 sources: NC Wildlife Resources Commission: Bears in Residential Areas|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/bears-residential-areas; NC Wildlife Resources Commission: Black bear caught on video in Charlotte (May 2026)|https://www.ncwildlife.gov/news/press-releases/2026/05/21/black-bear-caught-video-charlotte; NC Wildlife Resources Commission: NCWRC Will Not Trap or Relocate Bears|https://www.ncwildlife.gov/wildlife-habitat/species/black-bear/wrc-will-not-trap-or-relocate-bears; WLOS: Emergency rule targets bear feeding in Buncombe County|https://wlos.com/features/bear-week/buncombe-county-black-bear-feeding-ban-emergency-rule-north-carolina-wildlife; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in North Carolina all year and visit feeders in most parts of t
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
-## What to buy for North Carolina birds
+## Best 3 bird feeders for North Carolina
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in North Carolina. The 1 1/2-inch hole keeps starlings out
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of North Carolina, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-north-carolina) before you hang one.
+
+## Best 3 bird seeds for North Carolina
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable North Carolina bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/north-carolina.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the North Carolina checklist](/downloads/north-carolina-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/north-carolina.webp; alt=Chart of 12 birds to know in North Carolina: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Brown-headed nuthatch, Downy woodpecker, Red-bellied woodpecker, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Rose-breasted grosbeak; caption=12 birds to know in North Carolina, and what they eat. Free to share with a link back.
 
 ## What to feed in North Carolina
 
@@ -148,18 +155,9 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 
 ## When birds nest in North Carolina
 
-Most yard birds in North Carolina nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in North Carolina nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ Usually not. NCWRC does not trap and relocate nuisance bears; it recommends remo
 ### Do juncos live in North Carolina all year?
 
 In the high mountains, yes. Elsewhere in the state they are winter visitors.
-
-### When do birds nest in North Carolina?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in North Carolina?
-
-Good choices include white oak, flowering dogwood, American beautyberry, trumpet honeysuckle and American holly. Together they offer berries, seeds, nectar, insects or shelter.

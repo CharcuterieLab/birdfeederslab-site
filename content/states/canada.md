@@ -8,7 +8,8 @@ cluster: regions
 place: "Canada"
 updated: 2026-12-22
 answer: "The birds you can count on at feeders across Canada are black-capped chickadees, red-breasted nuthatches, downy and hairy woodpeckers, and blue jays east of the Rockies. Winter brings redpolls, pine siskins, pine grosbeaks and evening grosbeaks, in numbers that change every year. Cardinals are mostly in southern Ontario, southern Quebec and parts of the Maritimes. Black oil sunflower and suet cover almost every winter visitor."
-facts: Backbone birds=Black-capped chickadee, nuthatches, woodpeckers | Best winter foods=Black oil sunflower, suet, nyjer | Biggest change=The Rockies split east from west | Winter arrivals=Redpolls, siskins, grosbeaks | Watch out for=Bears from about April to November
+facts: Best first feeder=Squirrel Buster Plus (tube) | Best winter foods=Black oil sunflower, suet, nyjer | Biggest change=The Rockies split east from west | Watch out for=Bears from about April to November
+hero: hide
 related: /provinces/ontario/, /provinces/quebec/, /provinces/british-columbia/, /provinces/alberta/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -31,15 +32,35 @@ We counted the year-round feeder birds on our 10 province pages for this region.
 ::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year in 3 of 10 provinces listed
 ::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ All year in 3 of 10 provinces listed
 
-## What to buy for Canadian birds
+## Best 3 bird feeders for Canada
 
-Three research-based picks matched to the birds above.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, red-breasted nuthatches and blue jays. Shutters close under a squirrel's weight
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Canada freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::endbox
 
 Bears live in parts of this region. Check your province's page for when to take feeders down.
+
+## Best 3 bird seeds for Canada
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 24 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

@@ -3,11 +3,12 @@ title: "New Mexico Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of New Mexico"
 card: "New Mexico"
 description: "Common backyard feeder birds in New Mexico by season, from Albuquerque to the mountains, and Game and Fish advice on bird feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in New Mexico: House finch, Lesser goldfinch, Spotted towhee, Mourning dove, Eurasian collared-dove, Black-chinned hummingbird, Rufous hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in New Mexico: House finch, Lesser goldfinch, Woodhouse's scrub-jay, Spotted towhee, White-winged dove, Black-chinned hummingbird, Broad-tailed hummingbird, Dark-eyed junco"
 cluster: southwest
 updated: 2026-12-22
 answer: "New Mexico's most common feeder birds include house finches, lesser goldfinches, pine siskins, dark-eyed juncos, white-crowned sparrows, Woodhouse's scrub-jays, curve-billed thrashers, spotted towhees, quail, and white-winged, mourning and Eurasian collared-doves, with mountain chickadees and Steller's jays in the mountains. New Mexico Game and Fish recommends removing bird feeders when bears are active."
-facts: State bird=Greater roadrunner (not a feeder bird) | Top feeder birds=House finch, lesser goldfinch, junco, doves | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in foothill neighborhoods
+facts: State bird=Greater roadrunner (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in foothill neighborhoods
+hero: hide
 related: /states/arizona/, /states/colorado/, /states/texas/, /problems/bears-and-bird-feeders/
 sources: New Mexico Game and Fish: Bear activity in the Santa Fe foothills (2020)|https://wildlife.dgf.nm.gov/?p=36476; New Mexico Game and Fish: Feeding bears can create unsafe conditions|https://wildlife.dgf.nm.gov/?p=29530; New Mexico Game and Fish: Q&A: Living with bears|https://magazine.wildlife.state.nm.us/?p=3363; New Mexico Game and Fish archive (2010): bears are back|https://www.wildlife.state.nm.us/legacy/publications/press_releases/documents/2010/060810bears.html; City of Albuquerque: Be a friend to bears|https://www.cabq.gov/abq-wildlife-coexistence/be-a-friend-to-bears; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Desert willow range|https://plants.usda.gov/plant-profile/CHLI2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -32,15 +33,23 @@ These birds live in New Mexico all year and visit feeders in most parts of the s
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Towns with trees
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 
-## What to buy for New Mexico birds
+## Best 3 bird feeders for New Mexico
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For black-chinned hummingbirds and broad-tailed hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, lesser goldfinches and pine siskins
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so it suits a busy yard, with room for jays and grosbeaks
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
 Bears live in parts of New Mexico, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-new-mexico) before you hang one.
+
+## Best 3 bird seeds for New Mexico
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 24 birds on this page eat it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as curve-billed thrashers and spotted towhees. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable New Mexico bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/new-mexico.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the New Mexico checklist](/downloads/new-mexico-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/new-mexico.webp; alt=Chart of 12 birds to know in New Mexico: House finch, Lesser goldfinch, Spotted towhee, Mourning dove, Eurasian collared-dove, Mountain chickadee, Downy woodpecker, Northern flicker, Dark-eyed junco, Pine siskin, Black-chinned hummingbird, Rufous hummingbird; caption=12 birds to know in New Mexico, and what they eat. Free to share with a link back.
 
 ## What to feed in New Mexico
 
@@ -128,9 +135,9 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/new-mexico.svg ¦ Map of New Mexico with numbered areas: 1 Albuquerque and the Rio Grande Valley, 2 Santa Fe, Los Alamos and the northern mountains, 3 Southern New Mexico, 4 Eastern plains
 
 ::box tiles numbered
-- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, curve-billed thrashers, spotted towhees and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/). Bears come down from the Sandia foothills in dry years.
-- **Santa Fe, Los Alamos and the northern mountains:** scrub-jays, Steller's jays, mountain chickadees, juncos and [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), and frequent bear activity in the foothills.
-- **Southern New Mexico (Las Cruces, Silver City, Ruidoso):** Gambel's and [scaled quail](/birds/scaled-quail/), pyrrhuloxias, desert birds, and bears around Ruidoso.
+- **Albuquerque and the Rio Grande Valley:** house finches, lesser goldfinches, doves, [curve-billed thrashers](/birds/curve-billed-thrasher/), [spotted towhees](/birds/spotted-towhee/) and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/). Bears come down from the Sandia foothills in dry years.
+- **Santa Fe, Los Alamos and the northern mountains:** scrub-jays, Steller's jays, mountain chickadees, juncos and broad-tailed hummingbirds, and frequent bear activity in the foothills.
+- **Southern New Mexico (Las Cruces, Silver City, Ruidoso):** Gambel's and scaled quail, pyrrhuloxias, desert birds, and bears around Ruidoso.
 - **Eastern plains:** grassland birds and wintering sparrows.
 ::endbox
 
@@ -153,15 +160,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in New Mexico nest from about March through August. Low desert yards start first, and mountain towns run a month or so later.
 
 ::months 3-8 ¦ 4-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Lesser goldfinch](/birds/lesser-goldfinch/) | Cup of twigs in a tree or tall shrub |
-| [Curve-billed thrasher](/birds/curve-billed-thrasher/) | Deep in a cholla cactus |
-| [Spotted towhee](/birds/spotted-towhee/) | On the ground or low in grass and shrubs |
-| [White-winged dove](/birds/white-winged-dove/) | Twig platform in a shade tree |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -223,11 +221,3 @@ Black-chinned hummingbirds in the lowlands and broad-tailed hummingbirds in the 
 ### What birds come to feeders in Albuquerque?
 
 House finches, lesser goldfinches, doves, curve-billed thrashers, spotted towhees and scrub-jays, plus juncos and white-crowned sparrows in winter.
-
-### When do birds nest in New Mexico?
-
-Mostly from March through August, and the busiest months are April to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in New Mexico?
-
-Good choices include desert willow, Utah serviceberry, skunkbush sumac, Gambel oak and Maximilian sunflower. Together they offer berries, seeds, nectar, insects or shelter.

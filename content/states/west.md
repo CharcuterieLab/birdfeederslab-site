@@ -3,12 +3,13 @@ title: "West Backyard Birds: Feeder Birds by Season"
 h1: "Backyard birds of the West"
 card: "West"
 description: "Backyard feeder birds across the West, from California to Montana, Alaska and Hawaii: coast, mountain and valley birds, what to feed and what changes."
-imageAlt: "Illustrated chart of backyard birds of the West: House finch, Black-capped chickadee, Downy woodpecker, American goldfinch, Red-breasted nuthatch, Black-headed grosbeak, Rufous hummingbird, Pine siskin"
+imageAlt: "Illustrated chart of backyard birds of the West: House finch, Black-capped chickadee, Downy woodpecker, Steller's jay, American goldfinch, Black-headed grosbeak, Rufous hummingbird, Pine siskin"
 cluster: regions
 place: "the West"
 updated: 2026-12-22
 answer: "The birds you can count on at feeders across much of the West are house finches, dark-eyed juncos, black-capped or mountain chickadees, northern flickers, Steller's jays and lesser or American goldfinches. Elevation and coastline matter more than state lines. Anna's hummingbirds stay all year along the Pacific coast; rufous, calliope and broad-tailed hummingbirds visit in the warm months. Hawaii and Alaska have bird lists of their own."
-facts: Backbone birds=House finch, chickadees, flicker, Steller's jay | Best all-round seed=Black oil sunflower | Biggest change=Elevation, not state lines | Winter arrivals=Juncos, white-crowned sparrows, varied thrushes | Watch out for=Bears in the mountains; sick finches and siskins
+facts: Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Biggest change=Elevation, not state lines | Watch out for=Bears in the mountains; sick finches and siskins
+hero: hide
 related: /states/california/, /states/washington/, /states/colorado/, /states/oregon/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; Golden Gate Bird Alliance: Tree Care and Bird Safety|https://goldengatebirdalliance.org/conservation/make-the-city-safe-for-wildlife/tree-care-and-bird-safety/; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; US Fish and Wildlife Service: Alaska bird nesting season|https://www.fws.gov/alaska-bird-nesting-season; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,35 @@ We counted the year-round feeder birds on our 9 state pages for this region (Ala
 ::bird lesser-goldfinch ¦ /birds/lesser-goldfinch/ ¦ Lesser goldfinch ¦ [nyjer](/foods/nyjer/), [sunflower hearts](/foods/sunflower-hearts/) ¦ All year in 5 of 9 states listed
 ::bird white-breasted-nuthatch ¦ /birds/white-breasted-nuthatch/ ¦ White-breasted nuthatch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ All year in 4 of 9 states listed
 
-## What to buy for western birds
+## Best 3 bird feeders for the West
 
-Three research-based picks matched to the birds above.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For rufous hummingbirds and black-chinned hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, American goldfinches and lesser goldfinches
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::endbox
 
 Bears live in parts of this region. Check your state's page for when to take feeders down.
+
+## Best 3 bird seeds for the West
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 24 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and white-crowned sparrows. Scatter a little on a low tray
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

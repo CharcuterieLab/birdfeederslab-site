@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Tennessee: Northern cardinal, 
 cluster: southeast
 updated: 2026-12-22
 answer: "Tennessee's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. In East Tennessee bear country, TWRA asks people to remove bird feeders where bears are active."
-facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in East Tennessee
+facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in East Tennessee
+hero: hide
 related: /states/north-carolina/, /states/georgia/, /states/missouri/, /problems/bears-and-bird-feeders/
 sources: TWRA: Black Bears in Tennessee|https://www.tn.gov/twra/wildlife/mammals/large/black-bears.html; TWRA: Stressing BearWise practices (Oct 2023)|https://tn.gov/twra/news/2023/10/5/twra-stressing--bearwise--practices-after-removal-of-pet-feeder-from-cub-s-head.html; WJHL: Bears emerging from hibernation in Northeast Tennessee|https://www.yahoo.com/news/bears-emerging-hibernation-northeast-tennessee-165416818.html; WBIR: TWRA asks North Knoxville to remove bird feeders|https://wbir.com/article/news/local/twra-asks-n-knoxville-to-remove-bird-feeders-and-other-bear-attractants-temporarily/51-72d56fea-4042-4a2d-9132-ea36fc21caa1; Cornell Lab: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but its feeder birds are remarkably similar across the state: cardinals, Carolina chickadees, titmice and Carolina wrens everywhere. Winter adds juncos and sparrows. The main difference is bears, which are common in East Tennessee and rare elsewhere.
+Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but its feeder birds are remarkably similar across the state: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) everywhere. Winter adds juncos and sparrows. The main difference is bears, which are common in East Tennessee and rare elsewhere.
 
 ## Most common backyard birds in Tennessee
 
@@ -31,15 +32,23 @@ These birds live in Tennessee all year and visit feeders in most parts of the st
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
-## What to buy for Tennessee birds
+## Best 3 bird feeders for Tennessee
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Tennessee. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Tennessee, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-tennessee) before you hang one.
+
+## Best 3 bird seeds for Tennessee
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Tennessee bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/tennessee.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Tennessee checklist](/downloads/tennessee-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/tennessee.webp; alt=Chart of 12 birds to know in Tennessee: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Tennessee, and what they eat. Free to share with a link back.
 
 ## What to feed in Tennessee
 
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Tennessee nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -230,11 +228,3 @@ Usually in April. Put feeders up by early April and leave them up into October f
 ### What is the best bird seed for Tennessee?
 
 Black oil sunflower. Add nyjer for goldfinches, suet in winter and white millet on a tray for juncos and sparrows.
-
-### When do birds nest in Tennessee?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Tennessee?
-
-Good choices include white oak, flowering dogwood, trumpet honeysuckle, purple coneflower and cardinal flower. Together they offer berries, seeds, nectar, insects or shelter.

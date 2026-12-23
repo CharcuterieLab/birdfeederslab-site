@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Maryland: Northern cardinal, C
 cluster: northeast
 updated: 2026-12-22
 answer: "Maryland's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. The state bird, the Baltimore oriole, comes for oranges and jelly in spring. In Maryland's four western counties, the DNR advises removing feeders from April through November."
-facts: State bird=Baltimore oriole | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears in Garrett, Allegany, Washington and Frederick counties
+facts: State bird=Baltimore oriole | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears in Garrett, Allegany, Washington and Frederick counties
+hero: hide
 related: /states/virginia/, /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/carolina-chickadee/
 sources: Maryland DNR: Black bears emerging from winter dens; Marylanders advised to remove backyard bear attractants (April 2026)|https://news.maryland.gov/dnr/2026/04/06/black-bears-emerging-from-winter-dens-in-search-of-food-marylanders-advised-to-remove-backyard-bear-attractants/; Maryland DNR: Maryland black bear activity increasing in fall months|https://news.maryland.gov/dnr/?p=34596; Maryland DNR: Black bears emerging from winter dens (2021)|https://news.maryland.gov/dnr/2021/04/13/black-bears-emerging-from-winter-dens-3/; Cornell Lab: Baltimore Oriole|https://www.allaboutbirds.org/guide/Baltimore_Oriole/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, Carolina chickadees, titmice and Carolina wrens. The state bird, the [Baltimore oriole](/birds/baltimore-oriole/), is a spring and summer visitor that comes for oranges and jelly, not seed.
+Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). The state bird, the [Baltimore oriole](/birds/baltimore-oriole/), is a spring and summer visitor that comes for oranges and jelly, not seed.
 
 ## Most common backyard birds in Maryland
 
@@ -29,15 +30,23 @@ These birds live in Maryland all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
-## What to buy for Maryland birds
+## Best 3 bird feeders for Maryland
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about late April to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Maryland, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-maryland) before you hang one.
+
+## Best 3 bird seeds for Maryland
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Maryland bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/maryland.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Maryland checklist](/downloads/maryland-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/maryland.webp; alt=Chart of 12 birds to know in Maryland: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Baltimore oriole, Ruby-throated hummingbird; caption=12 birds to know in Maryland, and what they eat. Free to share with a link back.
 
 ## What to feed in Maryland
 
@@ -148,18 +155,9 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 
 ## When birds nest in Maryland
 
-Most yard birds in Maryland nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Maryland nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -220,11 +218,3 @@ Put out orange halves and a small dish of grape jelly in late April, before they
 ### What is the best bird seed in Maryland?
 
 Black oil sunflower. Add suet in winter, nyjer for goldfinches and millet on a tray for juncos and sparrows.
-
-### When do birds nest in Maryland?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Maryland?
-
-Good choices include white oak, flowering dogwood, common winterberry, trumpet honeysuckle and American holly. Together they offer berries, seeds, nectar, insects or shelter.

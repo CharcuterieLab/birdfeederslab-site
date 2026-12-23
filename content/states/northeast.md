@@ -8,7 +8,8 @@ cluster: regions
 place: "the Northeast"
 updated: 2026-12-22
 answer: "The birds you can count on at Northeast feeders are cardinals, chickadees, tufted titmice, white-breasted nuthatches, downy woodpeckers, blue jays and goldfinches. Which chickadee you get depends on latitude: black-capped in the north, Carolina from central New Jersey south. Juncos arrive in fall. Hummingbirds, orioles and grosbeaks arrive in late April and May. Bears are a feeder problem from Maryland's mountains to Maine."
-facts: Backbone birds=Cardinal, chickadee, titmouse, blue jay | Best all-round seed=Black oil sunflower | Biggest change=Two chickadees, split by latitude | Winter arrivals=Juncos, tree sparrows, siskins | Watch out for=Black bears from spring to late fall
+facts: Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Biggest change=Two chickadees, split by latitude | Watch out for=Black bears from spring to late fall
+hero: hide
 related: /states/new-york/, /states/pennsylvania/, /states/new-jersey/, /states/massachusetts/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,35 @@ We counted the year-round feeder birds on our 12 state pages for this region. Th
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ All year in 8 of 12 states listed
 ::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ All year in 6 of 12 states listed
 
-## What to buy for Northeast birds
+## Best 3 bird feeders for the Northeast
 
-Three research-based picks matched to the birds above.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, tufted titmice and white-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including northern cardinals, tufted titmice and white-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when the Northeast freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::endbox
 
 Bears live in parts of this region. Check your state's page for when to take feeders down.
+
+## Best 3 bird seeds for the Northeast
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

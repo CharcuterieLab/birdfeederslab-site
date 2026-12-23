@@ -3,11 +3,12 @@ title: "Alaska Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Alaska"
 card: "Alaska"
 description: "Common backyard feeder birds in Alaska, from Anchorage to Fairbanks and Juneau, what to feed them, and ADF&G rules: feeders down April through fall."
-imageAlt: "Illustrated chart of backyard birds in Alaska: Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Dark-eyed junco, Rufous hummingbird, Varied thrush, Common redpoll"
+imageAlt: "Illustrated chart of backyard birds in Alaska: Black-capped chickadee, Chestnut-backed chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Rufous hummingbird, Varied thrush, Common redpoll"
 cluster: west
 updated: 2026-12-22
 answer: "Alaska's most common feeder birds include black-capped and boreal chickadees, red-breasted nuthatches, downy and hairy woodpeckers, dark-eyed juncos, pine siskins, common redpolls, pine grosbeaks, black-billed magpies, Steller's jays and Canada jays. Feeding bears, even unintentionally, is illegal in Alaska, and ADF&G says to take bird feeders down from April through October or later."
-facts: State bird=Willow ptarmigan (not a feeder bird) | Top feeder birds=Chickadees, redpolls, nuthatches, woodpeckers | Best all-round seed=Black oil sunflower | Hummingbirds=Rufous, Southeast and Southcentral in summer | Watch out for=Black and brown bears; feeders down April–October
+facts: State bird=Willow ptarmigan (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Rufous, Southeast and Southcentral in summer | Watch out for=Black and brown bears; feeders down April–October
+hero: hide
 related: /states/washington/, /states/montana/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: ADF&G: Coexisting with Bears: Managing bear attractants|https://www.adfg.alaska.gov/index.cfm%3Fadfg%3Dlivingwithbears.bearharmony; ADF&G: Help prevent bear issues this summer (April 2021)|https://adfg.alaska.gov/static/applications/webintra/wcnews/2021/releases/04-27-2021b.pdf; ADF&G: Brown bear garbage door hanger (PDF)|https://adfg.alaska.gov/static/species/livingwithwildlife/bears/pdfs/brown_bear_garbage_door_hangar.pdf; Alaska Public Media: Anchorage asked to be bear aware (2024)|https://alaskapublic.org/news/2024-04-17/anchorage-asked-to-be-bear-aware-after-government-hill-encounter; Alaska's News Source: State reminds people to be bear aware in Anchorage (July 2026)|https://www.alaskasnewssource.com/2026/07/16/state-reminds-people-be-bear-aware-anchorage-heads-deeper-into-summer/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service: Alaska bird nesting season|https://www.fws.gov/alaska-bird-nesting-season; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -28,15 +29,23 @@ These birds live in much of Alaska all year and keep feeders busy through the wi
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Southeast and Southcentral
 ::bird canada-jay ¦ /birds/canada-jay/ ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Spruce forests
 
-## What to buy for Alaska birds
+## Best 3 bird feeders for Alaska
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For common redpolls and pine siskins
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, boreal chickadees and chestnut-backed chickadees
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches, siskins and redpolls that keep bigger birds off
+::endbox
 
 Bears live in parts of Alaska, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-alaska) before you hang one.
+
+## Best 3 bird seeds for Alaska
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 6 of the 16 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For goldfinches and other small finches. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -64,8 +73,6 @@ Winter brings the finches.
 Summer feeders are off-limits in bear country. [Rufous hummingbirds](/birds/rufous-hummingbird/) can be attracted with flowers instead.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Southeast and Southcentral Alaska
-::bird varied-thrush ¦ /birds/varied-thrush/ ¦ Varied thrush ¦ native shrubs ¦ Nests in forests
-::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ native plants ¦ Nests statewide
 
 ## Alaska yard birds that skip feeders
 
@@ -82,15 +89,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Alaska bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/alaska.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Alaska checklist](/downloads/alaska-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/alaska.webp; alt=Chart of 12 birds to know in Alaska: Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Dark-eyed junco, Black-billed magpie, Common redpoll, Pine siskin, Rufous hummingbird, Varied thrush, Pine grosbeak, Bohemian waxwing; caption=12 birds to know in Alaska, and what they eat. Free to share with a link back.
 
 ## What to feed in Alaska
 
@@ -122,9 +127,9 @@ Feed from about late November to the end of March, only when bears are denned.
 ::map /images/states/maps/alaska.svg ¦ Map of Alaska with numbered areas: 1 Anchorage and Southcentral, 2 Fairbanks and the Interior, 3 Juneau and Southeast
 
 ::box tiles numbered
-- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** black-capped chickadees, redpolls, magpies, Steller's jays and [pine grosbeaks](/birds/pine-grosbeak/); both black and brown bears in neighborhoods.
+- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** [black-capped chickadees](/birds/black-capped-chickadee/), redpolls, magpies, [Steller's jays](/birds/stellers-jay/) and [pine grosbeaks](/birds/pine-grosbeak/); both black and brown bears in neighborhoods.
 - **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and [Canada jays](/birds/canada-jay/) at extreme cold; black bears in summer.
-- **Juneau and Southeast:** [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
+- **Juneau and Southeast:** chestnut-backed chickadees, Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
 ::endbox
 
 ## Native plants for Alaska birds
@@ -146,15 +151,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 The season is short. The US Fish and Wildlife Service lists April 15 to July 15 for woods in Southeast Alaska, and May 1 to July 15 for Southcentral and the Interior.
 
 ::months 4-7 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | On or near the ground, now and then in hanging plants |
-| [Black-billed magpie](/birds/black-billed-magpie/) | Big domed pile of sticks in a tree |
-| [Steller's jay](/birds/stellers-jay/) | Cup of twigs in a tree or tall shrub |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -215,12 +211,4 @@ The willow ptarmigan, a grouse of tundra and willow thickets. It doesn't visit b
 
 ### What birds come to feeders in Anchorage in winter?
 
-Black-capped chickadees, red-breasted nuthatches, downy and [hairy woodpeckers](/birds/hairy-woodpecker/), magpies, Steller's jays, common redpolls, pine siskins and pine grosbeaks.
-
-### When do birds nest in Alaska?
-
-Mostly from April through July, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Alaska?
-
-Good choices include paper birch, red elderberry, Saskatoon serviceberry, fireweed and western columbine. Together they offer berries, seeds, nectar, insects or shelter.
+Black-capped chickadees, red-breasted nuthatches, downy and hairy woodpeckers, magpies, Steller's jays, common redpolls, pine siskins and pine grosbeaks.

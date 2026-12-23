@@ -3,11 +3,12 @@ title: "Oregon Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Oregon"
 card: "Oregon"
 description: "Common backyard feeder birds in Oregon by season, west and east of the Cascades, what to feed them, and why feeding bears is illegal in Oregon."
-imageAlt: "Illustrated chart of backyard birds in Oregon: Black-capped chickadee, Dark-eyed junco, House finch, Lesser goldfinch, American goldfinch, Rufous hummingbird, Black-headed grosbeak, Varied thrush"
+imageAlt: "Illustrated chart of backyard birds in Oregon: Black-capped chickadee, Chestnut-backed chickadee, Dark-eyed junco, House finch, Lesser goldfinch, Rufous hummingbird, Black-headed grosbeak, Golden-crowned sparrow"
 cluster: west
 updated: 2026-12-22
 answer: "Oregon's most common feeder birds include black-capped and chestnut-backed chickadees, dark-eyed juncos, house finches, lesser and American goldfinches, pine siskins, red-breasted nuthatches, Steller's and California scrub-jays, spotted towhees, song sparrows and Anna's hummingbirds, which stay all year west of the Cascades. Feeding bears, directly or indirectly, is illegal in Oregon, and ODFW says to remove bird feeders when bears are active."
-facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chickadees, junco, house finch, scrub-jay | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; illegal to feed them even indirectly
+facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; illegal to feed them even indirectly
+hero: hide
 related: /states/washington/, /states/california/, /birds/california-scrub-jay/, /problems/bears-and-bird-feeders/
 sources: ODFW: Garbage bear problems in Hood River; against the law to feed wildlife (2022)|https://dfw.state.or.us/news/2022/06_June/062422c.asp; ODFW: Help keep bears wild|https://myodfw.com/articles/help-keep-bears-wild; ODFW and Ashland Police: be BearWise (April 2025)|https://dfw.state.or.us/news/2025/04_Apr/043025b.asp; ODFW: Cottage Grove bear killed after being fed (April 2024)|https://www.dfw.state.or.us/news/2024/04_Apr/040424.asp; ODFW: Feeding bears is against state law (2019)|https://dfw.state.or.us/news/2019/08_Aug/082219b.asp; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; City of Portland: How To Protect Nesting Birds|https://www.portland.gov/bes/nesting-birds-bmps; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -32,15 +33,23 @@ These birds live in Oregon all year and visit feeders in most parts of the state
 ::bird bushtit ¦ /birds/bushtit/ ¦ Bushtit ¦ [suet](/foods/suet/) ¦ Flocks west of the Cascades
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 
-## What to buy for Oregon birds
+## Best 3 bird feeders for Oregon
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For Anna's hummingbirds and rufous hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, lesser goldfinches and American goldfinches
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: all year west of the Cascades (Anna's). Easy to clean, with a built-in ant moat
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Woodpeckers use feeders here all year, and the tail prop lets them feed the way they do on a tree
+::endbox
 
 Bears live in parts of Oregon, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-oregon) before you hang one.
+
+## Best 3 bird seeds for Oregon
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 24 birds on this page eat it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and spotted towhees. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Oregon bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/oregon.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Oregon checklist](/downloads/oregon-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/oregon.webp; alt=Chart of 12 birds to know in Oregon: Black-capped chickadee, Dark-eyed junco, House finch, Lesser goldfinch, American goldfinch, Red-breasted nuthatch, Spotted towhee, Song sparrow, Varied thrush, Pine siskin, Rufous hummingbird, Black-headed grosbeak; caption=12 birds to know in Oregon, and what they eat. Free to share with a link back.
 
 ## What to feed in Oregon
 
@@ -153,15 +160,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 The City of Portland lists April 15 to July 31 as the main nesting season, with early nesters such as Anna's hummingbirds from February. East of the Cascades starts later.
 
 ::months 2-8 ¦ 4-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | On or near the ground, now and then in hanging plants |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Lesser goldfinch](/birds/lesser-goldfinch/) | Cup of twigs in a tree or tall shrub |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -226,11 +224,3 @@ The western meadowlark, a grassland bird that rarely visits feeders.
 ### What birds come to feeders in Portland?
 
 Black-capped and chestnut-backed chickadees, juncos, house finches, lesser goldfinches, scrub-jays, spotted towhees, song sparrows, bushtits and Anna's hummingbirds, plus golden-crowned sparrows in winter.
-
-### When do birds nest in Oregon?
-
-Mostly from February through August, and the busiest months are April to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Oregon?
-
-Good choices include Oregon white oak, red-flowering currant, tall Oregon grape, Saskatoon serviceberry and western columbine. Together they offer berries, seeds, nectar, insects or shelter.

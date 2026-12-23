@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Missouri: Northern cardinal, C
 cluster: midwest
 updated: 2026-12-22
 answer: "Missouri's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, plus juncos in winter and Eurasian tree sparrows around St. Louis. The state bird is the eastern bluebird. In bear country south of I-44, MDC advises no bird feeders from April through November."
-facts: State bird=Eastern bluebird | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About mid-April to October | Watch out for=Bears in the Ozarks
+facts: State bird=Eastern bluebird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About mid-April to October | Watch out for=Bears in the Ozarks
+hero: hide
 related: /states/illinois/, /states/tennessee/, /birds/eastern-bluebird/, /problems/bears-and-bird-feeders/
 sources: Missouri Department of Conservation: MDC reminds people to be BearWise about black bears (Sept 2025)|https://mdc.mo.gov/newsroom/mdc-reminds-people-be-bearwise-about-black-bears; Missouri Department of Conservation: MDC encourages people to Be Bear Aware this spring|https://mdc.mo.gov/newsroom/mdc-encourages-people-be-bear-aware-spring; Missouri Department of Conservation: Be Bear Aware (feeders April through November)|https://mdc.mo.gov/newsroom/mdc-encourages-public-be-bear-aware-spring-0; Missouri Department of Conservation: MDC reminds people to Be BearWise|https://mdc.mo.gov/newsroom/mdc-reminds-people-be-bearwise-avoid-conflicts-black-bears; Cornell Lab: Eurasian Tree Sparrow|https://www.allaboutbirds.org/guide/Eurasian_Tree_Sparrow/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Missouri feeders get a Southern mix of birds: cardinals, Carolina chickadees, titmice and Carolina wrens all year, plus juncos and sparrows in winter. St. Louis is the main US home of a bird most Americans never see: the [Eurasian tree sparrow](/birds/eurasian-tree-sparrow/). And in the Ozarks, a growing bear population sets the feeding calendar.
+Missouri feeders get a Southern mix of birds: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) all year, plus juncos and sparrows in winter. St. Louis is the main US home of a bird most Americans never see: the [Eurasian tree sparrow](/birds/eurasian-tree-sparrow/). And in the Ozarks, a growing bear population sets the feeding calendar.
 
 ## Most common backyard birds in Missouri
 
@@ -31,15 +32,23 @@ These birds live in Missouri all year and visit feeders in most parts of the sta
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ The state bird; nest boxes in open areas
 ::bird eurasian-tree-sparrow ¦ /birds/eurasian-tree-sparrow/ ¦ Eurasian tree sparrow ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ St. Louis area and nearby Illinois
 
-## What to buy for Missouri birds
+## Best 3 bird feeders for Missouri
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=First Nature 32 oz Hummingbird Feeder; badge=Big hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds at busy feeders in late summer
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Missouri. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about mid-April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Missouri, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-missouri) before you hang one.
+
+## Best 3 bird seeds for Missouri
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Missouri bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/missouri.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Missouri checklist](/downloads/missouri-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/missouri.webp; alt=Chart of 12 birds to know in Missouri: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Missouri, and what they eat. Free to share with a link back.
 
 ## What to feed in Missouri
 
@@ -152,15 +159,6 @@ Most yard birds in Missouri nest from about March or April through August, and M
 
 ::months 3-8 ¦ 5-7
 
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Missouri
@@ -213,7 +211,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Missouri's state bird?
 
-The [eastern bluebird](/birds/eastern-bluebird/). It rarely eats seed; offer mealworms and put up a nest box in an open yard.
+The eastern bluebird. It rarely eats seed; offer mealworms and put up a nest box in an open yard.
 
 ### When should I take bird feeders down in Missouri?
 
@@ -226,11 +224,3 @@ Probably a Eurasian tree sparrow. They were released in St. Louis in 1870 and st
 ### What is the best bird seed in Missouri?
 
 Black oil sunflower. Add suet and nyjer in winter, and mealworms for bluebirds.
-
-### When do birds nest in Missouri?
-
-Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Missouri?
-
-Good choices include white oak, flowering dogwood, American beautyberry, purple coneflower and red columbine. Together they offer berries, seeds, nectar, insects or shelter.

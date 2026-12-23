@@ -8,11 +8,12 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Prince Edward Island's most common feeder birds are the blue jay (the provincial bird), black-capped chickadee, red-breasted nuthatch, downy and hairy woodpeckers, American goldfinch, mourning dove, dark-eyed junco and song sparrow, with pine siskins, redpolls and evening grosbeaks in some winters. PEI is Canada's only province without bears, so there are no bear rules for feeders."
-facts: Provincial bird=Blue jay (a feeder bird) | Top feeder birds=Blue jay, chickadee, nuthatch, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Nothing bear-related; keep feeders clean
+facts: Provincial bird=Blue jay (a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Nothing bear-related; keep feeders clean
+hero: hide
 related: /provinces/nova-scotia/, /provinces/new-brunswick/, /birds/blue-jay/, /birds/black-capped-chickadee/
 sources: Government of PEI: Birding on Prince Edward Island|https://www.princeedwardisland.ca/en/information/environment-energy-and-climate-action/birding-on-prince-edward-island; Tourism PEI: Are there bears in PEI?|https://www.tourismpei.com/askanislander/questions/are-there-bears-in-pei; CBC: There were bears on P.E.I. in bygone days|https://www.cbc.ca/1.5109653; CBC: No need to worry about P.E.I. wildlife in stormy weather|https://amp.cbc.ca/lite/story/1.5917413; Cornell Lab: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
-Prince Edward Island's provincial bird is a feeder regular: the blue jay. Bird watching and bird feeding are common pastimes on the Island, where some 368 species have been recorded. Black bears once lived here but were gone by the 1900s, so PEI is the one province where bear rules don't apply to bird feeders.
+Prince Edward Island's provincial bird is a feeder regular: the [blue jay](/birds/blue-jay/). Bird watching and bird feeding are common pastimes on the Island, where some 368 species have been recorded. Black bears once lived here but were gone by the 1900s, so PEI is the one province where bear rules don't apply to bird feeders.
 
 ## Most common backyard birds in Prince Edward Island
 
@@ -29,13 +30,21 @@ These birds live on Prince Edward Island all year and visit feeders across the p
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 ::bird european-starling ¦ /birds/european-starling/ ¦ European starling ¦ [suet](/foods/suet/) ¦ Towns
 
-## What to buy for Prince Edward Island birds
+## Best 3 bird feeders for Prince Edward Island
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: Ruby-throated, about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, purple finches and pine siskins
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Prince Edward Island freezes, for birds that eat seed and birds that don't
+## Best 3 bird seeds for Prince Edward Island
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 20 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 20 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -83,15 +92,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Prince Edward Island bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/prince-edward-island.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Prince Edward Island checklist](/downloads/prince-edward-island-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/prince-edward-island.webp; alt=Chart of 12 birds to know in Prince Edward Island: Blue jay, Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, American goldfinch, Mourning dove, Song sparrow, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Rose-breasted grosbeak; caption=12 birds to know in Prince Edward Island, and what they eat. Free to share with a link back.
 
 ## What to feed in Prince Edward Island
 
@@ -145,15 +152,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from mid-April to late August on Prince Edward Island.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -214,11 +212,3 @@ The blue jay, a common feeder bird that loves peanuts and sunflower seed.
 ### How many bird species have been seen on PEI?
 
 About 368, according to the provincial government.
-
-### When do birds nest in Prince Edward Island?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Prince Edward Island?
-
-Good choices include paper birch, Allegheny serviceberry, common winterberry, lowbush blueberry and American mountain ash. Together they offer berries, seeds, nectar, insects or shelter.

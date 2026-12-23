@@ -3,12 +3,13 @@ title: "Southwest Backyard Birds: Feeder Birds by Season"
 h1: "Backyard birds of the Southwest"
 card: "Southwest"
 description: "Backyard feeder birds across Arizona, New Mexico, Texas and Oklahoma: desert regulars, hummingbirds, winter sparrows, water in the heat and what to feed."
-imageAlt: "Illustrated chart of backyard birds of the Southwest: House finch, Mourning dove, Northern cardinal, Carolina chickadee, Tufted titmouse, Black-chinned hummingbird, Black-headed grosbeak, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds of the Southwest: House finch, Mourning dove, Northern cardinal, White-winged dove, Carolina chickadee, Black-chinned hummingbird, Black-headed grosbeak, Dark-eyed junco"
 cluster: regions
 place: "the Southwest"
 updated: 2026-12-22
 answer: "The birds you can count on at Southwest feeders are house finches, lesser goldfinches, white-winged and mourning doves, Gambel's quail in the desert and northern cardinals from Arizona to Oklahoma. Hummingbirds are the stars: Arizona and West Texas see several kinds. White-crowned sparrows and juncos arrive for winter. In desert yards, clean water brings in more kinds of birds than seed does."
-facts: Backbone birds=House finch, lesser goldfinch, doves | Best all-round seed=Black oil sunflower or sunflower hearts | Biggest draw=Water in the heat | Winter arrivals=White-crowned sparrows, juncos | Hummingbirds=Several kinds, some all year
+facts: Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower or sunflower hearts | Biggest draw=Water in the heat | Hummingbirds=Several kinds, some all year
+hero: hide
 related: /states/texas/, /states/arizona/, /states/oklahoma/, /states/new-mexico/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; Texas DOT: migratory bird nesting season (PDF)|https://ftp.dot.state.tx.us/pub/txdot/phr/migratorybird-rackcard.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,34 @@ We counted the year-round feeder birds on our 4 state pages for this region. The
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ All year in 2 of 4 states listed
 ::bird gambels-quail ¦ /birds/gambels-quail/ ¦ Gambel's quail ¦ [white millet](/foods/white-proso-millet/), [cracked corn](/foods/cracked-corn/) ¦ All year in 2 of 4 states listed
 
-## What to buy for Southwest birds
+## Best 3 bird feeders for the Southwest
 
-Three research-based picks matched to the birds above.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For black-chinned hummingbirds and ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, lesser goldfinches and American goldfinches
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for mourning doves, white-winged doves and Gambel's quail. Use it in a low tray
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and jays
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
 Bears live in parts of this region. Check your state's page for when to take feeders down.
+
+## Best 3 bird seeds for the Southwest
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 24 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as mourning doves and white-winged doves. Scatter a little on a low tray
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

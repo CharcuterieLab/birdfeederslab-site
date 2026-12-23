@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in New York: Black-capped chickad
 cluster: northeast
 updated: 2026-12-22
 answer: "New York's most common feeder birds are the black-capped chickadee, tufted titmouse, white-breasted nuthatch, downy woodpecker, northern cardinal, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Black oil sunflower feeds nearly all of them. In bear country, the state DEC advises taking feeders down by April 1."
-facts: State bird=Eastern bluebird | Top feeder birds=Chickadee, titmouse, nuthatch, cardinal, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears (take feeders down by April 1)
+facts: State bird=Eastern bluebird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears (take feeders down by April 1)
+hero: hide
 related: /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/black-capped-chickadee/, /seasons/winter-finch-irruptions/
 sources: NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (March 2021)|https://dec.ny.gov/news/press-releases/2021/3/dec-issues-guidance-to-reduce-conflicts-with-bears; NYS DEC: Guidance to Homeowners to Avoid Problems with Bears|https://content.govdelivery.com/accounts/NYSDEC/bulletins/1e73e14; NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (remove feeders through spring and summer)|https://content.govdelivery.com/accounts/NYSDEC/bulletins/3121f52; Cornell Lab: Eastern Bluebird|https://www.allaboutbirds.org/guide/Eastern_Bluebird/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -29,15 +30,23 @@ These birds live in New York all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Common in towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Feeds on the ground
 
-## What to buy for New York birds
+## Best 3 bird feeders for New York
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, tufted titmice and white-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, tufted titmice and white-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when New York freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of New York, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-new-york) before you hang one.
+
+## Best 3 bird seeds for New York
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable New York bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/new-york.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the New York checklist](/downloads/new-york-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/new-york.webp; alt=Chart of 12 birds to know in New York: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Red-bellied woodpecker, Northern cardinal, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in New York, and what they eat. Free to share with a link back.
 
 ## What to feed in New York
 
@@ -114,7 +121,7 @@ How many of the 24 birds on this page eat each food:
 - **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches and chickadees.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
 - **[White millet](/foods/white-proso-millet/)** on a low platform for juncos, tree sparrows and [white-throated sparrows](/birds/white-throated-sparrow/).
-- **[Peanuts](/foods/peanuts/)** for blue jays, titmice and woodpeckers.
+- **[Peanuts](/foods/peanuts/)** for [blue jays](/birds/blue-jay/), titmice and woodpeckers.
 - A **[heated birdbath](/best/heated-birdbaths/)** brings more birds than almost any food in a frozen New York winter.
 
 ::box cta
@@ -131,7 +138,7 @@ How many of the 24 birds on this page eat each food:
 - **New York City and Long Island:** the warmest part of the state, with more [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Carolina wrens](/birds/carolina-wren/) and wintering sparrows. Few bears, so feeders can stay up longer.
 - **Hudson Valley, Catskills and Southern Tier:** classic mixed-forest feeder birds, and bears. Expect DEC's April 1 guidance to apply.
 - **Central and Western New York:** big winter flocks of juncos, tree sparrows and goldfinches; snowy winters make feeders important.
-- **Adirondacks and the North Country:** northern finches in irruption years ([evening grosbeaks](/birds/evening-grosbeak/), redpolls, [pine siskins](/birds/pine-siskin/)), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
+- **Adirondacks and the North Country:** northern finches in irruption years ([evening grosbeaks](/birds/evening-grosbeak/), redpolls, pine siskins), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
 ::endbox
 
 ## Native plants for New York birds
@@ -153,15 +160,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in New York nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -229,11 +227,3 @@ The eastern bluebird. It rarely eats seed; offer mealworms and put up a nest box
 ### Is it illegal to feed birds in New York?
 
 No. But feeding bears is illegal, and once DEC gives you a written warning, leaving out bird feeders that attract bears is unlawful too.
-
-### When do birds nest in New York?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in New York?
-
-Good choices include Northern red oak, Allegheny serviceberry, common winterberry, red columbine and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

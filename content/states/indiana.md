@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Indiana: Northern cardinal, Ca
 cluster: midwest
 updated: 2026-12-22
 answer: "Indiana's most common feeder birds are the northern cardinal (the state bird), Carolina and black-capped chickadees, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with dark-eyed juncos and American tree sparrows in winter. Black oil sunflower and suet feed most of them, and Indiana has no bear rules to worry about."
-facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, titmouse, nuthatch | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October | Winter arrivals=Juncos, tree sparrows, white-throated sparrows
+facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October
+hero: hide
 related: /states/illinois/, /states/ohio/, /states/michigan/, /birds/northern-cardinal/
 sources: Purdue Extension (Got Nature?): Winter Bird Feeding|https://www.purdue.edu/fnr/extension/winter-bird-feeding; Indiana DNR: Songbird deaths|https://www.in.gov/dnr/fish-and-wildlife/wildlife-resources/wildlife-diseases-in-indiana/songbird-deaths/; Purdue Extension: IN DNR shares how to keep your backyard birds healthy|https://www.purdue.edu/fnr/extension/in-dnr-shares-tips-to-keep-your-backyard-birds-healthy/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets [black-capped chickadees](/birds/black-capped-chickadee/) and southern Indiana gets Carolina chickadees. Winter is the main feeding season, and there are no bear rules to plan around.
+Indiana is cardinal country: the state bird is at feeders in every county, all year. Like Ohio and Illinois, Indiana sits on the line between northern and southern birds, so northern Indiana gets [black-capped chickadees](/birds/black-capped-chickadee/) and southern Indiana gets [Carolina chickadees](/birds/carolina-chickadee/). Winter is the main feeding season, and there are no bear rules to plan around.
 
 ## Most common backyard birds in Indiana
 
@@ -30,13 +31,21 @@ These birds live in Indiana all year and visit feeders in most parts of the stat
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Mostly central and southern Indiana
 
-## What to buy for Indiana birds
+## Best 3 bird feeders for Indiana
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about late April to early October. Easy to clean, with a built-in ant moat
+::endbox
 
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and black-capped chickadees. Shutters close under a squirrel's weight
-::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+## Best 3 bird seeds for Indiana
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 12 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Indiana bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/indiana.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Indiana checklist](/downloads/indiana-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/indiana.webp; alt=Chart of 12 birds to know in Indiana: Northern cardinal, Carolina chickadee, Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Indiana, and what they eat. Free to share with a link back.
 
 ## What to feed in Indiana
 
@@ -152,15 +159,6 @@ Most yard birds in Indiana nest from about March or April through August, and Ma
 
 ::months 3-8 ¦ 5-7
 
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Indiana tips: winter feeding and healthy feeders
@@ -208,7 +206,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is the state bird of Indiana?
 
-The northern cardinal. It's at feeders all year and loves black oil sunflower and safflower.
+The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
 
 ### What is the best bird seed in Indiana?
 
@@ -221,11 +219,3 @@ Not for bears. But if you see sick birds with swollen or crusty eyes, take feede
 ### Does Indiana have black-capped or Carolina chickadees?
 
 Both. Black-capped chickadees live in northern Indiana and Carolina chickadees in central and southern Indiana.
-
-### When do birds nest in Indiana?
-
-Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Indiana?
-
-Good choices include white oak, flowering dogwood, common hackberry, purple coneflower and red columbine. Together they offer berries, seeds, nectar, insects or shelter.

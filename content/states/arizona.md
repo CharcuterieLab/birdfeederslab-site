@@ -3,11 +3,12 @@ title: "Arizona Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Arizona"
 card: "Arizona"
 description: "Common backyard feeder birds in Arizona by season, from the Sonoran Desert to Flagstaff, what to feed them, and Arizona's law on feeding wildlife."
-imageAlt: "Illustrated chart of backyard birds in Arizona: House finch, Lesser goldfinch, Mourning dove, Northern cardinal, Anna's hummingbird, Black-chinned hummingbird, Rufous hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Arizona: House finch, Lesser goldfinch, Gambel's quail, White-winged dove, Mourning dove, Black-chinned hummingbird, Broad-tailed hummingbird, White-crowned sparrow"
 cluster: southwest
 updated: 2026-12-22
 answer: "Arizona's most common desert feeder birds are house finches, lesser goldfinches, Gambel's quail, white-winged, mourning and Inca doves, Gila woodpeckers, curve-billed thrashers, cactus wrens, northern cardinals and Anna's and Costa's hummingbirds, with white-crowned sparrows in winter. Mountain towns get Steller's jays, pygmy nuthatches and mountain chickadees. Feeding wildlife is illegal in Arizona's most populous counties, but birds are exempt."
-facts: State bird=Cactus wren | Top feeder birds=House finch, lesser goldfinch, Gambel's quail, doves | Best all-round seed=Black oil sunflower | Hummingbirds=All year in the low deserts | Watch out for=Javelina, rats and bears at spilled seed
+facts: State bird=Cactus wren | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=All year in the low deserts | Watch out for=Javelina, rats and bears at spilled seed
+hero: hide
 related: /states/california/, /states/texas/, /birds/white-winged-dove/, /birds/house-finch/
 sources: Arizona Revised Statutes 13-2927: Unlawful feeding of wildlife|https://www.azleg.gov/ars/13/02927.htm; Arizona Game and Fish: Keep wildlife wild, eliminate attractants (Jan 2025)|https://www.azgfd.com/2025/01/06/keep-wildlife-wild-enjoy-from-a-distance-eliminate-attractants/; Arizona Game and Fish: Living with Bears|https://www.azgfd.com/?p=4263; Arizona Game and Fish: Be bear aware this Labor Day weekend (bird feeder tips)|https://www.azgfd.com/?p=21104; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; Cornell Lab: Gila Woodpecker|https://www.allaboutbirds.org/guide/Gila_Woodpecker/; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Velvet mesquite range|https://plants.usda.gov/plant-profile/PRVE; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -32,13 +33,21 @@ These birds live in the low and middle deserts all year, including Phoenix and T
 ::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ All year
 ::bird costas-hummingbird ¦ /birds/costas-hummingbird/ ¦ Costa's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Desert specialist
 
-## What to buy for Arizona birds
+## Best 3 bird feeders for Arizona
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and grosbeaks
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: all year in the low deserts. Easy to clean, with a built-in ant moat
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For Anna's hummingbirds and Costa's hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Stokes Select Finch Feeder; badge=Finch feeder; asin=TBD; for=Small ports for nyjer: house finches, lesser goldfinches and American goldfinches
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for Gambel's quail, white-winged doves and mourning doves. Use it in a low tray
+## Best 3 bird seeds for Arizona
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 5 of the 24 birds on this page eat it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as Gambel's quail and white-winged doves. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -86,15 +95,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Arizona bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/arizona.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Arizona checklist](/downloads/arizona-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/arizona.webp; alt=Chart of 12 birds to know in Arizona: House finch, Lesser goldfinch, Mourning dove, Northern cardinal, Anna's hummingbird, Dark-eyed junco, Chipping sparrow, Black-chinned hummingbird, Rufous hummingbird, Black-headed grosbeak, Yellow-rumped warbler, American goldfinch; caption=12 birds to know in Arizona, and what they eat. Free to share with a link back.
 
 ## What to feed in Arizona
 
@@ -149,15 +156,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Low-desert birds start early. Arizona wildlife officials say nesting can begin in February in a warm year and run through August. High country around Flagstaff starts a month or two later.
 
 ::months 2-8 ¦ 3-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Lesser goldfinch](/birds/lesser-goldfinch/) | Cup of twigs in a tree or tall shrub |
-| [Gambel's quail](/birds/gambels-quail/) | On the ground under shrubs or tall grass |
-| [White-winged dove](/birds/white-winged-dove/) | Twig platform in a shade tree |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
-| [Inca dove](/birds/inca-dove/) | Small twig platform in trees and hanging baskets |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -223,11 +221,3 @@ In the low deserts, yes. Anna's and Costa's hummingbirds live there all year. Ch
 ### How do I keep javelina away from my bird feeder?
 
 Hang feeders, use catch trays, put out only what birds eat in a day and never scatter seed on the ground.
-
-### When do birds nest in Arizona?
-
-Mostly from February through August, and the busiest months are March to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Arizona?
-
-Good choices include velvet mesquite, ocotillo, desert willow, chuparosa and firecracker penstemon. Together they offer berries, seeds, nectar, insects or shelter.

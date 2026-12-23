@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Vermont: Black-capped chickade
 cluster: northeast
 updated: 2026-12-22
 answer: "Vermont's most common feeder birds are the black-capped chickadee, tufted titmouse, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and mourning dove, with juncos, redpolls, siskins and evening grosbeaks in some winters. Vermont Fish and Wildlife asks Vermonters to take feeders down between mid-March and December, and says feeding bears is illegal."
-facts: State bird=Hermit thrush (not a feeder bird) | Top feeder birds=Chickadee, titmouse, nuthatches, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in nearly every town; feeders down mid-March–December
+facts: State bird=Hermit thrush (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in nearly every town; feeders down mid-March–December
+hero: hide
 related: /states/new-hampshire/, /states/new-york/, /states/maine/, /problems/bears-and-bird-feeders/
 sources: Vermont Fish and Wildlife: Bears are waking up, take down birdfeeders|https://vtfishandwildlife.com/press-releases/bears-are-waking-vermonters-should-take-down-birdfeeders-and-secure-other-food; Vermont Business Magazine: Vermont F&W: It's time to remove bird feeders|https://vermontbiz.com/node/180397; Vermont Agency of Natural Resources: Remove bird feeders by April 1 (2021)|https://anr.vermont.gov/anr/node/1753; Maine Public: Bears waking from hibernation weeks early across Vermont (2025)|https://www.mainepublic.org/2025-03-17/bears-are-waking-from-hibernation-weeks-early-across-vermont; VTDigger: New Vermont law: don't feed the bears|https://vtdigger.org/?p=423363; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -30,15 +31,23 @@ These birds live in Vermont all year and visit feeders in most parts of the stat
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
-## What to buy for Vermont birds
+## Best 3 bird feeders for Vermont
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and pileated woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, tufted titmice and red-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Vermont freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Vermont, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-vermont) before you hang one.
+
+## Best 3 bird seeds for Vermont
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 22 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 22 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Vermont bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/vermont.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Vermont checklist](/downloads/vermont-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/vermont.webp; alt=Chart of 12 birds to know in Vermont: Black-capped chickadee, Tufted titmouse, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Vermont, and what they eat. Free to share with a link back.
 
 ## What to feed in Vermont
 
@@ -151,15 +158,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Vermont nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ Yes. Purposely feeding a bear is illegal in Vermont.
 ### What is Vermont's state bird?
 
 The hermit thrush, a forest songbird known for its flute-like song. It doesn't visit seed feeders.
-
-### When do birds nest in Vermont?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Vermont?
-
-Good choices include paper birch, Allegheny serviceberry, common winterberry, red columbine and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

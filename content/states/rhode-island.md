@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Rhode Island: Black-capped chi
 cluster: northeast
 updated: 2026-12-22
 answer: "Rhode Island's most common feeder birds are the black-capped chickadee, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, northern cardinal, blue jay, American goldfinch, house finch, mourning dove and Carolina wren, with juncos and white-throated sparrows in winter. Black bears are returning, and RI DEM advises removing bird feeders by early April and waiting until early November to put them back."
-facts: State bird=Rhode Island Red (a chicken) | Top feeder birds=Chickadee, titmouse, cardinal, blue jay | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Returning black bears
+facts: State bird=Rhode Island Red (a chicken) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Returning black bears
+hero: hide
 related: /states/connecticut/, /states/massachusetts/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
 sources: RI DEM: Remove bird feeders by early April (press release)|https://www.ri.gov/press/view/30096; RI DEM: Bears emerge; take down bird feeders April to early November|https://www.ri.gov/press/view/27241; RI DEM: Remove potential food sources (bear sightings 2022)|https://www.ri.gov/press/view/43547; RI DEM: Almost every call is about bird feeders|https://www.ri.gov/press/view/35971; RI DEM: American Black Bear fact sheet (PDF)|https://dem.ri.gov/programs/bnatres/fishwild/pdf/blackbear.pdf; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -29,15 +30,23 @@ These birds live in Rhode Island all year and visit feeders in most parts of the
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Common, especially near the coast
 
-## What to buy for Rhode Island birds
+## Best 3 bird feeders for Rhode Island
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, tufted titmice and white-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, tufted titmice and white-breasted nuthatches
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Rhode Island, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-rhode-island) before you hang one.
+
+## Best 3 bird seeds for Rhode Island
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 21 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 21 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -86,15 +95,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Rhode Island bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/rhode-island.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Rhode Island checklist](/downloads/rhode-island-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/rhode-island.webp; alt=Chart of 12 birds to know in Rhode Island: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Northern cardinal, Blue jay, American goldfinch, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Rhode Island, and what they eat. Free to share with a link back.
 
 ## What to feed in Rhode Island
 
@@ -150,15 +157,6 @@ Most yard birds in Rhode Island nest from about April through August, and mid-Ma
 
 ::months 4-8 ¦ 5-7
 
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Rhode Island
@@ -209,7 +207,7 @@ By early April, according to RI DEM, and leave them down until early November.
 
 ### What is Rhode Island's state bird?
 
-The Rhode Island Red, a breed of chicken. Wild birds at Rhode Island feeders include chickadees, titmice, cardinals and blue jays.
+The Rhode Island Red, a breed of chicken. Wild birds at Rhode Island feeders include chickadees, titmice, cardinals and [blue jays](/birds/blue-jay/).
 
 ### Are there bears in Rhode Island?
 
@@ -218,11 +216,3 @@ Yes. Black bears are returning, with sightings mostly in rural Providence, Kent 
 ### What do bears usually get into in Rhode Island?
 
 Bird feeders. A DEM biologist has said almost every bear call they receive involves bears taking down bird feeders.
-
-### When do birds nest in Rhode Island?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Rhode Island?
-
-Good choices include white oak, highbush blueberry, common winterberry, Northern bayberry and New England aster. Together they offer berries, seeds, nectar, insects or shelter.

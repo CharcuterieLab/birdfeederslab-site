@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in South Carolina: Carolina wren,
 cluster: southeast
 updated: 2026-12-22
 answer: "South Carolina's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren (the state bird), brown-headed nuthatch, red-bellied and downy woodpeckers, blue jay, house finch, mourning dove and eastern bluebird, with goldfinches, chipping and white-throated sparrows in winter and painted buntings on the coast in summer. Feeding bears is illegal in South Carolina, and SCDNR asks people to take feeders down where bears are active."
-facts: State bird=Carolina wren | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October | Watch out for=Bears in the Upstate and along the northern coast
+facts: State bird=Carolina wren | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October | Watch out for=Bears in the Upstate and along the northern coast
+hero: hide
 related: /states/north-carolina/, /states/georgia/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
 sources: SCDNR: Take down bird feeders, secure trash to co-exist with black bears (April 2024)|https://dnr.sc.gov/news/2024/Apr/apr15-blackbear.php; SCDNR: Learn to cope with bears as encounters increase|https://www.dnr.sc.gov/wildlife/bear/encounters.html; SCDNR: Black bear problems in residential areas|https://www.dnr.sc.gov/wildlife/bear/residential.html; SCDNR: Bear sightings increase in northern coastal counties (2019)|https://dnr.sc.gov/news/2019/may/may13_bears.php; South Carolina Code 50-11-440: Black bears; feeding or enticing with food|https://law.justia.com/codes/south-carolina/2020/title-50/chapter-11/section-50-11-440/; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-South Carolina's state bird, the Carolina wren, is one of its most common feeder birds, and it's loud enough that you'll hear it before you see it. Feeders here are busy all year, winter brings goldfinches and sparrows, and the coast has [painted buntings](/birds/painted-bunting/) in summer. Bears live in the Upstate mountains and, increasingly, the fast-growing northern coast.
+South Carolina's state bird, the [Carolina wren](/birds/carolina-wren/), is one of its most common feeder birds, and it's loud enough that you'll hear it before you see it. Feeders here are busy all year, winter brings goldfinches and sparrows, and the coast has [painted buntings](/birds/painted-bunting/) in summer. Bears live in the Upstate mountains and, increasingly, the fast-growing northern coast.
 
 ## Most common backyard birds in South Carolina
 
@@ -30,15 +31,23 @@ These birds live in South Carolina all year and visit feeders in most parts of t
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ Common; rarely eats seed
 
-## What to buy for South Carolina birds
+## Best 3 bird feeders for South Carolina
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in South Carolina. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about March to October. Easy to clean, with a built-in ant moat
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and jays
+::endbox
 
 Bears live in parts of South Carolina, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-south-carolina) before you hang one.
+
+## Best 3 bird seeds for South Carolina
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 22 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to rot under the feeder in heat and humidity. Buy small bags in summer
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -69,7 +78,6 @@ Summer brings hummingbirds and, along the coast, painted buntings.
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal South Carolina in summer
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
-::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Raises several broods
 
 ## South Carolina yard birds that skip feeders
 
@@ -86,15 +94,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable South Carolina bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/south-carolina.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the South Carolina checklist](/downloads/south-carolina-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/south-carolina.webp; alt=Chart of 12 birds to know in South Carolina: Carolina wren, Northern cardinal, Carolina chickadee, Tufted titmouse, Brown-headed nuthatch, Red-bellied woodpecker, Downy woodpecker, Blue jay, American goldfinch, Chipping sparrow, Ruby-throated hummingbird, Painted bunting; caption=12 birds to know in South Carolina, and what they eat. Free to share with a link back.
 
 ## What to feed in South Carolina
 
@@ -149,15 +155,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in South Carolina nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -218,11 +215,3 @@ Offer white millet in a small, caged feeder near shrubs along the coast from Apr
 ### When do hummingbirds come back to South Carolina?
 
 Usually in March. Put sugar water up by early to mid-March and leave it up into October.
-
-### When do birds nest in South Carolina?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in South Carolina?
-
-Good choices include southern live oak, yaupon holly, American beautyberry, trumpet honeysuckle and coralbean. Together they offer berries, seeds, nectar, insects or shelter.

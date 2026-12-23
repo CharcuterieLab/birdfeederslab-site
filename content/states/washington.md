@@ -3,15 +3,16 @@ title: "Washington Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Washington"
 card: "Washington"
 description: "Common backyard feeder birds in Washington by season, west and east of the Cascades, what to feed them, and WDFW advice on bears and sick finches."
-imageAlt: "Illustrated chart of backyard birds in Washington: Black-capped chickadee, Dark-eyed junco, House finch, American goldfinch, Red-breasted nuthatch, Rufous hummingbird, Black-headed grosbeak, Varied thrush"
+imageAlt: "Illustrated chart of backyard birds in Washington: Black-capped chickadee, Chestnut-backed chickadee, Dark-eyed junco, House finch, American goldfinch, Rufous hummingbird, Black-headed grosbeak, Golden-crowned sparrow"
 cluster: west
 updated: 2026-12-22
 answer: "Washington's most common feeder birds include black-capped and chestnut-backed chickadees, dark-eyed juncos, house finches, pine siskins, American goldfinches (the state bird), red-breasted nuthatches, Steller's jays, spotted towhees, song sparrows, downy woodpeckers, northern flickers and Anna's hummingbirds, which stay all year west of the Cascades. WDFW says to take feeders down when bears are active and that feeding or negligently attracting bears is illegal."
-facts: State bird=American goldfinch | Top feeder birds=Chickadees, junco, house finch, pine siskin | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; salmonellosis in pine siskins
+facts: State bird=American goldfinch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; salmonellosis in pine siskins
+hero: hide
 related: /states/california/, /birds/stellers-jay/, /birds/pine-siskin/, /problems/sick-birds-at-feeder/
 sources: WDFW: Do your part to keep bears wild by cleaning up backyard attractants|https://wdfw.medium.com/do-your-part-to-keep-bears-wild-by-cleaning-up-backyard-attractants-ac4011386b55; WDFW: Black bear handout (PDF)|https://wdfw.wa.gov/sites/default/files/2024-10/black-bear-handout.pdf; WDFW: Prevent conflicts with hungry bears this spring|https://wdfw.wa.gov/newsroom/news-release/prevent-conflicts-hungry-bears-spring; WDFW: Leave bird feeders down until April 1 to protect wild birds from deadly salmonellosis (2021, archived)|https://wdfw.wa.gov/news/leave-bird-feeders-down-until-april-1-protect-wild-birds-deadly-salmonellosis; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; Seattle Parks: nesting season|https://parkways.seattle.gov/?p=17300; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, [mountain chickadees](/birds/mountain-chickadee/) and flocks of finches. The state bird, the American goldfinch, is common on both sides.
+Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, [mountain chickadees](/birds/mountain-chickadee/) and flocks of finches. The state bird, the [American goldfinch](/birds/american-goldfinch/), is common on both sides.
 
 ## Most common backyard birds in Washington
 
@@ -31,15 +32,23 @@ These birds live in Washington all year and visit feeders in most parts of the s
 ::bird annas-hummingbird ¦ /birds/annas-hummingbird/ ¦ Anna's hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ All year west of the Cascades
 ::bird bushtit ¦ /birds/bushtit/ ¦ Bushtit ¦ [suet](/foods/suet/) ¦ Flocks west of the Cascades
 
-## What to buy for Washington birds
+## Best 3 bird feeders for Washington
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For Anna's hummingbirds and rufous hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for dark-eyed juncos, spotted towhees and song sparrows. Use it in a low tray
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: all year west of the Cascades (Anna's). Easy to clean, with a built-in ant moat
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=The American goldfinch is Washington's state bird, and these tiny nyjer ports are made for it
+::endbox
 
 Bears live in parts of Washington, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-washington) before you hang one.
+
+## Best 3 bird seeds for Washington
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 21 birds on this page eat it
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 21 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and spotted towhees. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -69,7 +78,6 @@ Summer brings migrant hummingbirds and grosbeaks. In bear country, WDFW asks peo
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Arrives in early spring
 ::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders
-::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/) ¦ Brings young to feeders
 
 ## Washington yard birds that skip feeders
 
@@ -86,15 +94,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Washington bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/washington.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Washington checklist](/downloads/washington-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/washington.webp; alt=Chart of 12 birds to know in Washington: Black-capped chickadee, Dark-eyed junco, House finch, American goldfinch, Red-breasted nuthatch, Spotted towhee, Song sparrow, Downy woodpecker, Varied thrush, Pine siskin, Rufous hummingbird, Black-headed grosbeak; caption=12 birds to know in Washington, and what they eat. Free to share with a link back.
 
 ## What to feed in Washington
 
@@ -111,7 +117,7 @@ How many of the 21 birds on this page eat each food:
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins. Clean these feeders often: siskins are prone to salmonellosis.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos, towhees and sparrows.
 - **[Suet](/foods/suet/)** in winter for flickers, woodpeckers, nuthatches and [bushtits](/birds/bushtit/). Bears love suet, so take it in when bears are active.
-- **[Peanuts](/foods/peanuts/)** for Steller's jays and scrub-jays.
+- **[Peanuts](/foods/peanuts/)** for [Steller's jays](/birds/stellers-jay/) and scrub-jays.
 - **Sugar water** all year west of the Cascades for [Anna's hummingbirds](/birds/annas-hummingbird/); keep it from freezing in cold snaps.
 
 ::box cta
@@ -125,7 +131,7 @@ How many of the 21 birds on this page eat each food:
 ::map /images/states/maps/washington.svg ¦ Map of Washington with numbered areas: 1 Puget Sound and the coast, 2 Southwest Washington and the Columbia, 3 East of the Cascades, 4 Mountains
 
 ::box tiles numbered
-- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), bushtits, spotted towhees, Anna's hummingbirds all year and [golden-crowned sparrows](/birds/golden-crowned-sparrow/) and varied thrushes in winter. Bears live in greenbelts near many towns.
+- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** chestnut-backed chickadees, bushtits, spotted towhees, Anna's hummingbirds all year and golden-crowned sparrows and varied thrushes in winter. Bears live in greenbelts near many towns.
 - **Southwest Washington and the Columbia (Vancouver):** similar birds, with scrub-jays spreading north.
 - **East of the Cascades (Spokane, Yakima, Wenatchee, the Tri-Cities):** California quail, black-billed magpies, mountain chickadees, evening grosbeaks some winters, and colder, snowier feeding seasons.
 - **Mountains:** Steller's jays, Canada jays and mountain chickadees, and plenty of bears.
@@ -150,15 +156,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Seattle Parks says most birds nest between April 1 and July 31. Hummingbirds and owls start earlier, and eastern Washington runs a little later than Puget Sound.
 
 ::months 2-8 ¦ 4-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Dark-eyed junco](/birds/dark-eyed-junco/) | On or near the ground, now and then in hanging plants |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Steller's jay](/birds/stellers-jay/) | Cup of twigs in a tree or tall shrub |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -216,11 +213,3 @@ Yes. Feeding or negligently attracting bears is illegal under RCW 77.15.790, wit
 ### Why are pine siskins dying at my feeder?
 
 Most likely salmonellosis, which spreads where siskins crowd together. Take feeders down for a couple of weeks, clean them with dilute bleach, and keep them clean when you put them back.
-
-### When do birds nest in Washington?
-
-Mostly from February through August, and the busiest months are April to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Washington?
-
-Good choices include Oregon white oak, red-flowering currant, tall Oregon grape, Saskatoon serviceberry and common snowberry. Together they offer berries, seeds, nectar, insects or shelter.

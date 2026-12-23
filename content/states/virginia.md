@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Virginia: Northern cardinal, C
 cluster: southeast
 updated: 2026-12-22
 answer: "Virginia's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Bears live in at least 92 of Virginia's 98 counties and cities, and the Virginia DWR advises against bird feeders from April to November."
-facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears almost statewide; deer feeding rules
+facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears almost statewide; deer feeding rules
+hero: hide
 related: /states/north-carolina/, /states/maryland/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
 sources: Virginia DWR: Living with Black Bears|https://dwr.virginia.gov/wildlife/bear/living-with-black-bears/; Virginia DWR: Becoming Bear Aware|https://dwr.virginia.gov/wildlife/bear/becoming-bear-aware/; Virginia DWR: Safe Bird Feeding|https://dwr.virginia.gov/wildlife/safe-bird-feeding/; Virginia DWR: Should I Feed the Deer?|https://dwr.virginia.gov/wildlife/deer/feeding-deer/; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Virginia runs from the Appalachian ridges to the Chesapeake Bay and the Atlantic, and its feeders are among the busiest in the East in winter. The state bird, the northern cardinal, is at feeders everywhere. Bears are the big local issue: the Virginia Department of Wildlife Resources (DWR) says they now live in nearly every county.
+Virginia runs from the Appalachian ridges to the Chesapeake Bay and the Atlantic, and its feeders are among the busiest in the East in winter. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders everywhere. Bears are the big local issue: the Virginia Department of Wildlife Resources (DWR) says they now live in nearly every county.
 
 ## Most common backyard birds in Virginia
 
@@ -30,15 +31,23 @@ These birds live in Virginia all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
-## What to buy for Virginia birds
+## Best 3 bird feeders for Virginia
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Virginia. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Virginia, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-virginia) before you hang one.
+
+## Best 3 bird seeds for Virginia
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Virginia bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/virginia.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Virginia checklist](/downloads/virginia-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/virginia.webp; alt=Chart of 12 birds to know in Virginia: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Brown-headed nuthatch, Downy woodpecker, Red-bellied woodpecker, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Virginia, and what they eat. Free to share with a link back.
 
 ## What to feed in Virginia
 
@@ -147,18 +154,9 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 
 ## When birds nest in Virginia
 
-Most yard birds in Virginia nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Virginia nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Brown-headed nuthatch](/birds/brown-headed-nuthatch/) | Digs a hole in dead pines, and uses some nest boxes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -224,11 +222,3 @@ The northern cardinal. It visits feeders across the state all year.
 ### Can bird seed get me in trouble for feeding deer in Virginia?
 
 It can if deer are eating it. Feeding deer is illegal statewide from September 1 to the first Saturday in January, and all year in many counties. Keep seed off the ground and out of deer's reach.
-
-### When do birds nest in Virginia?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Virginia?
-
-Good choices include white oak, flowering dogwood, Eastern redcedar, trumpet honeysuckle and cardinal flower. Together they offer berries, seeds, nectar, insects or shelter.

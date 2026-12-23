@@ -3,11 +3,12 @@ title: "Montana Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Montana"
 card: "Montana"
 description: "Common backyard feeder birds in Montana by season, what to feed them, and Montana FWP advice on bird feeders in black bear and grizzly country."
-imageAlt: "Illustrated chart of backyard birds in Montana: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Rufous hummingbird, Black-chinned hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Montana: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Calliope hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
 updated: 2026-12-22
 answer: "Montana's most common feeder birds include black-capped and mountain chickadees, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, northern flickers, house and Cassin's finches, pine siskins, American goldfinches, black-billed magpies and dark-eyed juncos, plus redpolls, evening and pine grosbeaks and Bohemian waxwings in winter. Montana FWP asks residents to remove bird feeders and other bear attractants by April 1; both black bears and grizzlies visit feeders."
-facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chickadees, nuthatches, finches, magpie | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; feeders down by April 1
+facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; feeders down by April 1
+hero: hide
 related: /states/idaho/, /states/wyoming/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Montana FWP: Living in bear country|https://fwp.mt.gov/conservation/wildlife-management/bear/be-bear-aware/living-bear-country; Missoula Current: Time to remove food attractants as bears emerge (FWP)|https://missoulacurrent.com/food-attractants-bears; Montana FWP: Black bears removed near Bozeman|https://content.govdelivery.com/accounts/MTFWP/bulletins/42d134a; Daily Montanan: Bear activity ramping up with black bears, grizzlies (2024)|https://dailymontanan.com/2024/08/14/bear-activity-ramping-up-with-black-bears-grizzlies/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -32,15 +33,23 @@ These birds live in Montana all year and visit feeders in most parts of the stat
 ::bird blue-jay ¦ /birds/blue-jay/ ¦ Blue jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Eastern Montana
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Western Montana
 
-## What to buy for Montana birds
+## Best 3 bird feeders for Montana
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For calliope hummingbirds and rufous hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Montana freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to August. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Montana, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-montana) before you hang one.
+
+## Best 3 bird seeds for Montana
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 27 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 27 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and American tree sparrows. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -92,15 +101,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Montana bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/montana.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Montana checklist](/downloads/montana-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/montana.webp; alt=Chart of 12 birds to know in Montana: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Northern flicker, House finch, Dark-eyed junco, Pine siskin, Rufous hummingbird, Black-chinned hummingbird; caption=12 birds to know in Montana, and what they eat. Free to share with a link back.
 
 ## What to feed in Montana
 
@@ -157,15 +164,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Montana nest from about April through August, with May to July the busy stretch. High mountain yards run a few weeks later than the valleys.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -229,11 +227,3 @@ The western meadowlark, a grassland bird that rarely visits feeders.
 ### What are the big flocks of crested birds in Montana towns in winter?
 
 Probably Bohemian waxwings. They come for crabapples, mountain-ash and other fruit, not seed.
-
-### When do birds nest in Montana?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Montana?
-
-Good choices include Saskatoon serviceberry, chokecherry, common snowberry, golden currant and narrow-leaved coneflower. Together they offer berries, seeds, nectar, insects or shelter.

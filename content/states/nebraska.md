@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Nebraska: Northern cardinal, B
 cluster: midwest
 updated: 2026-12-22
 answer: "Nebraska's most common feeder birds are the northern cardinal, black-capped chickadee, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, house finch, American goldfinch and mourning and Eurasian collared-doves, with dark-eyed juncos, Harris's and American tree sparrows and pine siskins in winter. Nebraska Extension says 15 to 20 or more species commonly visit backyard feeders."
-facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Cardinal, chickadee, nuthatch, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (east) | Winter arrivals=Juncos, Harris's and tree sparrows, siskins
+facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (east)
+hero: hide
 related: /states/kansas/, /states/iowa/, /states/colorado/, /birds/dark-eyed-junco/
 sources: Nebraska Extension: Backyard Wildlife: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/backard-wildlife-feeding-birds; Nebraska Extension in Lancaster County: Feeding Birds in Winter|https://lancaster.unl.edu/feeding-birds-winter; University of Nebraska–Lincoln: Backyard bird feeding tips (seed mix)|https://newsroom.unl.edu/announce/stories/62705; Nebraska Game and Parks: Bird-friendly backyards|https://birdtrail.outdoornebraska.gov/birdfriendlybackyards; NEBRASKAland Magazine: winter birding (pine siskins at Wildcat Hills)|https://mag.outdoornebraska.gov/i/1488009/47; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -29,13 +30,21 @@ These birds live in Nebraska all year and visit feeders in most parts of the sta
 ::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Very common in towns
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 
-## What to buy for Nebraska birds
+## Best 3 bird feeders for Nebraska
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, black-capped chickadees and white-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for mourning doves, dark-eyed juncos and Harris's sparrows. Use it in a low tray
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Nebraska freezes, for birds that eat seed and birds that don't
+## Best 3 bird seeds for Nebraska
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 22 birds on this page eat it, more than any other seed
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as mourning doves and dark-eyed juncos. Scatter a little on a low tray
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 22 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -85,15 +94,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Nebraska bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/nebraska.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Nebraska checklist](/downloads/nebraska-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/nebraska.webp; alt=Chart of 12 birds to know in Nebraska: Northern cardinal, Black-capped chickadee, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, House finch, American goldfinch, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Nebraska, and what they eat. Free to share with a link back.
 
 ## What to feed in Nebraska
 
@@ -110,7 +117,7 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube.
 - **[White millet](/foods/white-proso-millet/)** and **[cracked corn](/foods/cracked-corn/)** on a tray for juncos, sparrows and doves.
-- **[Suet](/foods/suet/)** for woodpeckers, nuthatches and blue jays. Hang it out of reach of pets.
+- **[Suet](/foods/suet/)** for woodpeckers, nuthatches and [blue jays](/birds/blue-jay/). Hang it out of reach of pets.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins.
 - **Water.** Nebraska Game and Parks calls a birdbath or other water source one of the best ways to attract birds.
 
@@ -127,7 +134,7 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 ::box tiles numbered
 - **Eastern Nebraska (Omaha, Lincoln):** woodland birds, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) and Harris's sparrows in winter.
 - **Central Nebraska and the Platte River:** a mix of eastern and western birds; the Platte is famous for spring sandhill crane migration.
-- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and [black-headed grosbeaks](/birds/black-headed-grosbeak/), and big winter flocks of pine siskins at places like Wildcat Hills.
+- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and black-headed grosbeaks, and big winter flocks of pine siskins at places like Wildcat Hills.
 ::endbox
 
 ## Native plants for Nebraska birds
@@ -149,15 +156,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Nebraska nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
 
 ::months 3-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -221,11 +219,3 @@ Nebraska Extension says 15 to 20 or more species commonly visit backyard feeders
 ### Do I need to take down bird feeders in Nebraska?
 
 Not for bears. Take them down only if you see sick birds, then clean them before refilling.
-
-### When do birds nest in Nebraska?
-
-Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Nebraska?
-
-Good choices include bur oak, common hackberry, chokecherry, narrow-leaved coneflower and Maximilian sunflower. Together they offer berries, seeds, nectar, insects or shelter.

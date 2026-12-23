@@ -468,7 +468,7 @@ function renderArticle(p) {
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? answerHtml(fm.answer, { inline, esc, region: p.hub.slug === 'states' }) : ''}
-  ${p.image ? `<figure class="hero-img"><img src="${p.image}"${imgAttrs(p.image)} alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
+  ${p.image && fm.hero !== 'hide' ? `<figure class="hero-img"><img src="${p.image}"${imgAttrs(p.image)} alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}
   ${facts.length ? `<dl class="facts">${facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
   ${nowBox}${nowBox ? NOW_SCRIPT : ''}
 </div>

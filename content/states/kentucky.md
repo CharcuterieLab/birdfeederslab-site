@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Kentucky: Northern cardinal, C
 cluster: southeast
 updated: 2026-12-22
 answer: "Kentucky's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Feeding bears is illegal in Kentucky, and Kentucky Fish and Wildlife says to remove bird feeders when bears are active."
-facts: State bird=Northern cardinal | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in eastern Kentucky
+facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in eastern Kentucky
+hero: hide
 related: /states/tennessee/, /states/ohio/, /states/indiana/, /problems/bears-and-bird-feeders/
 sources: Kentucky Fish and Wildlife: Black Bears|https://fw.ky.gov/Wildlife/Pages/Black-Bears.aspx; Kentucky Fish and Wildlife: Human-bear conflicts|https://fw.ky.gov/Education/Pages/Human-Bear-Conflicts.aspx; Kentucky Fish and Wildlife helps public become BearWise (July 2025)|https://fw.ky.gov/News/Pages/Kentucky-Fish-and-Wildlife-helps-public-become-BearWise-2025.aspx; AP via Washington Times: Kentucky officials offer tips to avoid encounters (2020)|https://www.washingtontimes.com/news/2020/may/8/kentucky-officials-offer-tips-to-avoid-encounters-/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Kentucky is cardinal country: the state bird visits feeders in every county, all year. Carolina chickadees, titmice and Carolina wrens complete the core group, and winter brings juncos and sparrows. Bears have returned to eastern Kentucky over the last 20 years, so feeders there follow bear rules.
+Kentucky is cardinal country: the state bird visits feeders in every county, all year. [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) complete the core group, and winter brings juncos and sparrows. Bears have returned to eastern Kentucky over the last 20 years, so feeders there follow bear rules.
 
 ## Most common backyard birds in Kentucky
 
@@ -30,15 +31,23 @@ These birds live in Kentucky all year and visit feeders in most parts of the sta
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
-## What to buy for Kentucky birds
+## Best 3 bird feeders for Kentucky
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Kentucky. The 1 1/2-inch hole keeps starlings out
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Kentucky, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-kentucky) before you hang one.
+
+## Best 3 bird seeds for Kentucky
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 22 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 22 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Kentucky bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/kentucky.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Kentucky checklist](/downloads/kentucky-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/kentucky.webp; alt=Chart of 12 birds to know in Kentucky: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Blue jay, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Kentucky, and what they eat. Free to share with a link back.
 
 ## What to feed in Kentucky
 
@@ -151,15 +158,6 @@ Most yard birds in Kentucky nest from about March into August. NC State Extensio
 
 ::months 3-8 ¦ 4-6
 
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Kentucky
@@ -207,7 +205,7 @@ Feeder birds change across state lines. Compare:
 
 ### What is Kentucky's state bird?
 
-The northern cardinal. It's at feeders all year and loves black oil sunflower and safflower.
+The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
 
 ### Is it illegal to feed bears in Kentucky?
 
@@ -220,11 +218,3 @@ Mainly in eastern Kentucky, around Pine, Cumberland and Black mountains. Young m
 ### When do hummingbirds come to Kentucky?
 
 Usually in April. Leave feeders up into October for late migrants.
-
-### When do birds nest in Kentucky?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Kentucky?
-
-Good choices include white oak, flowering dogwood, Eastern redcedar, trumpet honeysuckle and purple coneflower. Together they offer berries, seeds, nectar, insects or shelter.

@@ -3,15 +3,16 @@ title: "Oklahoma Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Oklahoma"
 card: "Oklahoma"
 description: "Common backyard feeder birds in Oklahoma by season, including Harris's sparrows in winter, what to feed them, and ODWC advice on feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Black-chinned hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Black-chinned hummingbird, Harris's sparrow"
 cluster: southwest
 updated: 2026-12-22
 answer: "Oklahoma's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, house finch, mourning and Eurasian collared-doves, red-bellied and downy woodpeckers, with juncos, Harris's sparrows, white-crowned sparrows and goldfinches in winter. In eastern Oklahoma bear country, ODWC suggests taking bird feeders down for summer and early fall."
-facts: State bird=Scissor-tailed flycatcher (not a feeder bird) | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears east of I-35, mostly the southeast
+facts: State bird=Scissor-tailed flycatcher (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears east of I-35, mostly the southeast
+hero: hide
 related: /states/texas/, /states/missouri/, /states/colorado/, /problems/bears-and-bird-feeders/
 sources: ODWC: Bear encounters more likely in spring, summer|https://www.wildlifedepartment.com/outdoor-news/bear-encounters-more-likely-spring-summer; ODWC: Oklahoma black bears more active in spring, summer|https://content.govdelivery.com/accounts/OKDWC/bulletins/1ebe6c4; ODWC: Bear Wise fact sheet (PDF)|https://www.wildlifedepartment.com/sites/default/files/2021-07/Bear%20Wise%20Fact%20Sheet.pdf; Outdoor Oklahoma (ODWC), May/June 2022: bear sightings closer to the Oklahoma City metro|https://wildlifedepartment.com/magazine/2022MayJune/files/basic-html/page13.html; Oklahoma State University Extension: What do eastern Oklahomans think of black bears?|https://extension.okstate.edu/fact-sheets/what-do-eastern-oklahomans-think-of-black-bears; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, Carolina chickadees and Carolina wrens are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the [Harris's sparrow](/birds/harriss-sparrow/). Bears have returned to the eastern hills and mountains.
+Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/) are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the [Harris's sparrow](/birds/harriss-sparrow/). Bears have returned to the eastern hills and mountains.
 
 ## Most common backyard birds in Oklahoma
 
@@ -30,15 +31,23 @@ These birds live in Oklahoma all year and visit feeders in most parts of the sta
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird house-sparrow ¦ /birds/house-sparrow/ ¦ House sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Towns and farms
 
-## What to buy for Oklahoma birds
+## Best 3 bird feeders for Oklahoma
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix for ground birds; asin=TBD; for=Sunflower and millet for mourning doves, Harris's sparrows and dark-eyed juncos. Use it in a low tray
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds and black-chinned hummingbirds. Saucer design is easy to clean and has a built-in ant moat
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Oklahoma, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-oklahoma) before you hang one.
+
+## Best 3 bird seeds for Oklahoma
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 24 birds on this page eat it
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Oklahoma bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/oklahoma.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Oklahoma checklist](/downloads/oklahoma-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/oklahoma.webp; alt=Chart of 12 birds to know in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, House finch, Mourning dove, Eurasian collared-dove, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Black-chinned hummingbird; caption=12 birds to know in Oklahoma, and what they eat. Free to share with a link back.
 
 ## What to feed in Oklahoma
 
@@ -128,9 +135,9 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/oklahoma.svg ¦ Map of Oklahoma with numbered areas: 1 Eastern Oklahoma, 2 Central Oklahoma, 3 Western Oklahoma and the Panhandle
 
 ::box tiles numbered
-- **Eastern Oklahoma (Tulsa, the Ozarks and the Ouachitas):** eastern forest birds, tufted titmice, [Baltimore orioles](/birds/baltimore-oriole/) and the state's bears. About 1,300 bears live in the Ouachita Mountains of the southeast, and a second population is growing in the Ozarks.
+- **Eastern Oklahoma (Tulsa, the Ozarks and the Ouachitas):** eastern forest birds, tufted titmice, Baltimore orioles and the state's bears. About 1,300 bears live in the Ouachita Mountains of the southeast, and a second population is growing in the Ozarks.
 - **Central Oklahoma (Oklahoma City):** a mix of eastern and western birds; ODWC says confirmed bear sightings have moved closer to the metro over the years.
-- **Western Oklahoma and the Panhandle:** prairie birds, black-crested titmice in the southwest, white-crowned sparrows, [black-chinned hummingbirds](/birds/black-chinned-hummingbird/) and few bears.
+- **Western Oklahoma and the Panhandle:** prairie birds, black-crested titmice in the southwest, white-crowned sparrows, black-chinned hummingbirds and few bears.
 ::endbox
 
 ## Native plants for Oklahoma birds
@@ -152,15 +159,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Oklahoma nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -221,11 +219,3 @@ Mostly in the eastern half, especially the Ouachita Mountains of the southeast a
 ### Should I take down bird feeders for bears in Oklahoma?
 
 In bear country, ODWC suggests taking feeders down for the summer and early fall.
-
-### When do birds nest in Oklahoma?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Oklahoma?
-
-Good choices include bur oak, Eastern redcedar, American beautyberry, Maximilian sunflower and cardinal flower. Together they offer berries, seeds, nectar, insects or shelter.

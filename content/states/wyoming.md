@@ -3,11 +3,12 @@ title: "Wyoming Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Wyoming"
 card: "Wyoming"
 description: "Common backyard feeder birds in Wyoming by season, what to feed them, and Game and Fish advice on bird feeders in black bear and grizzly country."
-imageAlt: "Illustrated chart of backyard birds in Wyoming: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Rufous hummingbird, Black-headed grosbeak, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Wyoming: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Broad-tailed hummingbird, Calliope hummingbird, Dark-eyed junco"
 cluster: west
 updated: 2026-12-22
 answer: "Wyoming's most common feeder birds include black-capped and mountain chickadees, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, northern flickers, house and Cassin's finches, pine siskins, American goldfinches, black-billed magpies, dark-eyed juncos and Eurasian collared-doves. Wyoming Game and Fish says all of Wyoming is bear country, advises feeding suet only in winter, and asks people to hang feeders out of bears' reach."
-facts: State bird=Western meadowlark (rarely at feeders) | Top feeder birds=Chickadees, nuthatches, finches, magpie | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; Teton County feeder rules
+facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; Teton County feeder rules
+hero: hide
 related: /states/montana/, /states/colorado/, /states/idaho/, /problems/bears-and-bird-feeders/
 sources: Wyoming Game and Fish: Moving into fall means increased bear activity|https://wgfd.wyo.gov/news-events/moving-fall-means-increased-bear-activity; Wyoming Game and Fish: Avoid bear conflicts (Jackson region)|https://wgfd.wyo.gov/Regional-Offices/Jackson-Region/Jackson-Region-News/Game-Fish-Avoid-Bear-Conflicts; Wyoming Game and Fish: Living in Bear Country|https://wgfd.wyo.gov/es/node/11251; US Fish and Wildlife Service: Secure food, trash and other attractants (Bear Wise Jackson Hole, 2024)|https://www.fws.gov/press-release/2024-09/secure-food-trash-other-attractants-help-protect-bears-they-prepare-winter; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,23 @@ These birds live in Wyoming all year and visit feeders in most parts of the stat
 ::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Mountains
 
-## What to buy for Wyoming birds
+## Best 3 bird feeders for Wyoming
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For broad-tailed hummingbirds and calliope hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Wyoming freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to August. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Wyoming, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-wyoming) before you hang one.
+
+## Best 3 bird seeds for Wyoming
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 25 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 25 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and American tree sparrows. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -90,15 +99,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Wyoming bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/wyoming.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Wyoming checklist](/downloads/wyoming-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/wyoming.webp; alt=Chart of 12 birds to know in Wyoming: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Northern flicker, House finch, Dark-eyed junco, Pine siskin, Rufous hummingbird, Black-headed grosbeak; caption=12 birds to know in Wyoming, and what they eat. Free to share with a link back.
 
 ## What to feed in Wyoming
 
@@ -156,15 +163,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Wyoming nest from about April through August, with May to July the busy stretch. High mountain yards run a few weeks later than the valleys.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -229,11 +227,3 @@ Feeders must hang with a catch pan, at least 10 feet off the ground, deck railin
 ### What is Wyoming's state bird?
 
 The western meadowlark, a grassland bird that rarely visits feeders.
-
-### When do birds nest in Wyoming?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Wyoming?
-
-Good choices include Saskatoon serviceberry, chokecherry, golden currant, Rocky Mountain juniper and common snowberry. Together they offer berries, seeds, nectar, insects or shelter.

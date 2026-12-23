@@ -8,11 +8,12 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "New Brunswick's most common feeder birds are the black-capped chickadee (the provincial bird), red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, dark-eyed junco, mourning dove and purple finch, with pine siskins, redpolls and evening grosbeaks in some winters. Black bears live throughout mainland New Brunswick, so feeders are safest from about December to March."
-facts: Provincial bird=Black-capped chickadee (a feeder bird) | Top feeder birds=Chickadee, nuthatches, blue jay, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears throughout the mainland
+facts: Provincial bird=Black-capped chickadee (a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears throughout the mainland
+hero: hide
 related: /provinces/nova-scotia/, /provinces/quebec/, /states/maine/, /birds/black-capped-chickadee/
 sources: Government of New Brunswick: Be aware of black bears (PDF)|https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Wildlife/be-aware-of-black-bears.pdf; Government of New Brunswick: Spring and early summer are the most common times for black bear sightings (2017)|https://mynbpropertyassessment.ca/content/gnb/en/departments/erd/news/news_release.2017.06.0835.html; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
-New Brunswick is the one province whose official bird is a feeder regular: the black-capped chickadee. Winter feeders here also draw nuthatches, jays, goldfinches and, in good years, [evening grosbeaks](/birds/evening-grosbeak/) and redpolls. The black bear is found throughout the province's mainland, and the government says spring and early summer are the most common times for bear sightings.
+New Brunswick is the one province whose official bird is a feeder regular: the [black-capped chickadee](/birds/black-capped-chickadee/). Winter feeders here also draw nuthatches, jays, goldfinches and, in good years, [evening grosbeaks](/birds/evening-grosbeak/) and redpolls. The black bear is found throughout the province's mainland, and the government says spring and early summer are the most common times for bear sightings.
 
 ## Most common backyard birds in New Brunswick
 
@@ -29,15 +30,23 @@ These birds live in New Brunswick all year and visit feeders across the province
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Forests and towns
 ::bird pileated-woodpecker ¦ /birds/pileated-woodpecker/ ¦ Pileated woodpecker ¦ [suet](/foods/suet/) ¦ Wooded yards
 
-## What to buy for New Brunswick birds
+## Best 3 bird feeders for New Brunswick
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and pileated woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, red-breasted nuthatches and white-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when New Brunswick freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: Ruby-throated, about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of New Brunswick, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-new-brunswick) before you hang one.
+
+## Best 3 bird seeds for New Brunswick
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 21 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 21 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable New Brunswick bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/new-brunswick.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the New Brunswick checklist](/downloads/new-brunswick-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/new-brunswick.webp; alt=Chart of 12 birds to know in New Brunswick: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Mourning dove, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Rose-breasted grosbeak; caption=12 birds to know in New Brunswick, and what they eat. Free to share with a link back.
 
 ## What to feed in New Brunswick
 
@@ -149,15 +156,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from mid-April to late August in New Brunswick.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -216,11 +214,3 @@ The province says black bears are found throughout the mainland.
 ### What do chickadees eat at New Brunswick feeders?
 
 Black oil sunflower, suet and peanuts.
-
-### When do birds nest in New Brunswick?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in New Brunswick?
-
-Good choices include paper birch, Allegheny serviceberry, common winterberry, lowbush blueberry and American mountain ash. Together they offer berries, seeds, nectar, insects or shelter.

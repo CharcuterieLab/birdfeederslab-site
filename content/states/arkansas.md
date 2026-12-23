@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Arkansas: Northern cardinal, C
 cluster: southeast
 updated: 2026-12-22
 answer: "Arkansas's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, white-breasted nuthatch, red-bellied and downy woodpeckers, house finch and mourning dove, with goldfinches, juncos and white-throated sparrows in winter. It's illegal to feed bears in Arkansas outside bear season, and the AGFC says to put bird feeders away when a nuisance bear is around."
-facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, Carolina chickadee, titmouse, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the Ozarks and Ouachitas
+facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the Ozarks and Ouachitas
+hero: hide
 related: /states/missouri/, /states/oklahoma/, /states/tennessee/, /problems/bears-and-bird-feeders/
 sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, Carolina chickadees, titmice and Carolina wrens, plus winter goldfinches and sparrows.
+Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/), plus winter goldfinches and sparrows.
 
 ## Most common backyard birds in Arkansas
 
@@ -30,15 +31,23 @@ These birds live in Arkansas all year and visit feeders in most parts of the sta
 ::bird northern-mockingbird ¦ /birds/northern-mockingbird/ ¦ Northern mockingbird ¦ fruit, mealworms ¦ The state bird; rarely eats seed
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes
 
-## What to buy for Arkansas birds
+## Best 3 bird feeders for Arkansas
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, Carolina chickadees and tufted titmice. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=For the eastern bluebirds that nest in Arkansas. The 1 1/2-inch hole keeps starlings out
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about April to October. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Arkansas, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-arkansas) before you hang one.
+
+## Best 3 bird seeds for Arkansas
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 23 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Arkansas bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/arkansas.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Arkansas checklist](/downloads/arkansas-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/arkansas.webp; alt=Chart of 12 birds to know in Arkansas: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, White-breasted nuthatch, Red-bellied woodpecker, Downy woodpecker, American goldfinch, Dark-eyed junco, Ruby-throated hummingbird, Indigo bunting; caption=12 birds to know in Arkansas, and what they eat. Free to share with a link back.
 
 ## What to feed in Arkansas
 
@@ -152,15 +159,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Arkansas nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Carolina chickadee](/birds/carolina-chickadee/) | Tree holes and nest boxes |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-bellied woodpecker](/birds/red-bellied-woodpecker/) | Digs its own hole in a dead tree or limb |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -228,11 +226,3 @@ The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects
 ### What should I do if a bear gets into my bird feeder in Arkansas?
 
 Put away bird feeders, deer feeders, pet food and trash, and wait at least 10 days before putting feeders back.
-
-### When do birds nest in Arkansas?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Arkansas?
-
-Good choices include white oak, flowering dogwood, American beautyberry, purple coneflower and cardinal flower. Together they offer berries, seeds, nectar, insects or shelter.

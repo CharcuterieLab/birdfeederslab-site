@@ -8,7 +8,8 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Alberta's most common feeder birds include the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, black-billed magpie, blue jay, house finch, pine siskin, dark-eyed junco and house sparrow, plus common redpolls, pine grosbeaks and Bohemian waxwings in winter. Alberta BearSmart asks residents in bear country to remove bird feeders from about the beginning of April to the end of November."
-facts: Provincial bird=Great horned owl (not a feeder bird) | Top feeder birds=Chickadee, nuthatches, magpie, redpolls | Best all-round seed=Black oil sunflower | Hummingbirds=Mostly ruby-throated and rufous, summer | Watch out for=Black bears; grizzlies along the Rockies and Foothills
+facts: Provincial bird=Great horned owl (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Mostly ruby-throated and rufous, summer | Watch out for=Black bears; grizzlies along the Rockies and Foothills
+hero: hide
 related: /provinces/british-columbia/, /provinces/saskatchewan/, /states/montana/, /problems/bears-and-bird-feeders/
 sources: Government of Alberta: Bears and residents|https://www.alberta.ca/bears-and-residents; Alberta BearSmart: At-home checklist (PDF)|https://open.alberta.ca/dataset/cebf09f5-f030-456e-b166-9daeaec26c6e/resource/8c885b5c-5165-439e-83c9-62db92b2500e/download/2011-bearsmart-athomechecklist.pdf; Alberta BearSmart: Fruit trees and bears (PDF)|https://open.alberta.ca/dataset/0e215ec4-9add-496d-860e-7275127ccfed/resource/bef0e5a0-dd52-4df6-9df3-66b625437ded/download/bearsmart-fruittreesbears-nov2017.pdf; Government of Alberta: Human-wildlife conflict|https://www.alberta.ca/human-wildlife-conflict; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -30,15 +31,23 @@ These birds live in much of Alberta all year and visit feeders in the cities and
 ::bird mountain-chickadee ¦ /birds/mountain-chickadee/ ¦ Mountain chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ Mountains and Calgary in winter
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Province-wide
 
-## What to buy for Alberta birds
+## Best 3 bird feeders for Alberta
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For house finches, common redpolls and pine siskins
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Alberta freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches, siskins and redpolls that keep bigger birds off
+::endbox
 
 Bears live in parts of Alberta, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-alberta) before you hang one.
+
+## Best 3 bird seeds for Alberta
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 23 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 3 of the 23 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -89,15 +98,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Alberta bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/alberta.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Alberta checklist](/downloads/alberta-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/alberta.webp; alt=Chart of 12 birds to know in Alberta: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Black-billed magpie, Blue jay, House finch, Common redpoll, Pine grosbeak, Ruby-throated hummingbird, Rufous hummingbird; caption=12 birds to know in Alberta, and what they eat. Free to share with a link back.
 
 ## What to feed in Alberta
 
@@ -129,7 +136,7 @@ How many of the 23 birds on this page eat each food:
 
 ::box tiles numbered
 - **Calgary and southern Alberta:** magpies, [mountain chickadees](/birds/mountain-chickadee/) in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
-- **Edmonton and central Alberta:** blue jays, redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
+- **Edmonton and central Alberta:** [blue jays](/birds/blue-jay/), redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
 - **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, [Canada jays](/birds/canada-jay/) and grosbeaks; black bears are a common sight in Wood Buffalo.
 ::endbox
 
@@ -152,15 +159,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from mid-April to late August in southern Alberta and around Edmonton, and from late April farther north.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Black-billed magpie](/birds/black-billed-magpie/) | Big domed pile of sticks in a tree |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -222,11 +220,3 @@ Bohemian waxwings. They come for mountain-ash and crabapple fruit, not seed.
 ### Do I need to worry about bears in Calgary?
 
 Rarely in the city itself, but bears are common in Canmore, Crowsnest Pass and the foothills to the west.
-
-### When do birds nest in Alberta?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Alberta?
-
-Good choices include Saskatoon serviceberry, chokecherry, red-osier dogwood, white spruce and silver buffaloberry. Together they offer berries, seeds, nectar, insects or shelter.

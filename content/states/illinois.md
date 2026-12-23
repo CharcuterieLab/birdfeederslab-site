@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in Illinois: Northern cardinal, B
 cluster: midwest
 updated: 2026-12-22
 answer: "The most common feeder birds in Illinois are the northern cardinal (the state bird), black-capped chickadee, white-breasted nuthatch, downy, hairy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with dark-eyed juncos and American tree sparrows in winter. Black oil sunflower and suet feed most of them."
-facts: State bird=Northern cardinal | Top feeder birds=Cardinal, chickadee, nuthatch, downy woodpecker | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October | Winter arrivals=Juncos, tree sparrows
+facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October
+hero: hide
 related: /states/ohio/, /states/michigan/, /birds/dark-eyed-junco/, /birds/northern-cardinal/
 sources: University of Illinois Extension: What's the best thing to feed birds?|https://extension.illinois.edu/blogs/good-growing/2021-01-28-whats-best-thing-feed-birds; University of Illinois Extension: The dark-eyed junco in Illinois winters|https://extension.illinois.edu/blogs/naturalist-news/2021-12-21-funky-fidgety-wild-bird-illinois-winters-dark-eyed-junco; Chicago Botanic Garden: Feed the Birds|https://chicagobotanic.org/birds/feeding; Illinois DNR, OutdoorIllinois: Snow Birds of the Feathered Variety (PDF)|https://dnr.illinois.gov/content/dam/soi/en/web/dnr/oi/documents/dec10snowbirds.pdf; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the northern cardinal, is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
+Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
 
 ## Most common backyard birds in Illinois
 
@@ -30,13 +31,21 @@ These birds live in Illinois all year and visit feeders in most parts of the sta
 ::bird house-finch ¦ /birds/house-finch/ ¦ House finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Towns
 ::bird mourning-dove ¦ /birds/mourning-dove/ ¦ Mourning dove ¦ [white millet](/foods/white-proso-millet/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Ground feeder
 
-## What to buy for Illinois birds
+## Best 3 bird feeders for Illinois
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about late April to early October. Easy to clean, with a built-in ant moat
+::endbox
 
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, black-capped chickadees and Carolina chickadees. Shutters close under a squirrel's weight
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, house finches and pine siskins
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers, hairy woodpeckers and red-bellied woodpeckers. The tail prop helps woodpeckers balance
+## Best 3 bird seeds for Illinois
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 25 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 6 of the 25 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -88,15 +97,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Illinois bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/illinois.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Illinois checklist](/downloads/illinois-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/illinois.webp; alt=Chart of 12 birds to know in Illinois: Northern cardinal, Black-capped chickadee, Carolina chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Red-bellied woodpecker, Dark-eyed junco, White-throated sparrow, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Illinois, and what they eat. Free to share with a link back.
 
 ## What to feed in Illinois
 
@@ -126,7 +133,7 @@ How many of the 25 birds on this page eat each food:
 ::map /images/states/maps/illinois.svg ¦ Map of Illinois with numbered areas: 1 Chicago and Northern Illinois, 2 Central Illinois, 3 Southern Illinois
 
 ::box tiles numbered
-- **Chicago and Northern Illinois:** black-capped chickadees, three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
+- **Chicago and Northern Illinois:** [black-capped chickadees](/birds/black-capped-chickadee/), three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
 - **Central Illinois:** farm country with big winter flocks of juncos, tree sparrows and goldfinches. Shelterbelts and shrubs near feeders matter more here.
 - **Southern Illinois:** [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/), more tufted titmice, and milder winters.
 ::endbox
@@ -151,15 +158,6 @@ Most yard birds in Illinois nest from about March or April through August, and M
 
 ::months 3-8 ¦ 5-7
 
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Illinois tips: winter is the main season
@@ -170,7 +168,7 @@ Illinois has no bear rules to worry about for backyard feeders, so you can feed 
 - **Start before the cold.** Juncos and tree sparrows arrive in late fall and settle where they find food early.
 - **Keep it going.** Once you start in winter, keep feeders full through cold snaps and snow. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Water.** A [heated birdbath](/best/heated-birdbaths/) is one of the best things you can add in an Illinois winter.
-- **[House sparrows](/birds/house-sparrow/) and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
+- **House sparrows and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
 ::endbox
 
 ## A year at Illinois feeders
@@ -222,11 +220,3 @@ Black oil sunflower and suet cover most Illinois winter birds. Add nyjer for gol
 ### When should I put out hummingbird feeders in Illinois?
 
 By late April. Leave them up until early October, after the last hummingbirds pass through.
-
-### When do birds nest in Illinois?
-
-Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Illinois?
-
-Good choices include bur oak, common hackberry, downy serviceberry, purple coneflower and red columbine. Together they offer berries, seeds, nectar, insects or shelter.

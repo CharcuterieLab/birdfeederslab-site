@@ -8,7 +8,8 @@ cluster: regions
 place: "the Midwest"
 updated: 2026-12-22
 answer: "The birds you can count on at Midwest feeders are cardinals, black-capped chickadees, white-breasted nuthatches, downy woodpeckers, blue jays, American goldfinches, house finches and mourning doves. Carolina chickadees replace black-capped chickadees in the southern part of the region. Juncos and tree sparrows arrive in October. Orioles, grosbeaks and hummingbirds arrive around the first of May."
-facts: Backbone birds=Cardinal, chickadee, nuthatch, goldfinch | Best all-round seed=Black oil sunflower | Biggest change=East to west, forest birds give way to prairie birds | Winter arrivals=Juncos, tree sparrows, siskins | Best week of the year=The first half of May
+facts: Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Biggest change=East to west, forest birds give way to prairie birds | Best week of the year=The first half of May
+hero: hide
 related: /states/illinois/, /states/ohio/, /states/michigan/, /states/indiana/
 sources: Project FeederWatch: Common Feeder Birds|https://feederwatch.org/learn/common-feeder-birds/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,35 @@ We counted the year-round feeder birds on our 12 state pages for this region. Th
 ::bird hairy-woodpecker ¦ /birds/hairy-woodpecker/ ¦ Hairy woodpecker ¦ [suet](/foods/suet/) ¦ All year in 7 of 12 states listed
 ::bird carolina-chickadee ¦ /birds/carolina-chickadee/ ¦ Carolina chickadee ¦ [black oil sunflower](/foods/black-oil-sunflower/), [suet](/foods/suet/) ¦ All year in 5 of 12 states listed
 
-## What to buy for Midwest birds
+## Best 3 bird feeders for the Midwest
 
-Three research-based picks matched to the birds above.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, white-breasted nuthatches and blue jays. Shutters close under a squirrel's weight
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, house finches and pine siskins
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when the Midwest freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Easy to take apart and clean, with a built-in moat that keeps ants out
+::endbox
 
 Bears live in parts of this region. Check your state's page for when to take feeders down.
+
+## Best 3 bird seeds for the Midwest
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 11 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 6 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
+
+**Want more choice?** See every option we compared:
+
+::box chip-links
+- [Best bird feeders](/best/bird-feeders/)
+- [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
+- [Best bird seed](/best/bird-seed/)
+- [Suet feeders](/best/suet-feeders/)
+- [Hummingbird feeders](/best/hummingbird-feeders/)
+- [Oriole feeders](/best/oriole-feeders/)
+- [Heated birdbaths](/best/heated-birdbaths/)
+::endbox
 
 ## Winter visitors
 

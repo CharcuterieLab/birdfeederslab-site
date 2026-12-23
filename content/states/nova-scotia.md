@@ -8,7 +8,8 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Nova Scotia's most common feeder birds are the black-capped chickadee, red-breasted nuthatch, downy and hairy woodpeckers, blue jay, American goldfinch, dark-eyed junco, mourning dove and song sparrow, with pine siskins, redpolls and evening grosbeaks in some winters. The Department of Natural Resources asks people not to use bird feeders in bear season, April to October."
-facts: Provincial bird=Osprey (not a feeder bird) | Top feeder birds=Chickadee, nuthatch, blue jay, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in every county
+facts: Provincial bird=Osprey (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in every county
+hero: hide
 related: /provinces/new-brunswick/, /provinces/prince-edward-island/, /states/maine/, /problems/bears-and-bird-feeders/
 sources: Nova Scotia Natural Resources: Black bear (PDF)|https://novascotia.ca/natr/wildlife/living-with-wildlife/pdf/black-bear.pdf; Nova Scotia: Prevent bear encounters this spring (May 2022)|https://news.novascotia.ca/en/2022/05/04/prevent-bear-encounters-spring; Nova Scotia: Avoiding wildlife encounters in your yard (2019)|https://news.novascotia.ca/en/2019/05/09/avoiding-wildlife-encounters-your-yard; Nova Scotia: Black bears background (PDF)|https://novascotia.ca/spring-bear-hunt-engagement/docs/background-bears-en.pdf; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -29,15 +30,23 @@ These birds live in Nova Scotia all year and visit feeders across the province.
 ::bird song-sparrow ¦ /birds/song-sparrow/ ¦ Song sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Some stay all winter
 ::bird purple-finch ¦ /birds/purple-finch/ ¦ Purple finch ¦ [black oil sunflower](/foods/black-oil-sunflower/), [nyjer](/foods/nyjer/) ¦ Irregular
 
-## What to buy for Nova Scotia birds
+## Best 3 bird feeders for Nova Scotia
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, red-breasted nuthatches and white-breasted nuthatches
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Nova Scotia freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and small birds can still feed freely
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: Ruby-throated, about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Nova Scotia, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-nova-scotia) before you hang one.
+
+## Best 3 bird seeds for Nova Scotia
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 20 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 20 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -85,15 +94,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Nova Scotia bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/nova-scotia.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Nova Scotia checklist](/downloads/nova-scotia-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/nova-scotia.webp; alt=Chart of 12 birds to know in Nova Scotia: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Mourning dove, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Rose-breasted grosbeak; caption=12 birds to know in Nova Scotia, and what they eat. Free to share with a link back.
 
 ## What to feed in Nova Scotia
 
@@ -147,15 +154,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from early April on the southeastern shore near Halifax, and mid-April in the rest of Nova Scotia, to late August.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -218,11 +216,3 @@ The osprey, a fish-eating hawk that doesn't visit feeders.
 ### Can I put bread out for birds in Nova Scotia?
 
 The province asks people not to put out bread or table scraps for birds.
-
-### When do birds nest in Nova Scotia?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Nova Scotia?
-
-Good choices include paper birch, Allegheny serviceberry, common winterberry, lowbush blueberry and American mountain ash. Together they offer berries, seeds, nectar, insects or shelter.

@@ -7,11 +7,12 @@ imageAlt: "Illustrated chart of backyard birds in South Dakota: Black-capped chi
 cluster: midwest
 updated: 2026-12-22
 answer: "South Dakota's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal (east), house finch, American goldfinch and Eurasian collared-dove, with dark-eyed juncos, American tree sparrows, Harris's sparrows, pine siskins and redpolls in winter. South Dakota has no bear rules for feeders, so winter feeding is easy."
-facts: State bird=Ring-necked pheasant (introduced) | Top feeder birds=Chickadee, nuthatches, woodpeckers, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (mostly migrants) | Winter arrivals=Juncos, tree and Harris's sparrows, redpolls
+facts: State bird=Ring-necked pheasant (introduced) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (mostly migrants)
+hero: hide
 related: /states/north-dakota/, /states/nebraska/, /states/minnesota/, /states/wyoming/
 sources: OutdoorHub (SD Game, Fish and Parks): Feed winter birds and be a winter scientist in South Dakota|https://www.outdoorhub.com/news/2011/10/19/feed-winter-birds-and-be-a-winter-scientist-in-south-dakota/; KKRC: Feeding South Dakota birds in the winter (The Outdoor Campus)|https://973kkrc.com/feeding-south-dakota-birds-in-the-winter/; Dakota News Now: Winter birding, attracting feathered friends (2026)|https://www.dakotanewsnow.com/2026/11/18/winter-birding-attracting-feathered-friends-your-yard/; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-South Dakota winters are long, windy and cold, which makes feeders busy from November to April. Eastern South Dakota gets cardinals and blue jays; the Black Hills get mountain birds like pygmy nuthatches and red crossbills. The state bird, the ring-necked pheasant, is an introduced game bird that sometimes eats spilled corn in rural yards.
+South Dakota winters are long, windy and cold, which makes feeders busy from November to April. Eastern South Dakota gets cardinals and [blue jays](/birds/blue-jay/); the Black Hills get mountain birds like pygmy nuthatches and red crossbills. The state bird, the ring-necked pheasant, is an introduced game bird that sometimes eats spilled corn in rural yards.
 
 ## Most common backyard birds in South Dakota
 
@@ -30,13 +31,21 @@ These birds live in South Dakota all year and visit feeders in most parts of the
 ::bird northern-flicker ¦ /birds/northern-flicker/ ¦ Northern flicker ¦ [suet](/foods/suet/) ¦ Statewide
 ::bird black-billed-magpie ¦ /birds/black-billed-magpie/ ¦ Black-billed magpie ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Western South Dakota
 
-## What to buy for South Dakota birds
+## Best 3 bird feeders for South Dakota
 
-Three research-based picks matched to the birds on this page.
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches and siskins that keep bigger birds off
+::endbox
 
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For house finches, American goldfinches and pine siskins
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when South Dakota freezes, for birds that eat seed and birds that don't
+## Best 3 bird seeds for South Dakota
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 9 of the 24 birds on this page eat it, more than any other seed
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as dark-eyed juncos and American tree sparrows. Scatter a little on a low tray
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -87,15 +96,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable South Dakota bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/south-dakota.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the South Dakota checklist](/downloads/south-dakota-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/south-dakota.webp; alt=Chart of 12 birds to know in South Dakota: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Northern cardinal, House finch, Dark-eyed junco, Pine siskin, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in South Dakota, and what they eat. Free to share with a link back.
 
 ## What to feed in South Dakota
 
@@ -151,15 +158,6 @@ Most yard birds in South Dakota nest from about April through August, and May to
 
 ::months 4-8 ¦ 5-7
 
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## South Dakota tips: wind, cold and consistency
@@ -213,7 +211,7 @@ The ring-necked pheasant, an introduced game bird. It may eat spilled corn in ru
 
 ### What birds come to feeders in South Dakota in winter?
 
-Chickadees, nuthatches, downy and [hairy woodpeckers](/birds/hairy-woodpecker/), blue jays, house finches and goldfinches, plus juncos, tree sparrows and, in some winters, redpolls and siskins.
+Chickadees, nuthatches, downy and hairy woodpeckers, blue jays, house finches and goldfinches, plus juncos, tree sparrows and, in some winters, redpolls and siskins.
 
 ### Do I need to take bird feeders down in South Dakota?
 
@@ -222,11 +220,3 @@ Not for bears. Take them down only if you see sick birds, then clean them before
 ### Where in South Dakota can I see mountain birds at feeders?
 
 In the Black Hills, where red-breasted and pygmy nuthatches and red crossbills visit feeders.
-
-### When do birds nest in South Dakota?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in South Dakota?
-
-Good choices include bur oak, chokecherry, Saskatoon serviceberry, narrow-leaved coneflower and Maximilian sunflower. Together they offer berries, seeds, nectar, insects or shelter.

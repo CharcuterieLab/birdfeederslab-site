@@ -8,7 +8,8 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Newfoundland and Labrador's most common feeder birds include the black-capped and boreal chickadees, red-breasted nuthatch, downy and hairy woodpeckers, blue jay, American goldfinch, pine siskin, dark-eyed junco and purple finch, with redpolls, pine grosbeaks and white-winged crossbills in some winters. The province's Wildlife Division says to remove bird feeders in April and put them back in November."
-facts: Provincial bird=Atlantic puffin (a seabird) | Top feeder birds=Chickadees, nuthatch, blue jay, goldfinch | Best all-round seed=Black oil sunflower | Hummingbirds=Rare; mostly a few ruby-throated in summer | Watch out for=An estimated 6,000–10,000 black bears
+facts: Provincial bird=Atlantic puffin (a seabird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Rare; mostly a few ruby-throated in summer | Watch out for=An estimated 6,000–10,000 black bears
+hero: hide
 related: /provinces/nova-scotia/, /provinces/quebec/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
 sources: Government of Newfoundland and Labrador: Black bears|https://www.gov.nl.ca/fal/wildlife/all-species/bear; NL Wildlife Division: Living with black bears (PDF)|https://www.gov.nl.ca/ffa/files/publications-wildlife-2d06453ad01.pdf; Government of Newfoundland and Labrador: Black bears population|https://www.gov.nl.ca/fal/?p=3790; Government of Newfoundland and Labrador: Take precautions to avoid black bears (2024)|https://www.gov.nl.ca/releases/2024/ffa-en/0919n07/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -29,15 +30,23 @@ These birds live in Newfoundland and Labrador all year and visit feeders across 
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Some winter on the island
 ::bird canada-jay ¦ /birds/canada-jay/ ¦ Canada jay ¦ [peanuts](/foods/peanuts/), [suet](/foods/suet/) ¦ Forests
 
-## What to buy for Newfoundland and Labrador birds
+## Best 3 bird feeders for Newfoundland and Labrador
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, purple finches and common redpolls
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers and hairy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Best all-round seed; asin=TBD; for=The seed most feeder birds eat, including black-capped chickadees, boreal chickadees and red-breasted nuthatches
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Stokes Select Finch Feeder; badge=Finch; asin=TBD; for=Tiny nyjer ports for goldfinches, siskins and redpolls that keep bigger birds off
+::endbox
 
 Bears live in parts of Newfoundland and Labrador, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-newfoundland-and-labrador) before you hang one.
+
+## Best 3 bird seeds for Newfoundland and Labrador
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 19 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 19 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -84,15 +93,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Newfoundland and Labrador bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/newfoundland-and-labrador.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Newfoundland and Labrador checklist](/downloads/newfoundland-and-labrador-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/newfoundland-and-labrador.webp; alt=Chart of 12 birds to know in Newfoundland and Labrador: Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, American goldfinch, Purple finch, Dark-eyed junco, Pine grosbeak, Common redpoll, Ruby-throated hummingbird, White-throated sparrow; caption=12 birds to know in Newfoundland and Labrador, and what they eat. Free to share with a link back.
 
 ## What to feed in Newfoundland and Labrador
 
@@ -145,15 +152,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar runs from mid-April to mid-August in Newfoundland, and from early May to mid-August in most of Labrador.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-| [Purple finch](/birds/purple-finch/) | Conifer branches |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -215,12 +213,4 @@ The Atlantic puffin, a seabird that nests on offshore islands.
 
 ### Which chickadees visit feeders in Newfoundland?
 
-Black-capped chickadees and, in spruce forests, [boreal chickadees](/birds/boreal-chickadee/).
-
-### When do birds nest in Newfoundland and Labrador?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Newfoundland and Labrador?
-
-Good choices include paper birch, black spruce, red-osier dogwood, showy mountain ash and lowbush blueberry. Together they offer berries, seeds, nectar, insects or shelter.
+[Black-capped chickadees](/birds/black-capped-chickadee/) and, in spruce forests, [boreal chickadees](/birds/boreal-chickadee/).

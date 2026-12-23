@@ -7,7 +7,8 @@ imageAlt: "Illustrated chart of backyard birds in Florida: Northern cardinal, Bl
 cluster: southeast
 updated: 2026-12-22
 answer: "Florida's most common feeder birds are the northern cardinal, blue jay, mourning dove, northern mockingbird, Carolina wren, tufted titmouse and red-bellied woodpecker, with goldfinches, chipping sparrows and painted buntings arriving in winter. Black oil sunflower and safflower cover most of them. Florida law forbids feeding sandhill cranes and placing food in a way that attracts bears, so feeders in bear areas must be removed or made bear-resistant."
-facts: State bird=Northern mockingbird | Top feeder birds=Cardinal, blue jay, mourning dove, Carolina wren | Best all-round seed=Black oil sunflower | Hummingbirds=Spring to fall; a few all winter | Watch out for=Bears, sandhill cranes, raccoons
+facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Spring to fall; a few all winter | Watch out for=Bears, sandhill cranes, raccoons
+hero: hide
 related: /birds/northern-cardinal/, /problems/bears-and-bird-feeders/, /states/georgia/, /states/texas/
 sources: Florida Fish and Wildlife Conservation Commission: Detriments to Feeding Wildlife|https://myfwc.com/conservation/you-conserve/wildlife/feeding/; Florida Fish and Wildlife Conservation Commission: Living BearWise|https://myfwc.com/wildlifehabitats/wildlife/bear/wise/living-bearwise/; UF/IFAS Extension: Securing Bird Feeders from Florida Black Bears (WEC385)|https://journals.flvc.org/edis/article/download/127535/127763/211752; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -28,15 +29,23 @@ These birds live in Florida all year and visit feeders in most parts of the stat
 ::bird downy-woodpecker ¦ /birds/downy-woodpecker/ ¦ Downy woodpecker ¦ [suet](/foods/suet/) ¦ Smaller and quieter than the red-bellied
 ::bird common-grackle ¦ /birds/common-grackle/ ¦ Common grackle ¦ [cracked corn](/foods/cracked-corn/), [white millet](/foods/white-proso-millet/) ¦ Boat-tailed and common grackles can dominate feeders
 
-## What to buy for Florida birds
+## Best 3 bird feeders for Florida
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For northern cardinals, blue jays and mourning doves. Shutters close under a squirrel's weight
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For ruby-throated hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Wagner's Safflower Seed; badge=Cardinal seed; asin=TBD; for=For northern cardinals. Squirrels and grackles mostly skip it
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: spring to fall, a few all winter. Easy to clean, with a built-in ant moat
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Holds 12 pounds of seed, so it suits a busy yard, with room for cardinals and jays
+::endbox
 
 Bears live in parts of Florida, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-florida) before you hang one.
+
+## Best 3 bird seeds for Florida
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 7 of the 19 birds on this page eat it, more than any other seed
+::pick name=Wagner's Safflower Seed; badge=Safflower; asin=TBD; for=Cardinals love it, while grackles, starlings and many squirrels leave it alone
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to rot under the feeder in heat and humidity. Buy small bags in summer
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -66,7 +75,6 @@ Summer feeders are quieter, but hummingbirds and nesting birds keep things inter
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Breeds in North and Central Florida; some winter in the south
 ::bird eastern-bluebird ¦ /birds/eastern-bluebird/ ¦ Eastern bluebird ¦ [mealworms](/foods/mealworms/) ¦ Open yards with nest boxes, mostly north and central
-::bird northern-cardinal ¦ /birds/northern-cardinal/ ¦ Northern cardinal ¦ [black oil sunflower](/foods/black-oil-sunflower/), [safflower](/foods/safflower/) ¦ Brings young to feeders in summer
 
 ## Florida yard birds that skip feeders
 
@@ -83,15 +91,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Florida bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/florida.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Florida checklist](/downloads/florida-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/florida.webp; alt=Chart of 12 birds to know in Florida: Northern cardinal, Blue jay, Mourning dove, Northern mockingbird, Carolina wren, Tufted titmouse, Carolina chickadee, Red-bellied woodpecker, American goldfinch, Painted bunting, Ruby-throated hummingbird, Eastern bluebird; caption=12 birds to know in Florida, and what they eat. Free to share with a link back.
 
 ## What to feed in Florida
 
@@ -143,18 +149,9 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 
 ## When birds nest in Florida
 
-Most yard birds in Florida nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Florida nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
 
 ::months 3-8 ¦ 4-6
-
-| Bird | Where it nests |
-| --- | --- |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Mourning dove](/birds/mourning-dove/) | Flimsy twig platform on a branch, gutter or ledge |
-| [Northern mockingbird](/birds/northern-mockingbird/) | Thick shrubs and vines, usually low |
-| [Carolina wren](/birds/carolina-wren/) | Odd corners: hanging baskets, mailboxes, garages |
-| [Tufted titmouse](/birds/tufted-titmouse/) | Tree holes and nest boxes |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -202,7 +199,7 @@ Feeder birds change across state lines. Compare:
 
 ### What birds come to feeders in Florida?
 
-Northern cardinals, blue jays, mourning doves, Carolina wrens, tufted titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) all year, plus American goldfinches, painted buntings, [chipping sparrows](/birds/chipping-sparrow/) and warblers in winter.
+Northern cardinals, blue jays, mourning doves, Carolina wrens, tufted titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) all year, plus American goldfinches, painted buntings, chipping sparrows and warblers in winter.
 
 ### How do I attract painted buntings in Florida?
 
@@ -215,11 +212,3 @@ No, songbird feeding is legal. But it is illegal to feed sandhill cranes and pel
 ### Do hummingbirds stay in Florida all winter?
 
 Some do, especially in Central and South Florida. Keeping a clean nectar feeder up through winter can attract them.
-
-### When do birds nest in Florida?
-
-Mostly from March through August, and the busiest months are April to June. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Florida?
-
-Good choices include southern live oak, firebush, coralbean, American beautyberry and wax myrtle. Together they offer berries, seeds, nectar, insects or shelter.

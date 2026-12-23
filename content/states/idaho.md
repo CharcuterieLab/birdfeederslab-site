@@ -3,11 +3,12 @@ title: "Idaho Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Idaho"
 card: "Idaho"
 description: "Common backyard feeder birds in Idaho by season, what to feed them, and Idaho Fish and Game advice: feed only November to March in bear country."
-imageAlt: "Illustrated chart of backyard birds in Idaho: Black-capped chickadee, Mountain chickadee, House finch, American goldfinch, Lesser goldfinch, Rufous hummingbird, Black-chinned hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in Idaho: Black-capped chickadee, Mountain chickadee, House finch, American goldfinch, Lesser goldfinch, Calliope hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
 updated: 2026-12-22
 answer: "Idaho's most common feeder birds include black-capped and mountain chickadees, house finches, American and lesser goldfinches, pine siskins, dark-eyed juncos, red-breasted nuthatches, downy woodpeckers, northern flickers, black-billed magpies and California quail. Idaho Fish and Game says to remove bird feeders completely, or use them only when bears are hibernating, November to March."
-facts: State bird=Mountain bluebird (rarely at feeders) | Top feeder birds=Chickadees, house finch, goldfinches, junco | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Bears in most of the state; feed Nov–Mar only
+facts: State bird=Mountain bluebird (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Bears in most of the state; feed Nov–Mar only
+hero: hide
 related: /states/washington/, /states/oregon/, /states/utah/, /problems/bears-and-bird-feeders/
 sources: Idaho Fish and Game: Simple steps to keep you safe in bear country|https://idfg.idaho.gov/article/fg-reminds-public-how-simple-steps-can-keep-you-safe-bear-country; Idaho Fish and Game: Valley County residents can help avoid bear conflicts|https://idfg.idaho.gov/press/valley-county-residents-can-help-avoid-bear-conflicts-storing-food-and-garbage-properly; Idaho Fish and Game: Spring flowers are emerging, and so are bears|https://idfg.idaho.gov/article/spring-flowers-are-emerging-and-so-are-bears; Idaho Fish and Game: Put your bird feeders up, but keep them clean|https://idfg.idaho.gov/press/put-your-bird-feeders-keep-them-clean-says-idaho-fish-and-game; Idaho Fish and Game: Avoid bear conflicts by storing food and garbage properly|https://idfg.idaho.gov/article/avoid-bear-conflicts-storing-food-and-garbage-properly; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
@@ -31,15 +32,23 @@ These birds live in Idaho all year and visit feeders in most parts of the state.
 ::bird eurasian-collared-dove ¦ /birds/eurasian-collared-dove/ ¦ Eurasian collared-dove ¦ [white millet](/foods/white-proso-millet/) ¦ Towns
 ::bird stellers-jay ¦ /birds/stellers-jay/ ¦ Steller's jay ¦ [peanuts](/foods/peanuts/), [black oil sunflower](/foods/black-oil-sunflower/) ¦ Northern Idaho and the mountains
 
-## What to buy for Idaho birds
+## Best 3 bird feeders for Idaho
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Aspects HummZinger Ultra (12 oz); badge=Hummingbird feeder; asin=TBD; for=For calliope hummingbirds and rufous hummingbirds. Saucer design is easy to clean and has a built-in ant moat
-::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet feeder; asin=TBD; for=For downy woodpeckers. The tail prop helps woodpeckers balance
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Idaho freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Woodlink Absolute II; badge=Hopper; asin=TBD; for=Best first feeder. It holds 12 pounds of seed, so you refill less often in a long winter, with room for jays and grosbeaks
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Two kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: about May to August. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Idaho, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-idaho) before you hang one.
+
+## Best 3 bird seeds for Idaho
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 8 of the 25 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 5 of the 25 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Mix; asin=TBD; for=For ground birds such as California quail and dark-eyed juncos. Scatter a little on a low tray
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -90,15 +99,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Idaho bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/idaho.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Idaho checklist](/downloads/idaho-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/idaho.webp; alt=Chart of 12 birds to know in Idaho: Black-capped chickadee, Mountain chickadee, House finch, American goldfinch, Lesser goldfinch, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Dark-eyed junco, Pine siskin, Rufous hummingbird, Black-chinned hummingbird; caption=12 birds to know in Idaho, and what they eat. Free to share with a link back.
 
 ## What to feed in Idaho
 
@@ -132,7 +139,7 @@ Feed from November to March, when bears are hibernating.
 
 ::box tiles numbered
 - **Boise and southwest Idaho:** California quail, lesser goldfinches, magpies and collared-doves; bears in the foothills and the mountains to the north.
-- **North Idaho (Coeur d'Alene, Sandpoint):** [Steller's jays](/birds/stellers-jay/), chestnut-backed and black-capped chickadees, [evening grosbeaks](/birds/evening-grosbeak/), and both black bears and grizzlies.
+- **North Idaho (Coeur d'Alene, Sandpoint):** [Steller's jays](/birds/stellers-jay/), chestnut-backed and [black-capped chickadees](/birds/black-capped-chickadee/), [evening grosbeaks](/birds/evening-grosbeak/), and both black bears and grizzlies.
 - **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches, and frequent bear visits.
 - **Eastern Idaho (Idaho Falls, Pocatello):** magpies, juncos and high-desert birds; grizzlies near Yellowstone.
 ::endbox
@@ -156,15 +163,6 @@ Find more for your ZIP code in [Audubon's native plants database](https://www.au
 Most yard birds in Idaho nest from about April through August, with May to July the busy stretch. High mountain yards run a few weeks later than the valleys.
 
 ::months 4-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [House finch](/birds/house-finch/) | Ledges, porch lights, wreaths and hanging plants |
-| [American goldfinch](/birds/american-goldfinch/) | Shrubs and saplings, late: usually June or July onward |
-| [Lesser goldfinch](/birds/lesser-goldfinch/) | Cup of twigs in a tree or tall shrub |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
 
 Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -228,11 +226,3 @@ The mountain bluebird. It eats mostly insects and rarely visits seed feeders.
 ### How often should I clean my bird feeder in Idaho?
 
 At least every two weeks, according to Idaho Fish and Game, to prevent salmonellosis.
-
-### When do birds nest in Idaho?
-
-Mostly from April through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Idaho?
-
-Good choices include Saskatoon serviceberry, chokecherry, golden currant, western columbine and ponderosa pine. Together they offer berries, seeds, nectar, insects or shelter.

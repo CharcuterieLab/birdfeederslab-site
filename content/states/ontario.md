@@ -8,7 +8,8 @@ cluster: canada
 folder: provinces
 updated: 2026-12-22
 answer: "Ontario's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch, mourning dove and dark-eyed junco, with redpolls, pine siskins and evening grosbeaks in some winters. The province's Bear Wise program asks people in bear country to put bird feeders away for spring and summer."
-facts: Provincial bird=Common loon (not a feeder bird) | Top feeder birds=Chickadee, nuthatches, blue jay, cardinal | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in the north and cottage country
+facts: Provincial bird=Common loon (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in the north and cottage country
+hero: hide
 related: /provinces/quebec/, /provinces/manitoba/, /states/michigan/, /problems/bears-and-bird-feeders/
 sources: Ontario government and OPP: Be Bear Wise as black bears come out of hibernation (via The Review)|https://thereview.ca/?p=249877; Ontario Bear Wise reminder: bears wake mid-March to late April (via Gananoque Now)|https://www.gananoquenow.ca/?p=76797; Sarnia News Today: Residents reminded to remain bear wise (April 2026)|https://sarnianewstoday.ca/midwestern/news/2026/04/03/residents-reminded-to-remain-bear-wise-as-hibernation-ends; City of Greater Sudbury: Prevent bear encounters|https://www.greatersudbury.ca/live/animal-services-and-wildlife/wildlife/bears/prevent-bear-encounters/; Cornell Lab: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
@@ -31,15 +32,23 @@ These birds live in much of Ontario all year and visit feeders across the south 
 ::bird red-bellied-woodpecker ¦ /birds/red-bellied-woodpecker/ ¦ Red-bellied woodpecker ¦ [suet](/foods/suet/), [peanuts](/foods/peanuts/) ¦ Southern Ontario
 ::bird carolina-wren ¦ /birds/carolina-wren/ ¦ Carolina wren ¦ [suet](/foods/suet/), [mealworms](/foods/mealworms/) ¦ Southwestern Ontario
 
-## What to buy for Ontario birds
+## Best 3 bird feeders for Ontario
 
-Three research-based picks matched to the birds on this page.
-
-::pick name=Brome Squirrel Buster Plus; badge=Main feeder; asin=TBD; for=For black-capped chickadees, white-breasted nuthatches and red-breasted nuthatches. Shutters close under a squirrel's weight
-::pick name=Lyric Nyjer Seed; badge=Finch seed; asin=TBD; for=For American goldfinches, house finches and common redpolls
-::pick name=API Heated Birdbath with EZ-Tilt Deck Mount (20 inch, 150 W); badge=Heated birdbath; asin=TBD; for=Keeps water open when Ontario freezes, for birds that eat seed and birds that don't
+::box buy
+::pick name=Brome Squirrel Buster Plus; badge=Tube; asin=TBD; for=Best first feeder. It closes under a squirrel's weight, and a perch ring gives cardinals room
+::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Suet; asin=TBD; for=Three kinds of woodpecker use feeders here, and the tail prop lets them feed the way they do on a tree
+::pick name=Aspects HummZinger Ultra (12 oz); badge=Nectar; asin=TBD; for=Hummingbird season here: Ruby-throated, about May to September. Easy to clean, with a built-in ant moat
+::endbox
 
 Bears live in parts of Ontario, so check [when to take feeders down](#when-to-take-down-bird-feeders-in-ontario) before you hang one.
+
+## Best 3 bird seeds for Ontario
+
+::box buy
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Sunflower; asin=TBD; for=Buy this first. 10 of the 24 birds on this page eat it, more than any other seed
+::pick name=Lyric Nyjer Seed; badge=Nyjer; asin=TBD; for=For finches. 4 of the 24 birds on this page eat it. Buy small bags, because stale nyjer gets ignored
+::pick name=Lyric Sunflower Kernels; badge=No shells; asin=TBD; for=No shells to crack, so small birds eat fast in deep cold, and there's no mess when the snow melts
+::endbox
 
 **Want more choice?** See every option we compared:
 
@@ -90,15 +99,13 @@ Seed won't bring these birds in, but you're likely to see or hear them around th
 
 ## Free printable Ontario bird checklist
 
-One page with every bird on this list, boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 12-bird picture chart](/images/states/charts/ontario.webp).
 
 ::box cta
-**Print it and keep it by the window.** It's a PDF that fits one sheet of paper.
+**Print it and keep it by the window.** It's a one-page PDF.
 
 [Get the Ontario checklist](/downloads/ontario-bird-checklist.pdf)
 ::endbox
-
-::diagram src=/images/states/charts/ontario.webp; alt=Chart of 12 birds to know in Ontario: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Northern cardinal, American goldfinch, Dark-eyed junco, Common redpoll, Ruby-throated hummingbird, Baltimore oriole; caption=12 birds to know in Ontario, and what they eat. Free to share with a link back.
 
 ## What to feed in Ontario
 
@@ -154,15 +161,6 @@ Find more for your area in Birds Canada's [Gardening for Birds plant list](https
 Canada's nesting calendar starts in late March along Lake Erie, early April across most of southern Ontario, mid-April around Ottawa and Sudbury, and late April near Thunder Bay. It runs to late August.
 
 ::months 3-8 ¦ 5-7
-
-| Bird | Where it nests |
-| --- | --- |
-| [Black-capped chickadee](/birds/black-capped-chickadee/) | Tree holes and nest boxes |
-| [White-breasted nuthatch](/birds/white-breasted-nuthatch/) | Natural tree holes |
-| [Red-breasted nuthatch](/birds/red-breasted-nuthatch/) | Digs a hole in soft dead wood and rings it with sticky pitch |
-| [Downy woodpecker](/birds/downy-woodpecker/) | Digs its own hole in a dead tree or limb |
-| [Blue jay](/birds/blue-jay/) | Twig cup in a tree fork, 10 to 25 feet up |
-| [Northern cardinal](/birds/northern-cardinal/) | Dense shrubs and vines, often 3 to 10 feet up |
 
 Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
@@ -227,11 +225,3 @@ Bears are rare in most of southern Ontario's cities, so many people feed all yea
 ### What are the big yellow-and-black finches at Ontario feeders in winter?
 
 Probably evening grosbeaks. They come south in irruption years and love black oil sunflower.
-
-### When do birds nest in Ontario?
-
-Mostly from March through August, and the busiest months are May to July. Timing shifts with elevation, latitude and spring weather.
-
-### What native plants attract birds in Ontario?
-
-Good choices include Northern red oak, Allegheny serviceberry, common winterberry, red columbine and New England aster. Together they offer berries, seeds, nectar, insects or shelter.
