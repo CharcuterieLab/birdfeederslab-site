@@ -3,7 +3,7 @@ title: "Newfoundland and Labrador Backyard Birds by Season"
 h1: "Backyard birds of Newfoundland and Labrador"
 card: "Newfoundland and Labrador"
 description: "Common backyard feeder birds in Newfoundland and Labrador, what to feed them, and Wildlife Division advice: feeders down in April, back in November."
-imageAlt: "Illustrated chart of backyard birds in Newfoundland and Labrador: Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Ruby-throated hummingbird, White-throated sparrow, Pine grosbeak"
+imageAlt: "Illustrated chart of backyard birds in Newfoundland and Labrador: Black-capped chickadee, Boreal chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, White-throated sparrow, Pine grosbeak"
 cluster: canada
 folder: provinces
 updated: 2026-12-22

@@ -3,7 +3,7 @@ title: "New Mexico Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of New Mexico"
 card: "New Mexico"
 description: "Common backyard feeder birds in New Mexico by season, from Albuquerque to the mountains, and Game and Fish advice on bird feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in New Mexico: House finch, Lesser goldfinch, Woodhouse's scrub-jay, Spotted towhee, White-winged dove, Black-chinned hummingbird, Broad-tailed hummingbird, Dark-eyed junco"
+imageAlt: "Illustrated chart of backyard birds in New Mexico: House finch, Lesser goldfinch, Woodhouse's scrub-jay, Curve-billed thrasher, Spotted towhee, Black-chinned hummingbird, Broad-tailed hummingbird, Dark-eyed junco"
 cluster: southwest
 updated: 2026-12-22
 answer: "New Mexico's most common feeder birds include house finches, lesser goldfinches, pine siskins, dark-eyed juncos, white-crowned sparrows, Woodhouse's scrub-jays, curve-billed thrashers, spotted towhees, quail, and white-winged, mourning and Eurasian collared-doves, with mountain chickadees and Steller's jays in the mountains. New Mexico Game and Fish recommends removing bird feeders when bears are active."

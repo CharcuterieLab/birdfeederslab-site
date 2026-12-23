@@ -3,7 +3,7 @@ title: "Alaska Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Alaska"
 card: "Alaska"
 description: "Common backyard feeder birds in Alaska, from Anchorage to Fairbanks and Juneau, what to feed them, and ADF&G rules: feeders down April through fall."
-imageAlt: "Illustrated chart of backyard birds in Alaska: Black-capped chickadee, Chestnut-backed chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Rufous hummingbird, Varied thrush, Common redpoll"
+imageAlt: "Illustrated chart of backyard birds in Alaska: Black-capped chickadee, Boreal chickadee, Chestnut-backed chickadee, Red-breasted nuthatch, Downy woodpecker, Rufous hummingbird, Varied thrush, Common redpoll"
 cluster: west
 updated: 2026-12-22
 answer: "Alaska's most common feeder birds include black-capped and boreal chickadees, red-breasted nuthatches, downy and hairy woodpeckers, dark-eyed juncos, pine siskins, common redpolls, pine grosbeaks, black-billed magpies, Steller's jays and Canada jays. Feeding bears, even unintentionally, is illegal in Alaska, and ADF&G says to take bird feeders down from April through October or later."

@@ -3,7 +3,7 @@ title: "Nevada Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Nevada"
 card: "Nevada"
 description: "Common backyard feeder birds in Nevada by season, from Las Vegas to Reno and Tahoe, what to feed them, and NDOW advice on feeders and bears."
-imageAlt: "Illustrated chart of backyard birds in Nevada: House finch, Lesser goldfinch, Gambel's quail, California quail, White-winged dove, Black-chinned hummingbird, Calliope hummingbird, White-crowned sparrow"
+imageAlt: "Illustrated chart of backyard birds in Nevada: House finch, Lesser goldfinch, Gambel's quail, California quail, White-winged dove, Costa's hummingbird, Black-chinned hummingbird, White-crowned sparrow"
 cluster: west
 updated: 2026-12-22
 answer: "Nevada's feeder birds depend on where you live. In Las Vegas: house finches, lesser goldfinches, Gambel's quail, doves, verdins and Anna's and Costa's hummingbirds. In Reno and Tahoe: mountain chickadees, Steller's jays, dark-eyed juncos, California quail, house finches and pine siskins. The Nevada Department of Wildlife urges people to remove bird feeders, including hummingbird feeders, where bears have been seen."

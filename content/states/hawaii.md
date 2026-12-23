@@ -3,7 +3,7 @@ title: "Hawaii Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of Hawaii"
 card: "Hawaii"
 description: "Which backyard birds visit feeders in Hawaii, why most are introduced species, and why Hawaii DLNR asks people not to feed wild birds and to protect native ones."
-imageAlt: "Map of the main Hawaiian islands"
+imageAlt: "Illustrated chart of backyard birds in Hawaii: Zebra dove, Spotted dove, Red-crested cardinal, Warbling white-eye, Common myna, Saffron finch, Yellow-fronted canary, Pacific golden-plover (kōlea)"
 cluster: west
 updated: 2026-12-22
 answer: "The birds at Hawaii backyard feeders are almost all introduced species: zebra and spotted doves, house sparrows, house finches, Java sparrows, red-crested and northern cardinals, warbling white-eyes, common mynas, saffron finches and yellow-fronted canaries. Hawaii's native forest birds rarely visit feeders, and the state Department of Land and Natural Resources (DLNR) asks people not to feed wild animals. Feeding the nēnē, the state bird, is illegal."
@@ -69,7 +69,7 @@ These birds share Hawaii's towns and open spaces. Watch them, but don't feed the
 
 ## Free printable Hawaii bird checklist
 
-Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up.
+Every bird on this page on one sheet, with boxes for each season and room for the date you first saw it. No sign-up. Prefer pictures? [Open the 9-bird picture chart](/images/states/charts/hawaii.webp).
 
 ::box cta
 **Print it and keep it by the window.** It's a one-page PDF.

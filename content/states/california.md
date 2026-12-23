@@ -3,7 +3,7 @@ title: "California Backyard Birds: Common Feeder Birds by Season"
 h1: "Backyard birds of California"
 card: "California"
 description: "Common backyard feeder birds in California by season and region, what to feed them, and state guidance on bears and house finch eye disease."
-imageAlt: "Illustrated chart of backyard birds in California: House finch, Lesser goldfinch, California scrub-jay, Mourning dove, Anna's hummingbird, Black-headed grosbeak, White-crowned sparrow, Chestnut-backed chickadee"
+imageAlt: "Illustrated chart of backyard birds in California: House finch, Lesser goldfinch, California scrub-jay, Mourning dove, Anna's hummingbird, Hooded oriole, Black-headed grosbeak, White-crowned sparrow"
 cluster: west
 updated: 2026-12-22
 answer: "The most common feeder birds in California include house finches, lesser goldfinches, California scrub-jays, California towhees, mourning doves, dark-eyed juncos, white-crowned sparrows and Anna's hummingbirds, which stay all year. Black oil sunflower, nyjer and white millet cover nearly all of them. Mountain, coastal and desert yards get different birds, and in bear country the state wildlife agency says to take feeders down."
