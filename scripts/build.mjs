@@ -388,7 +388,7 @@ ${body}
       <a class="logo logo-small" href="/">${LOGO}<span>BirdFeeders<b>Lab</b></span></a>
       <p>${esc(site.tagline)} Researched, sourced, straight answers.</p>
     </div>
-    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a>${NL_ON ? '<a href="/newsletter/">Newsletter</a>' : ''}<a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+    <nav aria-label="Footer"><a href="/seed-finder/">Seed Finder</a><a href="/start/">Start Here</a><a href="/start/bird-feeding-glossary/">Glossary</a><a href="/about/">About</a><a href="/how-we-choose/">How We Choose</a>${NL_ON ? '<a href="/newsletter/">Newsletter</a>' : ''}<a href="/disclosure/">Disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
     <p class="fine">${esc(site.amazonDisclosure)} &copy; ${BUILD_DATE.slice(0, 4)} ${esc(site.name)}.</p>
   </div>
 </footer>
@@ -452,9 +452,11 @@ function renderArticle(p) {
     },
   ];
   if (p.faqs.length) schema.push(faqSchema(p.faqs));
+  const pn = p.hub.path ? pathNav(p) : { top: '', bottom: '' };
   const body = `
 <div class="wrap article-head">
   ${crumbHtml(items)}
+  ${pn.top}
   <h1>${esc(pageTitle(p))}</h1>
   <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
@@ -469,6 +471,7 @@ function renderArticle(p) {
     ${p.hub.slug === 'best' ? TRUST_BOX : ''}
     ${html}
     ${fm.labnote ? `<aside class="labnote"><strong>${esc(site.author)}\'s note</strong><p>${inline(fm.labnote)}</p></aside>` : ''}
+    ${pn.bottom}
     ${newsletterBox(true)}
     ${rel.length ? `<section class="related" aria-label="Related guides"><h2>Keep reading</h2><div class="cards">${rel.map(card).join('')}</div></section>` : ''}
     ${sources.length ? `<p class="sources"><strong>Sources:</strong> ${sources.map(([n, u]) => u ? `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(n)}</a>` : esc(n)).join(' · ')}</p>` : ''}
@@ -476,6 +479,39 @@ function renderArticle(p) {
 </div>`;
   if (p.image || diagramImg) schema[1].image = abs(p.image || diagramImg);
   return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article', image: p.image || diagramImg });
+}
+
+// ---------- Start Here path ----------
+// hubs.json: "path" (numbered steps with their guides), "quick", "help", "words", "extras".
+// Ticks are saved in the visitor's own browser (site.js, key bfl-start).
+const startPath = (hub) => (hub.path || []).map((s, n) => ({ ...s, n: n + 1, items: s.items.map((it) => ({ ...it, page: byUrl.get(`/${hub.slug}/${it.slug}/`) })).filter((it) => it.page) }));
+const readMin = (p) => Math.max(2, Math.round(p.body.replace(/^::.*$/gm, '').split(/\s+/).length / 220));
+function pathNav(p) {
+  const steps = startPath(p.hub), all = steps.flatMap((s) => s.items.map((it) => ({ s, it })));
+  const i = all.findIndex((x) => x.it.page === p);
+  if (i < 0) return { top: '', bottom: '' };
+  const { s } = all[i], prev = all[i - 1], next = all[i + 1];
+  const top = `<p class="path-strip"><a href="/${p.hub.slug}/#step-${s.id}"><strong>Step ${s.n} of ${steps.length}</strong> ${esc(s.name)}</a><span class="path-dots" aria-hidden="true">${steps.map((x) => `<i${x.n <= s.n ? ' class="on"' : ''}></i>`).join('')}</span></p>`;
+  const name = (x) => esc(x.it.page.fm.card || pageTitle(x.it.page));
+  const bottom = `<nav class="path-next" aria-label="Start Here steps"><button type="button" class="path-done" data-path-done="${esc(p.slug)}" aria-pressed="false" hidden>Mark this one done</button><div class="path-links">${prev ? `<a class="path-prev" href="${prev.it.page.url}"><span>Back</span>${name(prev)}</a>` : ''}${next ? `<a class="path-fwd" href="${next.it.page.url}"><span>${next.s === s ? 'Next' : `Next: step ${next.s.n}, ${esc(next.s.name)}`}</span>${name(next)}</a>` : `<a class="path-fwd" href="/${p.hub.slug}/"><span>You made it</span>See your finished steps</a>`}</div></nav>`;
+  return { top, bottom };
+}
+function pathHub(hub) {
+  const steps = startPath(hub), total = steps.reduce((n, s) => n + s.items.length, 0);
+  const gloss = byUrl.get('/start/bird-feeding-glossary/');
+  const words = (hub.words || []).map((w) => { const m = gloss && gloss.body.match(new RegExp(`^\\| \\*\\*${w}\\*\\* \\| (.*) \\|$`, 'm')); return m ? [w, m[1].replace(/\s*See \[[^\]]*\]\([^)]*\)\.?/, '')] : null; }).filter(Boolean);
+  if (words.length !== (hub.words || []).length) throw new Error('Start Here: a word in hubs.json "words" is not in the glossary');
+  const extras = (hub.extras || []).map((x) => byUrl.get(`/${hub.slug}/${x}/`)).filter(Boolean);
+  const first = steps[0].items[0].page.url;
+  return `<div class="wrap start-quick"><div><h2>The 60-second version</h2><ol>${(hub.quick || []).map(([t, u]) => `<li><a href="${u}">${esc(t)}</a></li>`).join('')}</ol></div><a class="btn btn-orange btn-lg" href="${first}" data-path-go>Start step 1</a></div>
+<section class="wrap start-path" data-path="${total}">
+  <div class="start-progress" data-path-progress hidden><p><strong data-path-count>0 of ${total}</strong> guides done</p><span class="bar-track"><span class="bar-fill" data-path-bar style="width:0"></span></span><button type="button" data-path-reset>Start over</button></div>
+  <nav class="start-jump" aria-label="Steps">${steps.map((s) => `<a href="#step-${s.id}"><b>${s.n}</b>${esc(s.name)}</a>`).join('')}</nav>
+  <ol class="steps">${steps.map((s) => `<li class="step" id="step-${s.id}" data-path-step><div class="step-head"><span class="step-n" aria-hidden="true">${s.n}</span><div><h2><span class="sr">Step ${s.n}: </span>${esc(s.name)}</h2><p>${esc(s.goal)}</p></div><span class="step-ok" data-path-ok hidden>Done</span></div><ul>${s.items.map((it) => `<li><input type="checkbox" hidden data-path-check="${esc(it.slug)}" aria-label="Done: ${esc(it.page.fm.card || pageTitle(it.page))}"><a href="${it.page.url}">${it.only ? `<em>${esc(it.only)}</em>` : ''}<strong>${esc(it.page.fm.card || pageTitle(it.page))}</strong><span>${esc(it.why)} · <i>${readMin(it.page)} min read</i></span></a></li>`).join('')}</ul></li>`).join('')}</ol>
+</section>
+<section class="wrap start-help"><h2>Stuck? Find your situation</h2><div class="help-grid">${(hub.help || []).map(([t, u, d]) => `<a href="${u}"><strong>${esc(t)}</strong><span>${esc(d)}</span></a>`).join('')}</div></section>
+<section class="wrap start-words"><h2>Words you'll run into</h2><dl>${words.map(([w, d]) => `<div><dt>${esc(w)}</dt><dd>${inline(d)}</dd></div>`).join('')}</dl><p><a href="/start/bird-feeding-glossary/">See all the words in plain English</a></p></section>
+${extras.length ? `<section class="wrap"><h2 class="start-h2">Good to know</h2><div class="cards">${extras.map(card).join('')}</div></section>` : ''}`;
 }
 
 // ---------- hub ----------
@@ -495,7 +531,7 @@ function renderHub(hub) {
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
   ${hubImg ? `<figure class="hub-img"><img src="${hubImg}"${imgAttrs(hubImg)} alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
-  <div class="finder">
+  ${hub.path ? '</section>' + pathHub(hub) : `<div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
     ${clusters.length > 1 ? `<div class="chips" role="group" aria-label="Filter by topic"><button type="button" class="chip" aria-pressed="true" data-chip="">All</button>${clusters.map((c) => `<button type="button" class="chip" aria-pressed="false" data-chip="${c.id}">${esc(c.name)}</button>`).join('')}</div>` : ''}
   </div>
@@ -504,7 +540,7 @@ function renderHub(hub) {
   ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${[...hp.filter((p) => p.fm.cluster === c.id), ...inc(c)].map(card).join('')}</div></div>`).join('')}
   ${loose.length ? `<div class="cluster" data-cluster-group=""><h2>More guides</h2><div class="cards">${loose.map(card).join('')}</div></div>` : ''}
   <p class="empty" hidden data-finder-empty>No guides match that search yet.</p>
-</section>
+</section>`}
 ${hub.faqs?.length ? `<section class="wrap hub-faq"><h2>Questions</h2>${hub.faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join('')}</section>` : ''}
 <div class="wrap">${newsletterBox()}</div>`;
   return layout({ title: hub.title, description: hub.description, url, body, schema, current: hub.slug, image: hubImg });

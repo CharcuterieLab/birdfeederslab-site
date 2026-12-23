@@ -4,30 +4,34 @@
     "nav": "Start Here",
     "name": "Start Here",
     "group": "start",
-    "title": "Bird Feeding for Beginners: The Complete Start Here Guide",
-    "h1": "Bird feeding for beginners",
-    "intro": "Everything you need to put up your first feeder and actually get birds to it: what to buy, where to hang it, what to fill it with and how to keep it clean.",
-    "description": "New to feeding birds? Start here: the first feeder to buy, the seed that brings the most species, where to hang it and how to keep it clean.",
+    "title": "Start Here: Bird Feeding for Beginners, Step by Step",
+    "h1": "Start here: feed birds in five easy steps",
+    "intro": "New to this? Work through the steps in order and tick them off as you go. Already feeding? Jump to the part you need.",
+    "description": "New to feeding birds? Follow five easy steps: decide, set up, get through your first month, keep it going and feed safely. Tick off each guide as you go.",
     "clusters": [
       {
-        "id": "getting-started",
-        "name": "Getting started"
+        "id": "decide",
+        "name": "Decide"
       },
       {
-        "id": "placement",
-        "name": "Placement"
+        "id": "setup",
+        "name": "Set up"
+      },
+      {
+        "id": "first-month",
+        "name": "Your first month"
       },
       {
         "id": "care",
-        "name": "Feeder care"
+        "name": "Keep it going"
       },
       {
         "id": "safety",
-        "name": "Feeding birds safely"
+        "name": "Feed safely"
       },
       {
-        "id": "watching",
-        "name": "Watching and counting"
+        "id": "extras",
+        "name": "Good to know"
       }
     ],
     "faqs": [
@@ -38,7 +42,217 @@
       {
         "q": "How long does it take birds to find a new feeder?",
         "a": "Anywhere from a day to a few weeks. Birds that already visit your yard usually find it first; placing it near shrubs or trees and scattering a little seed underneath speeds things up."
+      },
+      {
+        "q": "How much does it cost to start feeding birds?",
+        "a": "About $70 to $135 for the first year with one simple feeder and plain sunflower seed, and less every year after that."
+      },
+      {
+        "q": "Do I have to keep feeding birds once I start?",
+        "a": "No. Birds find food in many places and won't starve if you stop. Try to keep going through severe cold, ice or deep snow."
       }
+    ],
+    "path": [
+      {
+        "id": "decide",
+        "name": "Decide",
+        "goal": "Know what you're getting into before you spend a dollar.",
+        "cta": "See what it takes",
+        "items": [
+          {
+            "slug": "how-to-start-feeding-birds",
+            "why": "The whole setup in one read"
+          },
+          {
+            "slug": "how-much-does-it-cost-to-feed-birds",
+            "why": "A year of costs at three levels"
+          },
+          {
+            "slug": "is-feeding-birds-good-or-bad",
+            "why": "Is this actually good for birds?"
+          },
+          {
+            "slug": "when-to-put-out-bird-feeders",
+            "why": "Can you start this month? Yes"
+          }
+        ]
+      },
+      {
+        "id": "setup",
+        "name": "Set up",
+        "goal": "One feeder, one seed, one good spot. That's all you need.",
+        "cta": "Get your first feeder up",
+        "items": [
+          {
+            "slug": "best-bird-feeder-for-beginners",
+            "why": "Which type to buy first"
+          },
+          {
+            "slug": "what-to-feed-backyard-birds",
+            "why": "The seed that brings the most birds"
+          },
+          {
+            "slug": "where-to-put-a-bird-feeder",
+            "why": "Height, cover and windows"
+          },
+          {
+            "slug": "how-to-hang-a-bird-feeder-without-a-tree",
+            "why": "Seven other ways to hang it",
+            "only": "No tree?"
+          },
+          {
+            "slug": "bird-feeding-on-a-balcony",
+            "why": "Small spaces and building rules",
+            "only": "Apartment?"
+          },
+          {
+            "slug": "feeding-birds-with-limited-mobility",
+            "why": "Low, light and easy to reach",
+            "only": "Hard to reach or bend?"
+          }
+        ]
+      },
+      {
+        "id": "first-month",
+        "name": "Your first month",
+        "goal": "Get past the quiet first weeks and meet your regulars.",
+        "cta": "Follow the 30-day plan",
+        "items": [
+          {
+            "slug": "first-30-days-feeding-birds",
+            "why": "A goal for each week"
+          },
+          {
+            "slug": "how-to-identify-backyard-birds",
+            "why": "Put names to your visitors"
+          },
+          {
+            "slug": "how-to-attract-birds-to-your-yard",
+            "why": "Ten ways to bring in more"
+          }
+        ]
+      },
+      {
+        "id": "care",
+        "name": "Keep it going",
+        "goal": "A few minutes a week keeps birds coming and healthy.",
+        "cta": "Build an easy routine",
+        "items": [
+          {
+            "slug": "how-to-clean-a-bird-feeder",
+            "why": "How to do it, step by step"
+          },
+          {
+            "slug": "how-often-to-fill-bird-feeders",
+            "why": "How much and how often"
+          },
+          {
+            "slug": "water-for-birds",
+            "why": "Add a birdbath"
+          },
+          {
+            "slug": "bird-feeders-when-on-vacation",
+            "why": "What to do while you're away",
+            "only": "Going away?"
+          }
+        ]
+      },
+      {
+        "id": "safety",
+        "name": "Feed safely",
+        "goal": "Avoid the slip-ups that hurt birds or waste money.",
+        "cta": "Check yourself",
+        "items": [
+          {
+            "slug": "bird-feeding-mistakes",
+            "why": "Ten mistakes, with fixes"
+          },
+          {
+            "slug": "what-not-to-feed-birds",
+            "why": "Twelve foods to skip"
+          },
+          {
+            "slug": "can-birds-eat-bread",
+            "why": "Why bread is a poor choice"
+          },
+          {
+            "slug": "can-birds-feet-freeze-to-metal-perches",
+            "why": "A myth you can stop worrying about"
+          }
+        ]
+      }
+    ],
+    "extras": [
+      "bird-feeding-glossary",
+      "do-birds-recognize-the-person-who-feeds-them"
+    ],
+    "quick": [
+      [
+        "Hang one hopper or tube feeder",
+        "/start/best-bird-feeder-for-beginners/"
+      ],
+      [
+        "Fill it with black oil sunflower seed",
+        "/foods/black-oil-sunflower/"
+      ],
+      [
+        "Put it about 10 feet from shrubs or trees",
+        "/start/where-to-put-a-bird-feeder/"
+      ],
+      [
+        "Give birds two to three weeks to find it",
+        "/start/first-30-days-feeding-birds/"
+      ]
+    ],
+    "help": [
+      [
+        "No birds are coming",
+        "/problems/no-birds-at-feeder/",
+        "Nine reasons, in the order to check them"
+      ],
+      [
+        "Squirrels are eating it all",
+        "/problems/keep-squirrels-off-bird-feeders/",
+        "What works and what doesn't"
+      ],
+      [
+        "I don't have a tree",
+        "/start/how-to-hang-a-bird-feeder-without-a-tree/",
+        "Poles, hooks, windows and railings"
+      ],
+      [
+        "I live in an apartment",
+        "/start/bird-feeding-on-a-balcony/",
+        "Rules, feeders and no-mess seed"
+      ],
+      [
+        "Reaching or bending is hard",
+        "/start/feeding-birds-with-limited-mobility/",
+        "Set it all up from a chair"
+      ],
+      [
+        "I'm going away",
+        "/start/bird-feeders-when-on-vacation/",
+        "The birds will be fine"
+      ],
+      [
+        "What birds will I get?",
+        "/states/",
+        "Pick your state or province"
+      ],
+      [
+        "What should I buy for my birds?",
+        "/seed-finder/",
+        "Get a short shopping list"
+      ]
+    ],
+    "words": [
+      "Hopper feeder",
+      "Baffle",
+      "Nyjer",
+      "Suet",
+      "Irruption",
+      "Fledgling"
     ]
   },
   {

@@ -33,6 +33,8 @@ For a rough budget: a typical suburban yard with one or two busy feeders might g
 
 ## Is it bad to let a feeder go empty?
 
+Heading out of town? See [what to do with feeders when you're away](/start/bird-feeders-when-on-vacation/).
+
 No. Studies have found that birds don't become dependent on feeders. When feeders were removed, chickadees survived just as well, because they already knew other food sources. If you go on vacation, birds will simply feed elsewhere and return when you refill. See [is feeding birds good or bad?](/start/is-feeding-birds-good-or-bad/)
 
 The one time to try hardest to keep food out is **during severe cold, ice storms and heavy snow**, when natural food is buried. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).

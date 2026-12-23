@@ -4,7 +4,7 @@ h1: "How to identify backyard birds"
 card: "How to identify backyard birds"
 description: "A simple method for identifying feeder birds: size, shape, color pattern, behavior and sound, plus the free Merlin app, field guides and common look-alikes."
 imageAlt: "Illustration: binoculars, a phone with a bird app and a field guide beside a window with feeder birds outside"
-cluster: watching
+cluster: first-month
 updated: 2026-12-06
 answer: "To identify a backyard bird, look at its size and shape first, then its color pattern, behavior and where it's feeding, and listen to its song or call. Compare it with birds that are common in your area and season. The free Merlin Bird ID app from the Cornell Lab can identify birds from a photo, a sound recording or a few simple questions. A regional field guide and binoculars help a lot."
 facts: Start with=Size and shape | Then=Color pattern, behavior | Free app=Merlin Bird ID | Helpful gear=Binoculars, field guide | Tip=Learn your common birds first

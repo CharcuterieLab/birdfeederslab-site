@@ -85,3 +85,38 @@
   if (first && /[?&]subscribed=1/.test(q)) { first.textContent = "You're in! Check your inbox for a welcome email from The Feeder Report."; first.className = 'nl-status is-ok'; }
   if (first && /[?&]error=1/.test(q)) { first.textContent = 'That didn’t go through. Please check the address and try again.'; first.className = 'nl-status is-err'; }
 })();
+
+// Start Here path: ticks are kept in this browser only.
+(function () {
+  var KEY = 'bfl-start', done = {}, ok = true;
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) { ok = false; }
+  var btn = document.querySelector('[data-path-done]'), root = document.querySelector('[data-path]');
+  if (!ok || (!btn && !root)) return;
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+  if (btn) {
+    var slug = btn.getAttribute('data-path-done');
+    var paint = function () { btn.setAttribute('aria-pressed', done[slug] ? 'true' : 'false'); btn.textContent = done[slug] ? 'Done \u2713' : 'Mark this one done'; };
+    btn.hidden = false; paint();
+    btn.addEventListener('click', function () { if (done[slug]) delete done[slug]; else done[slug] = 1; save(); paint(); });
+  }
+  if (!root) return;
+  var checks = [].slice.call(root.querySelectorAll('[data-path-check]'));
+  var go = document.querySelector('[data-path-go]');
+  function draw() {
+    var n = 0, next = null;
+    checks.forEach(function (c) {
+      var li = c.parentNode, on = !!done[c.getAttribute('data-path-check')];
+      c.checked = on; li.classList.toggle('is-done', on);
+      if (on) n++; else if (!next && !li.querySelector('em')) next = li.querySelector('a');
+    });
+    root.querySelectorAll('[data-path-step]').forEach(function (s) { s.querySelector('[data-path-ok]').hidden = [].some.call(s.querySelectorAll('li'), function (li) { return !li.classList.contains('is-done') && !li.querySelector('em'); }); });
+    root.querySelector('[data-path-progress]').hidden = n === 0;
+    root.querySelector('[data-path-count]').textContent = n + ' of ' + checks.length;
+    root.querySelector('[data-path-bar]').style.width = Math.round(n / checks.length * 100) + '%';
+    if (go) { go.textContent = n && next ? 'Pick up where you left off' : 'Start step 1'; go.href = n && next ? next.getAttribute('href') : checks[0].parentNode.querySelector('a').getAttribute('href'); }
+  }
+  checks.forEach(function (c) { c.hidden = false; c.addEventListener('change', function () { var k = c.getAttribute('data-path-check'); if (c.checked) done[k] = 1; else delete done[k]; save(); draw(); }); });
+  root.querySelector('[data-path-reset]').addEventListener('click', function () { done = {}; save(); draw(); });
+  window.addEventListener('pageshow', function (e) { if (e.persisted) { try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (x) {} draw(); } });
+  draw();
+})();

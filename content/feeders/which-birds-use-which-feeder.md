@@ -71,6 +71,8 @@ For hummingbirds, see [saucer vs bottle hummingbird feeders](/hummingbirds/types
 
 ## Match the food too
 
+Not sure of a word? See [the glossary](/start/bird-feeding-glossary/).
+
 The right feeder with the wrong seed still won't work. See [the bird seed chart](/foods/bird-seed-chart/) for which seed each bird prefers. For specific feeders, see [the best bird feeders](/best/bird-feeders/).
 
 For specific models of each type, see the [best bird feeders](/best/bird-feeders/).

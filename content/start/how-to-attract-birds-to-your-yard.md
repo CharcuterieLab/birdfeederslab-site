@@ -4,7 +4,7 @@ h1: "How to attract birds to your yard"
 card: "Attract more birds to your yard"
 description: "Ten proven ways to attract more birds to your yard: the right foods and feeders, water, native plants, shelter, nest boxes, and keeping cats and windows safe."
 imageAlt: "Illustration: a backyard with native shrubs, a birdbath, feeders and a brush pile, full of songbirds"
-cluster: getting-started
+cluster: first-month
 updated: 2026-12-06
 answer: "Birds need four things: food, water, shelter and places to nest. Offer black oil sunflower and suet, add a birdbath, plant native trees, shrubs and flowers, leave a brush pile and some leaf litter, and put up nest boxes. Place feeders near cover, keep them clean, keep cats indoors and make windows safe. A yard with all four needs draws far more species than feeders alone."
 facts: Birds need=Food, water, shelter, nest sites | Top food=Black oil sunflower | Biggest boost=Water | Plant=Native shrubs and trees | Protect from=Cats, windows

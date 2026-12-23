@@ -42,6 +42,8 @@ Taking a feeder down in October or April is very unlikely to hurt birds. The ris
 
 ## If you're going away
 
+The full checklist is [what to do with feeders when you're on vacation](/start/bird-feeders-when-on-vacation/).
+
 A big feeder, like a hopper or a large tube, can hold several days of seed. Add a [suet feeder](/foods/suet/), fill both before you leave, and birds will be fine for a long weekend. For longer trips in a harsh winter, ask a neighbor.
 
 ## Questions

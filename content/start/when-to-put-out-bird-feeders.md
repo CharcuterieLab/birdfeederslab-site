@@ -4,7 +4,7 @@ h1: "When to put out bird feeders"
 card: "When to put out bird feeders"
 description: "The best time of year to put out bird feeders, whether to feed birds all year, when to take feeders down, and the special cases: bears, hummingbirds and disease."
 imageAlt: "Illustration: a feeder being hung on a pole in a yard with autumn leaves and the first juncos arriving"
-cluster: getting-started
+cluster: decide
 updated: 2026-12-06
 answer: "You can put out bird feeders any time of year. Fall, from September through November, is the easiest time to start, because migrants are arriving and natural food is getting scarce. Winter is when feeders help birds most. Feeding year-round is fine if you keep feeders clean. Take feeders down from spring to fall in bear country, and for two weeks whenever you see sick birds."
 facts: Best time to start=Fall | Most helpful=Winter | Year-round=Fine with regular cleaning | Bear country=Winter feeding only | Hummingbird feeders=Spring through fall

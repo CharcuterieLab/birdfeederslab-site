@@ -4,7 +4,7 @@ h1: "How to hang a bird feeder without a tree"
 card: "Hang a feeder without a tree"
 description: "No tree? Seven ways to hang a bird feeder: feeder poles, shepherd's hooks, deck brackets, eave hooks, window feeders and fence mounts, with pros and cons."
 imageAlt: "Illustration: a feeder pole with a baffle and two feeders standing in a small treeless yard near shrubs"
-cluster: placement
+cluster: setup
 updated: 2026-12-06
 answer: "The best way to hang a bird feeder without a tree is a sturdy metal feeder pole set in the ground, with a baffle below the feeders to stop squirrels. Other good options are shepherd's hooks for light feeders, deck or railing brackets, hooks under roof eaves, fence-post mounts and window feeders. Place it about 10 feet from shrubs, fences and roofs so squirrels can't jump on."
 facts: Best option=Feeder pole with baffle | Light feeders=Shepherd's hook | Decks=Railing bracket | No yard=Window feeder | Spacing=About 10 feet from jump-off points

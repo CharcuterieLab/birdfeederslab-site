@@ -4,7 +4,7 @@ h1: "Where to put a bird feeder"
 card: "Where to put a bird feeder"
 description: "Where to hang a bird feeder so birds find it, squirrels can't reach it and birds don't hit your windows: height, distance from cover and window rules."
 imageAlt: "Illustration: bird feeders placed near cover and either very close to or far from a window"
-cluster: placement
+cluster: setup
 updated: 2026-12-01
 answer: "Hang the feeder where you can see it, about 10 feet from trees or shrubs so birds have nearby cover but squirrels and cats can't leap onto it, and about 5 feet off the ground. Keep it either within 3 feet of a window or more than 30 feet away to reduce window collisions."
 facts: Height=About 5 ft | Distance from cover=About 10 ft | Near windows=Under 3 ft or over 30 ft | Ground feeders=Near shrubs, in the open
@@ -34,6 +34,8 @@ Birds feel safest when shelter is nearby. Project FeederWatch recommends a quiet
 Dense evergreens, a hedge or even a brush pile make good cover.
 
 ## Rule 3: About 5 feet off the ground
+
+Hard to reach that high? See [feeding birds from a chair](/start/feeding-birds-with-limited-mobility/).
 
 Squirrel distances explained: [the 5-7-9 rule](/problems/5-7-9-rule-squirrels/).
 

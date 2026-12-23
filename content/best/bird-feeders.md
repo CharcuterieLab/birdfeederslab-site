@@ -65,6 +65,8 @@ A tube with **tiny ports** sized for [nyjer](/foods/nyjer/), so it feeds goldfin
 
 ## How to build a feeding setup
 
+Working out a budget? See [what feeding birds costs in a year](/start/how-much-does-it-cost-to-feed-birds/).
+
 1. **Start with one feeder** and [black oil sunflower](/best/bird-seed/).
 2. **Add a suet feeder** for woodpeckers.
 3. **Add water**: see [the best heated birdbaths](/best/heated-birdbaths/).

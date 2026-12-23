@@ -65,6 +65,8 @@ Hummingbirds readily use small window nectar feeders. See [the best hummingbird 
 
 ## Tips for a feeder that stays put
 
+A window feeder also suits anyone who can't reach or bend easily. See [feeding birds from a chair](/start/feeding-birds-with-limited-mobility/).
+
 1. **Clean the glass and suction cups** with rubbing alcohol before mounting.
 2. **Mount on a dry day** above freezing; suction cups grip poorly in cold.
 3. **Press the cups firmly** and recheck them every few weeks.

@@ -45,6 +45,8 @@ No tree to hang from? See [how to hang a bird feeder without a tree](/start/how-
 
 ## Where to put the pole
 
+Need everything lower? See [easy-reach setups for limited mobility](/start/feeding-birds-with-limited-mobility/).
+
 How far is far enough? See [the 5-7-9 rule for squirrels](/problems/5-7-9-rule-squirrels/).
 
 1. **8 to 10 feet** from anything a squirrel can jump from: trees, fences, decks, roofs, sheds and grills. The National Wildlife Federation says squirrels can long-jump about 8 feet; a bird store expert told Audubon 8 to 10 feet.

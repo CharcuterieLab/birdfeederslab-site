@@ -4,7 +4,7 @@ h1: "How to start feeding birds"
 card: "How to start feeding birds"
 description: "A simple beginner setup for feeding backyard birds: the first feeder to buy, the best seed, where to hang it and how long before birds show up."
 imageAlt: "Illustration: a simple beginner bird feeding setup with a hopper feeder, suet cage and birdbath"
-cluster: getting-started
+cluster: decide
 updated: 2026-12-01
 answer: "Buy one hopper or tube feeder, fill it with black oil sunflower seed, and hang it about 10 feet from shrubs or trees where you can see it from a window. Add a suet feeder in winter and a birdbath year-round. Most yards get their first visitors within a few days to a couple of weeks."
 facts: First feeder=Hopper or tube | First seed=Black oil sunflower | Best season to start=Fall or winter | Budget=$40 to $80 to start
@@ -63,6 +63,8 @@ Once the first feeder is busy, the two best additions are:
 
 ## Step 5: Be patient for the first week or two
 
+Our [30-day plan](/start/first-30-days-feeding-birds/) tells you what to expect each week.
+
 Any season works; see [when to put out bird feeders](/start/when-to-put-out-bird-feeders/).
 
 Birds have to discover a new feeder. If your yard already has birds nearby, the first visitors usually arrive within a few days; in a new neighborhood or a yard with little cover, it can take a couple of weeks. Scattering a handful of seed on the ground under the feeder helps them find it.
@@ -74,6 +76,8 @@ If nothing shows up after three weeks, work through [why there are no birds at y
 Dirty feeders spread disease. Clean seed and suet feeders every week or two, and more often in wet weather or heavy use. It takes five minutes once you have a routine; here's [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 
 ## What a beginner setup costs
+
+For a full year of costs at three levels, see [how much it costs to feed birds](/start/how-much-does-it-cost-to-feed-birds/).
 
 See [the best bird feeders](/best/bird-feeders/) and [the best bird seed](/best/bird-seed/) for specific picks.
 

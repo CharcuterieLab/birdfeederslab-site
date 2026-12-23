@@ -37,6 +37,8 @@ Our research-based picks. See every option in [the best bird seed](/best/bird-se
 
 ## Common fillers
 
+New words on the bag? Our [plain-English glossary](/start/bird-feeding-glossary/) explains them.
+
 In the Fish and Wildlife Service study by Aelred Geis, these were **rarely attractive** when sunflower or white millet was available:
 
 - **Milo (sorghum):** the round reddish seed. Generally unattractive in the East; the report said it probably shouldn't be used in mixes. (Some western birds do eat it.)

@@ -4,7 +4,7 @@ h1: "Do birds recognize the person who feeds them?"
 card: "Do birds recognize you?"
 description: "Can birds recognize individual people? What studies of crows, mockingbirds and pigeons show, why feeder birds learn your routine, and how to build their trust."
 imageAlt: "Illustration: a chickadee landing on an outstretched hand full of sunflower seed in a snowy yard"
-cluster: watching
+cluster: extras
 updated: 2026-12-07
 answer: "Some birds definitely can. Crows remember individual human faces for years and even teach other crows which people are dangerous, and studies show mockingbirds and city pigeons can tell individual people apart. Your feeder birds may not know your face as precisely, but they quickly learn your routine, your clothes and your movements, which is why chickadees show up the moment you step out with the seed scoop."
 facts: Crows=Remember faces for years | Mockingbirds=Recognize people near their nests | Pigeons=Tell feeders from chasers | Feeder birds=Learn routines fast | Hand-feeding=Possible with chickadees

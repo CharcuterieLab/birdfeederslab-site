@@ -52,6 +52,8 @@ Pour the old nectar out, and rinse and scrub the feeder before refilling. Toppin
 
 ## Ways to make the schedule easier
 
+Leaving home for a while? See [feeders while you're away](/start/bird-feeders-when-on-vacation/).
+
 - **Fill less.** Cornell Lab suggests feeders your birds empty every day or two. Half-fill a big feeder early in the season, when only one or two birds are visiting.
 - **Use small feeders.** Several small feeders are easier to keep fresh than one large one, and they help with [fighting](/hummingbirds/why-do-hummingbirds-fight-at-feeders/).
 - **Hang it in shade.** Cornell Lab notes that direct sun spoils nectar faster and can make bottle feeders leak. See [where to hang a hummingbird feeder](/hummingbirds/where-to-hang-a-hummingbird-feeder/).

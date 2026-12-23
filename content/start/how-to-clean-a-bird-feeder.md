@@ -61,6 +61,8 @@ Hulls and spilled seed pile up under feeders and turn moldy, drawing [rodents](/
 
 ## Signs a feeder needs cleaning now
 
+A dirty feeder tops our list of [common bird feeding mistakes](/start/bird-feeding-mistakes/).
+
 - Seed is clumped, dark or smells musty
 - Ports are crusted or clogged
 - There's visible mold, or droppings on the perches

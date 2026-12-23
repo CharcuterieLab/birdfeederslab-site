@@ -72,6 +72,8 @@ If you want one bag for many species, choose a mix **led by sunflower** and othe
 
 ## Buying and storing tips
 
+Seed is the cost that never stops. See [what feeding birds costs in a year](/start/how-much-does-it-cost-to-feed-birds/).
+
 - **Buy what you'll use in a month or two**, especially hearts and nyjer.
 - **Store seed** in a metal can with a tight lid, somewhere cool and dry.
 - **Big bags** of black oil sunflower are the best value for busy winter feeders.

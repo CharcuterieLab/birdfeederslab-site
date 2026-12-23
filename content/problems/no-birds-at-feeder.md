@@ -22,6 +22,8 @@ A simple setup that brings birds back, from our research-based picks. See every 
 
 ## 1. The feeder is new
 
+New to this? Follow [the 30-day plan](/start/first-30-days-feeding-birds/), week by week.
+
 Any season works for a new feeder; see [when to put out bird feeders](/start/when-to-put-out-bird-feeders/).
 
 Birds have to discover a feeder. In a yard with birds already around, that can take a few days; elsewhere, two to three weeks. Speed it up by scattering a little seed on the ground or a tray below, and by putting the feeder where birds already travel, near trees and shrubs.

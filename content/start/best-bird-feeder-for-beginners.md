@@ -4,7 +4,7 @@ h1: "The best bird feeder for beginners"
 card: "Best first bird feeder"
 description: "Which bird feeder to buy first: why a hopper or tube feeder with black oil sunflower is the best start, what features matter, and what to add next."
 imageAlt: "Illustration: a simple wooden hopper feeder with a cardinal and chickadees in a small backyard"
-cluster: getting-started
+cluster: setup
 updated: 2026-12-06
 answer: "For most beginners, the best first feeder is a sturdy hopper or tube feeder filled with black oil sunflower seed. Hoppers suit cardinals and other larger birds; tubes suit chickadees, titmice and finches. Look for metal or thick plastic, a roof or weather guard, drainage holes, and a design that opens easily for cleaning. Add a suet feeder second and a birdbath third."
 facts: Best first feeder=Hopper or tube | Best first food=Black oil sunflower | Must-haves=Easy to clean, drainage | Add second=Suet feeder | Add third=Birdbath

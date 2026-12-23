@@ -4,7 +4,7 @@ h1: "What to feed backyard birds"
 card: "What to feed backyard birds"
 description: "A simple guide to what wild birds eat at feeders: the best seeds, suet, nuts, fruit and mealworms, with a chart of which foods attract which backyard birds."
 imageAlt: "Illustration: small piles of sunflower seed, nyjer, millet, peanuts, suet and mealworms on a wooden board"
-cluster: getting-started
+cluster: setup
 updated: 2026-12-06
 answer: "The best all-around bird food is black oil sunflower seed, which most feeder birds eat. Add suet for woodpeckers and wrens, nyjer for goldfinches, white millet on the ground for juncos and doves, peanuts for jays and woodpeckers, and mealworms or fruit for bluebirds and robins. Avoid cheap mixes full of milo, wheat and red millet, and never feed bread or salty food."
 facts: Best all-around=Black oil sunflower | Woodpeckers=Suet, peanuts | Finches=Nyjer, sunflower hearts | Ground birds=White millet | Bluebirds=Mealworms, fruit
