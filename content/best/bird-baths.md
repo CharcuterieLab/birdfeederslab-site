@@ -17,9 +17,9 @@ A bird bath often brings in birds that never visit feeders, like robins, bluebir
 ## Quick picks
 
 ::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Best overall; asin=B09LVCJRQM; for=20-inch resin bowl with a solar fountain; bowl twists off for cleaning
-::pick name=Sunnydaze Glazed Ceramic Bird Bath (21 in); badge=Best looking; asin=TBD; for=Glazed ceramic pedestal bath; bring it in before freezes
-::pick name=Audubon Deck Mount Bird Bath (Woodlink); badge=Best for decks; asin=TBD; for=Clamps to a deck rail for close views
-::pick name=Mumtop Hanging Glass Bird Bath; badge=Best hanging; asin=TBD; for=Glass bowl that hangs from a hook or branch
+::pick name=Sunnydaze Glazed Ceramic Bird Bath (21 in); badge=Best looking; asin=B08GD2NP2T; for=Glazed ceramic pedestal bath; bring it in before freezes
+::pick name=Audubon Deck Mount Bird Bath (Woodlink); badge=Best for decks; asin=B00W5TKHPC; for=Clamps to a deck rail for close views
+::pick name=Mumtop Hanging Glass Bird Bath; badge=Best hanging; asin=B083LVJ6BB; for=Glass bowl that hangs from a hook or branch
 ::pick name=Aisitin 3.5W Solar Fountain Pump; badge=Best add-on; asin=TBD; for=Floating solar fountain for a bath you already own
 
 ## Vivohome solar fountain bath: best overall

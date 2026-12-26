@@ -19,7 +19,7 @@ Suet cakes are blocks of rendered fat mixed with seeds, nuts, fruit or insects. 
 ::pick name=C&S High Energy Suet (12 pack); badge=Best everyday; asin=B006GZZ95O; for=Five ingredients, 11.75-oz cakes that fit standard suet cages
 ::pick name=Pine Tree Farms Hi-Energy Suet Cake (12 pack); badge=Best nut cake; asin=B01MTL3QYO; for=Suet with nuts, 12-oz cakes, made in the USA
 ::pick name=Pine Tree Farms Never Melt Suet Insect Cake (12 pack); badge=Best for summer; asin=B00BFEACWQ; for=No-melt formula with insects for warm weather
-::pick name=Wildlife Sciences Suet Plugs (16 pack); badge=Best for log feeders; asin=TBD; for=Suet plugs sized for log and plug feeders
+::pick name=Wildlife Sciences Suet Plugs (16 pack); badge=Best for log feeders; asin=B07V3FTCR8; for=Suet plugs sized for log and plug feeders
 
 ## C&S High Energy Suet: best everyday
 

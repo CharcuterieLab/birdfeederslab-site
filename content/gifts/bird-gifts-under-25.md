@@ -30,8 +30,8 @@ A peanut wreath turns feeding jays into a show: they pull whole peanuts out one 
 
 A small oriole feeder or bluebird dish costs little and brings big color. See [how to attract orioles](/birds/how-to-attract-orioles/).
 
-::pick name=Birds Choice Flower Oriole Feeder (3 oz); badge=Oriole feeder; asin=TBD; for=Orange flower dish for jelly or fruit
-::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=B000LNQGTK; for=Simple hanging dish for mealworms
+::pick name=Birds Choice Flower Oriole Feeder (3 oz); badge=Oriole feeder; asin=B00ULK4WDA; for=Orange flower dish for jelly or fruit
+::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=TBD; for=Simple hanging dish for mealworms
 
 ## Food they'll use up
 

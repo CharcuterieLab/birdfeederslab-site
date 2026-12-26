@@ -7,8 +7,8 @@ imageAlt: "Illustration: a clean patio under a feeder full of sunflower hearts, 
 cluster: food
 updated: 2026-12-20
 disclosure: yes
-answer: "The best no-mess bird seed for most feeders is Lyric Fine Tunes No Waste Mix: hulled, finely cut sunflower kernels and nuts that small birds like finches and chickadees can eat, with no shells or filler. For a richer nut blend, Lyric Delite High Protein. Kaytee Waste Free is a good value, and plain sunflower hearts are the simplest no-mess option. All of them cost more per pound, but nothing is wasted and nothing sprouts."
-facts: Best overall=Lyric Fine Tunes No Waste Mix | Best high-protein=Lyric Delite High Protein No Waste | Best value=Kaytee Waste Free Blend | Simplest=Lyric Sunflower Kernels | Why pay more=No shells, no sprouts, no filler
+answer: "The best no-mess bird seed for most feeders is Lyric Fine Tunes No Waste Mix: hulled, finely cut sunflower kernels and nuts that small birds like finches and chickadees can eat, with no shells or filler. For a richer nut blend, Lyric Delite High Protein. Kaytee Ultimate No Mess is a good value, and plain sunflower hearts are the simplest no-mess option. All of them cost more per pound, but nothing is wasted and nothing sprouts."
+facts: Best overall=Lyric Fine Tunes No Waste Mix | Best high-protein=Lyric Delite High Protein No Waste | Best value=Kaytee Ultimate No Mess Blend | Simplest=Lyric Sunflower Kernels | Why pay more=No shells, no sprouts, no filler
 related: /foods/sunflower-hearts/, /problems/birds-throwing-seed-out-of-feeder/, /best/bird-seed/, /best/bird-feeders-for-balconies/
 sources: Bird Watching HQ: Best no-mess bird seed blends|https://birdwatchinghq.com/best-no-mess-bird-seed-blends/; Rakuten: Lyric Fine Tunes No Waste Mix|https://www.rakuten.com/products/lyric-bird-seed-fine-tunes/00088685474101_upc; Farmstand: Best bird seed mixes that won't sprout|https://www.farmstandapp.com/176501/6-best-bird-seed-mixes-for-attracting-native-birds-that-wont-sprout/; BestReviews: Is Kaytee wild bird food worth it?|https://bestreviews.com/articles/pets/birds/pets-is-kaytee-wild-bird-food-worth-it; Think Indoor: Best waste-free bird seed|https://thinkindoor.com/?p=24129; Bob Vila: The best birdseed|https://bobvila.com/articles/best-birdseed
 ---
@@ -17,9 +17,9 @@ Regular seed leaves a carpet of hulls under the feeder, kills the grass and spro
 ## Quick picks
 
 ::pick name=Lyric Fine Tunes No Waste Bird Seed Mix; badge=Best overall; asin=B00AHLW8WU; for=Finely cut, shell-free kernels and nuts small birds can eat; no filler
-::pick name=Lyric Delite High Protein No Waste Mix; badge=Best high-protein; asin=TBD; for=Sunflower kernels, peanuts, pistachios, pecans and pumpkin seeds
-::pick name=Kaytee Waste Free Blend; badge=Best value; asin=TBD; for=Hulled seed blend that's fully edible and won't sprout
-::pick name=Wagner's Gourmet Waste Free Wild Bird Food; badge=Runner-up; asin=TBD; for=High-protein, high-fat shell-free blend
+::pick name=Lyric Delite High Protein No Waste Mix; badge=Best high-protein; asin=B001REBWVY; for=Sunflower kernels, peanuts, pistachios, pecans and pumpkin seeds
+::pick name=Kaytee Ultimate No Mess Blend; badge=Best value; asin=B07R1NCF3B; for=Hulled seed blend that's fully edible and won't sprout
+::pick name=Wagner's Gourmet Waste Free Wild Bird Food; badge=Runner-up; asin=B09JQ4RY4B; for=High-protein, high-fat shell-free blend
 ::pick name=Lyric Sunflower Kernels; badge=Simplest; asin=TBD; for=Just hulled sunflower: every feeder bird eats it
 
 ## Lyric Fine Tunes: best overall
@@ -34,9 +34,9 @@ Bird Watching HQ lists **sunflower kernels, shelled peanuts, pistachios, pecans 
 
 **Trade-offs:** bigger pieces are harder for finches; the nuts draw squirrels.
 
-## Kaytee Waste Free: best value
+## Kaytee Ultimate No Mess: best value
 
-BestReviews explains that Kaytee's waste-free blends use **hulled seeds that are 100% edible** and won't sprout. Think Indoor finds it aimed more at woodpeckers than tiny birds.
+This is Kaytee's shell-free mix of hulled sunflower and shelled peanuts; you may also see it sold as Waste Free or No Mess Blend. BestReviews explains that Kaytee's waste-free blends use **hulled seeds that are 100% edible** and won't sprout. Think Indoor finds it aimed more at woodpeckers than tiny birds.
 
 **Trade-offs:** some pieces are large for finches.
 

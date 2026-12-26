@@ -16,10 +16,10 @@ Binoculars change bird watching more than any feeder. Suddenly the "small brown 
 
 ## Quick picks
 
-::pick name=Vortex Diamondback HD 8x42; badge=Best overall; asin=TBD; for=Wide view, 5-foot close focus and an unconditional lifetime warranty
+::pick name=Vortex Diamondback HD 8x42; badge=Best overall; asin=B07V3L3KFC; for=Wide view, 5-foot close focus and an unconditional lifetime warranty
 ::pick name=Nikon Monarch M5 8x42; badge=Best for glasses wearers; asin=B09GV5J647; for=19.5 mm eye relief and ED glass; a Cornell Lab Top Pick
 ::pick name=Celestron Nature DX 8x42; badge=Best budget; asin=B00B73JONS; for=The long-running beginner favorite with a 6.5-foot close focus
-::pick name=Athlon Midas G2 UHD 8x42; badge=Widest view; asin=TBD; for=A very wide 426-foot field of view on a magnesium body
+::pick name=Athlon Midas G2 UHD 8x42; badge=Widest view; asin=B08295XC45; for=A very wide 426-foot field of view on a magnesium body
 
 ## How they compare
 

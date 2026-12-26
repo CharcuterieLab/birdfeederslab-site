@@ -17,8 +17,8 @@ Nyjer (sold as "thistle," though it isn't related to the weed) is the tiny black
 ## Quick picks
 
 ::pick name=Lyric Nyjer Seed; badge=Best overall; asin=TBD; for=Widely recommended nyjer for goldfinches and other finches
-::pick name=Kaytee Nyjer Seed; badge=Runner-up; asin=TBD; for=Owners report fresh seed finches eat; 5 and 8 lb bags
-::pick name=Wagner's Nyjer Seed (10 lb); badge=Best big bag; asin=TBD; for=Resealable bag in 10 and 20 lb sizes for busy finch feeders
+::pick name=Kaytee Nyjer Seed; badge=Runner-up; asin=B000Q37F1S; for=Owners report fresh seed finches eat; 5 and 8 lb bags
+::pick name=Wagner's Nyjer Seed (10 lb); badge=Best big bag; asin=B000OOKJ58; for=Resealable bag in 10 and 20 lb sizes for busy finch feeders
 
 ## Lyric Nyjer: best overall
 

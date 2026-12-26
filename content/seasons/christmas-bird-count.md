@@ -21,7 +21,7 @@ The **127th Audubon Christmas Bird Count** runs **December 14, 2026 through Janu
 
 Gear for count day. See every option in [the best binoculars for bird watching](/best/binoculars-for-bird-watching/).
 
-::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=8x42 binoculars with a wide, bright view
+::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=B07V3L3KFC; for=8x42 binoculars with a wide, bright view
 ::pick name=Kaufman Field Guide to Birds of North America; badge=Field guide; asin=TBD; for=Beginner-friendly field guide with photos
 
 ## What is the Christmas Bird Count?

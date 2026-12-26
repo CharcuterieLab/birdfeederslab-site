@@ -35,7 +35,7 @@ These introduced birds are the ones most often seen in Hawaii yards, parks and l
 Hawaii asks people not to feed wild birds, so skip feeders and seed. These help you watch birds and give them water.
 
 ::box buy
-::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=TBD; for=A bright view of kōlea on the lawn and honeycreepers in the forest
+::pick name=Vortex Diamondback HD 8x42; badge=Binoculars; asin=B07V3L3KFC; for=A bright view of kōlea on the lawn and honeycreepers in the forest
 ::pick name=Celestron Nature DX 8x42; badge=Budget; asin=TBD; for=A cheaper pair for the lanai or the trail
 ::pick name=Vivohome Bird Bath and Solar Powered Fountain Combo; badge=Bird bath; asin=TBD; for=Water instead of food. Scrub it and change the water often so mosquitoes can't breed
 ::endbox

@@ -27,7 +27,7 @@ The most exciting gift in bird watching right now. Every visitor shows up on the
 
 A good pair of 8x42 binoculars is the gift birders keep for decades. Full guide: [best binoculars for bird watching](/best/binoculars-for-bird-watching/).
 
-::pick name=Vortex Diamondback HD 8x42; badge=Best overall; asin=TBD; for=Wide view, 5-foot close focus and a lifetime warranty
+::pick name=Vortex Diamondback HD 8x42; badge=Best overall; asin=B07V3L3KFC; for=Wide view, 5-foot close focus and a lifetime warranty
 ::pick name=Nikon Monarch M5 8x42; badge=For glasses wearers; asin=B09GV5J647; for=Long eye relief and ED glass
 
 ## Mid-range gifts
@@ -63,7 +63,7 @@ Every birder needs one for their region. Popular choices:
 
 ::pick name=The Sibley Field Guide to Birds of Eastern North America (2nd edition); badge=East; asin=0307957918; for=Detailed paintings of every plumage, in a size for the field
 ::pick name=The Sibley Field Guide to Birds of Western North America (2nd edition); badge=West; asin=0307957926; for=The western companion
-::pick name=Peterson Field Guide to Birds of North America (2nd edition); badge=Whole continent; asin=TBD; for=Classic arrows pointing to each key field mark
+::pick name=Peterson Field Guide to Birds of North America (2nd edition); badge=Whole continent; asin=132877144X; for=Classic arrows pointing to each key field mark
 ::pick name=Kaufman Field Guide to Birds of North America; badge=Beginners; asin=0618574239; for=Photo-based and easy for new birders
 
 More choices in [the best bird field guides](/best/bird-field-guides/).

@@ -18,7 +18,7 @@ Woodpeckers feed the way they climb trees: clinging upright and bracing with the
 
 ::pick name=Kettle Moraine Cedar Suet Feeder With Tail Prop; badge=Best overall; asin=TBD; for=Cedar suet cage with a tail prop for woodpeckers
 ::pick name=Brome Squirrel Buster Nut; badge=Best peanut feeder; asin=B08H5WK3QM; for=Tail prop, two meshes for different size nuts, and it closes on squirrels
-::pick name=Kettle Moraine Cedar Suet Plug Log Feeder; badge=Best log feeder; asin=TBD; for=Natural-looking log with holes for suet plugs
+::pick name=Kettle Moraine Cedar Suet Plug Log Feeder; badge=Best log feeder; asin=B01MDNY5YK; for=Natural-looking log with holes for suet plugs
 ::pick name=Brome Squirrel Buster Suet; badge=Best squirrel-proof suet; asin=B07XTXL72L; for=Suet feeder that shuts out squirrels
 ::pick name=C&S High Energy Suet (12 pack); badge=Best suet; asin=B006GZZ95O; for=Five-ingredient suet cakes woodpeckers eat readily
 
