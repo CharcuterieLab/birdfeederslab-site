@@ -40,7 +40,7 @@ Our research-based birdbath picks. See every option in [the best bird baths](/be
 
 ## Add movement
 
-Birds notice moving water from a distance. A **dripper**, **bubbler** or small solar fountain makes a bath more attractive and slows mosquito breeding.
+Birds notice moving water from a distance. A **dripper**, **bubbler** or small solar fountain makes a bath more attractive and slows mosquito breeding. See [the best solar bird bath fountains](/best/solar-bird-bath-fountains/).
 
 Hummingbirds especially like a fine mist. See [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 

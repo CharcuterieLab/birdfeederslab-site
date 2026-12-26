@@ -80,7 +80,7 @@ Seed is the cost that never stops. See [what feeding birds costs in a year](/sta
 
 Our method: [how we choose](/how-we-choose/).
 
-See also: [the best no-mess bird seed](/best/no-mess-bird-seed/), [the best nyjer seed](/best/nyjer-seed/) and [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
+See also: [the best seed for cardinals](/best/bird-seed-for-cardinals/), [the best no-mess bird seed](/best/no-mess-bird-seed/), [the best nyjer seed](/best/nyjer-seed/) and [the best hot pepper bird seed](/best/hot-pepper-bird-seed/).
 
 ## Questions
 

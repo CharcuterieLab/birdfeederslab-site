@@ -5,7 +5,7 @@ card: "Best mealworm feeders"
 description: "Research-based mealworm feeder picks for bluebirds: a cedar house feeder that keeps most starlings out, a steel-caged feeder and a low-cost open dish."
 imageAlt: "Illustration: a pair of eastern bluebirds eating mealworms from a dish under a clear dome"
 cluster: by-bird
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
 answer: "The best mealworm feeder for most yards is the Kettle Moraine Cedar Bluebird Mealworm Feeder: a small cedar house with side holes that let bluebirds in, keep most starlings out and keep the food dry. For a tough steel cage, get the Erva Bluebird Feeder with Barrier Guard. The More Birds Hanging Bluebird Feeder is the low-cost open dish."
 facts: Best overall=Kettle Moraine Cedar Bluebird Mealworm Feeder | Most durable=Erva Bluebird Feeder with Barrier Guard | Best budget=More Birds Hanging Bluebird Feeder | Key feature=Keeps mealworms dry
@@ -18,7 +18,7 @@ Bluebirds rarely eat seed, but they'll come to a dish of mealworms, live or drie
 
 ::pick name=Kettle Moraine Cedar Bluebird Mealworm Feeder; badge=Best overall; asin=B00CGMZYBU; for=Cedar house with small side holes bluebirds use and starlings mostly can't
 ::pick name=Erva Bluebird Feeder with Barrier Guard; badge=Most durable; asin=B008JCAUJC; for=Powder-coated steel cage around a mealworm cup
-::pick name=More Birds Hanging Bluebird Feeder; badge=Best budget; asin=TBD; for=Simple hanging dish for mealworms or jelly
+::pick name=More Birds Hanging Bluebird Feeder; badge=Best budget; asin=B002YOJDAI; for=Simple hanging dish for mealworms or jelly
 
 ## Kettle Moraine Cedar Bluebird Mealworm Feeder: best overall
 

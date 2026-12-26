@@ -5,10 +5,10 @@ card: "Best bird feeder poles"
 description: "Research-based bird feeder pole picks: a squirrel-proof pole system, a heavy-duty steel pole, a kit with a baffle, a tall multi-feeder hanger and a budget station."
 imageAlt: "Illustration: a tall dark metal feeder pole system with a baffle and four feeders in an open snowy lawn"
 cluster: gear
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
-answer: "If squirrels are your main problem, a pole system with a built-in baffle such as the Squirrel Stopper Denali is the top pick. For heavy hoppers and camera feeders, choose a thick steel pole with a twist-in ground socket, like the Erva 5-piece pole. The Flanagan 92-inch kit comes with an 18-inch baffle, and the Best Choice Products 4-hook station is the budget option. Any pole works best 10 feet from jump-off points."
-facts: Best squirrel-proof=Squirrel Stopper Denali | Best heavy-duty=Erva 5-Piece Feeder Pole (80 in) | Best kit with baffle=Flanagan 92-inch pole kit | Most feeders=Erva Super Tall Trio Hanger (99 in) | Best budget=Best Choice Products 91-inch 4-hook station
+answer: "If squirrels are your main problem, a pole system with a built-in baffle such as the Squirrel Stopper Deluxe is the top pick. For heavy hoppers and camera feeders, choose a thick steel pole with a twist-in ground socket, like the Erva 5-piece pole. The Flanagan 92-inch kit comes with an 18-inch baffle, and the Best Choice Products 4-hook station is the budget option. Any pole works best 10 feet from jump-off points."
+facts: Best squirrel-proof=Squirrel Stopper Deluxe | Best heavy-duty=Erva 5-Piece Feeder Pole (80 in) | Best kit with baffle=Flanagan 92-inch pole kit | Most feeders=Erva Super Tall Trio Hanger (99 in) | Best budget=Best Choice Products 91-inch 4-hook station
 related: /feeders/bird-feeder-poles/, /best/squirrel-baffles/, /start/how-to-hang-a-bird-feeder-without-a-tree/, /problems/keep-squirrels-off-bird-feeders/
 sources: Farmstand: Best bird feeder poles for heavy-duty setups|https://www.farmstandapp.com/407526/best-bird-feeder-poles/; Farmstand: Best feeder poles for cold weather|https://www.farmstandapp.com/?p=343109; Home to Sight: Best heavy-duty bird feeder poles|https://hometosight.com/?p=58240; The Wearify: Best bird feeder poles|https://thewearify.com/?p=182714; BestReviews: Best bird feeder pole|https://bestreviews.com/articles/patio/bird-feeders/garden-best-bird-feeder-pole; Project FeederWatch: Feeder placement|https://feederwatch.org/learn/feeding-birds/
 ---
@@ -16,7 +16,7 @@ A good pole keeps feeders where you can see them and squirrels can't reach them.
 
 ## Quick picks
 
-::pick name=Squirrel Stopper Denali Squirrel-Proof Pole System; badge=Best squirrel-proof; asin=TBD; for=Pole system with a built-in baffle that stops climbing squirrels
+::pick name=Squirrel Stopper Deluxe Squirrel-Proof Pole; badge=Best squirrel-proof; asin=B000F5UOEC; for=Steel pole with a built-in spring baffle that stops climbing squirrels
 ::pick name=Erva 5-Piece Feeder Pole (80 in); badge=Best heavy-duty; asin=B0FKBZVRP7; for=Thick steel pole with a twist-in ground socket for heavy feeders
 ::pick name=Flanagan 92-Inch Bird Feeder Pole Kit with Baffle; badge=Best kit with baffle; asin=B0BY7Z2B61; for=Tall pole kit that includes an 18-inch baffle
 ::pick name=Erva Super Tall Decorative Trio Hanger (99 in); badge=Most feeders; asin=B003MZNMPA; for=Three hangers on a 99-inch powder-coated steel pole
@@ -26,15 +26,15 @@ A good pole keeps feeders where you can see them and squirrels can't reach them.
 
 | | Best for | Height | Baffle included |
 | --- | --- | --- | --- |
-| Squirrel Stopper Denali | Squirrels | Varies by setup | Yes |
+| Squirrel Stopper Deluxe | Squirrels | Varies by setup | Yes |
 | Erva 5-Piece Pole | Heavy feeders, camera feeders | 80 in | No: add one |
 | Flanagan 92-inch kit | A full setup in one box | 92 in | Yes, 18 in |
 | Erva Super Tall Trio Hanger | Several feeders | 99 in | No: add one |
 | Best Choice Products station | Budget | 91 in | No |
 
-## Squirrel Stopper Denali: best squirrel-proof
+## Squirrel Stopper Deluxe: best squirrel-proof
 
-Farmstand calls it a "set it and forget it" answer to squirrels. Squirrel Stopper poles use a built-in baffle, so you don't have to buy and fit one separately.
+A galvanized steel pole with an **auger base** that screws into the ground and a **spring-mounted baffle** already fitted, so you don't have to buy and fit one separately. The listing says it holds **up to eight hangers**. Farmstand calls Squirrel Stopper's pole systems a "set it and forget it" answer to squirrels.
 
 **Trade-offs:** costs more than a pole and baffle bought separately; it still needs to stand 10 feet from anything squirrels can jump from.
 
@@ -76,7 +76,7 @@ For more options, see [how to hang a bird feeder without a tree](/start/how-to-h
 
 ### What's the best bird feeder pole to stop squirrels?
 
-A pole system with a built-in baffle, like the Squirrel Stopper Denali, or any sturdy pole with a wide baffle, placed 10 feet from jump-off points.
+A pole system with a built-in baffle, like the Squirrel Stopper Deluxe, or any sturdy pole with a wide baffle, placed 10 feet from jump-off points.
 
 ### How tall should a bird feeder pole be?
 

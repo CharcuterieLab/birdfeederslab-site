@@ -75,6 +75,8 @@ Nectar from flowers such as currants, penstemons, paintbrush and columbines, sug
 
 A winter visitor in [Alabama](/states/alabama/), [Louisiana](/states/louisiana/) and [Mississippi](/states/mississippi/). A spring and summer visitor in [Alaska](/states/alaska/), [Alberta](/provinces/alberta/), [Arizona](/states/arizona/), [British Columbia](/provinces/british-columbia/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oregon](/states/oregon/), [Utah](/states/utah/), [Washington](/states/washington/) and [Wyoming](/states/wyoming/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Want to catch them on film? See [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/).
+
 ## Questions
 
 ### Is an orange hummingbird a rufous?

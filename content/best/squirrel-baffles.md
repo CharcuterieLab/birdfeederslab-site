@@ -1,29 +1,29 @@
 ---
-title: "Best Squirrel Baffles (2026): Wrap-Around, Torpedo and Dome"
+title: "Best Squirrel Baffles (2026): Wrap-Around, Torpedo and Disk"
 h1: "The best squirrel baffles"
 card: "Best squirrel baffles"
-description: "Research-based picks for the best squirrel baffles: wrap-around cones, torpedo baffles for poles, wide baffles for big squirrels and domes for hanging feeders."
+description: "Research-based picks for the best squirrel baffles: wrap-around cones, torpedo baffles for poles, wide disks for big squirrels and disks for hanging feeders."
 imageAlt: "Illustration: a squirrel looking up at a wide metal cone baffle on a feeder pole with a cardinal feeding above"
 cluster: by-problem
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
-answer: "For most feeder poles, the Woodlink Audubon 18-inch Wrap-Around Squirrel Baffle is the easiest effective pick, because it wraps around a pole without taking the pole apart. The Woodlink Audubon Torpedo Baffle is a sleek steel cylinder that also slows raccoons. For big or determined squirrels, go wider with a 24-inch wrap-around. For a feeder hanging from a branch, use a dome baffle above it."
-facts: Best overall=Woodlink 18-inch Wrap-Around | Best torpedo=Woodlink Audubon Torpedo | Big squirrels=24-inch wrap-around | Hanging feeders=Dome baffle above | Height=Top 4 to 5 feet up
+answer: "For most feeder poles, the Woodlink 18-inch Wrap-Around Squirrel Baffle is the easiest effective pick, because it wraps around a pole without taking the pole apart. The Woodlink Audubon Torpedo Baffle is a sleek steel cylinder that also slows raccoons. For big or determined squirrels, go wider with a 22.5-inch disk. For a feeder hanging from a branch, use a wide hanging disk above it."
+facts: Best overall=Woodlink 18-inch Wrap-Around | Best torpedo=Woodlink Audubon Torpedo | Big squirrels=Erva 22.5-inch disk | Hanging feeders=Erva hanging disk above | Height=Top 4 to 5 feet up
 related: /feeders/bird-feeder-baffles/, /problems/keep-squirrels-off-bird-feeders/, /best/bird-feeder-poles/, /best/squirrel-proof-bird-feeders/
-sources: Home Depot: Woodlink 18 in. Wrap Around Squirrel Baffle|https://homedepot.com/p/reviews/Woodlink-18-in-Wrap-Around-Squirrel-Baffler-BLBAF18/203074700/3; Lowe's: Woodlink Torpedo Squirrel Baffle|https://www.lowes.com/pd/Woodlink-Torpedo-Squirrel-Baffle/1000717098; Today's Homeowner: Best Squirrel Baffles|https://todayshomeowner.com/pest-control/reviews/best-squirrel-baffles/; Walmart: Erva 24-inch Wrap-Around Baffle|https://www.walmart.com/ip/Audubon-15-38-H-x-6-W-x-6-D-Squirrel-Baffle-Birdfeeder-Pole/16461680
+sources: Home Depot: Woodlink 18 in. Wrap Around Squirrel Baffle|https://homedepot.com/p/reviews/Woodlink-18-in-Wrap-Around-Squirrel-Baffler-BLBAF18/203074700/3; Thomas Acres: Squirrel baffles compared|https://thomasacres.com/best-squirrel-baffles/; Lowe's: Woodlink Torpedo Squirrel Baffle|https://www.lowes.com/pd/Woodlink-Torpedo-Squirrel-Baffle/1000717098; Today's Homeowner: Best Squirrel Baffles|https://todayshomeowner.com/pest-control/reviews/best-squirrel-baffles/; Birdseed & Binoculars: Best hanging squirrel baffle|https://birdseedandbinoculars.com/wordpress/best-hanging-squirrel-baffle/
 ---
 A baffle is the single best squirrel defense for a pole-mounted feeder, and it's cheap. The type you need depends on how the feeder is mounted and how big your squirrels are. For how baffles work, see [bird feeder baffles](/feeders/bird-feeder-baffles/).
 
 ## Quick picks
 
-::pick name=Woodlink Audubon 18-inch Wrap-Around Squirrel Baffle; badge=Best overall; asin=TBD; for=Wraps around an existing pole with no disassembly
+::pick name=Woodlink 18-inch Wrap-Around Squirrel Baffle (BLBAF18); badge=Best overall; asin=B002YLLMOG; for=Wraps around an existing pole with no disassembly
 ::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Best torpedo; asin=B003ZUIXHE; for=A slick steel cylinder for poles, which also slows raccoons
-::pick name=Erva 24-inch Wrap-Around Squirrel Baffle; badge=For big squirrels; asin=TBD; for=Extra width for fox squirrels and determined jumpers
-::pick name=Audubon Clear Squirrel Baffle (hanging dome); badge=For hanging feeders; asin=TBD; for=Hangs above a feeder so squirrels can't climb down to it
+::pick name=Erva Pole Mount Disk Squirrel Baffle (22.5 in); badge=For big squirrels; asin=B003A59RBU; for=Extra width for fox squirrels and determined jumpers
+::pick name=Erva Hanging Disk Squirrel Baffle (22.5 in); badge=For hanging feeders; asin=B015ZPT4DS; for=Wide steel disk that hangs above a feeder so squirrels can't climb down to it
 
 ## How they compare
 
-| | 18-inch Wrap-Around | Torpedo | 24-inch Wrap-Around | Hanging dome |
+| | 18-inch Wrap-Around | Torpedo | 22.5-inch disk | Hanging disk |
 |---|---|---|---|---|
 | Goes | On the pole, below feeder | On the pole, below feeder | On the pole, below feeder | Above a hanging feeder |
 | Install | Wraps around, no disassembly | Slides on; may need pole apart | Wraps around | Hangs from hook |
@@ -45,13 +45,17 @@ A wide cone that **wraps around** your pole and clips together, so you don't hav
 
 A **6-inch-wide powder-coated steel cylinder** that slides onto the pole. Squirrels can't get around it or get a grip on it, and its length also slows [raccoons](/problems/keep-raccoons-out-of-bird-feeders/) better than a short cone. You may need to take the pole apart to install it.
 
-## 24-inch Wrap-Around: for big squirrels
+## Erva 22.5-inch disk: for big squirrels
 
-If fox squirrels or very persistent grays get around an 18-inch cone, go wider. A 24-inch wrap-around baffle gives them nothing to reach around.
+If fox squirrels or very persistent grays get around an 18-inch cone, go wider. Erva's flat steel disk is **22.5 inches across** and fits poles from **1/2 to 1 inch** thick. The listing describes it as a wrap-around, and it's made in the USA.
 
-## Hanging dome: for feeders on branches
+**Watch for:** it won't fit thicker poles, so measure yours first.
 
-If your feeder hangs from a tree, a **dome baffle** above it stops squirrels from climbing down the hanger. Hang the feeder far enough below the dome, and far enough from the trunk and other branches, that squirrels can't jump onto it.
+## Erva hanging disk: for feeders on branches
+
+If your feeder hangs from a tree, you need a baffle **above** it. This galvanized steel disk is about **22.5 inches across**, and squirrels can't chew it. The blog Birdseed & Binoculars, which has used both, prefers these wide metal disks to small clear domes: domes keep rain off, but its author hasn't found one that stops squirrels.
+
+**How to hang it:** at least **12 inches below** the branch and **4 feet or more** from the trunk, so squirrels can't jump onto the feeder from the side.
 
 ## How to install a baffle so it works
 

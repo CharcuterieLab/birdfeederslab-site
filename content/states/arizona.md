@@ -55,6 +55,7 @@ These birds live in the low and middle deserts all year, including Phoenix and T
 - [Best bird feeders](/best/bird-feeders/)
 - [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
 - [Best bird seed](/best/bird-seed/)
+- [Seed for cardinals](/best/bird-seed-for-cardinals/)
 - [Suet feeders](/best/suet-feeders/)
 - [Hummingbird feeders](/best/hummingbird-feeders/)
 - [Oriole feeders](/best/oriole-feeders/)

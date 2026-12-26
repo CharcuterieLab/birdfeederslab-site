@@ -52,7 +52,7 @@ A **12.75-inch** recycled-plastic tray with a **drainage screen** floor, per Ace
 - **[Black oil sunflower](/foods/black-oil-sunflower/):** the best all-round seed
 - **[Sunflower hearts](/foods/sunflower-hearts/):** no shells to clean up
 
-See [safflower vs sunflower](/foods/safflower-vs-sunflower/) to choose.
+See [safflower vs sunflower](/foods/safflower-vs-sunflower/) to choose, or [the best bird seed for cardinals](/best/bird-seed-for-cardinals/) for bags that already mix the two.
 
 ## Tips for attracting cardinals
 

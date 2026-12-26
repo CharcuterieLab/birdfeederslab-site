@@ -55,6 +55,8 @@ Bears live in parts of Kentucky, so check [when to take feeders down](#when-to-t
 - [Best bird feeders](/best/bird-feeders/)
 - [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
 - [Best bird seed](/best/bird-seed/)
+- [Seed for cardinals](/best/bird-seed-for-cardinals/)
+- [Bluebird houses](/best/bluebird-houses/)
 - [Suet feeders](/best/suet-feeders/)
 - [Hummingbird feeders](/best/hummingbird-feeders/)
 - [Oriole feeders](/best/oriole-feeders/)

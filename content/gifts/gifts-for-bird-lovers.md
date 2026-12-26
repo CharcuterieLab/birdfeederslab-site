@@ -18,7 +18,7 @@ Bird lovers are easy to shop for once you know what makes their hobby better: se
 
 ### A camera bird feeder
 
-The most exciting gift in bird watching right now. Every visitor shows up on their phone with a photo and, usually, a species guess. Check that their Wi-Fi reaches the yard, and watch for subscription fees. Our full guide: [best bird feeders with cameras](/best/bird-feeders-with-cameras/).
+The most exciting gift in bird watching right now. Every visitor shows up on their phone with a photo and, usually, a species guess. Check that their Wi-Fi reaches the yard, and watch for subscription fees. Our full guide: [best bird feeders with cameras](/best/bird-feeders-with-cameras/). On a budget, see [smart feeders under $100](/best/smart-bird-feeders-under-100/).
 
 ::pick name=Birdbuddy Home; badge=Easiest to use; asin=B0G2GKJD5H; for=The most polished app and dual solar panels
 ::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=No subscription; asin=B0FKHB6646; for=Automatic bird ID is free for life

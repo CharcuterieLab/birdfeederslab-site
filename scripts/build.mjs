@@ -168,7 +168,7 @@ function markdown(src) {
     if (pk) {
       flush();
       const o = {};
-      for (const part of pk[1].split(';')) {
+      for (const part of pk[1].split(/;(?=\s*[a-z]+=)/)) { // a ';' inside a value (no key= after it) stays in the text
         const k = part.indexOf('=');
         if (k > 0) o[part.slice(0, k).trim()] = part.slice(k + 1).trim();
       }
@@ -188,7 +188,7 @@ function markdown(src) {
     if (dg) {
       flush();
       const o = {};
-      for (const part of dg[1].split(';')) {
+      for (const part of dg[1].split(/;(?=\s*[a-z]+=)/)) { // a ';' inside a value (no key= after it) stays in the text
         const k = part.indexOf('=');
         if (k > 0) o[part.slice(0, k).trim()] = part.slice(k + 1).trim();
       }

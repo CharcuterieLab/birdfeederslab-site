@@ -71,7 +71,7 @@ Cornell Lab recommends feeders your hummingbirds empty every day or two, and say
 - **Huge capacity** for a small yard
 - **Nectar sold with red dye**
 
-See [the best hummingbird feeders](/best/hummingbird-feeders/) for specific picks.
+See [the best hummingbird feeders](/best/hummingbird-feeders/) for specific picks, or [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/) to film the visits.
 
 ## Questions
 

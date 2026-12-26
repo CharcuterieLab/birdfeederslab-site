@@ -72,6 +72,8 @@ For the rest of the checklist, see [what makes a good birdhouse](/nest-boxes/how
 
 Habitat matters as much as the hole: a bluebird box in the woods will draw wrens, not bluebirds. See [where to put a birdhouse](/nest-boxes/where-to-put-a-birdhouse/).
 
+Shopping for bluebirds? Compare [the best bluebird houses](/best/bluebird-houses/).
+
 ## Questions
 
 ### What size hole is best for a birdhouse?

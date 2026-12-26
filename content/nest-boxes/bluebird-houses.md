@@ -39,7 +39,7 @@ Our research-based bluebird house picks. See every option in [the best birdhouse
 - **Opens easily** from the top, side or front, with a screw or nail so predators can't open it.
 - **Vents and drainage,** and grooves inside below the hole. NABS recommends against clear plastic or metal roofs, which can overheat.
 
-See [what makes a good birdhouse](/nest-boxes/how-to-choose-a-birdhouse/) for the full checklist, our [best birdhouses](/best/bird-houses/) for ready-made boxes, or [build one](/diy/how-to-build-a-birdhouse/).
+See [what makes a good birdhouse](/nest-boxes/how-to-choose-a-birdhouse/) for the full checklist, our [best bluebird houses](/best/bluebird-houses/) for ready-made boxes, or [build one](/diy/how-to-build-a-birdhouse/).
 
 ## Where to put a bluebird house
 

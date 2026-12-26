@@ -5,7 +5,7 @@ card: "Bird gifts under $25"
 description: "Small, useful gifts for bird lovers that usually cost under $25: a field guide, a peanut wreath, an oriole feeder, mealworms, good seed and homemade ideas."
 imageAlt: "Illustration: small wrapped gifts beside a field guide, a peanut wreath and a bag of bird seed"
 cluster: gifts
-updated: 2026-12-20
+updated: 2026-12-26
 disclosure: yes
 answer: "Good bird gifts under about $25 include a Kaufman field guide for a beginner, a peanut wreath for someone with blue jays, a small oriole or mealworm feeder, a bag of dried mealworms or no-mess seed, and homemade bird seed ornaments. Prices change often, so check before you buy. Skip cheap decorative feeders that can't be cleaned."
 facts: For beginners=Kaufman Field Guide | For jay fans=Peanut wreath | For orioles=Birds Choice Flower Oriole Feeder | For bluebirds=Dried mealworms and a dish | Free=Merlin Bird ID app
@@ -31,7 +31,7 @@ A peanut wreath turns feeding jays into a show: they pull whole peanuts out one 
 A small oriole feeder or bluebird dish costs little and brings big color. See [how to attract orioles](/birds/how-to-attract-orioles/).
 
 ::pick name=Birds Choice Flower Oriole Feeder (3 oz); badge=Oriole feeder; asin=B00ULK4WDA; for=Orange flower dish for jelly or fruit
-::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=TBD; for=Simple hanging dish for mealworms
+::pick name=More Birds Hanging Bluebird Feeder; badge=Bluebird dish; asin=B002YOJDAI; for=Simple hanging dish for mealworms
 
 ## Food they'll use up
 

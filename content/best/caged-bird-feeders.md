@@ -5,7 +5,7 @@ card: "Best caged bird feeders"
 description: "Research-based caged feeder picks that let small birds in and keep starlings, grackles, pigeons and gray squirrels out, plus what cages can't stop."
 imageAlt: "Illustration: chickadees and finches inside a wire-caged tube feeder while a grackle waits outside"
 cluster: by-problem
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
 answer: "A caged feeder puts a wire cage with about 1 1/2-inch openings around the food, so chickadees, finches, titmice and nuthatches fly in while starlings, grackles, pigeons and gray squirrels can't. Our top pick is the Kingsyard Caged Tube Feeder; for suet, the More Birds Squirrel-X Double Suet Caged Feeder. Cages also keep out cardinals and jays, and they don't stop red squirrels or chipmunks."
 facts: Best overall=Kingsyard Caged Tube Feeder | Best for suet=More Birds Squirrel-X Double Suet Caged Feeder | Keeps out=Starlings, grackles, pigeons, gray squirrels | Also keeps out=Cardinals and jays | Doesn't stop=Red squirrels, chipmunks
@@ -17,7 +17,7 @@ When starlings, grackles or pigeons empty a feeder in an hour, a cage is the sim
 ## Quick picks
 
 ::pick name=Kingsyard Caged Tube Feeder; badge=Best overall; asin=B0D2KFQW86; for=Metal caged tube for small songbirds
-::pick name=More Birds Squirrel-X Double Suet Caged Feeder; badge=Best for suet; asin=TBD; for=Two suet cakes inside a cage that keeps starlings off
+::pick name=More Birds Squirrel-X Double Suet Caged Feeder; badge=Best for suet; asin=B003NTGXF6; for=Two suet cakes inside a cage that keeps starlings off
 ::pick name=Erva Bluebird Feeder with Barrier Guard; badge=For mealworms; asin=B008JCAUJC; for=Steel cage around a mealworm cup for bluebirds
 
 ## How caged feeders work (and their limits)

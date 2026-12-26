@@ -56,6 +56,7 @@ Bears live in parts of this region. Check your state's page for when to take fee
 - [Best bird feeders](/best/bird-feeders/)
 - [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
 - [Best bird seed](/best/bird-seed/)
+- [Seed for cardinals](/best/bird-seed-for-cardinals/)
 - [Suet feeders](/best/suet-feeders/)
 - [Hummingbird feeders](/best/hummingbird-feeders/)
 - [Oriole feeders](/best/oriole-feeders/)

@@ -5,19 +5,19 @@ card: "Best nest box cameras"
 description: "Research-based nest box camera picks: a solar smart birdhouse with two cameras, and a small Wi-Fi camera that turns any birdhouse into a nest cam."
 imageAlt: "Illustration: a birdhouse with a small camera inside showing chickadee chicks on a phone screen"
 cluster: gear
-updated: 2026-12-20
+updated: 2026-12-26
 disclosure: yes
-answer: "For an all-in-one setup, the Birdfy Nest is the best nest box camera: a bamboo birdhouse with two cameras (inside the box and at the entrance), solar power and bird recognition, with no subscription for its nesting AI. To add a camera to a birdhouse you already have, the Green Feathers Wi-Fi Bird Box Camera is a small HD camera with audio and no subscription, but it needs a power cable."
-facts: Best all-in-one=Birdfy Nest (dual camera, solar) | Best to add to your box=Green Feathers Wi-Fi Bird Box Camera | Subscription=Neither requires one | Power=Solar (Birdfy) or plug-in (Green Feathers) | Set up by=Late winter, before nesting
+answer: "For an all-in-one setup, the Birdfy Nest is the best nest box camera: a bamboo birdhouse with two cameras (inside the box and at the entrance), solar power and bird recognition, with no subscription for its nesting AI. To add a camera to a birdhouse you already have, the WIWACAM Wi-Fi Bird Box Camera fits inside most boxes and sends live video to your phone."
+facts: Best all-in-one=Birdfy Nest (dual camera, solar) | Best to add to your box=WIWACAM Wi-Fi Bird Box Camera | Night view=Both | Power=Solar (Birdfy); check the version (WIWACAM) | Set up by=Late winter, before nesting
 related: /best/bird-houses/, /best/bird-feeders-with-cameras/, /nest-boxes/how-to-check-a-nest-box/, /nest-boxes/when-to-put-up-birdhouses/
-sources: Digital Camera World: The best bird box cameras|https://www.digitalcameraworld.com/buying-guides/best-bird-box-camera; Digital Camera World: Green Feathers Wi-Fi Bird Box Camera review|https://www.digitalcameraworld.com/cameras/bird-feeder-cameras/green-feathers-wifi-bird-box-camera-review-a-small-sleek-and-subscription-free-window-into-the-nest; Best Buy: Birdfy smart birdhouse with dual cameras|https://bestbuy.com/site/shop/bird-box-cameras; Countryfile: Best bird box cameras|https://www.countryfile.com/animal-facts/birds/best-bird-box-cameras; NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/
+sources: Birds and You: Best Wi-Fi bird box cameras|https://birdsandyou.com/blogs/best-wi-fi-bird-box-cameras-for-nest-monitoring/; Social Media Talks: Best bird box cameras|https://socialmediatalks.net/bird-box-camera/; Birds Affection: Best birdhouse cameras|https://birdsaffection.com/best-birdhouse-cameras-for-nest-monitoring/; Digital Camera World: The best bird box cameras|https://www.digitalcameraworld.com/buying-guides/best-bird-box-camera; Digital Camera World: Green Feathers Wi-Fi Bird Box Camera review|https://www.digitalcameraworld.com/cameras/bird-feeder-cameras/green-feathers-wifi-bird-box-camera-review-a-small-sleek-and-subscription-free-window-into-the-nest; Best Buy: Birdfy smart birdhouse with dual cameras|https://bestbuy.com/site/shop/bird-box-cameras; Countryfile: Best bird box cameras|https://www.countryfile.com/animal-facts/birds/best-bird-box-cameras; NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/
 ---
 A nest box camera lets you watch eggs, chicks and fledging day without opening the box. Two kinds exist: **smart birdhouses** with cameras built in, and **small cameras** you mount inside a box you already own. We weighed picture quality, power, subscriptions and how easy setup is, using makers' listings and published reviews, not hands-on tests.
 
 ## Quick picks
 
 ::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Best all-in-one; asin=B0F3HZS2SL; for=Inside and entrance cameras, solar power, bird recognition, no subscription for nesting AI
-::pick name=Green Feathers Wi-Fi Bird Box Camera; badge=Best to add to your box; asin=TBD; for=Tiny HD Wi-Fi camera with audio for any birdhouse; no subscription
+::pick name=WIWACAM Wi-Fi Bird Box Camera; badge=Best to add to your box; asin=B0BRXP2FRW; for=Small Wi-Fi camera with night mode for a birdhouse you already own
 
 ## Birdfy Nest: best all-in-one
 
@@ -25,11 +25,13 @@ Best Buy lists the Birdfy smart birdhouse with **dual cameras**, **solar power**
 
 **Trade-offs:** it's an expensive birdhouse, and the box size suits small cavity nesters. Check that the entrance hole fits the birds you want ([nest box sizes](/nest-boxes/nest-box-sizes/)).
 
-## Green Feathers Wi-Fi Bird Box Camera: best to add to your box
+## WIWACAM Wi-Fi Bird Box Camera: best to add to your box
 
-A **44 by 44 by 33 mm** camera with a **2MP** sensor, **1080p** video, **audio**, **IP54** weatherproofing and microSD storage up to 128GB, per Digital Camera World's review. It streams to your phone through the Green Feathers app with **no subscription**. Digital Camera World calls it its favorite standalone bird box camera.
+A small camera that fits inside most birdhouses and sends live **2K video** and 4K still photos to your phone. It has a **night mode** and a **microSD** slot. If the box is too far for your home Wi-Fi, your phone can connect **straight to the camera**, though only from about 30 feet away. Several 2026 roundups name it the one to buy for a box you already own.
 
-**Trade-offs:** it needs a **12V power cable** run to the box. Video is 15 frames per second, and the reviewer found the app less polished than Birdfy's. Green Feathers is a UK brand, so check that the US version and plug are listed.
+**Trade-offs:** no birdhouse is included, and some owners report trouble with setup and connections. The plug-in version needs a cable run to the box, so check which power version you're ordering.
+
+**Outside the US:** Digital Camera World's favorite add-on camera is the UK-made **Green Feathers** Wi-Fi Bird Box Camera. We couldn't find it on Amazon in the US.
 
 ## Tips for a nest box camera
 

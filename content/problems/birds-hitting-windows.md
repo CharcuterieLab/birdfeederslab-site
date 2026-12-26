@@ -5,7 +5,7 @@ card: "Stop birds hitting windows"
 description: "Why birds fly into windows, where to put feeders to prevent collisions, which window markers and screens work, and what to do for a stunned bird."
 imageAlt: "Illustration: a window with dot-pattern decals reflecting trees, with a chickadee at a nearby feeder"
 cluster: houses
-updated: 2026-12-23
+updated: 2026-12-26
 answer: "Birds hit windows because glass reflects trees and sky or looks like an open path. In the US, collisions kill hundreds of millions of birds every year. To prevent them, place feeders either within 3 feet of a window or more than 30 feet away, and break up reflections with closely spaced markers on the outside of the glass: dot decals, tape or paint spaced no more than 2 inches apart, or exterior screens and netting."
 facts: Feeder distance=Under 3 feet or over 30 feet | Marker spacing=2 inches apart or less | Apply markers=Outside of the glass | Single hawk decals=Don't work well | Stunned bird=Dark, quiet box, then call a rehabilitator
 related: /feeders/window-feeders/, /start/where-to-put-a-bird-feeder/, /problems/hawks-at-bird-feeders/, /start/how-to-start-feeding-birds/
@@ -25,7 +25,7 @@ A thud on the window is an awful sound. Window collisions are one of the biggest
 Window markings that bird groups recommend. See every option in [the best window decals and tape to stop bird strikes](/best/window-bird-collision-decals/).
 
 ::pick name=Feather Friendly DIY Bird Deterrent Tape; badge=Dot tape; asin=TBD; for=Leaves a 2-by-2-inch grid of dots on the outside of the glass
-::pick name=ABC BirdTape; badge=Bird tape; asin=TBD; for=Translucent tape from American Bird Conservancy
+::pick name=CollidEscape White Bird Tape (3/4 in x 20 ft); badge=Low-cost tape; asin=B0CCK6RBTT; for=White tape you cut into a pattern with gaps no wider than 2 inches
 
 ## Feeder placement: the 3-foot and 30-foot rule
 

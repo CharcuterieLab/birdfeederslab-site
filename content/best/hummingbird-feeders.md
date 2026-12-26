@@ -87,6 +87,8 @@ Any feeder without a built-in moat can hang from one. This one holds 9 ounces of
 
 More on each type in [saucer vs bottle hummingbird feeders](/hummingbirds/types-of-hummingbird-feeders/).
 
+Want to film the visits? See [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/).
+
 ## Questions
 
 ### What is the easiest hummingbird feeder to clean?

@@ -5,34 +5,34 @@ card: "Best birdhouses"
 description: "Research-based picks for nest boxes birds actually use: bluebird houses for East and West, a chickadee box, a recycled-plastic box and a predator guard."
 imageAlt: "Illustration: three wooden nest boxes on metal poles with baffles at the edge of an open field"
 cluster: by-bird
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
-answer: "For eastern bluebirds, the Nature's Way Cedar Bluebird Box House is the best value: cedar, a front clean-out door, climbing grooves inside and two hole guards (1 1/2 and 1 9/16 inch). For a thicker, made-in-USA box, choose the Coveside Basic Eastern Bluebird Trail Box. In the West, the Woodlink Audubon cedar bluebird house has the 1 9/16-inch hole western and mountain bluebirds need. For chickadees, get a 1 1/8-inch box such as the Songbird Essentials Red Cedar Chickadee House. Mount any of them on a pole with a predator guard."
-facts: Best value=Nature's Way Cedar Bluebird Box House | Best made in USA=Coveside Basic Eastern Bluebird Trail Box | Best for the West=Woodlink Audubon cedar bluebird house | Best for chickadees=Songbird Essentials Red Cedar Chickadee House | Best guard=Woodlink Audubon Torpedo Baffle
+answer: "For eastern bluebirds, the Nature's Way Cedar Bluebird Box House is the best value: cedar, a front clean-out door, climbing grooves inside and two hole guards (1 1/2 and 1 9/16 inch). For a thicker, made-in-USA box, choose the Coveside Eastern Bluebird House. In the West, the Woodlink Audubon cedar bluebird house has the 1 9/16-inch hole western and mountain bluebirds need. For chickadees, get a 1 1/8-inch box such as the Woodlink Wren and Chickadee House. Mount any of them on a pole with a predator guard."
+facts: Best value=Nature's Way Cedar Bluebird Box House | Best made in USA=Coveside Eastern Bluebird House | Best for the West=Woodlink Audubon cedar bluebird house | Best for chickadees=Woodlink Wren and Chickadee House | Best guard=Woodlink Audubon Torpedo Baffle
 related: /nest-boxes/nest-box-sizes/, /nest-boxes/how-to-choose-a-birdhouse/, /nest-boxes/bluebird-houses/, /diy/how-to-build-a-birdhouse/
-sources: Lowe's: Woodlink Torpedo Squirrel Baffle|https://www.lowes.com/pd/Woodlink-Torpedo-Squirrel-Baffle/1000717098; True Value: Nature's Way Cedar Bluebird Box House|https://www.truevalue.com/cedar-bluebird-box-house; Tractor Supply: Nature's Way Cedar Bluebird Box House|https://www.tractorsupply.com/tsc/product/wild-wings-cedar-bluebird-box-house-brown-2446940; Tractor Supply: Coveside Basic Eastern Bluebird Trail Box|https://www.tractorsupply.com/tsc/product/coveside-basic-eastern-bluebird-trail-box-2375276; Ace Hardware: Woodlink Audubon cedar bluebird house|https://www.acehardware.com/p/8095580; Ace Hardware: Songbird Essentials Red Cedar Chickadee House|https://www.acehardware.com/departments/outdoor-living/bird-and-wildlife-supplies/bird-houses/8123108; Lowe's: Birds Choice Ultimate Bluebird House (recycled)|https://www.lowes.com/pd/BIRDS-CHOICE-Ultimate-Bluebird-House-Recycled/5005473219; Purple Martin Conservation Association: Adjustable Pole Guard A|https://purplemartin.org/shop/product/guarda/adjustable-pole-guard-a/; Tennessee Wildlife Resources Agency: Nest box predator guards|https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/nest-box-predator-guard.html; North American Bluebird Society: Nestbox recommendations (PDF)|https://nysbs.org/wp-content/uploads/2025/10/NABS-factsheet-Nestbox-Recs-Jan2018.pdf; Cornell Lab NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/
+sources: Lowe's: Woodlink Torpedo Squirrel Baffle|https://www.lowes.com/pd/Woodlink-Torpedo-Squirrel-Baffle/1000717098; True Value: Nature's Way Cedar Bluebird Box House|https://www.truevalue.com/cedar-bluebird-box-house; Tractor Supply: Nature's Way Cedar Bluebird Box House|https://www.tractorsupply.com/tsc/product/wild-wings-cedar-bluebird-box-house-brown-2446940; Coveside: Classic Eastern Bluebird House|https://coveside.com/products/coveside-classic-eastern-bluebird-house; Ace Hardware: Woodlink Audubon cedar bluebird house|https://www.acehardware.com/p/8095580; Lowe's: Birds Choice Ultimate Bluebird House (recycled)|https://www.lowes.com/pd/BIRDS-CHOICE-Ultimate-Bluebird-House-Recycled/5005473219; Purple Martin Conservation Association: Adjustable Pole Guard A|https://purplemartin.org/shop/product/guarda/adjustable-pole-guard-a/; Tennessee Wildlife Resources Agency: Nest box predator guards|https://www.tn.gov/twra/wildlife/woodworking-for-wildlife/nest-box-predator-guard.html; North American Bluebird Society: Nestbox recommendations (PDF)|https://nysbs.org/wp-content/uploads/2025/10/NABS-factsheet-Nestbox-Recs-Jan2018.pdf; Cornell Lab NestWatch: Features of a good birdhouse|https://nestwatch.org/learn/all-about-birdhouses/features-of-a-good-birdhouse/
 ---
 Most birdhouses for sale are decorations. A nest box that birds will actually raise young in needs the right hole, thick wood, no perch, vents, drainage and a door you can open. We compared listings against those specifications from Cornell Lab's NestWatch and the North American Bluebird Society (NABS), and only picked boxes that list them. We haven't tested these boxes ourselves; see [how we choose](/how-we-choose/).
 
 ## Quick picks
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=Best value for bluebirds; asin=B01N7G02XH; for=Cedar box with a front clean-out door and both 1 1/2-in and 1 9/16-in hole guards
-::pick name=Coveside Basic Eastern Bluebird Trail Box; badge=Best made in USA; asin=TBD; for=Thick 3/4-in eastern white pine with an overhanging roof and a 1 1/2-in hole
+::pick name=Coveside Eastern Bluebird House; badge=Best made in USA; asin=B000KFSH8W; for=Thick eastern white pine with a guarded 1 1/2-in hole and a side that opens
 ::pick name=Woodlink Audubon Cedar Bluebird House (1 9/16 in); badge=Best for western and mountain bluebirds; asin=B000HI7M4M; for=The larger hole western and mountain bluebirds need, on a 5 x 5 in floor
-::pick name=Songbird Essentials Red Cedar Chickadee House; badge=Best for chickadees; asin=TBD; for=A 1 1/8-in hole that keeps house sparrows out, with a side clean-out
+::pick name=Woodlink Wren and Chickadee House (cedar); badge=Best for chickadees; asin=B000UU191E; for=A 1 1/8-in hole that keeps house sparrows out, with a side that opens
 ::pick name=Birds Choice Ultimate Bluebird House (recycled poly); badge=Best recycled plastic; asin=B0046HM8FI; for=Won't rot or split; one side for viewing, one for cleaning
 ::pick name=Woodlink Audubon Torpedo Squirrel Baffle; badge=Best predator guard; asin=B003ZUIXHE; for=A 6-inch-wide steel cylinder for the pole that squirrels and raccoons struggle to climb past
 
 ## How they compare
 
-| | Nature's Way Cedar | Coveside Trail Box | Woodlink Audubon | Songbird Essentials Chickadee | Birds Choice Ultimate |
+| | Nature's Way Cedar | Coveside Bluebird | Woodlink Audubon | Woodlink Wren/Chickadee | Birds Choice Ultimate |
 |---|---|---|---|---|---|
 | For | Eastern or western bluebirds | Eastern bluebirds | Western and mountain bluebirds | Chickadees, small wrens | Eastern bluebirds |
 | Hole | 1 1/2 or 1 9/16 in (guards) | 1 1/2 in | 1 9/16 in | 1 1/8 in | 1 1/2 in |
-| Material | Cedar | 3/4-in eastern white pine | Cedar | Red cedar | Recycled poly lumber |
-| Opens | Front clean-out door | Check listing | Front panel slides down | Side clean-out | Both sides, by L-hook |
-| Made in USA | Not stated | Yes | Not stated | Yes (Missouri) | Not stated |
-| Price tier | $ | $$$ | $ | $$ | Not listed |
+| Material | Cedar | Eastern white pine | Cedar | Cedar | Recycled poly lumber |
+| Opens | Front clean-out door | Side panel | Front panel slides down | Side opens | Both sides, by L-hook |
+| Made in USA | Not stated | Yes | Not stated | Yes | Not stated |
+| Price tier | $ | $$$ | $ | Not listed | Not listed |
 
 Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over $50) and based on listed prices in December 2026. Check current prices before buying.
 
@@ -49,17 +49,18 @@ Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over
 
 **Watch for:** the listing mentions a water-based preservative to hold the color. NestWatch recommends untreated, unpainted wood, so make sure the inside is unfinished. True Value's listing calls it NABS-approved, but NABS says it no longer approves specific nest box designs.
 
-## Coveside Basic Eastern Bluebird Trail Box: best made in USA
+## Coveside Eastern Bluebird House: best made in USA
 
-**Who it's for:** people who want a simple, sturdy wooden box like the ones on bluebird trails.
+**Who it's for:** people who want a simple, sturdy wooden box that will last.
 
 **Standout features**
-- **3/4-inch-thick eastern white pine**, the wall thickness NestWatch recommends
-- A **slanted, overhanging roof**
-- A **1 1/2-inch hole** for eastern bluebirds
-- **Made in the USA**
+- **Eastern white pine** at least 3/4 inch thick, the wall thickness NestWatch recommends (its Amazon listing says a full inch)
+- A **1 1/2-inch hole** for eastern bluebirds, with a **wooden guard** that makes it harder for raccoons to reach in
+- A **slanted, overhanging roof** and vents
+- A **side panel that opens** for nest checks and cleaning
+- **Handcrafted in Maine**
 
-**Watch for:** the retailer listing doesn't say how it opens. Make sure the version you buy has a door you can open for cleaning. It's also one of the pricier boxes here.
+**Watch for:** it's one of the pricier boxes here.
 
 ## Woodlink Audubon cedar bluebird house: best for western and mountain bluebirds
 
@@ -73,15 +74,15 @@ Price tiers are relative ($ = under about $30, $$ = about $30 to $50, $$$ = over
 
 **Watch for:** eastern bluebirds will use a 1 9/16-inch hole too, but in the East a 1 1/2-inch hole keeps out more starlings.
 
-## Songbird Essentials Red Cedar Chickadee House: best for chickadees
+## Woodlink Wren and Chickadee House: best for chickadees
 
 **Who it's for:** wooded or shrubby yards, and anyone with [house sparrow](/birds/house-sparrow/) trouble.
 
 **Standout features**
 - A **1 1/8-inch hole**, which keeps house sparrows out
-- **Red cedar** with a **side clean-out**
-- Meant to be **post-mounted 6 to 10 feet up**, and comes with a pack of wood chips that makes a 1-inch layer on the floor
-- **Made in Missouri**
+- **Natural cedar** with a green-stained roof
+- A **side that opens** for cleaning, with mounting hardware included
+- **Made in the USA**
 
 **Watch for:** [house wrens](/birds/house-wren/) use 1 1/8-inch holes too. Mount it away from brush if you want chickadees rather than wrens.
 
@@ -115,6 +116,8 @@ A predator guard does more to protect nests than any feature on the box. This is
 6. **A roof that overhangs** the front.
 
 Full checklist: [what makes a good birdhouse](/nest-boxes/how-to-choose-a-birdhouse/). Prefer to build? See our [birdhouse plan](/diy/how-to-build-a-birdhouse/).
+
+Only after bluebirds? See [the best bluebird houses](/best/bluebird-houses/), including a box with a viewing window.
 
 ## Questions
 

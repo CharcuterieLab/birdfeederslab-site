@@ -51,6 +51,7 @@ A Texas Parks and Wildlife ornithologist ranked these as the most abundant birds
 - [Best bird feeders](/best/bird-feeders/)
 - [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
 - [Best bird seed](/best/bird-seed/)
+- [Seed for cardinals](/best/bird-seed-for-cardinals/)
 - [Suet feeders](/best/suet-feeders/)
 - [Hummingbird feeders](/best/hummingbird-feeders/)
 ::endbox

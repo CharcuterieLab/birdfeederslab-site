@@ -77,6 +77,8 @@ The nest is a small cup of plant down bound with spider and insect silk that str
 
 A spring and summer visitor in [Arizona](/states/arizona/), [Idaho](/states/idaho/), [Montana](/states/montana/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Texas](/states/texas/) and [Utah](/states/utah/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Want to catch them on film? See [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/).
+
 ## Questions
 
 ### How do you tell a black-chinned from a ruby-throated hummingbird?

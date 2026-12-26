@@ -35,14 +35,14 @@ Water brings birds that never visit feeders. A shallow bath with a solar fountai
 
 ## For watching nesting season
 
-A bluebird house, or a nest box camera that shows the eggs and chicks on her phone. Spring is the time to put them up. See [the best birdhouses](/best/bird-houses/) and [the best nest box cameras](/best/nest-box-cameras/).
+A bluebird house, or a nest box camera that shows the eggs and chicks on her phone. Spring is the time to put them up. See [the best bluebird houses](/best/bluebird-houses/) and [the best nest box cameras](/best/nest-box-cameras/).
 
 ::pick name=Nature's Way Cedar Bluebird Box House; badge=Bluebird house; asin=TBD; for=Cedar box with a 1 1/2-inch hole for eastern bluebirds
 ::pick name=Birdfy Nest (smart birdhouse with dual cameras); badge=Nest camera; asin=B0F3HZS2SL; for=Inside and entrance cameras, solar power
 
 ## A bigger gift
 
-A camera bird feeder photographs every visitor and identifies most of them. See [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/).
+A camera bird feeder photographs every visitor and identifies most of them. See [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/), or [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/) if hummingbirds are her favorite.
 
 ::pick name=Birdbuddy Home; badge=Camera feeder; asin=TBD; for=2K camera, solar roof, the most polished app
 

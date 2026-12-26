@@ -66,6 +66,8 @@ See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting she
 
 A common feeder bird in [Delaware](/states/delaware/). A winter visitor in [Texas](/states/texas/). A spring and summer visitor in [Connecticut](/states/connecticut/), [Michigan](/states/michigan/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Robins love moving water. See [the best solar bird bath fountains](/best/solar-bird-bath-fountains/).
+
 ## Questions
 
 ### Do robins eat bird seed?

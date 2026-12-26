@@ -54,6 +54,8 @@ The Cornell Lab notes that safflower is eaten by many birds but avoided by grack
 - Put **sunflower** in a squirrel-proof feeder and **safflower** on the open tray
 - When you first switch, birds may ignore safflower for a week or two. Mixing it in helps them learn it's food.
 
+Can't decide? Cardinal blends mix both. See [the best bird seed for cardinals](/best/bird-seed-for-cardinals/).
+
 ## Questions
 
 ### Do cardinals prefer safflower or sunflower?

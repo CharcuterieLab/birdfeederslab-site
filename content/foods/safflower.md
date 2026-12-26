@@ -86,6 +86,8 @@ Store it like any seed: **sealed, cool and dry**, in a metal can. Throw out anyt
 
 See also: [safflower vs sunflower](/foods/safflower-vs-sunflower/).
 
+Want it already mixed? See [the best bird seed for cardinals](/best/bird-seed-for-cardinals/).
+
 ## Questions
 
 ### Do goldfinches eat safflower?

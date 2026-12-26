@@ -5,7 +5,7 @@ card: "Best finch feeders"
 description: "Research-based finch feeder picks: an easy-clean all-metal mesh feeder, a classic nyjer tube and a budget pick, plus what owners complain about with finch feeders."
 imageAlt: "Illustration: American goldfinches clinging to a nyjer tube feeder and a mesh finch feeder"
 cluster: by-type
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
 answer: "The best finch feeder for most yards is the Birds Choice Magnet Mesh Nyjer Feeder: an all-steel mesh tube that finches can cling to anywhere, with a bottom that comes off so you can dump old seed and clean it. If you want a classic tube with perches, get the Droll Yankees Finch Flocker. The Stokes Select Finch Feeder is the budget pick."
 facts: Best overall=Birds Choice Magnet Mesh Nyjer Feeder (2 cup) | Best tube=Droll Yankees Finch Flocker (15 in) | Best budget=Stokes Select Finch Feeder | Key feature=A base that comes off for cleaning
@@ -17,7 +17,7 @@ Finches eat tiny nyjer seed, so a finch feeder needs small ports or fine mesh th
 ## Quick picks
 
 ::pick name=Birds Choice Magnet Mesh Nyjer Feeder (2 cup); badge=Best overall; asin=B009726HG8; for=All-steel mesh tube finches cling to anywhere, with a bottom that comes off for cleaning
-::pick name=Droll Yankees New Generation Finch Flocker (15 in); badge=Best tube; asin=TBD; for=Classic nyjer tube with perches from a long-running brand
+::pick name=Droll Yankees New Generation Finch Flocker (15 in); badge=Best tube; asin=B000HHHEAA; for=Classic nyjer tube with perches from a long-running brand
 ::pick name=Stokes Select Finch Feeder; badge=Best budget; asin=TBD; for=Inexpensive nyjer tube to try finch feeding
 
 ## Birds Choice Magnet Mesh Nyjer Feeder: best overall

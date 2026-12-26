@@ -28,7 +28,7 @@ Plenty of birdhouses are made to look good on a shelf, not to raise birds. A saf
 9. **A door that opens.** A hinged side or front that swings open makes checking and cleaning possible. It needs a secure latch, screw or nail so raccoons can't open it.
 10. **Galvanized screws.** Nails loosen over time and let rain in, NestWatch notes.
 
-For boxes that meet these specs, see our [best birdhouses](/best/bird-houses/).
+For boxes that meet these specs, see our [best birdhouses](/best/bird-houses/) and [best bluebird houses](/best/bluebird-houses/).
 
 ## What to buy
 

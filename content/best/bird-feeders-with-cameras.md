@@ -5,12 +5,12 @@ card: "Best bird feeders with cameras"
 description: "Research-based picks for the best smart bird feeders with cameras, from Birdbuddy and Birdfy, with what AI bird ID really costs and the catches owners report."
 imageAlt: "Illustration: a cardinal and chickadee at a smart feeder with a small camera module, in a snowy yard"
 cluster: by-type
-updated: 2026-12-23
+updated: 2026-12-26
 disclosure: yes
 answer: "For most people, the Birdbuddy Home is the easiest camera feeder to live with: the most polished app, dual solar panels and room for 6 cups of seed, though automatic AI bird ID needs a paid plan. If you want no subscription, buy the Birdfy Feeder 2 Pro: automatic bird ID is now free for life on every Birdfy feeder. Every camera feeder still needs good Wi-Fi, sun for the solar panel and a squirrel plan."
 facts: Best overall=Birdbuddy Home | No subscription=Birdfy Feeder 2 Pro | Premium=Birdfy Feeder 2 Duo | Budget=Birdbuddy Nook | Must have=Strong Wi-Fi at the feeder
 related: /feeders/squirrel-proof-bird-feeders/, /start/where-to-put-a-bird-feeder/, /best/binoculars-for-bird-watching/, /gifts/gifts-for-bird-lovers/
-sources: Gizmodo: Birdbuddy Home and Nook|https://gizmodo.com/birdbuddy-home-video-bird-feeder-2000830072; TechRadar: Bird Buddy 2 six-month review|https://www.techradar.com/cameras/ive-tested-the-bird-buddy-2-for-six-months-its-app-is-joyful-but-a-premium-price-and-small-quirks-keep-this-2k-solar-smart-feeder-from-flying-even-higher; TechRadar: Best bird feeder cameras|https://www.techradar.com/cameras/the-best-bird-feeder-camera-in-year-birdwatching-at-home; Gear Diary: Birdfy makes bird ID free for life (November 2026)|https://geardiary.com/2026/11/02/birdfy-bird-id-free-for-life/; Birdfy: Feeder 2 series|https://www.birdfy.com/collections/all/products/birdfy-feeder-2; Birdbuddy Support: Memberships|https://support.mybirdbuddy.com/hc/en-us/articles/31848755922705
+sources: The Gadgeteer: Harymor smart bird feeder review|https://the-gadgeteer.com/2026/07/08/harymor-smart-bird-feeder-camera-solar-power/; House Digest: Harymor bird feeder reviews|https://www.housedigest.com/1950656/harymor-bird-feeder-with-camera-worth-buying-reviews/; Gizmodo: Birdbuddy Home and Nook|https://gizmodo.com/birdbuddy-home-video-bird-feeder-2000830072; TechRadar: Bird Buddy 2 six-month review|https://www.techradar.com/cameras/ive-tested-the-bird-buddy-2-for-six-months-its-app-is-joyful-but-a-premium-price-and-small-quirks-keep-this-2k-solar-smart-feeder-from-flying-even-higher; TechRadar: Best bird feeder cameras|https://www.techradar.com/cameras/the-best-bird-feeder-camera-in-year-birdwatching-at-home; Gear Diary: Birdfy makes bird ID free for life (November 2026)|https://geardiary.com/2026/11/02/birdfy-bird-id-free-for-life/; Birdfy: Feeder 2 series|https://www.birdfy.com/collections/all/products/birdfy-feeder-2; Birdbuddy Support: Memberships|https://support.mybirdbuddy.com/hc/en-us/articles/31848755922705
 ---
 A camera feeder turns your phone into a window on the feeder: a notification when a cardinal lands, a photo of it, and usually a guess at the species. It's the most popular bird gift of the year. It's also the category where the fine print matters most, because automatic bird ID is free with some brands and a paid extra with others.
 
@@ -20,7 +20,7 @@ A camera feeder turns your phone into a window on the feeder: a notification whe
 ::pick name=Birdfy Feeder 2 Pro (AI Lifetime Free version); badge=Best with no subscription; asin=B0FKHB6646; for=A second portrait lens and automatic bird ID free for life
 ::pick name=Birdfy Feeder 2 Duo; badge=Best premium; asin=B0DJ6RQZGH; for=Two camera units covering three angles, for people who want everything
 ::pick name=Birdbuddy Nook (Solar); badge=Best budget; asin=B0GXZN4WT1; for=The same 2K camera in a smaller, cheaper feeder
-::pick name=Wasserstein Bird Feeder Camera Case; badge=Use your own camera; asin=TBD; for=Turns a Ring or Blink camera you already own into a feeder cam, with no AI
+::pick name=Harymor Smart Bird Feeder (2K, solar); badge=Lowest price; asin=B0D4KR1BB5; for=Live video and bird alerts for the least money; bird ID needs a paid plan
 
 ## How they compare
 
@@ -106,9 +106,13 @@ Over three or four years, a paid plan can cost more than the difference between 
 
 **Downsides:** smaller seed hopper (about 3.8 cups), 2.4 GHz Wi-Fi only, and no perch extender.
 
-## Wasserstein Camera Case: use your own camera
+## Harymor smart feeder: lowest price
 
-If you already own a Ring or Blink outdoor camera, this plastic feeder case lets you point it at the birds. TechRadar names it the best budget option. You get your camera's video and alerts, but **no bird identification**, and focusing up close can be tricky.
+If you want live video for less, this solar feeder has a **2K camera**, holds **2 liters** of seed and sends an alert when a bird lands. The Gadgeteer found it for about **$85** in July 2026, roughly half the price of the big brands.
+
+**Common owner complaints:** automatic bird ID **needs a paid plan** in the VicoHome app, and House Digest reports that owners found the ID inaccurate and the extra fee annoying. If free bird ID matters to you, pay more for a Birdfy.
+
+**Downsides:** 2.4 GHz Wi-Fi only, and a simpler app than Birdbuddy's or Birdfy's.
 
 ## How to choose a camera feeder
 
@@ -121,7 +125,7 @@ If you already own a Ring or Blink outdoor camera, this plastic feeder case lets
 
 See [how we choose](/how-we-choose/) for our method.
 
-See also: [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/).
+See also: [smart bird feeders under $100](/best/smart-bird-feeders-under-100/), [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/) and [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/).
 
 ## Questions
 

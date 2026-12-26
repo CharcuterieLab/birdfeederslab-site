@@ -53,6 +53,8 @@ These birds live in Indiana all year and visit feeders in most parts of the stat
 - [Best bird feeders](/best/bird-feeders/)
 - [Squirrel-proof feeders](/best/squirrel-proof-bird-feeders/)
 - [Best bird seed](/best/bird-seed/)
+- [Seed for cardinals](/best/bird-seed-for-cardinals/)
+- [Bluebird houses](/best/bluebird-houses/)
 - [Suet feeders](/best/suet-feeders/)
 - [Hummingbird feeders](/best/hummingbird-feeders/)
 - [Oriole feeders](/best/oriole-feeders/)
