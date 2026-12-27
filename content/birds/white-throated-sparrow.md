@@ -56,6 +56,8 @@ White-throated sparrows **breed across Canada** and the northern US forests. In 
 
 A winter visitor in [Alabama](/states/alabama/), [Arkansas](/states/arkansas/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Georgia](/states/georgia/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Kentucky](/states/kentucky/), [Louisiana](/states/louisiana/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Mississippi](/states/mississippi/), [Missouri](/states/missouri/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Carolina](/states/north-carolina/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Pennsylvania](/states/pennsylvania/), [Rhode Island](/states/rhode-island/), [South Carolina](/states/south-carolina/), [Tennessee](/states/tennessee/), [Virginia](/states/virginia/) and [West Virginia](/states/west-virginia/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/), [Nova Scotia](/provinces/nova-scotia/) and [Prince Edward Island](/provinces/prince-edward-island/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Telling fall arrivals apart? See [fall sparrows at your feeder](/seasons/fall-sparrows-at-feeders/).
+
 ## Questions
 
 ### Why do some white-throated sparrows have tan stripes?

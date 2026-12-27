@@ -75,6 +75,8 @@ See [how to attract birds to your yard](/start/how-to-attract-birds-to-your-yard
 
 Look at your yard from a bird's point of view. Yards with native plants, shrubs, trees and water draw more birds than bare lawns. A birdbath alone can bring in birds that later find the feeder.
 
+If it happened in July, August or September, it is probably normal. See [where birds go in summer](/seasons/where-do-birds-go-in-summer/).
+
 ## Questions
 
 ### How long does it take birds to find a new feeder?

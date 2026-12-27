@@ -61,6 +61,8 @@ You can't always tell from a window, and a bird can have more than one problem. 
 - Change birdbath water every day or two.
 - Use feeders with good drainage that are easy to take apart.
 
+A bald or patchy bird in late summer is usually not sick. See [molting birds](/seasons/molting-birds/).
+
 ## Questions
 
 ### Can I catch a disease from sick birds?

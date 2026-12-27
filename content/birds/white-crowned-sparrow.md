@@ -65,6 +65,8 @@ A clear, whistled song that ends in a buzzy trill. Researchers have studied it f
 
 A winter visitor in [Arizona](/states/arizona/), [California](/states/california/), [Colorado](/states/colorado/), [Idaho](/states/idaho/), [Kansas](/states/kansas/), [Nevada](/states/nevada/), [New Mexico](/states/new-mexico/), [Oklahoma](/states/oklahoma/), [Oregon](/states/oregon/), [Texas](/states/texas/), [Utah](/states/utah/) and [Washington](/states/washington/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Telling fall arrivals apart? See [fall sparrows at your feeder](/seasons/fall-sparrows-at-feeders/).
+
 ## Questions
 
 ### Do white-crowned sparrows come to feeders?

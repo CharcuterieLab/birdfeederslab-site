@@ -85,6 +85,8 @@ A simple setup for the month, from our research-based picks. See every option in
 6. Three birds named
 7. One new thing added
 
+Next, plan the rest of the year with the [bird feeding calendar](/seasons/bird-feeding-calendar/).
+
 ## Questions
 
 ### How long does it take for birds to find a new feeder?

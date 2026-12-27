@@ -68,6 +68,8 @@ A common feeder bird in [Delaware](/states/delaware/). A winter visitor in [Texa
 
 Robins love moving water. See [the best solar bird bath fountains](/best/solar-bird-bath-fountains/).
 
+Robins and a late snow? See [how to help birds in a late spring snow](/seasons/feeding-birds-in-a-late-spring-snow/).
+
 ## Questions
 
 ### Do robins eat bird seed?

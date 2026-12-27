@@ -68,6 +68,8 @@ They breed in Alaska, across northern Canada and in western mountains. In winter
 
 A winter visitor in [British Columbia](/provinces/british-columbia/), [New Jersey](/states/new-jersey/), [Oregon](/states/oregon/), [Rhode Island](/states/rhode-island/) and [Washington](/states/washington/). A spring and summer visitor in [Newfoundland and Labrador](/provinces/newfoundland-and-labrador/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+Telling fall arrivals apart? See [fall sparrows at your feeder](/seasons/fall-sparrows-at-feeders/).
+
 ## Questions
 
 ### When do fox sparrows come to feeders?

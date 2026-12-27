@@ -78,6 +78,8 @@ Mealworms are a supplement, not a diet. NABS warns they're **low in calcium**, a
 
 See also: [the best dried mealworms](/best/dried-mealworms/).
 
+See what else helps parents in [nesting season](/seasons/feeding-birds-during-nesting-season/).
+
 ## Questions
 
 ### Do mealworms attract bluebirds?

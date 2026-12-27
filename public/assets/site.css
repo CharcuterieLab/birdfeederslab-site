@@ -536,3 +536,24 @@ label.sf-hint { display: block; }
 .hub-help { margin: 22px 0 26px; }
 .hub-help h2 { font-size: 24px; margin: 0 0 12px; }
 @media (max-width: 640px) { .hub-help .help-grid { grid-template-columns: 1fr 1fr; gap: 8px; } .hub-help .help-grid a { padding: 12px; } .hub-help .help-grid strong { font-size: 15.5px; line-height: 1.3; } .hub-help .help-grid span { display: none; } }
+
+/* Seasons: month calendar on the hub, month strip on the guides */
+.hub-cal { margin: 22px 0 26px; }
+.hub-cal h2 { font-size: 24px; margin: 0 0 12px; }
+.cal { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.cal a { position: relative; background: var(--white); border: 1px solid var(--line); border-top: 6px solid var(--blue); border-radius: 14px; padding: 12px 14px; text-decoration: none; color: var(--ink); }
+.cal a[data-m="3"], .cal a[data-m="4"], .cal a[data-m="5"] { border-top-color: #5C9E5A; }
+.cal a[data-m="6"], .cal a[data-m="7"], .cal a[data-m="8"] { border-top-color: var(--orange); }
+.cal a[data-m="9"], .cal a[data-m="10"], .cal a[data-m="11"] { border-top-color: #A5532A; }
+.cal a:hover strong { text-decoration: underline; }
+.cal strong { display: block; font-family: var(--display); font-size: 19px; }
+.cal a > span { display: block; font-size: 14.5px; line-height: 1.4; color: var(--ink-2); }
+.cal .cal-tag { position: absolute; top: 12px; right: 12px; background: var(--blue); color: var(--white); font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 9px; }
+.cal .cal-tag[hidden] { display: none; }
+.cal a.is-now { border-color: var(--blue); box-shadow: 0 0 0 2px var(--blue); }
+.month-strip { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.month-strip a { min-width: 46px; text-align: center; padding: 7px 6px; border-radius: 10px; background: var(--tint); color: var(--ink); font-weight: 700; font-size: 14.5px; text-decoration: none; }
+.month-strip a:hover { text-decoration: underline; }
+.month-strip a[aria-current] { background: var(--blue); color: var(--white); }
+@media (max-width: 640px) { .cal { grid-template-columns: 1fr 1fr; gap: 8px; } .cal a { padding: 10px 12px; } .cal strong { font-size: 17px; } .cal a > span { font-size: 13.5px; } .cal .cal-tag { position: static; display: inline-block; margin-bottom: 4px; } .month-strip { display: grid; grid-template-columns: repeat(6, 1fr); } .month-strip a { min-width: 0; padding: 9px 0; } }
+@media print { .month-strip { display: none; } }

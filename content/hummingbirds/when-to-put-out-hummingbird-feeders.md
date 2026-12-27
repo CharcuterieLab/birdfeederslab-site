@@ -72,6 +72,8 @@ Putting a feeder out too early doesn't hurt anything except a little sugar. The 
 4. **Plant early bloomers.** Red columbine and trumpet honeysuckle flower early. See [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 5. **Bear country:** in places where bears wake up in spring, check your state's rules first; some ask you to bring nectar feeders in at night or wait. See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
+See who else is on the way in [spring migration](/seasons/spring-bird-migration/).
+
 ## Questions
 
 ### What month should I put out my hummingbird feeder?

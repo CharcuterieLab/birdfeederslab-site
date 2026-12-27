@@ -56,6 +56,8 @@ What doesn't work well: a single hawk silhouette or a few scattered stickers. Bi
 
 Full steps, warning signs and who to call: [what to do with an injured bird](/problems/injured-bird-what-to-do/).
 
+Strikes peak in spring and fall. See [how to help migrating birds](/seasons/helping-migrating-birds-in-your-yard/).
+
 ## Questions
 
 ### Why does a bird keep attacking my window?

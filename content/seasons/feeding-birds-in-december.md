@@ -6,6 +6,7 @@ description: "A December bird feeding guide: the foods that matter most as cold 
 imageAlt: "Illustration: cardinals and chickadees at feeders on a snowy December day"
 cluster: months
 updated: 2026-12-01
+glance: "Suet and sunflower, open water, Christmas Bird Count"
 answer: "In December, switch to high-energy winter foods: black oil sunflower, suet, peanuts, plus white millet on the ground for newly arrived juncos and sparrows. Add open water with a heated birdbath, keep feeders full before cold snaps, and clean them every week or two. It's also Christmas Bird Count season, which runs from mid-December into early January."
 facts: Main foods=Sunflower, suet, peanuts | Ground birds=Millet for juncos | Add=Heated birdbath | Event=Christmas Bird Count | Clean feeders=Every 1 to 2 weeks
 related: /seasons/winter-bird-feeding/, /seasons/feeding-birds-in-january/, /seasons/heated-birdbaths/, /birds/dark-eyed-junco/

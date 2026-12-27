@@ -72,6 +72,8 @@ A fluffed-up, sleepy bird at the feeder with crusty eyes or growths is probably 
 - Pick up a **hawk, owl, heron, gull or other large bird**. They can injure you. Stand back and call
 - Leave it on the ground. Ants, cats and crows arrive fast
 
+Is it a young bird on the ground? See [baby birds at your feeder](/seasons/baby-birds-at-feeders/) for when to leave it and when to help.
+
 ## Questions
 
 ### How long does it take a stunned bird to recover?

@@ -69,6 +69,8 @@ They breed across the eastern US and southern Canada west to the Great Plains, i
 
 A spring and summer visitor in [Alberta](/provinces/alberta/), [Connecticut](/states/connecticut/), [Delaware](/states/delaware/), [Illinois](/states/illinois/), [Indiana](/states/indiana/), [Iowa](/states/iowa/), [Kansas](/states/kansas/), [Kentucky](/states/kentucky/), [Maine](/states/maine/), [Manitoba](/provinces/manitoba/), [Maryland](/states/maryland/), [Massachusetts](/states/massachusetts/), [Michigan](/states/michigan/), [Minnesota](/states/minnesota/), [Missouri](/states/missouri/), [Nebraska](/states/nebraska/), [New Brunswick](/provinces/new-brunswick/), [New Hampshire](/states/new-hampshire/), [New Jersey](/states/new-jersey/), [New York](/states/new-york/), [North Dakota](/states/north-dakota/), [Ohio](/states/ohio/), [Oklahoma](/states/oklahoma/), [Ontario](/provinces/ontario/), [Pennsylvania](/states/pennsylvania/), [Quebec](/provinces/quebec/), [Rhode Island](/states/rhode-island/), [Saskatchewan](/provinces/saskatchewan/), [South Dakota](/states/south-dakota/), [Tennessee](/states/tennessee/), [Vermont](/states/vermont/) and [Wisconsin](/states/wisconsin/). See [backyard birds by state and province](/states/) for what else visits feeders where you live.
 
+See when other birds return in [spring migration](/seasons/spring-bird-migration/).
+
 ## Questions
 
 ### When should I put out oriole feeders?

@@ -46,6 +46,8 @@ In Canada, the Migratory Birds Regulations, 2022 protect most migratory bird nes
 - **Paper wasps** sometimes build under the roof. Remove small nests early on a cool morning, before birds move in.
 - **Ants** can be discouraged by keeping the pole and box clean; avoid sprays inside the box.
 
+Doing the whole yard? See [fall yard cleanup for birds](/seasons/fall-yard-cleanup-for-birds/).
+
 ## Questions
 
 ### Do birds clean out their own birdhouses?

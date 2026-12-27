@@ -62,6 +62,8 @@ Open water is scarce when everything freezes, and birds will flock to it.
 
 Don't use concrete or ceramic baths in freezing weather unless they're rated for it; ice can crack them.
 
+In very hot weather, see [how to help birds in a heat wave](/seasons/helping-birds-in-a-heat-wave/).
+
 ## Questions
 
 ### Do birds use birdbaths in winter?

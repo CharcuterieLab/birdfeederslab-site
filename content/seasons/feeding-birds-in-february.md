@@ -6,6 +6,7 @@ description: "A February bird feeding guide: why late winter is the hungriest ti
 imageAlt: "Illustration: a singing cardinal above a snowy feeder with chickadees and a nest box in the background"
 cluster: months
 updated: 2026-12-20
+glance: "Hungriest month, Great Backyard Bird Count, nest boxes"
 answer: "February is often the hardest month for birds: most wild seeds and berries are gone, and cold snaps continue. Keep suet, black oil sunflower and peanuts stocked, refill before storms and keep a heated birdbath open. February also brings the Great Backyard Bird Count (February 12 to 15, 2027), the first songs of spring, and the best time to clean and put up nest boxes."
 facts: Main foods=Suet, black oil sunflower, peanuts | Why it matters=Natural food is at its lowest | Event=Great Backyard Bird Count, Feb 12 to 15, 2027 | Signs of spring=Cardinals and titmice singing | To do=Clean and put up nest boxes
 related: /seasons/feeding-birds-in-january/, /seasons/great-backyard-bird-count/, /nest-boxes/when-to-put-up-birdhouses/, /seasons/winter-bird-feeding/
@@ -53,6 +54,8 @@ The **Great Backyard Bird Count** runs **February 12 to 15, 2027**. Count birds 
 - **Put up new boxes** now, before birds start choosing sites ([when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/))
 - **Add predator guards** to poles
 - On the Gulf Coast, have **hummingbird feeders** ready by late February; the first [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive there in early spring ([when to put out hummingbird feeders](/hummingbirds/when-to-put-out-hummingbird-feeders/))
+
+Next up: [feeding birds in March](/seasons/feeding-birds-in-march/).
 
 ## Questions
 

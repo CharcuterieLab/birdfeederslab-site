@@ -63,6 +63,8 @@ Cornell cautions that homemade cakes with corn and peanuts can grow harmful bact
 
 Look for cakes labeled no-melt or dough, with **rendered beef suet** high on the ingredient list. Plug and nugget forms are easy to serve in small amounts.
 
+For the rest of the warm-weather menu, see [feeding birds in summer](/seasons/feeding-birds-in-summer/).
+
 ## Questions
 
 ### Does no-melt suet really not melt?

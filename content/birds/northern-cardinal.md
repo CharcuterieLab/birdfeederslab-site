@@ -74,6 +74,8 @@ A common feeder bird in [Alabama](/states/alabama/), [Arizona](/states/arizona/)
 
 For the seed itself, see [the best bird seed for cardinals](/best/bird-seed-for-cardinals/).
 
+Is your cardinal bald? It is probably [molting](/seasons/molting-birds/).
+
 ## Questions
 
 ### Do cardinals mate for life?

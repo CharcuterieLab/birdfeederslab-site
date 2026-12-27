@@ -67,6 +67,8 @@ Most of the year they find their own. In deep snow, a small dish of grit helps:
 
 **Never use road sand or salt mix.** Salt is dangerous to birds.
 
+See what else helps parents in [nesting season](/seasons/feeding-birds-during-nesting-season/).
+
 ## Questions
 
 ### Can I just put raw eggshells out?

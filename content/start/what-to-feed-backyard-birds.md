@@ -70,6 +70,8 @@ That setup feeds most of the birds in the chart above.
 
 Full list: [what not to feed birds](/start/what-not-to-feed-birds/).
 
+Not sure what to offer this month? See the [bird feeding calendar](/seasons/bird-feeding-calendar/).
+
 ## Questions
 
 ### What is the best food to attract the most birds?

@@ -70,6 +70,8 @@ A common feeder bird in [Alabama](/states/alabama/), [Arkansas](/states/arkansas
 
 Ready to put up a box? See [the best bluebird houses](/best/bluebird-houses/).
 
+For what to offer while they raise chicks, see [feeding birds in nesting season](/seasons/feeding-birds-during-nesting-season/).
+
 ## Questions
 
 ### Do bluebirds eat bird seed?

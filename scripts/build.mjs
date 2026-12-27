@@ -452,7 +452,7 @@ function renderArticle(p) {
     },
   ];
   if (p.faqs.length) schema.push(faqSchema(p.faqs));
-  const pn = p.hub.path ? pathNav(p) : { top: '', bottom: '' };
+  const pn = p.hub.path ? pathNav(p) : monthOf(p) ? monthNav(p) : { top: '', bottom: '' };
   const body = `
 <div class="wrap article-head">
   ${crumbHtml(items)}
@@ -480,6 +480,23 @@ function renderArticle(p) {
   if (p.image || diagramImg) schema[1].image = abs(p.image || diagramImg);
   return layout({ title: fm.title, description: fm.description, url: p.url, body, schema, current: p.hub.slug, ogType: 'article', image: p.image || diagramImg });
 }
+
+// ---------- month guides (Seasons) ----------
+// /seasons/feeding-birds-in-<month>/ pages get a 12-month strip; the hub (hubs.json "calendar": true) shows them as a calendar.
+// `glance` in the frontmatter is the one-line summary on the calendar.
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const monthOf = (p) => { const m = p.hub.slug === 'seasons' && p.slug.match(/^feeding-birds-in-([a-z]+)$/); return m ? MONTHS.findIndex((x) => x.toLowerCase() === m[1]) + 1 : 0; };
+const monthPages = () => MONTHS.map((name) => ({ name, page: byUrl.get(`/seasons/feeding-birds-in-${name.toLowerCase()}/`) })).filter((x) => x.page);
+const MONTH_SCRIPT = `<script>(function(){var m=new Date().getMonth()+1,a=document.querySelector('.cal [data-m="'+m+'"]');if(a){a.classList.add('is-now');a.querySelector('.cal-tag').hidden=false;}})();</script>`;
+function monthNav(p) {
+  const ms = monthPages(), i = ms.findIndex((x) => x.page === p), n = ms.length;
+  if (i < 0) return { top: '', bottom: '' };
+  const prev = ms[(i + n - 1) % n], next = ms[(i + 1) % n];
+  const top = `<nav class="month-strip" aria-label="Month guides">${ms.map((x) => `<a href="${x.page.url}"${x.page === p ? ' aria-current="page"' : ''} aria-label="${x.name}">${x.name.slice(0, 3)}</a>`).join('')}</nav>`;
+  const bottom = `<nav class="path-next" aria-label="Previous and next month"><div class="path-links"><a class="path-prev" href="${prev.page.url}"><span>Last month</span>${prev.name}</a><a class="path-fwd" href="${next.page.url}"><span>Next month</span>${next.name}</a></div></nav>`;
+  return { top, bottom };
+}
+const calendarHtml = () => `<div class="hub-cal"><h2>What to do each month</h2><div class="cal">${monthPages().map((x) => `<a href="${x.page.url}" data-m="${monthOf(x.page)}"><span class="cal-tag" hidden>This month</span><strong>${x.name}</strong><span>${esc(x.page.fm.glance || '')}</span></a>`).join('')}</div></div>${MONTH_SCRIPT}`;
 
 // ---------- Start Here path ----------
 // hubs.json: "path" (numbered steps with their guides), "quick", "help", "words", "extras".
@@ -531,6 +548,7 @@ function renderHub(hub) {
   <h1>${esc(hub.h1)}</h1>
   <p class="lead">${esc(hub.intro)}</p>
   ${hubImg ? `<figure class="hub-img"><img src="${hubImg}"${imgAttrs(hubImg)} alt="${esc('Illustration: ' + hub.name)}"></figure>` : ''}
+  ${hub.calendar ? calendarHtml() : ''}
   ${!hub.path && hub.help ? `<div class="start-help hub-help"><h2>${esc(hub.helpTitle || 'Find your situation')}</h2><div class="help-grid">${hub.help.map(([t, u, d]) => `<a href="${u}"><strong>${esc(t)}</strong><span>${esc(d)}</span></a>`).join('')}</div></div>` : ''}
   ${hub.path ? '</section>' + pathHub(hub) : `<div class="finder">
     <label class="search"><span class="sr">Search ${esc(hub.name)}</span><input type="search" placeholder="Search ${hp.length} ${esc(hub.name.toLowerCase())} guides" data-finder-input></label>
@@ -538,7 +556,7 @@ function renderHub(hub) {
   </div>
 </section>
 <section class="wrap hub-body" data-finder>
-  ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${[...hp.filter((p) => p.fm.cluster === c.id), ...inc(c)].map(card).join('')}</div></div>`).join('')}
+  ${clusters.map((c) => `<div class="cluster" data-cluster-group="${c.id}"><h2>${esc(c.name)}</h2><div class="cards">${[...hp.filter((p) => p.fm.cluster === c.id).sort((a, b) => monthOf(a) - monthOf(b)), ...inc(c)].map(card).join('')}</div></div>`).join('')}
   ${loose.length ? `<div class="cluster" data-cluster-group=""><h2>More guides</h2><div class="cards">${loose.map(card).join('')}</div></div>` : ''}
   <p class="empty" hidden data-finder-empty>No guides match that search yet.</p>
 </section>`}

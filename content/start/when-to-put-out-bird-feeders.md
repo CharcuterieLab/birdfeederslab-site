@@ -41,6 +41,8 @@ Natural food is plentiful in summer, so feeders matter less. Many people keep fe
 - Switch to [no-melt suet](/foods/no-melt-suet/)
 - Keep a birdbath full
 
+See [feeding birds in summer](/seasons/feeding-birds-in-summer/) for what holds up in heat.
+
 ## Should you feed birds all year?
 
 Year-round feeding is fine for birds, as long as feeders stay clean. Studies of chickadees have found that birds don't become dependent on feeders and still get most of their food from natural sources. See [is feeding birds good or bad?](/start/is-feeding-birds-good-or-bad/)
@@ -51,6 +53,8 @@ Year-round feeding is fine for birds, as long as feeders stay clean. Studies of 
 - **Sick birds:** take all feeders down for at least two weeks and clean them. See [sick birds at your feeder](/problems/sick-birds-at-feeder/).
 - **Persistent hawk or rats:** a short break of one to two weeks helps.
 - **If you keep poultry:** see [bird flu and bird feeders](/problems/bird-flu-and-bird-feeders/).
+
+For a month-by-month plan, see the [bird feeding calendar](/seasons/bird-feeding-calendar/).
 
 ## Questions
 

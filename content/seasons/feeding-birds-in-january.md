@@ -6,6 +6,7 @@ description: "A January bird feeding guide: high-energy foods for the coldest we
 imageAlt: "Illustration: birds sheltering in a brush pile made from an old Christmas tree"
 cluster: months
 updated: 2026-12-01
+glance: "High-fat food, storm prep, a tree for shelter"
 answer: "January is usually the coldest month, so keep suet, black oil sunflower and peanuts stocked, refill before storms and late in the day, and keep a heated birdbath running. Turn your old Christmas tree into a brush pile near the feeders for shelter. It's also the time to clean nest boxes and plan for the Great Backyard Bird Count in February."
 facts: Main foods=Suet, sunflower, peanuts | Shelter=Christmas tree brush pile | Water=Heated birdbath | Plan=Nest boxes before spring | Next event=Great Backyard Bird Count, February
 related: /seasons/winter-bird-feeding/, /seasons/feeding-birds-in-december/, /seasons/feeding-birds-before-a-snowstorm/, /seasons/roosting-boxes/

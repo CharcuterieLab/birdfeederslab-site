@@ -53,6 +53,8 @@ Fall nectar still spoils. Keep changing it on the [temperature schedule](/hummin
 4. Store it indoors, out of freezing temperatures, especially glass bottles.
 5. Note the date you took it down and the last bird you saw.
 
+The same is true of seed feeders. See [does feeding birds stop them from migrating?](/seasons/does-feeding-birds-stop-migration/).
+
 ## Questions
 
 ### When should I take down my hummingbird feeder?

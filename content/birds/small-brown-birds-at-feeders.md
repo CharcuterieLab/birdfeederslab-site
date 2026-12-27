@@ -54,6 +54,8 @@ Bird looks oddly pale or patchy? See [leucism vs. albinism](/birds/white-birds-a
 
 [Juncos](/birds/dark-eyed-junco/) are slate gray (or brown in some western forms) with a pink bill and white outer tail feathers. Young juncos in late summer can be brown and streaky.
 
+New arrivals in October? See [fall sparrows at your feeder](/seasons/fall-sparrows-at-feeders/).
+
 ## Questions
 
 ### What's the most common small brown bird at feeders?

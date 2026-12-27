@@ -68,6 +68,8 @@ A dirty feeder tops our list of [common bird feeding mistakes](/start/bird-feedi
 - There's visible mold, or droppings on the perches
 - Nectar is cloudy or has black specks
 
+Once a year, do the whole yard. See the [spring cleaning checklist](/seasons/spring-cleaning-for-bird-feeders/).
+
 ## Questions
 
 ### Can I use vinegar instead of bleach?

@@ -54,6 +54,8 @@ Some northern birds come south only in years when food runs short up north: [pin
 - **Take nectar and jelly feeders down** once orioles and hummingbirds leave (in most of the US), and put them back up in spring
 - See [winter bird feeding](/seasons/winter-bird-feeding/) for what to offer
 
+See who leaves and who arrives in [fall migration](/seasons/fall-bird-migration/).
+
 ## Questions
 
 ### Do birds come back to the same yard every year?

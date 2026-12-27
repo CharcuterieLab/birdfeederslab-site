@@ -630,28 +630,41 @@
     "group": "learn",
     "title": "Seasonal Bird Feeding: What to Feed Birds Month by Month",
     "h1": "Bird feeding through the seasons",
-    "intro": "What to put out, what to take down and which birds to expect, month by month, plus the migration timing that matters at the feeder.",
-    "description": "Month-by-month bird feeding: what to put out each season, which birds to expect and when migrants arrive.",
+    "intro": "Pick a month to see what to put out, who to expect and what to clean, wherever you live. Then go deeper into spring and fall migration, baby birds, summer heat and winter feeding.",
+    "description": "Bird feeding month by month: what to put out in all 12 months, when migrants arrive and leave, baby birds, molting, heat waves and winter care.",
     "clusters": [
-      {
-        "id": "winter",
-        "name": "Winter"
-      },
-      {
-        "id": "spring",
-        "name": "Spring"
-      },
-      {
-        "id": "summer",
-        "name": "Summer"
-      },
-      {
-        "id": "fall",
-        "name": "Fall"
-      },
       {
         "id": "months",
         "name": "Month by month"
+      },
+      {
+        "id": "spring",
+        "name": "Spring",
+        "include": [
+          "/hummingbirds/when-to-put-out-hummingbird-feeders/",
+          "/nest-boxes/when-to-put-up-birdhouses/"
+        ]
+      },
+      {
+        "id": "summer",
+        "name": "Summer",
+        "include": [
+          "/hummingbirds/how-often-to-change-hummingbird-nectar/"
+        ]
+      },
+      {
+        "id": "fall",
+        "name": "Fall",
+        "include": [
+          "/hummingbirds/when-to-take-down-hummingbird-feeders/"
+        ]
+      },
+      {
+        "id": "winter",
+        "name": "Winter",
+        "include": [
+          "/hummingbirds/hummingbirds-in-winter/"
+        ]
       },
       {
         "id": "events",
@@ -660,9 +673,65 @@
     ],
     "faqs": [
       {
+        "q": "Can you feed birds all year?",
+        "a": "Yes. Year-round feeding is fine if feeders stay clean and food stays fresh. The exceptions are bear country, where feeders should be down from spring to late fall, and any time you see sick birds."
+      },
+      {
+        "q": "What month should I start feeding birds?",
+        "a": "October is the easiest month to start, because birds are forming winter flocks and looking for steady food. Any month works."
+      },
+      {
+        "q": "What month is best for seeing new birds?",
+        "a": "May. In much of the country the first two weeks bring orioles, grosbeaks, buntings, hummingbirds and warblers all at once."
+      },
+      {
         "q": "Should you feed birds in winter?",
         "a": "Winter is when feeders help birds most. Natural food is scarce and cold nights burn energy, so high-fat foods like suet and black oil sunflower, plus open water, are worth keeping up all season."
       }
+    ],
+    "calendar": true,
+    "helpTitle": "Wondering about something you saw?",
+    "help": [
+      [
+        "Where did all my birds go?",
+        "/seasons/where-do-birds-go-in-summer/",
+        "Quiet feeders in summer are normal"
+      ],
+      [
+        "That cardinal is bald",
+        "/seasons/molting-birds/",
+        "Molting, not sick"
+      ],
+      [
+        "There is a baby bird on the ground",
+        "/seasons/baby-birds-at-feeders/",
+        "Leave it or help it?"
+      ],
+      [
+        "New brown birds under the feeder",
+        "/seasons/fall-sparrows-at-feeders/",
+        "Name your fall sparrows"
+      ],
+      [
+        "Will feeding stop them migrating?",
+        "/seasons/does-feeding-birds-stop-migration/",
+        "No, and here is why"
+      ],
+      [
+        "It snowed and the robins are back",
+        "/seasons/feeding-birds-in-a-late-spring-snow/",
+        "What to put out today"
+      ],
+      [
+        "It is dangerously hot",
+        "/seasons/helping-birds-in-a-heat-wave/",
+        "Water, shade and feeder tips"
+      ],
+      [
+        "When do orioles and hummingbirds come?",
+        "/seasons/spring-bird-migration/",
+        "Dates by bird and region"
+      ]
     ]
   },
   {

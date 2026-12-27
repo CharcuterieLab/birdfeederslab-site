@@ -73,6 +73,8 @@ On the Pacific Coast, in the desert Southwest and along the Gulf Coast, hummingb
 
 See also: [how birds survive cold nights](/seasons/how-birds-survive-cold-nights/), [do birds need water in winter?](/seasons/do-birds-need-water-in-winter/) and [should you stop feeding birds in winter?](/seasons/should-you-stop-feeding-birds-in-winter/).
 
+Still setting up? Use the fall checklist in [get ready for winter bird feeding](/seasons/get-ready-for-winter-bird-feeding/).
+
 ## Questions
 
 ### Is it bad to stop feeding birds in winter?
