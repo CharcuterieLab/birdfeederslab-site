@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Alberta by season, from Calgary to
 imageAlt: "Illustrated chart of backyard birds in Alberta: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Rufous hummingbird, Common redpoll"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Alberta's most common feeder birds include the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, black-billed magpie, blue jay, house finch, pine siskin, dark-eyed junco and house sparrow, plus common redpolls, pine grosbeaks and Bohemian waxwings in winter. Alberta BearSmart asks residents in bear country to remove bird feeders from about the beginning of April to the end of November."
 facts: Provincial bird=Great horned owl (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Mostly ruby-throated and rufous, summer | Watch out for=Black bears; grizzlies along the Rockies and Foothills
 hero: hide
 related: /provinces/british-columbia/, /provinces/saskatchewan/, /states/montana/, /problems/bears-and-bird-feeders/
-sources: Government of Alberta: Bears and residents|https://www.alberta.ca/bears-and-residents; Alberta BearSmart: At-home checklist (PDF)|https://open.alberta.ca/dataset/cebf09f5-f030-456e-b166-9daeaec26c6e/resource/8c885b5c-5165-439e-83c9-62db92b2500e/download/2011-bearsmart-athomechecklist.pdf; Alberta BearSmart: Fruit trees and bears (PDF)|https://open.alberta.ca/dataset/0e215ec4-9add-496d-860e-7275127ccfed/resource/bef0e5a0-dd52-4df6-9df3-66b625437ded/download/bearsmart-fruittreesbears-nov2017.pdf; Government of Alberta: Human-wildlife conflict|https://www.alberta.ca/human-wildlife-conflict; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of Alberta: Bears and residents|https://www.alberta.ca/bears-and-residents; Alberta BearSmart: At-home checklist (PDF)|https://open.alberta.ca/dataset/cebf09f5-f030-456e-b166-9daeaec26c6e/resource/8c885b5c-5165-439e-83c9-62db92b2500e/download/2011-bearsmart-athomechecklist.pdf; Alberta BearSmart: Fruit trees and bears (PDF)|https://open.alberta.ca/dataset/0e215ec4-9add-496d-860e-7275127ccfed/resource/bef0e5a0-dd52-4df6-9df3-66b625437ded/download/bearsmart-fruittreesbears-nov2017.pdf; Government of Alberta: Human-wildlife conflict|https://www.alberta.ca/human-wildlife-conflict; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Alberta feeders work hardest in the deep cold, when chickadees, nuthatches and woodpeckers are joined by redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and huge flocks of [Bohemian waxwings](/birds/bohemian-waxwing/) in Calgary and Edmonton. Black bears live across most of the province and grizzlies roam the Rockies and Foothills, so Alberta's BearSmart program treats feeding birds as a winter-only activity in bear country.
 
@@ -135,24 +135,24 @@ How many of the 23 birds on this page eat each food:
 ::map /images/states/maps/alberta.svg ¦ Map of Alberta with numbered areas: 1 Calgary and southern Alberta, 2 Edmonton and central Alberta, 3 Northern Alberta
 
 ::box tiles numbered
-- **Calgary and southern Alberta:** magpies, [mountain chickadees](/birds/mountain-chickadee/) in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
+- **Calgary and southern Alberta:** magpies, mountain chickadees in winter, and few bears in the city; grizzlies and black bears west toward the Rockies and in Crowsnest Pass and Canmore.
 - **Edmonton and central Alberta:** [blue jays](/birds/blue-jay/), redpolls and big Bohemian waxwing flocks; black bears on the city's edges.
-- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, [Canada jays](/birds/canada-jay/) and grosbeaks; black bears are a common sight in Wood Buffalo.
+- **Northern Alberta (Fort McMurray, Grande Prairie):** boreal birds, Canada jays and grosbeaks; black bears are a common sight in Wood Buffalo.
 ::endbox
+
+## Feeder birds by city in Alberta
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Calgary ¦ Chinook country. Mountain chickadees come to town in winter, and magpies come all year. ¦ Rufous passing through, mid-July to mid-August ¦ [mountain chickadees](/birds/mountain-chickadee/), [house finches](/birds/house-finch/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ 
+::city Edmonton ¦ River valley ravines bring in sapsuckers, grosbeaks and hummingbirds in summer. Waxwings own the winter. ¦ Ruby-throated mid-May to early September ¦ [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+::city Red Deer ¦ Aspen parkland between two cities, good for white-breasted nuthatches and hummingbirds. ¦ Ruby-throated late May to early September ¦ [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/), [white-breasted nuthatches](/birds/white-breasted-nuthatch/) ¦ 
+::city Lethbridge ¦ Dry, windy coulees with thrashers, towhees and black-headed grosbeaks. Shelter is everything. ¦ few or none ¦ [brown thrashers](/birds/brown-thrasher/), [spotted towhees](/birds/spotted-towhee/), [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::city Canmore and Banff ¦ Steller's jays, Canada jays and grizzlies. Feeders are a bad idea here outside deep winter. ¦ Rufous late May to mid-August ¦ [varied thrushes](/birds/varied-thrush/), [Steller's jays](/birds/stellers-jay/), [Canada jays](/birds/canada-jay/) ¦ [Baltimore orioles](/birds/baltimore-oriole/), [house finches](/birds/house-finch/)
 
 ## Native plants for Alberta birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Alberta.
-
-::box tiles
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
-- **[White spruce](https://plants.usda.gov/plant-profile/PIGL)** (*Picea glauca*): winter shelter, and cones for siskins, crossbills and nuthatches.
-- **[Silver buffaloberry](https://plants.usda.gov/plant-profile/SHAR)** (*Shepherdia argentea*): red berries and thorny shelter for robins, waxwings and sharp-tailed grouse.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), red-osier dogwood, white spruce and silver buffaloberry. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Alberta
 
@@ -160,7 +160,7 @@ Canada's nesting calendar runs from mid-April to late August in southern Alberta
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Alberta
 
@@ -176,10 +176,18 @@ Black bears are found across most of the province, except some farmland in the s
 
 ## A year at Alberta feeders
 
-::season Dec–Mar ¦ Peak season: chickadees, nuthatches, redpolls, grosbeaks, waxwings ¦ Feed; suet and heated water
-::season April ¦ Bears leave dens ¦ Remove feeders in bear country
-::season May–Oct ¦ Hummingbirds, orioles, grosbeaks ¦ Flowers and nest boxes
-::season End of November ¦ Bears den ¦ Put feeders back up
+::month January ¦ Bohemian waxwings swarm mountain-ash in Edmonton and Calgary. Keep suet out for the woodpeckers. ¦  ¦ 
+::month February ¦ Redpolls peak in flight years. Hulled sunflower is easy eating at −30. ¦  ¦ 
+::month March ¦ Great horned owls, your provincial bird, are on nests already. Chinooks may thaw the birdbath. ¦  ¦ 
+::month April ¦ Bears leave dens. Remove feeders in bear country and rake up seed. ¦  ¦ 
+::month May ¦ Orioles, wrens and grosbeaks arrive in the second half. Put up a nest box. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/) ¦ 
+::month June ¦ Prairie sloughs are full of life. Leave tall grass for nesting birds. ¦  ¦ 
+::month July ¦ Hummingbirds visit gardens. Grow bee balm and delphinium for them. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month August ¦ Rufous hummingbirds leave the mountains. BearSmart asks people to pick fruit before it ripens. ¦  ¦ [rufous hummingbirds](/birds/rufous-hummingbird/)
+::month September ¦ Most summer birds go. Clean and repair feeders now. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/)
+::month October ¦ Juncos pass through. Snow can stick, but bears are still out. ¦  ¦ 
+::month November ¦ Bears stay active until about the end of the month. City feeders can start. ¦  ¦ 
+::month December ¦ Peak season. Grosbeaks, redpolls and chickadees share the sunflower. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Which hummingbirds come to Calgary, Edmonton and Canmore?
+
+Edmonton and Red Deer get ruby-throated hummingbirds from mid to late May into early September. Canmore and Banff get rufous hummingbirds. Calgary sees fewer, mainly rufous in July and August.
+
+### What is the chickadee with a white eyebrow in Calgary?
+
+A mountain chickadee. They live in the Rockies and often move into Calgary in winter, where they join [black-capped chickadees](/birds/black-capped-chickadee/) at suet and sunflower.
 
 ### When should I take down bird feeders in Alberta?
 

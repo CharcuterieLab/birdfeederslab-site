@@ -141,7 +141,7 @@ Good starters for much of the region. Your state's page lists five checked again
 
 ## When birds nest in the Northeast
 
-Most yard birds in the Northeast nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
+Most yard birds in the Northeast nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 

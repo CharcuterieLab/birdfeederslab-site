@@ -5,12 +5,12 @@ card: "Tennessee"
 description: "Common backyard feeder birds in Tennessee by season, from Memphis to the Smokies, what to feed them, and TWRA BearWise advice for East Tennessee."
 imageAlt: "Illustrated chart of backyard birds in Tennessee: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Indigo bunting, Dark-eyed junco"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Tennessee's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. In East Tennessee bear country, TWRA asks people to remove bird feeders where bears are active."
 facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in East Tennessee
 hero: hide
 related: /states/north-carolina/, /states/georgia/, /states/missouri/, /problems/bears-and-bird-feeders/
-sources: TWRA: Black Bears in Tennessee|https://www.tn.gov/twra/wildlife/mammals/large/black-bears.html; TWRA: Stressing BearWise practices (Oct 2023)|https://tn.gov/twra/news/2023/10/5/twra-stressing--bearwise--practices-after-removal-of-pet-feeder-from-cub-s-head.html; WJHL: Bears emerging from hibernation in Northeast Tennessee|https://www.yahoo.com/news/bears-emerging-hibernation-northeast-tennessee-165416818.html; WBIR: TWRA asks North Knoxville to remove bird feeders|https://wbir.com/article/news/local/twra-asks-n-knoxville-to-remove-bird-feeders-and-other-bear-attractants-temporarily/51-72d56fea-4042-4a2d-9132-ea36fc21caa1; Cornell Lab: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: TWRA: Black Bears in Tennessee|https://www.tn.gov/twra/wildlife/mammals/large/black-bears.html; TWRA: Stressing BearWise practices (Oct 2023)|https://tn.gov/twra/news/2023/10/5/twra-stressing--bearwise--practices-after-removal-of-pet-feeder-from-cub-s-head.html; WJHL: Bears emerging from hibernation in Northeast Tennessee|https://www.yahoo.com/news/bears-emerging-hibernation-northeast-tennessee-165416818.html; WBIR: TWRA asks North Knoxville to remove bird feeders|https://wbir.com/article/news/local/twra-asks-n-knoxville-to-remove-bird-feeders-and-other-bear-attractants-temporarily/51-72d56fea-4042-4a2d-9132-ea36fc21caa1; Cornell Lab: Northern Mockingbird|https://www.allaboutbirds.org/guide/Northern_Mockingbird/; Tennessee Wildlife Resources Agency: Brown-headed Nuthatch|https://www.tn.gov/content/tn/twra/wildlife/birds/forest-birds/brown-headed-nuthatch.html; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Tennessee stretches from the Mississippi River to the Great Smoky Mountains, but its feeder birds are remarkably similar across the state: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) everywhere. Winter adds juncos and sparrows. The main difference is bears, which are common in East Tennessee and rare elsewhere.
 
@@ -141,27 +141,27 @@ How many of the 23 birds on this page eat each food:
 - **West Tennessee (Memphis and the Delta):** cardinals, Carolina wrens and big winter flocks of sparrows and blackbirds in farm country.
 ::endbox
 
+## Feeder birds by city in Tennessee
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Memphis ¦ Mississippi River flatland with huge blackbird flocks in winter. Caged feeders and safflower keep small birds fed. ¦ Ruby-throated early April to mid-October ¦  ¦ 
+::city Nashville ¦ Rolling hills and big yards bring bluebirds and Carolina wrens. Bears are uncommon but not unheard of on the Plateau. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Chattanooga ¦ Pine ridges here hold brown-headed nuthatches, first recorded in Tennessee in this county in 1968. ¦ Ruby-throated early April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Knoxville ¦ The wildlife agency has asked even some North Knoxville neighborhoods to pull feeders for bears. Check before you hang one. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Gatlinburg and the Smokies ¦ Bears are everywhere here. Enjoy juncos all year in the high spots, and feed only in the dead of winter. ¦ Ruby-throated early April to mid-October ¦  ¦ 
+
 ## Native plants for Tennessee birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Tennessee.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, trumpet honeysuckle, purple coneflower and cardinal flower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Tennessee
 
-Most yard birds in Tennessee nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Tennessee nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Tennessee
 
@@ -181,10 +181,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Tennessee feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches ¦ Keep feeders full; suet and water
-::season Mar–May ¦ Hummingbirds and buntings return; bears active in the east ¦ Take seed feeders down in bear country; put up nectar elsewhere
-::season Jun–Aug ¦ Nesting season ¦ Water, plants, nest boxes
-::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding once bears den
+::month January ¦ Juncos and white-throats hold the ground while cardinals wait their turn. Spread food over two or three spots. ¦  ¦ 
+::month February ¦ Bluebirds look for homes. Mount boxes in open yards and add a predator guard. ¦  ¦ 
+::month March ¦ Bears wake in the east. Take seed feeders down there before the first warm week. ¦  ¦ 
+::month April ¦ Hummingbirds reach Memphis and Chattanooga in the first week or so. Hang nectar and watch the redbuds. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/)
+::month May ¦ Grosbeaks stop for sunflower for a week or two. Orioles pass over, so keep oranges ready. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Mockingbirds, your state bird, sing all night under street lights. It's normal and it will stop. ¦  ¦ 
+::month July ¦ Offer water more than seed. Bring nectar in at night anywhere bears are active. ¦  ¦ 
+::month August ¦ Hummingbird numbers build. Look for young birds with plain throats. ¦  ¦ 
+::month September ¦ Chimney swifts swirl into old chimneys at dusk. Nectar stays up for passing ruby-throats. ¦  ¦ 
+::month October ¦ White-throats and sapsuckers return. Rake leaves into a pile under shrubs for them. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Winter flocks form in farm country to the west. Add suet and nyjer. ¦  ¦ 
+::month December ¦ With bears mostly denned, eastern yards can feed again. Watch for siskins and purple finches. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -215,6 +223,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Where can I see brown-headed nuthatches in Tennessee?
+
+In East Tennessee pine woods. TWRA lists them mainly in Hamilton County (Chattanooga) and in Knox, Anderson, Blount and Loudon counties around Knoxville. They're not expected in Nashville or Memphis. Listen for a squeaky-toy call and offer sunflower hearts or suet.
+
+### When should nectar feeders go up in Memphis, Nashville and Knoxville?
+
+Early April in Memphis and Chattanooga, and by about April 10 in Nashville and Knoxville. Leave them up until mid-October. In bear areas, bring them in at night or grow flowers instead.
+
 ### What is the state bird of Tennessee?
 
 The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects and fruit, so it rarely uses seed feeders; try mealworms or berry-bearing shrubs.
@@ -222,10 +238,6 @@ The [northern mockingbird](/birds/northern-mockingbird/). It eats mostly insects
 ### Do I need to take down bird feeders for bears in Tennessee?
 
 In East Tennessee bear country, yes, when bears are active. TWRA asks people to remove feeders where bears are around, and to take them down for at least a couple of weeks if a bear visits.
-
-### When do hummingbirds come to Tennessee?
-
-Usually in April. Put feeders up by early April and leave them up into October for late migrants.
 
 ### What is the best bird seed for Tennessee?
 

@@ -5,14 +5,14 @@ card: "Maryland"
 description: "Common backyard feeder birds in Maryland by season, what to feed them, and Maryland DNR advice to remove feeders April through November in bear country."
 imageAlt: "Illustrated chart of backyard birds in Maryland: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Baltimore oriole, Ruby-throated hummingbird, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Maryland's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. The state bird, the Baltimore oriole, comes for oranges and jelly in spring. In Maryland's four western counties, the DNR advises removing feeders from April through November."
 facts: State bird=Baltimore oriole | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears in Garrett, Allegany, Washington and Frederick counties
 hero: hide
 related: /states/virginia/, /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/carolina-chickadee/
-sources: Maryland DNR: Black bears emerging from winter dens; Marylanders advised to remove backyard bear attractants (April 2026)|https://news.maryland.gov/dnr/2026/04/06/black-bears-emerging-from-winter-dens-in-search-of-food-marylanders-advised-to-remove-backyard-bear-attractants/; Maryland DNR: Maryland black bear activity increasing in fall months|https://news.maryland.gov/dnr/?p=34596; Maryland DNR: Black bears emerging from winter dens (2021)|https://news.maryland.gov/dnr/2021/04/13/black-bears-emerging-from-winter-dens-3/; Cornell Lab: Baltimore Oriole|https://www.allaboutbirds.org/guide/Baltimore_Oriole/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Maryland DNR: Black bears emerging from winter dens; Marylanders advised to remove backyard bear attractants (April 2026)|https://news.maryland.gov/dnr/2026/04/06/black-bears-emerging-from-winter-dens-in-search-of-food-marylanders-advised-to-remove-backyard-bear-attractants/; Maryland DNR: Maryland black bear activity increasing in fall months|https://news.maryland.gov/dnr/?p=34596; Maryland DNR: Black bears emerging from winter dens (2021)|https://news.maryland.gov/dnr/2021/04/13/black-bears-emerging-from-winter-dens-3/; Cornell Lab: Baltimore Oriole|https://www.allaboutbirds.org/guide/Baltimore_Oriole/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). The state bird, the [Baltimore oriole](/birds/baltimore-oriole/), is a spring and summer visitor that comes for oranges and jelly, not seed.
+Maryland has a little of everything, from Appalachian ridges in the west to the Chesapeake Bay and the Atlantic coast. Most Maryland feeders get the Southern mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). The state bird, the Baltimore oriole, is a spring and summer visitor that comes for oranges and jelly, not seed.
 
 ## Most common backyard birds in Maryland
 
@@ -136,32 +136,32 @@ How many of the 23 birds on this page eat each food:
 ::map /images/states/maps/maryland.svg ¦ Map of Maryland with numbered areas: 1 Western Maryland, 2 Central Maryland, 3 Eastern Shore and Southern Maryland
 
 ::box tiles numbered
-- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with [black-capped chickadees](/birds/black-capped-chickadee/) at the highest elevations of Garrett County and colder, snowier winters.
+- **Western Maryland (Garrett, Allegany, Washington and Frederick counties):** Maryland's bear country, with black-capped chickadees at the highest elevations of Garrett County and colder, snowier winters.
 - **Central Maryland (Baltimore, the DC suburbs):** the classic mix. Young bears sometimes wander east in spring and summer.
 - **Eastern Shore and Southern Maryland:** milder winters, brown-headed nuthatches in the pines and big winter flocks of sparrows.
 ::endbox
 
+## Feeder birds by city in Maryland
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Baltimore ¦ Rowhouse yards and big parks both draw orioles in May. Try oranges on a railing. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city DC suburbs ¦ Tall oaks and tulip trees make these some of the best suburban yards in the East. Expect up to four woodpeckers. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Frederick ¦ One of the four main bear counties, so the April to November advice applies. Mountains begin just west. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city Cumberland and Deep Creek Lake ¦ Black-capped chickadees, nesting juncos and real winters. It's the state's bear stronghold. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/), [American tree sparrows](/birds/american-tree-sparrow/), [white-crowned sparrows](/birds/white-crowned-sparrow/) ¦ 
+::city Salisbury and Ocean City ¦ Pine woods hold brown-headed nuthatches here. Winters are mild enough for warblers at suet. ¦ Ruby-throated mid-April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+
 ## Native plants for Maryland birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Maryland.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, common winterberry (berries are toxic to people and pets), trumpet honeysuckle and American holly (berries are toxic to people and pets). [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Maryland
 
-Most yard birds in Maryland nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
+Most yard birds in Maryland nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Maryland
 
@@ -175,10 +175,18 @@ A DNR wildlife biologist has warned that once a bear finds an easy meal like a b
 
 ## A year at Maryland feeders
 
-::season Dec–Mar ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Feed freely; suet and water
-::season Apr–May ¦ Bears active; Baltimore orioles and hummingbirds arrive ¦ In bear country, seed feeders down; oranges and nectar elsewhere
-::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes
-::season Sep–Nov ¦ Fall migration; juncos return ¦ In bear country, wait until bears den (mid-December) to restart
+::month January ¦ Chesapeake cold pushes sparrows into yards. Scatter millet close to shrubs, but not in them. ¦  ¦ 
+::month February ¦ Bluebirds check boxes. Put yours in the open, facing away from the wind. ¦  ¦ 
+::month March ¦ Ospreys return to the Bay. Last month for feeders in the western counties. ¦  ¦ 
+::month April ¦ DNR says remove feeders from now through November in bear country. Hummingbirds reach Baltimore by mid-month. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [gray catbirds](/birds/gray-catbird/) ¦ [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/)
+::month May ¦ Your state bird is back. Baltimore orioles come for oranges, so put them out in the last days of April. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Catbirds and wrens raise young in tangled hedges. Leave a messy corner. ¦  ¦ 
+::month July ¦ Young bears wander east. Bring seed in if one is reported near you. ¦  ¦ 
+::month August ¦ Humidity spoils nectar fast. Change it every two days. ¦  ¦ 
+::month September ¦ Orioles are gone and warblers slip through quietly. Keep nectar up for late hummingbirds. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and white-throats arrive. In Garrett County, juncos never left. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Bears start denning mid-month. Keep western feeders in until they're settled. ¦  ¦ [gray catbirds](/birds/gray-catbird/)
+::month December ¦ Feeders can return in bear country by mid-month. Add suet and a birdbath heater. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### When should I put out oranges for orioles in Maryland?
+
+In the last days of April. Baltimore orioles, the state bird, reach Maryland around the end of April and are most visible in the first half of May. Many stay to nest in tall shade trees.
+
+### Does Maryland have black-capped chickadees?
+
+Only in the far west. Around Cumberland and Deep Creek Lake you can see them. Baltimore, Frederick, the DC suburbs and the Eastern Shore have Carolina chickadees.
 
 ### What is Maryland's state bird?
 

@@ -5,12 +5,12 @@ card: "Iowa"
 description: "Common backyard feeder birds in Iowa by season, what to feed them, and Iowa DNR tips for winter feeding and keeping feeders clean."
 imageAlt: "Illustrated chart of backyard birds in Iowa: American goldfinch, Northern cardinal, Black-capped chickadee, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Iowa's most common feeder birds are the American goldfinch (the state bird), northern cardinal, black-capped chickadee, white-breasted nuthatch, downy, hairy and red-bellied woodpeckers, blue jay, house finch and mourning dove, with dark-eyed juncos and American tree sparrows in winter. Black oil sunflower and suet feed most of them, and Iowa has no bear rules to plan around."
 facts: State bird=American goldfinch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September
 hero: hide
 related: /states/illinois/, /states/minnesota/, /birds/american-goldfinch/, /birds/dark-eyed-junco/
-sources: Iowa DNR: Tips for better winter bird feeding|https://www.iowadnr.gov/news-release/2015-01-15/tips-better-winter-bird-feeding; Iowa DNR: Winter Bird Feeding Basics|https://iowadnr.gov/About-DNR/DNR-News-Releases/ArticleID/1634/Winter-Bird-Feeding-Basics; Iowa DNR: Bird feeding 101: attracting birds and maintaining feeders (2024)|https://www.iowadnr.gov/news-release/2024-11-19/bird-feeding-101-attracting-birds-and-maintaining-feeders; Iowa State University Extension: Feeding wildlife|https://naturalresources.extension.iastate.edu/wildlife/feeding-wildlife; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Iowa DNR: Tips for better winter bird feeding|https://www.iowadnr.gov/news-release/2015-01-15/tips-better-winter-bird-feeding; Iowa DNR: Winter Bird Feeding Basics|https://iowadnr.gov/About-DNR/DNR-News-Releases/ArticleID/1634/Winter-Bird-Feeding-Basics; Iowa DNR: Bird feeding 101: attracting birds and maintaining feeders (2024)|https://www.iowadnr.gov/news-release/2024-11-19/bird-feeding-101-attracting-birds-and-maintaining-feeders; Iowa State University Extension: Feeding wildlife|https://naturalresources.extension.iastate.edu/wildlife/feeding-wildlife; Audubon: Eurasian Tree Sparrow|https://www.audubon.org/field-guide/bird/eurasian-tree-sparrow; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Iowa's state bird, the [American goldfinch](/birds/american-goldfinch/), is at feeders all year, bright yellow in summer and olive-drab in winter. Cardinals, chickadees, nuthatches and three kinds of woodpeckers make up the rest of the core group, and winter brings juncos and tree sparrows. With no bear rules to worry about, Iowans can feed whenever they like.
 
@@ -134,30 +134,30 @@ How many of the 22 birds on this page eat each food:
 ::box tiles numbered
 - **Eastern Iowa and the Mississippi River (Dubuque, Davenport, Cedar Rapids):** the most woodland birds, including tufted titmice and [Carolina wrens](/birds/carolina-wren/) near the river.
 - **Central Iowa (Des Moines, Ames):** farm-country feeders with big winter flocks of juncos, tree sparrows and goldfinches.
-- **Western Iowa and the Loess Hills:** prairie edge birds and the occasional [Harris's sparrow](/birds/harriss-sparrow/) in winter.
+- **Western Iowa and the Loess Hills:** prairie edge birds and the occasional Harris's sparrow in winter.
 ::endbox
+
+## Feeder birds by city in Iowa
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Des Moines ¦ Harris's sparrows reach here in some winters. Older neighborhoods and creek corridors hold the most birds. ¦ Ruby-throated early May to early October ¦ [Harris's sparrows](/birds/harriss-sparrow/) ¦ 
+::city Cedar Rapids and Iowa City ¦ Look for Eurasian tree sparrows, a Midwest specialty that has spread up from St. Louis. ¦ Ruby-throated early May to early October ¦ [Eurasian tree sparrows](/birds/eurasian-tree-sparrow/) ¦ 
+::city Davenport ¦ Mississippi River bluffs and warm water keep birds here. Hummingbirds arrive a few days early. ¦ Ruby-throated late April to early October ¦ [Eurasian tree sparrows](/birds/eurasian-tree-sparrow/) ¦ 
+::city Sioux City ¦ Gateway to the Loess Hills. Spotted towhees and Harris's sparrows hint at the plains. ¦ Ruby-throated early May to late September ¦ [spotted towhees](/birds/spotted-towhee/), [Harris's sparrows](/birds/harriss-sparrow/) ¦ 
+::city Decorah ¦ Driftless hills with trout streams and deep woods. The best corner of Iowa for forest birds. ¦ Ruby-throated early May to late September ¦  ¦ 
 
 ## Native plants for Iowa birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Iowa.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, common hackberry, chokecherry (leaves and pits are poisonous to livestock and pets), purple coneflower and red columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Iowa
 
-Most yard birds in Iowa nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in Iowa nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Iowa tips from the DNR
 
@@ -172,10 +172,18 @@ Iowa has no bear rules for bird feeders. The Iowa DNR's advice is mostly about t
 
 ## A year at Iowa feeders
 
-::season Dec–Feb ¦ Peak season: juncos, tree sparrows, goldfinches, cardinals ¦ Keep feeders full before storms; suet and water
-::season Mar–May ¦ Migrants arrive; orioles and hummingbirds in May ¦ Clean feeders often; add oranges, jelly and nectar
-::season Jun–Aug ¦ Nesting season; goldfinches nest late ¦ Keep nyjer up
-::season Sep–Nov ¦ Juncos return ¦ Get winter feeders up before the first hard cold
+::month January ¦ Blizzard season. The DNR says high-calorie foods help most now, so stock suet and sunflower. ¦  ¦ 
+::month February ¦ Horned owls are nesting in the cold. Horned larks and tree sparrows feed on open ground. ¦  ¦ 
+::month March ¦ Late winter spreads disease at crowded feeders. Wash them now, before migrants arrive. ¦  ¦ 
+::month April ¦ Tree sparrows leave and house wrens arrive. Clean out nest boxes. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles arrive in the first week. Oranges and jelly first, then nectar for hummingbirds. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month June ¦ Bobolinks sing over hayfields. In town, wrens and catbirds fill the shrubs. ¦  ¦ 
+::month July ¦ Goldfinches, your state bird, are at their brightest. Leave thistles standing for nests. ¦  ¦ 
+::month August ¦ Peak goldfinch nesting. Sunflowers in the garden are the best feeder you can grow. ¦  ¦ 
+::month September ¦ Hummingbirds pass through by the first days of October. Leave nectar up a little longer. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and tree sparrows return. Get winter feeders up before the first hard cold. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/), [house wrens](/birds/house-wren/)
+::month November ¦ Harvest is over and flocks move toward cover. Add a windbreak or old Christmas tree. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Cardinals at dusk, juncos at dawn. Keep water open with a small heater. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Where in Iowa can I see a Eurasian tree sparrow?
+
+In the east, around Cedar Rapids, Iowa City and the Mississippi River towns. It looks like a [house sparrow](/birds/house-sparrow/) with a chestnut cap and a black spot on a white cheek, and it eats millet.
+
+### Do I need oranges out by May in Iowa?
+
+Yes. Baltimore orioles usually reach Iowa at the end of April or in the first week of May. Put oranges and jelly out by about April 28 so you don't miss the first ones.
+
 ### What is Iowa's state bird?
 
 The American goldfinch, sometimes called the eastern goldfinch. It stays all year and loves nyjer and sunflower hearts.
@@ -218,4 +234,4 @@ Not for bears. Take them down only if you see sick birds, then clean them before
 
 ### What birds come to feeders in Iowa in winter?
 
-Cardinals, chickadees, nuthatches, woodpeckers, blue jays and goldfinches, plus dark-eyed juncos and [American tree sparrows](/birds/american-tree-sparrow/) from the north.
+Cardinals, chickadees, nuthatches, woodpeckers, [blue jays](/birds/blue-jay/) and goldfinches, plus dark-eyed juncos and American tree sparrows from the north.

@@ -5,12 +5,12 @@ card: "Kentucky"
 description: "Common backyard feeder birds in Kentucky by season, what to feed them, and Kentucky Fish and Wildlife advice on bird feeders in eastern Kentucky bear country."
 imageAlt: "Illustrated chart of backyard birds in Kentucky: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Indigo bunting, Dark-eyed junco"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Kentucky's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Feeding bears is illegal in Kentucky, and Kentucky Fish and Wildlife says to remove bird feeders when bears are active."
 facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in eastern Kentucky
 hero: hide
 related: /states/tennessee/, /states/ohio/, /states/indiana/, /problems/bears-and-bird-feeders/
-sources: Kentucky Fish and Wildlife: Black Bears|https://fw.ky.gov/Wildlife/Pages/Black-Bears.aspx; Kentucky Fish and Wildlife: Human-bear conflicts|https://fw.ky.gov/Education/Pages/Human-Bear-Conflicts.aspx; Kentucky Fish and Wildlife helps public become BearWise (July 2025)|https://fw.ky.gov/News/Pages/Kentucky-Fish-and-Wildlife-helps-public-become-BearWise-2025.aspx; AP via Washington Times: Kentucky officials offer tips to avoid encounters (2020)|https://www.washingtontimes.com/news/2020/may/8/kentucky-officials-offer-tips-to-avoid-encounters-/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Kentucky Fish and Wildlife: Black Bears|https://fw.ky.gov/Wildlife/Pages/Black-Bears.aspx; Kentucky Fish and Wildlife: Human-bear conflicts|https://fw.ky.gov/Education/Pages/Human-Bear-Conflicts.aspx; Kentucky Fish and Wildlife helps public become BearWise (July 2025)|https://fw.ky.gov/News/Pages/Kentucky-Fish-and-Wildlife-helps-public-become-BearWise-2025.aspx; AP via Washington Times: Kentucky officials offer tips to avoid encounters (2020)|https://www.washingtontimes.com/news/2020/may/8/kentucky-officials-offer-tips-to-avoid-encounters-/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Kentucky is cardinal country: the state bird visits feeders in every county, all year. [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) complete the core group, and winter brings juncos and sparrows. Bears have returned to eastern Kentucky over the last 20 years, so feeders there follow bear rules.
 
@@ -140,27 +140,27 @@ How many of the 22 birds on this page eat each food:
 - **Western Kentucky:** farmland and river birds, big winter sparrow flocks, and few bears.
 ::endbox
 
+## Feeder birds by city in Kentucky
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Louisville ¦ River city with old trees and big parks. Good for red-bellied woodpeckers and wrens all year. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Lexington ¦ Bluegrass horse country is open, so a brush pile or hedge near the feeder makes a real difference. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Covington and Northern Kentucky ¦ Ohio River hills, a bit colder than the rest. Tree sparrows are most likely here. ¦ Ruby-throated mid-April to mid-October ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::city Bowling Green ¦ Karst farmland with big winter sparrow flocks and few bears. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Pikeville and the mountains ¦ Kentucky's bear country. Feed in winter and take everything in by spring. ¦ Ruby-throated mid-April to mid-October ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+
 ## Native plants for Kentucky birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Kentucky.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Eastern redcedar](https://plants.usda.gov/plant-profile/JUVI)** (*Juniperus virginiana*): blue winter berries for waxwings and robins; thick shelter in wind and snow.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, eastern redcedar, trumpet honeysuckle and purple coneflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Kentucky
 
-Most yard birds in Kentucky nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Kentucky nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Kentucky
 
@@ -172,10 +172,18 @@ Bears live mainly in eastern Kentucky, with the core population along Pine, Cumb
 
 ## A year at Kentucky feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, cardinals ¦ Keep feeders full; suet and water
-::season Mar–May ¦ Hummingbirds return in April; bears active in the east ¦ Take seed feeders down in eastern Kentucky
-::season Jun–Aug ¦ Nesting season; young bears wander ¦ Water, plants and nest boxes
-::season Sep–Nov ¦ Fall migration; juncos return ¦ Restart winter feeding
+::month January ¦ Cardinals, your state bird, glow against gray days. Offer safflower if starlings take the sunflower. ¦  ¦ 
+::month February ¦ Sandhill cranes pass over in long lines. Put up bluebird boxes. ¦  ¦ 
+::month March ¦ Last tree sparrows leave the north. Take seed down in the eastern mountains as bears wake. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month April ¦ Hummingbirds arrive around mid-month. Sapsuckers and juncos leave. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/)
+::month May ¦ Grosbeaks and orioles stop briefly. Have oranges and sunflower out for the first two weeks. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Young male bears wander, even into central Kentucky. Bring feeders in if one is seen. ¦  ¦ 
+::month July ¦ Indigo buntings sing through the heat. Keep water shallow and fresh. ¦  ¦ 
+::month August ¦ Goldfinches work the ironweed and thistle. Skip the mowing where you can. ¦  ¦ 
+::month September ¦ Hummingbirds peak and swifts gather over chimneys. Keep nectar clean. ¦  ¦ 
+::month October ¦ White-throats and juncos return. Leave leaves under the shrubs. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Farm flocks build in the west. Add suet and a covered tray. ¦  ¦ 
+::month December ¦ Tree sparrows reach northern Kentucky. Heated water draws bluebirds in. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
 
 ## See live counts for your area
 
@@ -205,6 +213,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### When should I hang a hummingbird feeder in Louisville or Lexington?
+
+By about April 10. The first ruby-throats usually show up around mid-April across most of Kentucky. Leave the feeder up until mid-October.
+
+### Does Kentucky have black-capped chickadees?
+
+Carolina chickadees are the ones to expect across the state, from Louisville to Pikeville. [Black-capped chickadees](/birds/black-capped-chickadee/) live farther north, so one here would be a rare visitor.
+
 ### What is Kentucky's state bird?
 
 The [northern cardinal](/birds/northern-cardinal/). It's at feeders all year and loves black oil sunflower and safflower.
@@ -216,7 +232,3 @@ Yes. Kentucky Fish and Wildlife asks people to report anyone feeding bears, and 
 ### Where do bears live in Kentucky?
 
 Mainly in eastern Kentucky, around Pine, Cumberland and Black mountains. Young males sometimes wander into central Kentucky in early summer.
-
-### When do hummingbirds come to Kentucky?
-
-Usually in April. Leave feeders up into October for late migrants.

@@ -44,7 +44,7 @@ Native trees, shrubs and flowers support the insects that most songbirds feed th
 - **Trees:** oaks, cherries, crabapples, spruce and pines
 - **Flowers:** coneflowers, black-eyed Susans, sunflowers, asters
 
-Audubon's online **native plant database** shows the best plants for your ZIP code.
+See [native plants for birds](/feeders/native-plants-for-birds/) for picks by state and what each one offers.
 
 For hummingbirds in particular, see [how to attract hummingbirds](/hummingbirds/how-to-attract-hummingbirds/).
 

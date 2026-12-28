@@ -5,14 +5,14 @@ card: "Washington"
 description: "Common backyard feeder birds in Washington by season, west and east of the Cascades, what to feed them, and WDFW advice on bears and sick finches."
 imageAlt: "Illustrated chart of backyard birds in Washington: Black-capped chickadee, Chestnut-backed chickadee, Dark-eyed junco, House finch, American goldfinch, Rufous hummingbird, Black-headed grosbeak, Golden-crowned sparrow"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Washington's most common feeder birds include black-capped and chestnut-backed chickadees, dark-eyed juncos, house finches, pine siskins, American goldfinches (the state bird), red-breasted nuthatches, Steller's jays, spotted towhees, song sparrows, downy woodpeckers, northern flickers and Anna's hummingbirds, which stay all year west of the Cascades. WDFW says to take feeders down when bears are active and that feeding or negligently attracting bears is illegal."
 facts: State bird=American goldfinch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; salmonellosis in pine siskins
 hero: hide
 related: /states/california/, /birds/stellers-jay/, /birds/pine-siskin/, /problems/sick-birds-at-feeder/
-sources: WDFW: Do your part to keep bears wild by cleaning up backyard attractants|https://wdfw.medium.com/do-your-part-to-keep-bears-wild-by-cleaning-up-backyard-attractants-ac4011386b55; WDFW: Black bear handout (PDF)|https://wdfw.wa.gov/sites/default/files/2024-10/black-bear-handout.pdf; WDFW: Prevent conflicts with hungry bears this spring|https://wdfw.wa.gov/newsroom/news-release/prevent-conflicts-hungry-bears-spring; WDFW: Leave bird feeders down until April 1 to protect wild birds from deadly salmonellosis (2021, archived)|https://wdfw.wa.gov/news/leave-bird-feeders-down-until-april-1-protect-wild-birds-deadly-salmonellosis; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; Seattle Parks: nesting season|https://parkways.seattle.gov/?p=17300; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: WDFW: Do your part to keep bears wild by cleaning up backyard attractants|https://wdfw.medium.com/do-your-part-to-keep-bears-wild-by-cleaning-up-backyard-attractants-ac4011386b55; WDFW: Black bear handout (PDF)|https://wdfw.wa.gov/sites/default/files/2024-10/black-bear-handout.pdf; WDFW: Prevent conflicts with hungry bears this spring|https://wdfw.wa.gov/newsroom/news-release/prevent-conflicts-hungry-bears-spring; WDFW: Leave bird feeders down until April 1 to protect wild birds from deadly salmonellosis (2021, archived)|https://wdfw.wa.gov/news/leave-bird-feeders-down-until-april-1-protect-wild-birds-deadly-salmonellosis; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Seattle Parks: nesting season|https://parkways.seattle.gov/?p=17300; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, [mountain chickadees](/birds/mountain-chickadee/) and flocks of finches. The state bird, the [American goldfinch](/birds/american-goldfinch/), is common on both sides.
+Washington has two feeder climates. West of the Cascades, mild wet winters bring juncos, towhees, chickadees and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies, mountain chickadees and flocks of finches. The state bird, the [American goldfinch](/birds/american-goldfinch/), is common on both sides.
 
 ## Most common backyard birds in Washington
 
@@ -116,7 +116,7 @@ How many of the 21 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for chickadees, nuthatches, finches and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for goldfinches and siskins. Clean these feeders often: siskins are prone to salmonellosis.
 - **[White millet](/foods/white-proso-millet/)** on a low tray for juncos, towhees and sparrows.
-- **[Suet](/foods/suet/)** in winter for flickers, woodpeckers, nuthatches and [bushtits](/birds/bushtit/). Bears love suet, so take it in when bears are active.
+- **[Suet](/foods/suet/)** in winter for flickers, woodpeckers, nuthatches and bushtits. Bears love suet, so take it in when bears are active.
 - **[Peanuts](/foods/peanuts/)** for [Steller's jays](/birds/stellers-jay/) and scrub-jays.
 - **Sugar water** all year west of the Cascades for [Anna's hummingbirds](/birds/annas-hummingbird/); keep it from freezing in cold snaps.
 
@@ -131,25 +131,25 @@ How many of the 21 birds on this page eat each food:
 ::map /images/states/maps/washington.svg ¦ Map of Washington with numbered areas: 1 Puget Sound and the coast, 2 Southwest Washington and the Columbia, 3 East of the Cascades, 4 Mountains
 
 ::box tiles numbered
-- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** chestnut-backed chickadees, bushtits, spotted towhees, Anna's hummingbirds all year and golden-crowned sparrows and varied thrushes in winter. Bears live in greenbelts near many towns.
+- **Puget Sound and the coast (Seattle, Tacoma, Olympia):** chestnut-backed chickadees, bushtits, [spotted towhees](/birds/spotted-towhee/), Anna's hummingbirds all year and golden-crowned sparrows and varied thrushes in winter. Bears live in greenbelts near many towns.
 - **Southwest Washington and the Columbia (Vancouver):** similar birds, with scrub-jays spreading north.
-- **East of the Cascades (Spokane, Yakima, Wenatchee, the Tri-Cities):** California quail, black-billed magpies, mountain chickadees, evening grosbeaks some winters, and colder, snowier feeding seasons.
+- **East of the Cascades (Spokane, Yakima, Wenatchee, the Tri-Cities):** California quail, black-billed magpies, mountain chickadees, [evening grosbeaks](/birds/evening-grosbeak/) some winters, and colder, snowier feeding seasons.
 - **Mountains:** Steller's jays, Canada jays and mountain chickadees, and plenty of bears.
 ::endbox
 
+## Feeder birds by city in Washington
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Seattle and Tacoma ¦ Chestnut-backed chickadees, bushtits and Anna's all year. Rain is constant, so use a covered feeder and small fills. ¦ Anna's all year; Rufous mid-March to late August ¦ [bushtits](/birds/bushtit/), [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Bellingham ¦ Close to the border and the mountains. Wet snow brings varied thrushes and juncos down to town. ¦ Anna's all year; Rufous mid-March to early September ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [bushtits](/birds/bushtit/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Vancouver, WA ¦ Oaks and mild valleys bring scrub-jays, lesser goldfinches and even acorn woodpeckers. It feels like Oregon because it nearly is. ¦ Anna's all year; Rufous mid-March to early September ¦ acorn woodpeckers, [California scrub-jays](/birds/california-scrub-jay/), [white-breasted nuthatches](/birds/white-breasted-nuthatch/) ¦ 
+::city Yakima and Tri-Cities ¦ Sagebrush country: quail, magpies and real winters. Birds here need open water in every season. ¦ Black-chinned mid-August to late August ¦ [black-billed magpies](/birds/black-billed-magpie/), mountain bluebirds, [American tree sparrows](/birds/american-tree-sparrow/) ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/)
+::city Spokane ¦ Pines and cold winters mean pygmy nuthatches and mountain chickadees. Three kinds of hummingbird pass through in summer. ¦ Black-chinned late April to mid-September; Rufous mid-April to late August ¦ pygmy nuthatches, [calliope hummingbirds](/birds/calliope-hummingbird/), [mountain chickadees](/birds/mountain-chickadee/) ¦ [bushtits](/birds/bushtit/)
+
 ## Native plants for Washington birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Washington.
-
-::box tiles
-- **[Oregon white oak](https://plants.usda.gov/plant-profile/QUGA4)** (*Quercus garryana*): insects for nuthatches and bushtits; acorns for jays and woodpeckers.
-- **[Red-flowering currant](https://plants.usda.gov/plant-profile/RISA)** (*Ribes sanguineum*): pink flowers just as rufous hummingbirds return, then berries for robins and towhees.
-- **[Tall Oregon grape](https://plants.usda.gov/plant-profile/MAAQ2)** (*Mahonia aquifolium*): early flowers for hummingbirds; blue berries for robins, waxwings and towhees.
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Common snowberry](https://plants.usda.gov/plant-profile/SYAL)** (*Symphoricarpos albus*): dense cover for juncos and sparrows; white berries for robins and thrushes.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Oregon white oak, red-flowering currant, tall Oregon grape, Saskatoon serviceberry and common snowberry. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Washington
 
@@ -157,7 +157,7 @@ Seattle Parks says most birds nest between April 1 and July 31. Hummingbirds and
 
 ::months 2-8 ¦ 4-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Washington
 
@@ -169,10 +169,18 @@ Check hedges and trees before you trim. Federal law protects native birds' nests
 
 ## A year at Washington feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, siskins, varied thrushes; Anna's hummingbirds nesting ¦ Keep feeders clean; protect nectar from freezing
-::season Mar–May ¦ Rufous hummingbirds and grosbeaks arrive; bears active ¦ Take seed and suet feeders down in bear areas
-::season Jun–Aug ¦ Nesting season; young jays and finches ¦ Water, native plants and nest boxes
-::season Sep–Nov ¦ Winter sparrows and juncos return ¦ Restart feeding once bears den in your area
+::month January ¦ Varied thrushes move into Puget Sound yards when it snows in the hills. Scatter seed under a covered spot. ¦  ¦ 
+::month February ¦ Anna's hummingbirds are already nesting in the west. Bring nectar in overnight or warm it when it freezes. ¦  ¦ 
+::month March ¦ Rufous hummingbirds arrive with the red-flowering currant. Take seed and suet in as bears wake near you. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month April ¦ Black-headed grosbeaks appear at sunflower. Golden-crowned sparrows sing their sad three notes before leaving. ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ [varied thrushes](/birds/varied-thrush/)
+::month May ¦ Winter sparrows are gone. Clear out old seed and scrub everything with dilute bleach. ¦  ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/)
+::month June ¦ Young Steller's jays and chickadees trail their parents. Skip pruning until late summer. ¦  ¦ 
+::month July ¦ The west side turns dry. A shallow, dripping birdbath will bring in more birds than seed. ¦  ¦ 
+::month August ¦ Rufous hummingbirds are leaving through the mountains. Keep west-side nectar up for Anna's. ¦  ¦ 
+::month September ¦ Sooty fox sparrows and golden-crowneds return late in the month. Rake a bare patch under shrubs for them. ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/), [fox sparrows](/birds/fox-sparrow/) ¦ [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Bears are eating all day. Keep feeders in until they den in your area. ¦ [varied thrushes](/birds/varied-thrush/) ¦ 
+::month November ¦ Flocks of bushtits cover suet for a minute and vanish. Hang a cake where you can see it. ¦  ¦ 
+::month December ¦ Siskins may arrive in hundreds. If any look puffed up and slow, take feeders down for a couple of weeks. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -197,6 +205,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Which hummingbird is at my feeder in Seattle in winter?
+
+An Anna's hummingbird. It lives in Seattle, Tacoma and Bellingham all year. Rufous hummingbirds are the coppery ones that arrive around mid-March and leave by about the end of August.
+
+### How are feeder birds different east and west of the Cascades?
+
+West-side yards get chestnut-backed chickadees, bushtits, Anna's hummingbirds and golden-crowned sparrows. East of the mountains, look for black-billed magpies, California quail, mountain chickadees and black-chinned hummingbirds.
 
 ### Should I keep hummingbird feeders up in winter in Washington?
 

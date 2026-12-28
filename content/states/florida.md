@@ -5,12 +5,12 @@ card: "Florida"
 description: "Common backyard feeder birds in Florida by season, what to feed them, and Florida rules on bears, sandhill cranes and other wildlife at feeders."
 imageAlt: "Illustrated chart of backyard birds in Florida: Northern cardinal, Blue jay, Mourning dove, Northern mockingbird, Carolina wren, Ruby-throated hummingbird, Eastern bluebird, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Florida's most common feeder birds are the northern cardinal, blue jay, mourning dove, northern mockingbird, Carolina wren, tufted titmouse and red-bellied woodpecker, with goldfinches, chipping sparrows and painted buntings arriving in winter. Black oil sunflower and safflower cover most of them. Florida law forbids feeding sandhill cranes and placing food in a way that attracts bears, so feeders in bear areas must be removed or made bear-resistant."
 facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Spring to fall; a few all winter | Watch out for=Bears, sandhill cranes, raccoons
 hero: hide
 related: /birds/northern-cardinal/, /problems/bears-and-bird-feeders/, /states/georgia/, /states/texas/
-sources: Florida Fish and Wildlife Conservation Commission: Detriments to Feeding Wildlife|https://myfwc.com/conservation/you-conserve/wildlife/feeding/; Florida Fish and Wildlife Conservation Commission: Living BearWise|https://myfwc.com/wildlifehabitats/wildlife/bear/wise/living-bearwise/; UF/IFAS Extension: Securing Bird Feeders from Florida Black Bears (WEC385)|https://journals.flvc.org/edis/article/download/127535/127763/211752; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Florida Fish and Wildlife Conservation Commission: Detriments to Feeding Wildlife|https://myfwc.com/conservation/you-conserve/wildlife/feeding/; Florida Fish and Wildlife Conservation Commission: Living BearWise|https://myfwc.com/wildlifehabitats/wildlife/bear/wise/living-bearwise/; UF/IFAS Extension: Securing Bird Feeders from Florida Black Bears (WEC385)|https://journals.flvc.org/edis/article/download/127535/127763/211752; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Florida feeders are busiest in winter, when birds from the north join the year-round residents. Summer is quieter at seed feeders but good for hummingbirds and nesting birds. Florida also has stricter wildlife feeding rules than most states, so read the rules section before you set up.
 
@@ -130,32 +130,32 @@ How many of the 19 birds on this page eat each food:
 ::map /images/states/maps/florida.svg ¦ Map of Florida with numbered areas: 1 Panhandle and North Florida, 2 Central Florida, 3 South Florida
 
 ::box tiles numbered
-- **Panhandle and North Florida:** feeders look like Georgia's: [Carolina chickadees](/birds/carolina-chickadee/), tufted titmice, brown-headed nuthatches, house finches and winter juncos in some years. Black bears are common here.
+- **Panhandle and North Florida:** feeders look like Georgia's: Carolina chickadees, tufted titmice, brown-headed nuthatches, house finches and winter juncos in some years. Black bears are common here.
 - **Central Florida:** painted buntings in winter, sandhill cranes in yards (never feed them) and bears in and around the Ocala and central forests.
 - **South Florida:** fewer chickadees and titmice, but more winter warblers and buntings, and non-native parrots and parakeets at feeders in Miami and nearby cities.
 ::endbox
 
+## Feeder birds by city in Florida
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Tallahassee ¦ Feels like South Georgia, with white-throated sparrows in winter. Black bears are common, so check for sightings first. ¦ Ruby-throated mostly mid-March to October, with a few in winter ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [white-breasted nuthatches](/birds/white-breasted-nuthatch/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Jacksonville ¦ Live oaks and nearby marsh make for busy winters. White-throated sparrows and brown-headed nuthatches are real possibilities. ¦ Ruby-throated mostly mid-March to October, with a few in winter ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [song sparrows](/birds/song-sparrow/), [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Orlando ¦ Lakeside yards draw cranes as well as songbirds. Keep the ground clean, because feeding sandhill cranes is illegal. ¦ Ruby-throated mostly mid-March to October, with a few in winter ¦  ¦ 
+::city Tampa ¦ Titmice and chickadees are still regular this far south, along with growing numbers of white-winged doves. ¦ Ruby-throated mostly mid-March to October, with a few in winter ¦ [white-winged doves](/birds/white-winged-dove/), [tufted titmice](/birds/tufted-titmouse/), [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Miami ¦ Chickadees and titmice drop out here. Watch instead for wintering buntings, warblers and the city's wild parrots. ¦ Ruby-throated early August to mid-May ¦ [white-winged doves](/birds/white-winged-dove/) ¦ [Carolina chickadees](/birds/carolina-chickadee/), [tufted titmice](/birds/tufted-titmouse/)
+
 ## Native plants for Florida birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Florida.
-
-::box tiles
-- **[Southern live oak](https://plants.usda.gov/plant-profile/QUVI)** (*Quercus virginiana*): evergreen cover all year, plus insects for warblers, wrens and titmice.
-- **[Firebush](https://plants.usda.gov/plant-profile/HAPA3)** (*Hamelia patens*): red tubes for hummingbirds for months, then berries for mockingbirds and catbirds; best in central and south Florida.
-- **[Coralbean](https://plants.usda.gov/plant-profile/ERHE4)** (*Erythrina herbacea*): red spring spikes for the first hummingbirds (seeds are poisonous).
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Wax myrtle](https://plants.usda.gov/plant-profile/MOCE2)** (*Morella cerifera*): waxy berries that keep [yellow-rumped warblers](/birds/yellow-rumped-warbler/) going all winter; evergreen cover.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** southern live oak, firebush, coralbean (seeds are poisonous), American beautyberry and wax myrtle. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Florida
 
-Most yard birds in Florida nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
+Most yard birds in Florida nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Florida
 
@@ -171,10 +171,18 @@ Florida has more specific wildlife feeding rules than most states.
 
 ## A year at Florida feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, painted buntings, warblers, sparrows ¦ Fill millet, nyjer and no-melt suet
-::season Mar–May ¦ Winter birds leave by April; hummingbirds and nesting season ¦ Put up sugar water; clean feeders more often
-::season Jun–Aug ¦ Quiet at seed feeders; hummingbirds and young birds ¦ Small amounts of seed; change nectar every 1–2 days
-::season Sep–Nov ¦ Fall migration; winter birds return in late October and November ¦ Restart winter foods; check bear guidance in your county
+::month January ¦ Painted buntings and goldfinches are at their peak. Keep millet and nyjer dry, because damp seed clumps in tube feeders. ¦  ¦ 
+::month February ¦ Cardinals start singing in earnest. Put up nest boxes now, since Florida's season begins early. ¦  ¦ 
+::month March ¦ Ruby-throats spread back through North and Central Florida. Clean and refill every nectar feeder. ¦  ¦ 
+::month April ¦ Goldfinches turn yellow and leave. Bears are on the move, so bring feeders in at night or take them down. ¦  ¦ [American goldfinches](/birds/american-goldfinch/), [chipping sparrows](/birds/chipping-sparrow/)
+::month May ¦ The last painted buntings head north from the peninsula. Cut back seed before summer rain ruins it. ¦  ¦ [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Rainy season. Dump wet seed after storms and use no-melt suet, or skip suet until fall. ¦  ¦ 
+::month July ¦ Quiet feeders are normal now. Refresh nectar every day or two and scrub the birdbath to stop mosquitoes. ¦  ¦ 
+::month August ¦ Young cardinals show up with dark bills and patchy feathers. They're healthy, just growing up. ¦  ¦ 
+::month September ¦ Migrating hummingbirds build up. Keep nectar out even if you've seen none for weeks. ¦  ¦ 
+::month October ¦ Warblers and catbirds arrive. Bears feed heavily in fall, so follow the FWC's hang-high-or-bring-in advice. ¦ [chipping sparrows](/birds/chipping-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ 
+::month November ¦ Buntings and goldfinches return late in the month. Set out millet in a small caged feeder near shrubs. ¦ [American goldfinches](/birds/american-goldfinch/) ¦ 
+::month December ¦ Peak season begins. Add suet for pine and yellow-rumped warblers and leave one nectar feeder up. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -199,9 +207,17 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Why don't I see chickadees in Miami?
+
+Carolina chickadees and tufted titmice live in North and Central Florida and become scarce toward the southern tip. A Miami yard makes up for it with wintering painted buntings, warblers and hummingbirds from about August into May.
+
+### When do painted buntings come to Florida feeders?
+
+Mostly from late October or November into April in Central and South Florida. Some also nest along the northeast coast in summer. White millet in a small caged feeder near cover gives you the best odds.
+
 ### What birds come to feeders in Florida?
 
-Northern cardinals, blue jays, mourning doves, Carolina wrens, tufted titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) all year, plus American goldfinches, painted buntings, chipping sparrows and warblers in winter.
+[Northern cardinals](/birds/northern-cardinal/), blue jays, [mourning doves](/birds/mourning-dove/), [Carolina wrens](/birds/carolina-wren/), tufted titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) all year, plus American goldfinches, painted buntings, chipping sparrows and warblers in winter.
 
 ### How do I attract painted buntings in Florida?
 

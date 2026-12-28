@@ -6,14 +6,14 @@ description: "Common backyard feeder birds in Ontario by season, what to feed th
 imageAlt: "Illustrated chart of backyard birds in Ontario: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Ontario's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch, mourning dove and dark-eyed junco, with redpolls, pine siskins and evening grosbeaks in some winters. The province's Bear Wise program asks people in bear country to put bird feeders away for spring and summer."
 facts: Provincial bird=Common loon (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in the north and cottage country
 hero: hide
 related: /provinces/quebec/, /provinces/manitoba/, /states/michigan/, /problems/bears-and-bird-feeders/
-sources: Ontario government and OPP: Be Bear Wise as black bears come out of hibernation (via The Review)|https://thereview.ca/?p=249877; Ontario Bear Wise reminder: bears wake mid-March to late April (via Gananoque Now)|https://www.gananoquenow.ca/?p=76797; Sarnia News Today: Residents reminded to remain bear wise (April 2026)|https://sarnianewstoday.ca/midwestern/news/2026/04/03/residents-reminded-to-remain-bear-wise-as-hibernation-ends; City of Greater Sudbury: Prevent bear encounters|https://www.greatersudbury.ca/live/animal-services-and-wildlife/wildlife/bears/prevent-bear-encounters/; Cornell Lab: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Ontario government and OPP: Be Bear Wise as black bears come out of hibernation (via The Review)|https://thereview.ca/?p=249877; Ontario Bear Wise reminder: bears wake mid-March to late April (via Gananoque Now)|https://www.gananoquenow.ca/?p=76797; Sarnia News Today: Residents reminded to remain bear wise (April 2026)|https://sarnianewstoday.ca/midwestern/news/2026/04/03/residents-reminded-to-remain-bear-wise-as-hibernation-ends; City of Greater Sudbury: Prevent bear encounters|https://www.greatersudbury.ca/live/animal-services-and-wildlife/wildlife/bears/prevent-bear-encounters/; Cornell Lab: Northern Cardinal|https://www.allaboutbirds.org/guide/Northern_Cardinal/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
-Ontario stretches from Carolinian woods on Lake Erie to boreal forest on Hudson Bay, so a feeder in Windsor and a feeder in Thunder Bay see different birds. In the south, cardinals and [Carolina wrens](/birds/carolina-wren/) visit all year. In the north and in cottage country, winter brings grosbeaks and redpolls, and spring brings black bears, which is why Ontario's Bear Wise program asks people to put feeders away once bears wake up.
+Ontario stretches from Carolinian woods on Lake Erie to boreal forest on Hudson Bay, so a feeder in Windsor and a feeder in Thunder Bay see different birds. In the south, cardinals and Carolina wrens visit all year. In the north and in cottage country, winter brings grosbeaks and redpolls, and spring brings black bears, which is why Ontario's Bear Wise program asks people to put feeders away once bears wake up.
 
 ## Most common backyard birds in Ontario
 
@@ -138,25 +138,26 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/ontario.svg ¦ Map of Ontario with numbered areas: 1 Southwestern Ontario and the Golden Horseshoe, 2 Eastern Ontario and Ottawa, 3 Cottage country, 4 Northern Ontario
 
 ::box tiles numbered
-- **Southwestern Ontario and the Golden Horseshoe (Windsor, London, Toronto, Hamilton):** cardinals, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) and Carolina wrens; bears are rare, so many people feed all year.
+- **Southwestern Ontario and the Golden Horseshoe (Windsor, London, Toronto, Hamilton):** cardinals, red-bellied woodpeckers and Carolina wrens; bears are rare, so many people feed all year.
 - **Eastern Ontario and Ottawa:** chickadees, nuthatches, jays and big winter finch flocks; bears in the Canadian Shield areas.
-- **Cottage country (Muskoka, Haliburton, Algonquin):** [Canada jays](/birds/canada-jay/), [evening grosbeaks](/birds/evening-grosbeak/) and plenty of black bears.
+- **Cottage country (Muskoka, Haliburton, Algonquin):** Canada jays, [evening grosbeaks](/birds/evening-grosbeak/) and plenty of black bears.
 - **Northern Ontario (Sudbury, North Bay, Thunder Bay):** boreal birds and redpolls in winter; bears raid feeders every spring.
 ::endbox
 
+## Feeder birds by city in Ontario
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Toronto ¦ Ravines run right through the city, so expect red-bellied woodpeckers and Carolina wrens. Bears are rare. ¦ Ruby-throated early May to late September ¦ [house finches](/birds/house-finch/), [Carolina wrens](/birds/carolina-wren/), [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) ¦ 
+::city Ottawa ¦ River city with proper winters. Hummingbirds arrive around mid-May, and bears live out in the Shield country. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Hamilton and Niagara ¦ The Niagara Escarpment and the lake keep this area mild. Titmice and orchard orioles are Carolinian specialties. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/), [house finches](/birds/house-finch/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city London and Windsor ¦ The warmest part of Ontario. Titmice, wrens and spring warblers make it the province's richest feeder region. ¦ Ruby-throated early May to late September ¦ [orchard orioles](/birds/orchard-oriole/), [tufted titmice](/birds/tufted-titmouse/), [Carolina wrens](/birds/carolina-wren/) ¦ 
+::city Muskoka and Algonquin ¦ Canada jays and evening grosbeaks, plus plenty of bears. Feed only in the depth of winter. ¦ Ruby-throated early May to mid-September ¦ [Canada jays](/birds/canada-jay/) ¦ [house finches](/birds/house-finch/), [Carolina wrens](/birds/carolina-wren/)
+::city Sudbury and Thunder Bay ¦ Boreal cities where redpolls are the winter prize. Bears raid feeders every spring. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/) ¦ [house finches](/birds/house-finch/), [Carolina wrens](/birds/carolina-wren/)
+
 ## Native plants for Ontario birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Ontario.
-
-::box tiles
-- **[Northern red oak](https://plants.usda.gov/plant-profile/QURU)** (*Quercus rubra*): hosts caterpillars for nesting songbirds; acorns for jays and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** northern red oak, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Ontario
 
@@ -164,7 +165,7 @@ Canada's nesting calendar starts in late March along Lake Erie, early April acro
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Ontario
 
@@ -181,10 +182,18 @@ In southern Ontario cities with no bears, feeding year-round is common; just kee
 
 ## A year at Ontario feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, nuthatches, juncos; redpolls and grosbeaks in irruption years ¦ Feed; suet and heated water
-::season Mar–Apr ¦ Bears wake mid-March to late April ¦ Put feeders away in bear country
-::season May–Sep ¦ Hummingbirds, orioles, grosbeaks ¦ Flowers, water and nest boxes
-::season Oct–Nov ¦ Juncos and tree sparrows return ¦ Put feeders back once bears den
+::month January ¦ Redpolls and siskins peak in flight years. Clear snow from trays and offer nyjer and hulled sunflower. ¦  ¦ 
+::month February ¦ Cardinals sing in the south while the north is deep in snow. Suet is the best fuel. ¦  ¦ 
+::month March ¦ Bears start waking mid-month. Put feeders away in bear country. ¦  ¦ 
+::month April ¦ Phoebes and sparrows return. Bear Wise suggests flowers, nest boxes and water from here to fall. ¦  ¦ 
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive in the first two weeks. Lake Erie's shore is alive with warblers. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Loons, your provincial bird, are nesting. Leave shoreline shrubs alone. ¦  ¦ 
+::month July ¦ Goldfinches gather thistle down. Keep the birdbath cool and clean. ¦  ¦ 
+::month August ¦ Hummingbirds crowd bee balm and feeders. Two small feeders are better than one. ¦  ¦ 
+::month September ¦ Hawks and hummingbirds stream south. Orioles are gone. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month October ¦ Tree sparrows and juncos arrive. Bears are still feeding in the north. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Feeders return once bears den. Watch for evening grosbeaks and pine grosbeaks. ¦  ¦ 
+::month December ¦ Peak season from Windsor to Thunder Bay. Heated water is worth the cord. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -211,6 +220,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Where in Ontario can I see tufted titmice?
+
+In the Carolinian zone of the far south, around Hamilton, Niagara, London and Windsor. They're rare in Ottawa and not expected in Muskoka or the north.
+
+### Can I feed birds all year in Toronto or Windsor?
+
+Generally yes. Bears are rare in both, so spring take-down advice from Bear Wise doesn't usually apply. Check your city's own bylaws on feeding wildlife, and clean up spilled seed to keep rats away.
 
 ### When should I take down bird feeders in Ontario?
 

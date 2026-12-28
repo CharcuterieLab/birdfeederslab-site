@@ -6,14 +6,14 @@ description: "Common backyard feeder birds in British Columbia, from Vancouver t
 imageAlt: "Illustrated chart of backyard birds in British Columbia: Black-capped chickadee, Chestnut-backed chickadee, Mountain chickadee, Red-breasted nuthatch, Downy woodpecker, Rufous hummingbird, Calliope hummingbird, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "British Columbia's most common feeder birds include black-capped and chestnut-backed chickadees, red-breasted nuthatches, downy and hairy woodpeckers, northern flickers, Steller's jays (the provincial bird), house finches, pine siskins, dark-eyed juncos and spotted towhees, plus Anna's hummingbirds all year on the South Coast. The BC government says to use bird feeders only in winter, when bears are hibernating."
 facts: Provincial bird=Steller's jay (a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Anna's year-round on the coast; rufous in summer | Watch out for=Black bears and grizzlies
 hero: hide
 related: /provinces/alberta/, /states/washington/, /states/oregon/, /problems/bears-and-bird-feeders/
-sources: Government of BC: Bears (staying safe around wildlife)|https://www2.gov.bc.ca/gov/content/environment/plants-animals-ecosystems/wildlife/human-wildlife-conflict/staying-safe-around-wildlife/bears; Global News: BC Conservation Officer Service on keeping bears out of neighbourhoods|https://globalnews.ca/news/9596643/bc-bears-keep-out-of-neighbourhoods; WildSafeBC via Coast Reporter: Birdfeeders or bear feeders?|https://www.coastreporter.net/in-the-community/birdfeeders-or-bear-feeders-3389449; BC SPCA: Don't feed wildlife|https://spca.bc.ca/news/dont-feed-wildlife/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Red-flowering currant range|https://plants.usda.gov/plant-profile/RISA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of BC: Bears (staying safe around wildlife)|https://www2.gov.bc.ca/gov/content/environment/plants-animals-ecosystems/wildlife/human-wildlife-conflict/staying-safe-around-wildlife/bears; Global News: BC Conservation Officer Service on keeping bears out of neighbourhoods|https://globalnews.ca/news/9596643/bc-bears-keep-out-of-neighbourhoods; WildSafeBC via Coast Reporter: Birdfeeders or bear feeders?|https://www.coastreporter.net/in-the-community/birdfeeders-or-bear-feeders-3389449; BC SPCA: Don't feed wildlife|https://spca.bc.ca/news/dont-feed-wildlife/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Red-flowering currant range|https://plants.usda.gov/plant-profile/RISA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
-British Columbia has some of Canada's most varied feeders. On the mild South Coast, [Anna's hummingbirds](/birds/annas-hummingbird/) stay all winter and [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/) and [spotted towhees](/birds/spotted-towhee/) visit year-round. In the Interior and the north, winters bring [mountain chickadees](/birds/mountain-chickadee/), grosbeaks and redpolls. The provincial bird, the [Steller's jay](/birds/stellers-jay/), is a regular at peanut feeders. BC also has black bears and grizzlies, and the province's advice is simple: feed birds in winter only.
+British Columbia has some of Canada's most varied feeders. On the mild South Coast, Anna's hummingbirds stay all winter and chestnut-backed chickadees and [spotted towhees](/birds/spotted-towhee/) visit year-round. In the Interior and the north, winters bring mountain chickadees, grosbeaks and redpolls. The provincial bird, the [Steller's jay](/birds/stellers-jay/), is a regular at peanut feeders. BC also has black bears and grizzlies, and the province's advice is simple: feed birds in winter only.
 
 ## Most common backyard birds in British Columbia
 
@@ -142,19 +142,19 @@ How many of the 25 birds on this page eat each food:
 - **The north and Kootenays (Prince George, Nelson):** boreal and mountain birds, grosbeaks, redpolls and waxwings; both bear species.
 ::endbox
 
+## Feeder birds by city in British Columbia
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Vancouver ¦ Chestnut-backed chickadees, bushtits and Anna's all year. North Shore yards share the forest with black bears. ¦ Anna's all year; Rufous mid-March to late August ¦ [bushtits](/birds/bushtit/), [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [golden-crowned sparrows](/birds/golden-crowned-sparrow/) ¦ [mountain chickadees](/birds/mountain-chickadee/), [calliope hummingbirds](/birds/calliope-hummingbird/)
+::city Victoria ¦ The mildest winters in Canada. Quail live here, and Anna's nest while the rest of the country is frozen. ¦ Anna's all year; Rufous mid-March to early September ¦ [bushtits](/birds/bushtit/), [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [California quail](/birds/california-quail/) ¦ [mountain chickadees](/birds/mountain-chickadee/), [calliope hummingbirds](/birds/calliope-hummingbird/)
+::city Kelowna ¦ Warm, dry valley with pygmy nuthatches and up to four kinds of hummingbird. Bears come down to the orchards. ¦ Rufous mid-April to late August; Black-chinned early May to early September ¦ pygmy nuthatches, [calliope hummingbirds](/birds/calliope-hummingbird/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::city Kamloops ¦ Grassland and pine with mountain bluebirds and mountain chickadees. Water is scarce, so birds find it quickly. ¦ Rufous mid-April to late August ¦ [mountain chickadees](/birds/mountain-chickadee/), mountain bluebirds, [black-billed magpies](/birds/black-billed-magpie/) ¦ [Anna's hummingbirds](/birds/annas-hummingbird/), [bushtits](/birds/bushtit/)
+::city Prince George ¦ Northern forest with boreal chickadees and hard winters. Both black bears and grizzlies live here. ¦ Rufous mid-April to late August ¦ [boreal chickadees](/birds/boreal-chickadee/), [mountain chickadees](/birds/mountain-chickadee/) ¦ [Bullock's orioles](/birds/bullocks-oriole/), [Anna's hummingbirds](/birds/annas-hummingbird/)
+
 ## Native plants for British Columbia birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to British Columbia.
-
-::box tiles
-- **[Red-flowering currant](https://plants.usda.gov/plant-profile/RISA)** (*Ribes sanguineum*): pink flowers just as rufous hummingbirds return, then berries for robins and towhees.
-- **[Tall Oregon grape](https://plants.usda.gov/plant-profile/MAAQ2)** (*Mahonia aquifolium*): early flowers for hummingbirds; blue berries for robins, waxwings and towhees.
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
-- **[Western columbine](https://plants.usda.gov/plant-profile/AQFO)** (*Aquilegia formosa*): red and yellow flowers for hummingbirds in spring and early summer.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** red-flowering currant, tall Oregon grape, Saskatoon serviceberry, red-osier dogwood and western columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in British Columbia
 
@@ -162,7 +162,7 @@ Canada's nesting calendar runs from late March to mid-August around Vancouver an
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in British Columbia
 
@@ -179,10 +179,18 @@ The BC SPCA, separately, doesn't support seed feeders in months when natural foo
 
 ## A year at British Columbia feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, juncos, towhees, Anna's hummingbirds on the coast ¦ Feed seed and suet; keep nectar thawed
-::season Mar ¦ Bears wake (March–April) ¦ Take seed feeders down
-::season Apr–Oct ¦ Rufous hummingbirds, grosbeaks, orioles ¦ Flowers, water and nest boxes
-::season Nov ¦ Bears den (mid-November) ¦ Put winter feeders back up
+::month January ¦ Anna's hummingbirds rely on feeders in cold snaps. Thaw nectar at dawn on the South Coast. ¦  ¦ 
+::month February ¦ Varied thrushes visit yards when snow falls. Suet and fallen apples help. ¦  ¦ 
+::month March ¦ Rufous hummingbirds reach the coast mid-month. Seed feeders come down as bears wake. ¦  ¦ 
+::month April ¦ Hummingbirds spread inland. Red-flowering currant is their first big meal. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month May ¦ Orioles, grosbeaks and lazuli buntings arrive in the Interior. Offer water and native flowers. ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [Bullock's orioles](/birds/bullocks-oriole/), [lazuli buntings](/birds/lazuli-bunting/) ¦ 
+::month June ¦ Young chickadees and bushtits travel in busy troupes. Leave shrubs unpruned. ¦  ¦ 
+::month July ¦ Dry season on the coast. A dripping birdbath draws everything. ¦  ¦ 
+::month August ¦ Hummingbirds leave the Interior. Keep the ground clean, because bears are fattening up. ¦  ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [lazuli buntings](/birds/lazuli-bunting/)
+::month September ¦ Fox and golden-crowned sparrows return. Rufous hummingbirds are gone. ¦  ¦ [rufous hummingbirds](/birds/rufous-hummingbird/)
+::month October ¦ Salmon runs keep bears busy. Seed feeders stay put away. ¦  ¦ 
+::month November ¦ Bears den around mid-month in many areas. Winter feeders can follow. ¦  ¦ 
+::month December ¦ Steller's jays, your provincial bird, will take every peanut. Offer whole ones for the show. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -210,6 +218,14 @@ Feeder birds change across borders. Compare:
 
 ## Questions
 
+### Can I keep a hummingbird feeder up all year in Vancouver or Victoria?
+
+For Anna's hummingbirds, many people do, because the birds stay all winter. In places where bears are active, take it in at night. Around Kamloops and Prince George, hummingbirds are only there from about April to August.
+
+### Which chickadee is in Vancouver, Kelowna and Prince George?
+
+Vancouver has black-capped and chestnut-backed chickadees. Kelowna and Kamloops have black-capped and mountain chickadees. Prince George has black-capped, mountain and some boreal chickadees.
+
 ### When can I feed birds in British Columbia?
 
 In winter, when bears are hibernating, according to the BC government. Conservation officers suggest feeders down from March to November.
@@ -217,11 +233,3 @@ In winter, when bears are hibernating, according to the BC government. Conservat
 ### What is BC's provincial bird?
 
 The Steller's jay, a crested blue-and-black jay that loves peanuts.
-
-### Do hummingbirds stay in Vancouver all winter?
-
-Yes. Anna's hummingbirds live year-round on the South Coast, and many people keep nectar feeders thawed for them.
-
-### Which chickadees visit BC feeders?
-
-Black-capped across most of the province, chestnut-backed on the coast and mountain chickadees in the Interior.

@@ -5,12 +5,12 @@ card: "Wisconsin"
 description: "Common backyard feeder birds in Wisconsin by season, what to feed them, and Wisconsin DNR rules on bird feeders, bears and deer feeding bans."
 imageAlt: "Illustrated chart of backyard birds in Wisconsin: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Wisconsin's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, with juncos, tree sparrows and, in some winters, redpolls, siskins and evening grosbeaks. Under Wisconsin DNR rules, bird feeders that deer, bears or elk are using must be enclosed or raised so they can't reach them."
 facts: State bird=American robin (rarely eats seed) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears up north; deer feeding bans
 hero: hide
 related: /states/michigan/, /states/illinois/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: Wisconsin DNR: Help slow the spread of CWD; follow baiting and feeding bans (bird feeding devices)|https://dnr.wisconsin.gov/newsroom/release/50376; Wisconsin Administrative Code NR 19.60: Feeding of wild animals|https://docs.legis.wisconsin.gov/document/administrativecode/subch.%20II%20of%20ch.%20NR%2019; Wisconsin DNR: Avoid baiting and feeding deer (2024)|https://dnr.wisconsin.gov/newsroom/release/98896; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Wisconsin DNR: Help slow the spread of CWD; follow baiting and feeding bans (bird feeding devices)|https://dnr.wisconsin.gov/newsroom/release/50376; Wisconsin Administrative Code NR 19.60: Feeding of wild animals|https://docs.legis.wisconsin.gov/document/administrativecode/subch.%20II%20of%20ch.%20NR%2019; Wisconsin DNR: Avoid baiting and feeding deer (2024)|https://dnr.wisconsin.gov/newsroom/release/98896; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Wisconsin winters are long and cold, which makes feeders busy from November to April. The north woods get boreal finches in irruption years, and the south gets cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/). Wisconsin also has more detailed feeding rules than most states, because of bears up north and chronic wasting disease (CWD) in deer.
 
@@ -140,27 +140,27 @@ How many of the 23 birds on this page eat each food:
 - **The north woods:** red-breasted nuthatches, purple finches, evening and [pine grosbeaks](/birds/pine-grosbeak/) and redpolls in irruption years, fewer cardinals, and black bears.
 ::endbox
 
+## Feeder birds by city in Wisconsin
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Milwaukee ¦ Lake Michigan steers migrants right along the shore. City yards can see dozens of warblers in May. ¦ Ruby-throated early May to early October ¦  ¦ 
+::city Madison ¦ Lakes and big oaks bring titmice and orchard orioles, both near their northern edge. ¦ Ruby-throated early May to early October ¦ [orchard orioles](/birds/orchard-oriole/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Green Bay ¦ Bayfront winds are fierce. Put feeders on the south or east side of a building. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Eau Claire ¦ Mixed woods with a bit of north and south. Big finch flocks turn up in flight years. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Minocqua and the Northwoods ¦ Canada jays, bears and long winters. Feed in the snow months and use plants the rest of the year. ¦ Ruby-throated early May to mid-September ¦ [Canada jays](/birds/canada-jay/), [pine warblers](/birds/pine-warbler/) ¦ [tufted titmice](/birds/tufted-titmouse/)
+
 ## Native plants for Wisconsin birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Wisconsin.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when ruby-throated hummingbirds arrive in spring; seeds for finches.
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), red columbine and wild bergamot. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Wisconsin
 
-Most yard birds in Wisconsin nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
+Most yard birds in Wisconsin nest from about April through August, mostly May to July. A cold spring pushes that later.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Wisconsin
 
@@ -172,10 +172,18 @@ Check hedges and trees before you trim. Federal law protects native birds' nests
 
 ## A year at Wisconsin feeders
 
-::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches; irruptions up north ¦ Keep feeders full; suet and water
-::season Mar–Apr ¦ Bears leave dens up north; first migrants ¦ Up north, take feeders down or raise them out of reach
-::season May–Aug ¦ Orioles, grosbeaks, hummingbirds, nesting birds ¦ Oranges, jelly and nectar where bears aren't a problem
-::season Sep–Nov ¦ Juncos and sparrows return; watch for irruptive finches ¦ Restart feeding; keep seed off the ground in deer-ban counties
+::month January ¦ Chickadees fluff up to twice their size. Suet and hulled peanuts are the best fuel below zero. ¦  ¦ 
+::month February ¦ Cardinals start singing in Milwaukee and Madison while the north is still locked in snow. Keep feeders topped up. ¦  ¦ 
+::month March ¦ Bears wake up north. Raise feeders out of reach or bring them in. ¦  ¦ 
+::month April ¦ Tree sparrows and juncos stream through. Clean up hulls before they rot. ¦  ¦ 
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive in the first ten days. Oranges, jelly and nectar all go out. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Loons call and warblers nest up north. In the south, wrens fill every box. ¦  ¦ 
+::month July ¦ Goldfinches begin nesting as thistles bloom. Water draws more birds than seed. ¦  ¦ 
+::month August ¦ Hummingbirds are frantic at feeders. Leave jewelweed and bee balm for them. ¦  ¦ 
+::month September ¦ Hummingbirds leave the Northwoods first and are gone statewide by month's end or soon after. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [Baltimore orioles](/birds/baltimore-oriole/), [indigo buntings](/birds/indigo-bunting/)
+::month October ¦ Tree sparrows arrive. In deer-ban counties, keep every seed off the ground. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Watch for evening grosbeaks and redpolls moving south. Put up a sturdy hopper. ¦  ¦ 
+::month December ¦ Snow cover brings steady crowds. Heated water is rare and very popular. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -201,6 +209,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Is it legal to have a ground feeder in Wisconsin?
+
+In counties with a deer feeding ban, seed that deer, bears or elk can reach is a problem. Feeders must be enclosed or raised so those animals can't get at them. Use hanging feeders and a raised tray, and check your county with the DNR.
+
+### How far north do cardinals and titmice live in Wisconsin?
+
+Cardinals are common in the south and thin out toward the Northwoods. Tufted titmice are mostly around Madison and the south, and you'd be lucky to see one near Minocqua.
 
 ### Can I feed birds in a Wisconsin county with a deer feeding ban?
 

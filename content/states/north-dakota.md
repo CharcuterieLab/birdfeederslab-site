@@ -5,12 +5,12 @@ card: "North Dakota"
 description: "Common backyard feeder birds in North Dakota by season, what to feed them, and NDSU Extension tips for feeding birds through a hard prairie winter."
 imageAlt: "Illustrated chart of backyard birds in North Dakota: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Common redpoll"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "North Dakota's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, house finch, American goldfinch and northern cardinal (spreading west), with dark-eyed juncos, common redpolls, pine siskins, pine grosbeaks and Bohemian waxwings in winter. NDSU Extension advises committing to feed all winter, or not at all."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Mostly migrants, May and August
 hero: hide
 related: /states/south-dakota/, /states/minnesota/, /states/montana/, /seasons/winter-finch-irruptions/
-sources: NDSU Extension: Dakota Gardener: Invite songbirds to your yard|https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-invite-songbirds-to-your-yard; NDSU Extension: Invite birds to your yard (2018)|https://www.ag.ndsu.edu/df/yardandgardenreport/2018-1101/invite-birds-to-your-yard; NDSU Extension: Landscaping to attract birds|https://www.ag.ndsu.edu/yardandgardenreport/2019-11-01/landscaping-to-attract-birds; North Dakota Game and Fish: Plans for building nesting structures and feeders for songbirds|https://gf.nd.gov/publications/497; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: NDSU Extension: Dakota Gardener: Invite songbirds to your yard|https://www.ag.ndsu.edu/news/columns/dakota-gardener/dakota-gardener-invite-songbirds-to-your-yard; NDSU Extension: Invite birds to your yard (2018)|https://www.ag.ndsu.edu/df/yardandgardenreport/2018-1101/invite-birds-to-your-yard; NDSU Extension: Landscaping to attract birds|https://www.ag.ndsu.edu/yardandgardenreport/2019-11-01/landscaping-to-attract-birds; North Dakota Game and Fish: Plans for building nesting structures and feeders for songbirds|https://gf.nd.gov/publications/497; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 North Dakota winters are among the hardest in the lower 48, which is exactly why feeders matter here. Chickadees, nuthatches and woodpeckers are steady all winter, and irruption years bring flocks of redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and [Bohemian waxwings](/birds/bohemian-waxwing/) from the north. Late winter is when birds struggle most, according to NDSU Extension.
 
@@ -139,27 +139,27 @@ NDSU Extension's advice: make a commitment to feed all winter, or don't feed at 
 - **Western North Dakota and the Badlands:** magpies, western birds and fewer trees, so a windbreak near feeders matters.
 ::endbox
 
+## Feeder birds by city in North Dakota
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Fargo ¦ Red River woods hold cardinals, pileated and red-bellied woodpeckers. The state's best mix. ¦ Ruby-throated mid-May to mid-September ¦ [pileated woodpeckers](/birds/pileated-woodpecker/), [indigo buntings](/birds/indigo-bunting/), [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) ¦ 
+::city Grand Forks ¦ Riverside trees in open country. Pileated woodpeckers live along the river. ¦ Ruby-throated mid-May to mid-September ¦ [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+::city Bismarck ¦ Missouri River bottoms bring spotted towhees and lazuli buntings from the west. ¦ Ruby-throated early July to mid-September ¦ [lazuli buntings](/birds/lazuli-bunting/), [spotted towhees](/birds/spotted-towhee/), [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::city Minot ¦ Windy and cold. Conifers near the feeder make all the difference. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Dickinson and Medora ¦ Badlands birds: mountain bluebirds, spotted towhees and black-headed grosbeaks. ¦ few or none ¦ [lazuli buntings](/birds/lazuli-bunting/), [spotted towhees](/birds/spotted-towhee/), [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+
 ## Native plants for North Dakota birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to North Dakota.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Silver buffaloberry](https://plants.usda.gov/plant-profile/SHAR)** (*Shepherdia argentea*): red berries and thorny shelter for robins, waxwings and sharp-tailed grouse.
-- **[Narrow-leaved coneflower](https://plants.usda.gov/plant-profile/ECAN2)** (*Echinacea angustifolia*): prairie seed heads for goldfinches and sparrows.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, chokecherry (leaves and pits are poisonous to livestock and pets), Saskatoon serviceberry, silver buffaloberry and narrow-leaved coneflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in North Dakota
 
-Most yard birds in North Dakota nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
+Most yard birds in North Dakota nest from about April through August, mostly May to July. A cold spring pushes that later.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## North Dakota tips: commit to the whole winter
 
@@ -174,10 +174,18 @@ North Dakota has no bear rules for bird feeders. Local tips:
 
 ## A year at North Dakota feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, woodpeckers; redpolls, grosbeaks, waxwings ¦ Feed all winter; suet and heated water
-::season Apr–May ¦ Spring migration; juncos and sparrows pass through ¦ Keep feeding into spring; add oranges for orioles in May
-::season Jun–Aug ¦ Nesting season ¦ Water and native plants
-::season Sep–Oct ¦ Fall migration ¦ Start feeders before the first hard cold
+::month January ¦ Redpolls may cover the nyjer. Feed every day, because January nights are the hardest. ¦  ¦ 
+::month February ¦ NDSU says birds are most at risk of hunger in late winter. Don't stop now. ¦  ¦ 
+::month March ¦ Horned larks and the first crows return. Clean feeders in a thaw. ¦  ¦ 
+::month April ¦ Juncos and sparrows pass through in waves. Keep millet down. ¦  ¦ 
+::month May ¦ Orioles, grosbeaks and wrens arrive by mid-month. Put out oranges, then nectar. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month June ¦ Prairie potholes ring with birds. Leave shelterbelts undisturbed. ¦  ¦ 
+::month July ¦ Meadowlarks, your state bird, sing at dawn. Water is the summer draw. ¦  ¦ 
+::month August ¦ Hummingbirds pass through late in the month. Goldfinches are on thistle. ¦  ¦ 
+::month September ¦ Most summer birds leave. Juncos return. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month October ¦ Tree sparrows move through. Get feeders up before the first hard cold. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [house wrens](/birds/house-wren/)
+::month November ¦ Bohemian waxwings arrive for crabapples. Leave the fruit on your trees. ¦  ¦ 
+::month December ¦ Grosbeaks and redpolls appear in flight years. Offer sunflower and suet. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Are there cardinals in North Dakota?
+
+Yes, mostly in the Red River Valley around Fargo and Grand Forks, and they're slowly spreading west. Black oil sunflower or safflower near evergreens gives you the best chance.
+
+### When do hummingbirds visit Fargo and Bismarck?
+
+Fargo sees them from about mid-May to mid-September, with some nesting along the Red River. In Bismarck they're most likely from July on. In the far west they're rare.
 
 ### Should I feed birds all winter in North Dakota?
 

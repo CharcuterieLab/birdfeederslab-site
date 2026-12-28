@@ -5,12 +5,12 @@ card: "Wyoming"
 description: "Common backyard feeder birds in Wyoming by season, what to feed them, and Game and Fish advice on bird feeders in black bear and grizzly country."
 imageAlt: "Illustrated chart of backyard birds in Wyoming: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Broad-tailed hummingbird, Calliope hummingbird, Dark-eyed junco"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Wyoming's most common feeder birds include black-capped and mountain chickadees, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, northern flickers, house and Cassin's finches, pine siskins, American goldfinches, black-billed magpies, dark-eyed juncos and Eurasian collared-doves. Wyoming Game and Fish says all of Wyoming is bear country, advises feeding suet only in winter, and asks people to hang feeders out of bears' reach."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; Teton County feeder rules
 hero: hide
 related: /states/montana/, /states/colorado/, /states/idaho/, /problems/bears-and-bird-feeders/
-sources: Wyoming Game and Fish: Moving into fall means increased bear activity|https://wgfd.wyo.gov/news-events/moving-fall-means-increased-bear-activity; Wyoming Game and Fish: Avoid bear conflicts (Jackson region)|https://wgfd.wyo.gov/Regional-Offices/Jackson-Region/Jackson-Region-News/Game-Fish-Avoid-Bear-Conflicts; Wyoming Game and Fish: Living in Bear Country|https://wgfd.wyo.gov/es/node/11251; US Fish and Wildlife Service: Secure food, trash and other attractants (Bear Wise Jackson Hole, 2024)|https://www.fws.gov/press-release/2024-09/secure-food-trash-other-attractants-help-protect-bears-they-prepare-winter; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Wyoming Game and Fish: Moving into fall means increased bear activity|https://wgfd.wyo.gov/news-events/moving-fall-means-increased-bear-activity; Wyoming Game and Fish: Avoid bear conflicts (Jackson region)|https://wgfd.wyo.gov/Regional-Offices/Jackson-Region/Jackson-Region-News/Game-Fish-Avoid-Bear-Conflicts; Wyoming Game and Fish: Living in Bear Country|https://wgfd.wyo.gov/es/node/11251; US Fish and Wildlife Service: Secure food, trash and other attractants (Bear Wise Jackson Hole, 2024)|https://www.fws.gov/press-release/2024-09/secure-food-trash-other-attractants-help-protect-bears-they-prepare-winter; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Wyoming feeders are mountain and high-plains birds: chickadees, nuthatches, finches, magpies and juncos, with grosbeaks and [rosy-finches](/birds/rosy-finches/) in some mountain towns in winter. Wyoming Game and Fish is blunt that all of Wyoming is bear country, and around Jackson and Cody that includes grizzlies, so feeding birds here is mostly a winter activity.
 
@@ -144,19 +144,20 @@ Feed mainly in winter.
 - **Cheyenne, Laramie and the southeast plains:** fewer bears, prairie and plains birds, and big winter junco flocks.
 ::endbox
 
+## Feeder birds by city in Wyoming
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Cheyenne ¦ Plains birds with an eastern touch: blue jays and thrashers. Shelterbelts are worth more than seed. ¦ Broad-tailed mid-May to early June ¦ [brown thrashers](/birds/brown-thrasher/), pygmy nuthatches, [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Laramie ¦ Over 7,000 feet up, with Steller's jays and broad-tailed hummingbirds. Expect frost in any month. ¦ Broad-tailed early May to mid-September; Rufous passing through, mid-July to late August ¦ [Steller's jays](/birds/stellers-jay/) ¦ 
+::city Casper ¦ Big-river cottonwoods in open country. Bears live on the mountain, not far from town. ¦ Broad-tailed early May to early September ¦ [blue jays](/birds/blue-jay/), [lesser goldfinches](/birds/lesser-goldfinch/) ¦ 
+::city Sheridan ¦ Bighorn foothills with orchard orioles and blue jays, and black bears in the neighborhoods. ¦ few or none ¦ [orchard orioles](/birds/orchard-oriole/), [blue jays](/birds/blue-jay/) ¦ 
+::city Cody ¦ Dry basin below high mountains. Bears use the river corridors, so check for local alerts. ¦ few or none ¦  ¦ 
+::city Jackson ¦ Grizzly country. Teton County rules say feeders need a catch pan, 10 feet of height and 4 feet of clearance. ¦ Broad-tailed early May to mid-September; Rufous late May to early September ¦ [Canada jays](/birds/canada-jay/), [fox sparrows](/birds/fox-sparrow/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+
 ## Native plants for Wyoming birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Wyoming.
-
-::box tiles
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Rocky Mountain juniper](https://plants.usda.gov/plant-profile/JUSC2)** (*Juniperus scopulorum*): berries for robins and waxwings; the best wind shelter for dry yards.
-- **[Common snowberry](https://plants.usda.gov/plant-profile/SYAL)** (*Symphoricarpos albus*): dense cover for juncos and sparrows; white berries for robins and thrushes.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), golden currant, Rocky Mountain juniper and common snowberry. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Wyoming
 
@@ -164,7 +165,7 @@ Most yard birds in Wyoming nest from about April through August, with May to Jul
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Wyoming
 
@@ -180,10 +181,18 @@ Around Jackson, the Bear Wise Jackson Hole partners (including Game and Fish and
 
 ## A year at Wyoming feeders
 
-::season Dec–Mar ¦ Peak season: chickadees, nuthatches, juncos, finches; rosy-finches in some towns ¦ Feed; suet allowed in winter
-::season Apr ¦ Bears leave dens ¦ Take seed and suet feeders down in bear areas
-::season May–Oct ¦ Hummingbirds, grosbeaks, buntings; bears feeding heavily in fall ¦ Hummingbird feeders high and out of reach, or flowers instead
-::season Nov ¦ Bears den ¦ Put winter feeders back up
+::month January ¦ Rosy-finches descend on some mountain towns after storms. Suet is fine now, in winter only. ¦  ¦ 
+::month February ¦ Wind and drifts test every feeder. Hang them in the lee of the house. ¦  ¦ 
+::month March ¦ Mountain bluebirds return on sunny days. Watch for early bears by the end of the month. ¦  ¦ 
+::month April ¦ Bears leave dens, so take seed and suet in where they live. Tree sparrows leave. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Broad-tailed and calliope hummingbirds arrive. Hang nectar at least 10 feet up and 4 feet from any trunk. ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [calliope hummingbirds](/birds/calliope-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/) ¦ 
+::month June ¦ Lazuli buntings sing in the sagebrush draws. Water is the best offering on the plains. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month July ¦ Rufous hummingbirds arrive and take over. Flowers spread them out better than feeders. ¦  ¦ 
+::month August ¦ Hummingbirds peak in the mountains. Bullock's orioles are already leaving. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::month September ¦ Hummingbirds leave and bears feed hard. Around Jackson, feeders stay down until winter. ¦  ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [calliope hummingbirds](/birds/calliope-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Tree sparrows arrive on the plains. Juncos come down from the hills. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month November ¦ Bears den. Put seed and suet back up. ¦  ¦ 
+::month December ¦ Pine grosbeaks may visit mountain towns. Offer black oil sunflower. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -211,6 +220,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which hummingbirds visit Jackson, Laramie and Cheyenne?
+
+Jackson can have broad-tailed, calliope and rufous in summer, with black-chinned now and then. Laramie has broad-tailed from early May and rufous in late summer. Cheyenne sees broad-tailed mostly in May and June.
+
+### Do Teton County's feeder rules apply in the rest of Wyoming?
+
+No, they're county rules. Wyoming Game and Fish gives similar advice statewide for hummingbird feeders, though: at least 10 feet off the ground and 4 feet from a trunk or pole.
 
 ### Is all of Wyoming bear country?
 

@@ -5,12 +5,12 @@ card: "Texas"
 description: "The most common backyard feeder birds in Texas by season, what to feed them, and how East, Hill Country, West and Rio Grande Valley feeders differ."
 imageAlt: "Illustrated chart of backyard birds in Texas: Northern cardinal, Carolina chickadee, House finch, White-winged dove, Blue jay, Ruby-throated hummingbird, Black-chinned hummingbird, American goldfinch"
 cluster: southwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "The most common feeder birds in Texas are the northern cardinal, Carolina chickadee, house finch, white-winged dove, American goldfinch (mostly in winter), blue jay, Carolina wren, mourning dove and titmice. Black oil sunflower feeds almost all of them. Birds change a lot across the state: East Texas feeders look like the Southeast, while West Texas and the Rio Grande Valley get western and Mexican species."
 facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Spring to fall (some winter in the south) | Watch out for=White-winged dove flocks
 hero: hide
 related: /birds/white-winged-dove/, /birds/carolina-chickadee/, /states/florida/, /states/california/
-sources: Texas Parks & Wildlife Magazine: Top 11 species at Texas seed feeders|https://tpwmagazine.com/archive/2019/may/ed_2_birds; Texas Parks and Wildlife: Backyard Birds in Texas (PDF)|https://tpwmagazine.com/birding/media/birds_backyard_texas.pdf; Cornell Lab: Black-crested Titmouse|https://www.allaboutbirds.org/guide/Black-crested_Titmouse/; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; Texas DOT: migratory bird nesting season (PDF)|https://ftp.dot.state.tx.us/pub/txdot/phr/migratorybird-rackcard.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Texas Parks & Wildlife Magazine: Top 11 species at Texas seed feeders|https://tpwmagazine.com/archive/2019/may/ed_2_birds; Texas Parks and Wildlife: Backyard Birds in Texas (PDF)|https://tpwmagazine.com/birding/media/birds_backyard_texas.pdf; Cornell Lab: Black-crested Titmouse|https://www.allaboutbirds.org/guide/Black-crested_Titmouse/; Cornell Lab: Painted Bunting|https://www.allaboutbirds.org/guide/Painted_Bunting/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Texas DOT: migratory bird nesting season (PDF)|https://ftp.dot.state.tx.us/pub/txdot/phr/migratorybird-rackcard.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Texas is big enough to hold several different feeder worlds. A yard in Tyler gets the same birds as Atlanta, a yard in El Paso gets western birds, and a yard in the Rio Grande Valley gets species you won't see anywhere else in the country. The good news is that the core group below turns up across most of the state, and black oil sunflower feeds nearly all of them.
 
@@ -115,7 +115,7 @@ How many of the 22 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a hopper or tube is the one food that works everywhere in Texas.
 - **[Safflower](/foods/safflower/)** keeps cardinals and chickadees coming when [white-winged doves](/birds/white-winged-dove/), grackles or [house sparrows](/birds/house-sparrow/) take over.
 - **[Nyjer](/foods/nyjer/)** from November to April for goldfinches, siskins and lesser goldfinches.
-- **[White millet](/foods/white-proso-millet/)** on a low platform for [painted buntings](/birds/painted-bunting/) in spring and summer, but expect doves too.
+- **[White millet](/foods/white-proso-millet/)** on a low platform for painted buntings in spring and summer, but expect doves too.
 - **[Suet](/foods/suet/)** in winter only in most of the state; use [no-melt suet](/foods/no-melt-suet/) if you offer it in warm weather.
 - **Water** matters more than food in a Texas summer. A shallow [birdbath](/start/water-for-birds/) in the shade can draw more birds than a feeder.
 
@@ -130,25 +130,25 @@ How many of the 22 birds on this page eat each food:
 ::map /images/states/maps/texas.svg ¦ Map of Texas with numbered areas: 1 East Texas, 2 Central Texas and the Hill Country, 3 West Texas and the Panhandle, 4 Rio Grande Valley
 
 ::box tiles numbered
-- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, [red-bellied woodpecker](/birds/red-bellied-woodpecker/), brown-headed nuthatch in the pines and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) in summer.
+- **East Texas (Piney Woods and Gulf Coast):** classic Southeastern feeder birds: Carolina chickadee, tufted titmouse, red-bellied woodpecker, [brown-headed nuthatch](/birds/brown-headed-nuthatch/) in the pines and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) in summer.
 - **Central Texas and the Hill Country:** the black-crested titmouse replaces the tufted titmouse, golden-fronted woodpeckers appear, white-winged doves crowd feeders and lesser goldfinches join the American goldfinches. Black-chinned hummingbirds take over from ruby-throats.
-- **West Texas and the Panhandle:** western birds take over: house finches, white-crowned sparrows, juncos and the occasional Cassin's finch. Blue jays and Carolina wrens thin out.
+- **West Texas and the Panhandle:** western birds take over: house finches, white-crowned sparrows, juncos and the occasional [Cassin's finch](/birds/cassins-finch/). Blue jays and Carolina wrens thin out.
 - **Rio Grande Valley:** a different world. Green jays, great kiskadees, plain chachalacas and Altamira orioles visit feeders here and almost nowhere else in the US. Oranges and suet bring them in.
 ::endbox
 
+## Feeder birds by city in Texas
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Houston ¦ Humid Gulf air spoils seed quickly, so buy small bags. Pine warblers and brown-headed nuthatches show up where there are tall pines. ¦ Ruby-throated mostly mid-March to October, with a few in winter; Black-chinned mid-March to mid-April ¦ [pine warblers](/birds/pine-warbler/), [tufted titmice](/birds/tufted-titmouse/), [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+::city Dallas–Fort Worth ¦ A meeting point of east and west: titmice and red-bellied woodpeckers in the older, leafier suburbs, and Harris's sparrows on the edges in winter. ¦ Black-chinned mid-March to early October; Ruby-throated early April to mid-October ¦ [Harris's sparrows](/birds/harriss-sparrow/), [tufted titmice](/birds/tufted-titmouse/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Austin and San Antonio ¦ The Hill Country starts here. Look for black-crested titmice instead of tufted, and black-chinned hummingbirds in summer. ¦ Ruby-throated mid-March to late October ¦ [Woodhouse's scrub-jays](/birds/woodhouses-scrub-jay/), [black-crested titmice](/birds/black-crested-titmouse/), [spotted towhees](/birds/spotted-towhee/) ¦ 
+::city Lubbock and Midland ¦ Dry, open and windy. Water and a sheltered spot out of the wind bring in more birds than extra seed. ¦ Black-chinned mid-April to late September ¦ [scaled quail](/birds/scaled-quail/), [Bullock's orioles](/birds/bullocks-oriole/), [curve-billed thrashers](/birds/curve-billed-thrasher/) ¦ [Carolina wrens](/birds/carolina-wren/), [Carolina chickadees](/birds/carolina-chickadee/)
+::city McAllen and Brownsville ¦ Green jays, chachalacas and kiskadees come to yards here. Oranges and suet do more than a plain seed mix. ¦ Ruby-throated mostly mid-March to October, with a few in winter ¦ [hooded orioles](/birds/hooded-oriole/), [verdins](/birds/verdin/), [curve-billed thrashers](/birds/curve-billed-thrasher/) ¦ [Carolina chickadees](/birds/carolina-chickadee/), [red-bellied woodpeckers](/birds/red-bellied-woodpecker/)
+
 ## Native plants for Texas birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Texas.
-
-::box tiles
-- **[Southern live oak](https://plants.usda.gov/plant-profile/QUVI)** (*Quercus virginiana*): evergreen cover all year, plus insects for warblers, wrens and titmice.
-- **[Yaupon holly](https://plants.usda.gov/plant-profile/ILVO)** (*Ilex vomitoria*): winter berries for robins, bluebirds, mockingbirds and waxwings; evergreen cover.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Turk's cap](https://plants.usda.gov/plant-profile/MAAR14)** (*Malvaviscus arboreus*): red flowers for hummingbirds from late spring to fall, even in shade.
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** southern live oak, yaupon holly (berries are toxic to people and pets), American beautyberry, Turk's cap and maximilian sunflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Texas
 
@@ -156,7 +156,7 @@ Texas has one of the longest seasons in the country. The state transportation de
 
 ::months 2-9 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Texas tips: heat, doves and water
 
@@ -170,10 +170,18 @@ Two things make feeding birds in Texas different from most states.
 
 ## A year at Texas feeders
 
-::season Dec–Feb ¦ Peak variety: goldfinches, siskins, sparrows, juncos (north and west) ¦ Keep nyjer and suet full; add water
-::season Mar–May ¦ Huge spring migration; hummingbirds and painted buntings return ¦ Put up sugar water by early March in the south; add millet for buntings
-::season Jun–Aug ¦ Fewer seed eaters; nesting cardinals, wrens, buntings ¦ Small seed amounts, fresh water, shade
-::season Sep–Nov ¦ Fall migration; hummingbirds peak in September ¦ Keep sugar water up; restart suet when nights cool
+::month January ¦ Goldfinches and siskins drain nyjer fast this month. Refill small amounts often, and keep water open on Panhandle ice days. ¦  ¦ 
+::month February ¦ Purple martin scouts are already on the Gulf Coast. Clean and hang sugar water by month's end if you live in South Texas. ¦  ¦ 
+::month March ¦ Hummingbird month. Feeders go up early in the south and along the coast, and by late March around Dallas and Austin. ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/) ¦ 
+::month April ¦ The big one: migrants pour in off the Gulf. Add orange halves and a dish of white millet for painted buntings. ¦ [painted buntings](/birds/painted-bunting/), [indigo buntings](/birds/indigo-bunting/) ¦ [American goldfinches](/birds/american-goldfinch/), [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month May ¦ Winter sparrows are gone. Rake up old seed, then keep a little millet out for buntings through the summer. ¦  ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/), [chipping sparrows](/birds/chipping-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Heat starts to spoil food. Fill feeders with two or three days of seed and move them into afternoon shade. ¦  ¦ 
+::month July ¦ Change sugar water every two days above 90°F, and top up the birdbath each morning. Water beats seed now. ¦  ¦ 
+::month August ¦ Ruby-throats start moving south late in the month. Hang a second nectar feeder before the September rush. ¦  ¦ 
+::month September ¦ Peak hummingbird traffic, especially along the coast. Keep every nectar feeder full and fresh. ¦  ¦ [painted buntings](/birds/painted-bunting/)
+::month October ¦ Sparrows and warblers return with the first strong cold fronts. Put suet and nyjer back out. ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/), [chipping sparrows](/birds/chipping-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/)
+::month November ¦ Goldfinches trickle in while still drab. White-winged doves flock up, so swap to safflower if they take over. ¦ [American goldfinches](/birds/american-goldfinch/), [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ 
+::month December ¦ Leave one nectar feeder up on the coast and in South Texas, where a few hummingbirds stay all winter. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -199,6 +207,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which titmouse is at my feeder in Austin or San Antonio?
+
+Most likely a black-crested titmouse, which has a dark crest and a pale forehead. The tufted titmouse, with a gray crest and a black forehead, takes over to the east around Houston and Dallas. The two mix where their ranges meet.
+
+### Why do I see green jays in the Rio Grande Valley but nowhere else in Texas?
+
+Green jays are mainly birds of Mexico and Central America, and South Texas is the northern edge of their range. In the Valley they come to yards for fruit, peanuts and suet.
 
 ### What is the most common bird at Texas feeders?
 

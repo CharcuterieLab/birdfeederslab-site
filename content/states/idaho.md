@@ -5,12 +5,12 @@ card: "Idaho"
 description: "Common backyard feeder birds in Idaho by season, what to feed them, and Idaho Fish and Game advice: feed only November to March in bear country."
 imageAlt: "Illustrated chart of backyard birds in Idaho: Black-capped chickadee, Mountain chickadee, House finch, American goldfinch, Lesser goldfinch, Calliope hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Idaho's most common feeder birds include black-capped and mountain chickadees, house finches, American and lesser goldfinches, pine siskins, dark-eyed juncos, red-breasted nuthatches, downy woodpeckers, northern flickers, black-billed magpies and California quail. Idaho Fish and Game says to remove bird feeders completely, or use them only when bears are hibernating, November to March."
 facts: State bird=Mountain bluebird (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Bears in most of the state; feed Nov–Mar only
 hero: hide
 related: /states/washington/, /states/oregon/, /states/utah/, /problems/bears-and-bird-feeders/
-sources: Idaho Fish and Game: Simple steps to keep you safe in bear country|https://idfg.idaho.gov/article/fg-reminds-public-how-simple-steps-can-keep-you-safe-bear-country; Idaho Fish and Game: Valley County residents can help avoid bear conflicts|https://idfg.idaho.gov/press/valley-county-residents-can-help-avoid-bear-conflicts-storing-food-and-garbage-properly; Idaho Fish and Game: Spring flowers are emerging, and so are bears|https://idfg.idaho.gov/article/spring-flowers-are-emerging-and-so-are-bears; Idaho Fish and Game: Put your bird feeders up, but keep them clean|https://idfg.idaho.gov/press/put-your-bird-feeders-keep-them-clean-says-idaho-fish-and-game; Idaho Fish and Game: Avoid bear conflicts by storing food and garbage properly|https://idfg.idaho.gov/article/avoid-bear-conflicts-storing-food-and-garbage-properly; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Idaho Fish and Game: Simple steps to keep you safe in bear country|https://idfg.idaho.gov/article/fg-reminds-public-how-simple-steps-can-keep-you-safe-bear-country; Idaho Fish and Game: Valley County residents can help avoid bear conflicts|https://idfg.idaho.gov/press/valley-county-residents-can-help-avoid-bear-conflicts-storing-food-and-garbage-properly; Idaho Fish and Game: Spring flowers are emerging, and so are bears|https://idfg.idaho.gov/article/spring-flowers-are-emerging-and-so-are-bears; Idaho Fish and Game: Put your bird feeders up, but keep them clean|https://idfg.idaho.gov/press/put-your-bird-feeders-keep-them-clean-says-idaho-fish-and-game; Idaho Fish and Game: Avoid bear conflicts by storing food and garbage properly|https://idfg.idaho.gov/article/avoid-bear-conflicts-storing-food-and-garbage-properly; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Idaho is bear country almost everywhere outside the big valleys, and Idaho Fish and Game's rule of thumb is clear: feed birds in winter, when bears are asleep. Winter feeders bring chickadees, nuthatches, finches, juncos and magpies, and the Boise area adds [California quail](/birds/california-quail/) and lesser goldfinches.
 
@@ -139,24 +139,24 @@ Feed from November to March, when bears are hibernating.
 
 ::box tiles numbered
 - **Boise and southwest Idaho:** California quail, lesser goldfinches, magpies and collared-doves; bears in the foothills and the mountains to the north.
-- **North Idaho (Coeur d'Alene, Sandpoint):** [Steller's jays](/birds/stellers-jay/), chestnut-backed and [black-capped chickadees](/birds/black-capped-chickadee/), [evening grosbeaks](/birds/evening-grosbeak/), and both black bears and grizzlies.
+- **North Idaho (Coeur d'Alene, Sandpoint):** Steller's jays, chestnut-backed and [black-capped chickadees](/birds/black-capped-chickadee/), [evening grosbeaks](/birds/evening-grosbeak/), and both black bears and grizzlies.
 - **Central Idaho mountain towns (McCall, Sun Valley, the Wood River Valley):** [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches, and frequent bear visits.
 - **Eastern Idaho (Idaho Falls, Pocatello):** magpies, juncos and high-desert birds; grizzlies near Yellowstone.
 ::endbox
 
+## Feeder birds by city in Idaho
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Boise ¦ Lesser goldfinches and quail live in town. Black-chinned hummingbirds nest along the river from mid-April. ¦ Black-chinned mid-April to late September; Rufous passing through, early July to early September ¦ [lesser goldfinches](/birds/lesser-goldfinch/) ¦ 
+::city Coeur d'Alene ¦ Wet cedar forest with chestnut-backed chickadees and varied thrushes. Both black bears and grizzlies live nearby. ¦ Rufous mid-April to late August; Black-chinned late April to early September ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [pileated woodpeckers](/birds/pileated-woodpecker/), pygmy nuthatches ¦ 
+::city Idaho Falls and Pocatello ¦ High desert and cold winters. Broad-tailed hummingbirds visit in summer, and tree sparrows in winter. ¦ Black-chinned early May to mid-September; Broad-tailed early May to late August ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::city Twin Falls ¦ Canyon country, with fewer trees and more wind. Shelter makes the feeder. ¦ Black-chinned late April to mid-September; Rufous passing through, late July to early September ¦  ¦ [Steller's jays](/birds/stellers-jay/)
+::city McCall and Sun Valley ¦ Canada jays, Steller's jays and frequent bears. Stick closely to the November to March window. ¦ Rufous late April to late August; Black-chinned mid-May to late August ¦ [Canada jays](/birds/canada-jay/), pygmy nuthatches, [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+
 ## Native plants for Idaho birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Idaho.
-
-::box tiles
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Western columbine](https://plants.usda.gov/plant-profile/AQFO)** (*Aquilegia formosa*): red and yellow flowers for hummingbirds in spring and early summer.
-- **[Ponderosa pine](https://plants.usda.gov/plant-profile/PIPO)** (*Pinus ponderosa*): seeds for nuthatches, finches and jays; big limbs for roosting.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), golden currant, western columbine and ponderosa pine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Idaho
 
@@ -164,7 +164,7 @@ Most yard birds in Idaho nest from about April through August, with May to July 
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Idaho
 
@@ -178,10 +178,18 @@ Why so strict? Fish and Game points out that one pound of black oil sunflower se
 
 ## A year at Idaho feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, finches, juncos, magpies ¦ Feed; clean feeders every two weeks; add heated water
-::season Apr ¦ Bears leave dens ¦ Take all feeders down, including hummingbird feeders
-::season May–Aug ¦ Hummingbirds, grosbeaks, buntings; peak bear complaints in July and August ¦ Birdbath and native plants
-::season Sep–Oct ¦ Bears feeding heavily before denning ¦ Wait until mid-November to restart
+::month January ¦ Bohemian waxwings strip mountain-ash trees up north. Clean feeders every two weeks, as Fish and Game advises. ¦  ¦ 
+::month February ¦ Quail coveys huddle under shrubs in Boise. Offer cracked corn or millet close to cover. ¦  ¦ 
+::month March ¦ Last month for feeders. Bears start leaving dens, so have everything in by the end of it. ¦  ¦ 
+::month April ¦ All feeders down, nectar too. Calliope hummingbirds, the smallest in the country, arrive on wild currant. ¦ [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::month May ¦ Lazuli buntings and orioles return. Fill the birdbath and plant penstemon. ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/), [Bullock's orioles](/birds/bullocks-oriole/) ¦ 
+::month June ¦ Nests are everywhere. Leave snags and brush for the birds that use them. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month July ¦ Bear complaints peak now and in August. Rufous hummingbirds are already moving south. ¦  ¦ 
+::month August ¦ Hummingbirds work the last mountain flowers. Keep water shaded and clean. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::month September ¦ Hummingbirds leave by month's end. Bears are eating hard before denning. ¦  ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Juncos flood the valleys. It's still too early for feeders. ¦  ¦ 
+::month November ¦ Wait until mid-November, then hang sunflower and suet. Chickadees find them within days. ¦  ¦ 
+::month December ¦ Mountain chickadees come down to the valleys. Watch for sick, puffed-up siskins. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -210,6 +218,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Which chickadees live in Coeur d'Alene and Boise?
+
+Coeur d'Alene has black-capped, mountain and chestnut-backed chickadees. Boise has black-capped all year and mountain chickadees mainly in the foothills and in winter. A white eyebrow means mountain chickadee.
+
+### What flowers bring hummingbirds in Idaho without attracting bears?
+
+Try penstemon, scarlet gilia, columbine and wild currant. Idaho Fish and Game asks people in bear country to take down hummingbird feeders along with seed feeders from spring to mid-November.
 
 ### When can I feed birds in Idaho?
 

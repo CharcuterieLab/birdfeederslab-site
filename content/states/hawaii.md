@@ -5,7 +5,7 @@ card: "Hawaii"
 description: "Which backyard birds visit feeders in Hawaii, why most are introduced species, and why Hawaii DLNR asks people not to feed wild birds and to protect native ones."
 imageAlt: "Illustrated chart of backyard birds in Hawaii: Zebra dove, Spotted dove, Java sparrow, Red-crested cardinal, Warbling white-eye, Common myna, Saffron finch, Yellow-fronted canary"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "The birds at Hawaii backyard feeders are almost all introduced species: zebra and spotted doves, house sparrows, house finches, Java sparrows, red-crested and northern cardinals, warbling white-eyes, common mynas, saffron finches and yellow-fronted canaries. Hawaii's native forest birds rarely visit feeders, and the state Department of Land and Natural Resources (DLNR) asks people not to feed wild animals. Feeding the nēnē, the state bird, is illegal."
 facts: State bird=Nēnē (Hawaiian goose; illegal to feed) | Best all-round seed=None recommended (DLNR discourages feeding) | Hummingbirds=None in Hawaii | Watch out for=Feeding protected native birds; nuisance feeding laws
 hero: hide
@@ -100,17 +100,7 @@ Better ways to enjoy birds in Hawaii:
 
 ## Native plants for Hawaii birds
 
-Five native plants that help Hawaii's own birds.
-
-::box tiles
-- **[ʻŌhiʻa lehua](https://plants.usda.gov/plant-profile/MEPO5)** (*Metrosideros polymorpha*): red pompom flowers, the main nectar source for [ʻapapane](/birds/apapane/) and other honeycreepers.
-- **[Māmane](https://plants.usda.gov/plant-profile/SOCH)** (*Sophora chrysophylla*): yellow flowers with nectar for ʻamakihi, best in dry, higher places.
-- **[Koa](https://plants.usda.gov/plant-profile/ACKO)** (*Acacia koa*): native forest tree whose bark and leaves hold insects for forest birds.
-- **[Naio](https://plants.usda.gov/plant-profile/MYSA)** (*Myoporum sandwicense*): small flowers and berries; hardy enough for coastal yards.
-- **ʻAʻaliʻi** (*Dodonaea viscosa*): tough native shrub that gives cover and handles wind and drought.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). Buy ʻōhiʻa from a local nursery and don't move plants or wood between islands, because a fungal disease is killing these trees.
+**Five to start with:** ʻŌhiʻa lehua, māmane, koa, naio and ʻAʻaliʻi. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code. Buy ʻōhiʻa from a local nursery and don't move plants or wood between islands, because a fungal disease is killing these trees.
 
 ## Hawaii rules on feeding birds
 
@@ -125,8 +115,18 @@ Hawaii has no bears and no hummingbirds, so none of the mainland feeder rules ab
 
 ## A year at Hawaii feeders
 
-::season Aug–Apr ¦ Kōlea on lawns; nēnē nesting season in some areas (fall–winter) ¦ Give nēnē space; never feed them
-::season Year-round ¦ Introduced birds in yards; native birds in upland forests ¦ Plant natives, add a birdbath, keep cats indoors
+::month January ¦ Kōlea patrol lawns and parks. Enjoy them, but don't feed them. ¦  ¦ 
+::month February ¦ Wet season brings fresh growth. Keep birdbaths clean so mosquitoes can't breed. ¦  ¦ 
+::month March ¦ Kōlea begin to turn black and gold before their long flight north. ¦  ¦ 
+::month April ¦ Most kōlea leave for Alaska late in the month. Watch for them gathering at dusk. ¦  ¦ 
+::month May ¦ ʻŌhiʻa blooms feed honeycreepers in upland forests. Visit, and brush your boots first. ¦  ¦ 
+::month June ¦ Baby birds show up in town. Leave them where they are unless they're in danger. ¦  ¦ 
+::month July ¦ Dry leeward yards need water. A shallow dish in shade helps every bird. ¦  ¦ 
+::month August ¦ The first kōlea return from Alaska. Look for thin, tired birds on familiar lawns. ¦  ¦ 
+::month September ¦ Young seabirds start to leave nests this fall. Turn off bright outdoor lights. ¦  ¦ 
+::month October ¦ Nēnē begin nesting in some areas. Slow down on roads near refuges and parks. ¦  ¦ 
+::month November ¦ Seabird fledging peaks. A downed bird needs a rescue program, not food. ¦  ¦ 
+::month December ¦ Christmas Bird Counts run on several islands. It's a good way to learn local birds. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -140,6 +140,14 @@ Two free Cornell Lab projects show what people in Hawaii are reporting right now
 
 ## Questions
 
+### What native Hawaiian birds might I see in my yard?
+
+In most towns, the kōlea is the likeliest, from about August to April. Some upland and wetter yards get ʻamakihi. Most other native forest birds live high in the mountains, away from mosquitoes.
+
+### What can I do for Hawaii's birds instead of feeding them?
+
+Plant native trees and shrubs such as ʻōhiʻa, keep cats indoors, offer clean water that you change often, and turn off outdoor lights in fall when young seabirds head to sea.
+
 ### Is it legal to feed birds in Hawaii?
 
 Feeding ordinary introduced birds on your own property isn't a crime unless it creates a nuisance for others, but DLNR asks people not to feed wild animals. Feeding the nēnē, the state bird, is illegal.
@@ -150,7 +158,7 @@ Probably a red-crested cardinal, a South American bird introduced to Hawaii. It 
 
 ### Are there hummingbirds in Hawaii?
 
-No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the ʻapapane drink nectar from native flowers instead.
+No. Hawaii has no native or established hummingbirds. Native honeycreepers such as the [ʻapapane](/birds/apapane/) drink nectar from native flowers instead.
 
 ### What is Hawaii's state bird?
 

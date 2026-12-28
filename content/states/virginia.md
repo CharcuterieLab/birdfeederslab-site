@@ -5,12 +5,12 @@ card: "Virginia"
 description: "Common backyard feeder birds in Virginia by season, what to feed them, and Virginia DWR rules: no feeders April to November where bears roam."
 imageAlt: "Illustrated chart of backyard birds in Virginia: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Indigo bunting, Dark-eyed junco"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Virginia's most common feeder birds are the northern cardinal (the state bird), Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Bears live in at least 92 of Virginia's 98 counties and cities, and the Virginia DWR advises against bird feeders from April to November."
 facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears almost statewide; deer feeding rules
 hero: hide
 related: /states/north-carolina/, /states/maryland/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
-sources: Virginia DWR: Living with Black Bears|https://dwr.virginia.gov/wildlife/bear/living-with-black-bears/; Virginia DWR: Becoming Bear Aware|https://dwr.virginia.gov/wildlife/bear/becoming-bear-aware/; Virginia DWR: Safe Bird Feeding|https://dwr.virginia.gov/wildlife/safe-bird-feeding/; Virginia DWR: Should I Feed the Deer?|https://dwr.virginia.gov/wildlife/deer/feeding-deer/; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Virginia DWR: Living with Black Bears|https://dwr.virginia.gov/wildlife/bear/living-with-black-bears/; Virginia DWR: Becoming Bear Aware|https://dwr.virginia.gov/wildlife/bear/becoming-bear-aware/; Virginia DWR: Safe Bird Feeding|https://dwr.virginia.gov/wildlife/safe-bird-feeding/; Virginia DWR: Should I Feed the Deer?|https://dwr.virginia.gov/wildlife/deer/feeding-deer/; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Virginia runs from the Appalachian ridges to the Chesapeake Bay and the Atlantic, and its feeders are among the busiest in the East in winter. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders everywhere. Bears are the big local issue: the Virginia Department of Wildlife Resources (DWR) says they now live in nearly every county.
 
@@ -135,32 +135,32 @@ How many of the 23 birds on this page eat each food:
 ::map /images/states/maps/virginia.svg ¦ Map of Virginia with numbered areas: 1 Western mountains and the Shenandoah Valley, 2 Piedmont and Northern Virginia, 3 Tidewater and the Eastern Shore
 
 ::box tiles numbered
-- **Western mountains and the Shenandoah Valley:** the most bears, juncos all year at high elevations, and [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) in summer.
+- **Western mountains and the Shenandoah Valley:** the most bears, juncos all year at high elevations, and rose-breasted grosbeaks in summer.
 - **Piedmont and Northern Virginia:** the classic mix. Bears increasingly wander into suburbs, and many Northern Virginia counties ban feeding deer all year.
 - **Tidewater and the Eastern Shore:** milder winters, brown-headed nuthatches in the pines and big flocks of wintering sparrows and goldfinches. Bears live around the Great Dismal Swamp.
 ::endbox
 
+## Feeder birds by city in Virginia
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Northern Virginia ¦ Dense suburbs with plenty of big trees. Many counties here ban deer feeding all year, so use trays and clean up. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Richmond ¦ River city, southern birds. Brown-headed nuthatches turn up in pine neighborhoods all year. ¦ Ruby-throated mid-April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Virginia Beach and Norfolk ¦ Mild winters by the water, so expect yellow-rumps and catbirds even in January. Rinse salt off metal feeders. ¦ Ruby-throated mid-April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Charlottesville ¦ Foothill yards get mountain and Piedmont birds together. Bears pass through often, so check with neighbors. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+::city Roanoke and Blacksburg ¦ The cool side of the state. Juncos nest at the higher elevations, and bears are part of daily life. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+
 ## Native plants for Virginia birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Virginia.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Eastern redcedar](https://plants.usda.gov/plant-profile/JUVI)** (*Juniperus virginiana*): blue winter berries for waxwings and robins; thick shelter in wind and snow.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, eastern redcedar, trumpet honeysuckle and cardinal flower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Virginia
 
-Most yard birds in Virginia nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
+Most yard birds in Virginia nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Virginia
 
@@ -178,10 +178,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Virginia feeders
 
-::season Dec–Mar ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Feed freely; suet and water
-::season Apr ¦ Bears active; hummingbirds return ¦ Take seed feeders down; switch to plants and water
-::season May–Aug ¦ Nesting season; buntings and hummingbirds ¦ Native plants, water, nest boxes
-::season Sep–Nov ¦ Fall migration; winter birds return ¦ Wait until December to restart feeders in bear country
+::month January ¦ Goldfinches and white-throats are at their peak. Keep seed off the ground, where it could count as feeding deer. ¦  ¦ 
+::month February ¦ Bluebirds claim boxes on mild days. Clean out old nests and check that the baffle is tight. ¦  ¦ 
+::month March ¦ Sapsuckers drill neat rows of holes in maples. Last month to feed freely in bear country. ¦  ¦ 
+::month April ¦ DWR says it's best not to put out food from now to November. Hummingbirds arrive by mid-month. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/) ¦ [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/)
+::month May ¦ Indigo buntings sing from every field edge. Water and native plants carry the yard now. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Fledglings are out. If a bear visits a feeder, take it down for three to four weeks. ¦  ¦ 
+::month July ¦ Heat and humidity spoil anything left out. Refresh the birdbath daily and keep it shallow. ¦  ¦ 
+::month August ¦ Cardinals molt and may go bald for a week or two. Their feathers grow back. ¦  ¦ 
+::month September ¦ Hawks ride the Blue Ridge south. Deer-feeding rules start September 1, so keep seed out of their reach. ¦  ¦ 
+::month October ¦ Juncos come down from the mountains. White-throats arrive in the same week as the first frosts. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Brown-headed nuthatches travel in small, noisy groups in the southeast. Wait on feeders in bear country. ¦  ¦ 
+::month December ¦ Feeders go back up. Add suet, black oil sunflower and a heated birdbath. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -208,6 +216,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Are brown-headed nuthatches at feeders in Northern Virginia?
+
+Not usually. They're pine-woods birds of the southeast, regular around Richmond, Norfolk and Virginia Beach. In Northern Virginia you'll see white-breasted nuthatches, and red-breasted ones in some winters.
+
+### When do hummingbirds arrive in Virginia?
+
+About mid-April in most of the state, including Richmond, Norfolk and Northern Virginia. Most have left by mid-October. In bear country, choose flowers such as cardinal flower and bee balm over a feeder.
 
 ### When should I take down bird feeders in Virginia?
 

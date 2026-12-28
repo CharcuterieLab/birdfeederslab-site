@@ -5,12 +5,12 @@ card: "Utah"
 description: "Common backyard feeder birds in Utah by season, from the Wasatch Front to the red-rock south, what to feed them, and Utah DWR advice on bears and sick birds."
 imageAlt: "Illustrated chart of backyard birds in Utah: House finch, Lesser goldfinch, American goldfinch, Black-capped chickadee, Mountain chickadee, Black-chinned hummingbird, Broad-tailed hummingbird, Dark-eyed junco"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Utah's most common feeder birds include house finches, lesser and American goldfinches, pine siskins, black-capped and mountain chickadees, dark-eyed juncos, white-crowned sparrows, spotted towhees, black-billed magpies, Woodhouse's scrub-jays, Eurasian collared-doves and California quail. Utah DWR asks foothill residents to remove or secure bird feeders, including hummingbird feeders, when bears are around."
 facts: State bird=California gull (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to September | Watch out for=Bears in foothill neighborhoods; salmonellosis in finches
 hero: hide
 related: /states/colorado/, /states/arizona/, /birds/pine-siskin/, /problems/bears-and-bird-feeders/
-sources: Utah DWR: Salmonella outbreak; clean bird feeders and remove them if sick birds are found|https://wildlife.utah.gov/news/utah-wildlife-news/1137-salmonella-outbreak-clean-bird-feeders.html; Utah DWR: Tips to keep deer out of your yard during a drought year (2026)|https://wildlife.utah.gov/news/2026/06/02/tips-to-keep-deer-out-of-your-garden-and-yard-during-a-drought-year; TownLift: Bear incidents more than double in Utah (Aug 2026)|https://townlift.com/2026/08/bear-incidents-more-than-double-in-utah-as-drought-pushes-animals-into-cities/; Salt Lake Tribune: Utah's bears are out in force (DWR guidance on bird feeders)|https://www.sltrib.com/news/2019/07/17/utahs-bears-are-out-force/; KPCW: Utah DWR asks people not to feed deer (2023)|https://www.kpcw.org/summit-county/2023-02-15/utah-dwr-please-dont-feed-the-deer; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Gambel oak range|https://plants.usda.gov/plant-profile/QUGA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Utah DWR: Salmonella outbreak; clean bird feeders and remove them if sick birds are found|https://wildlife.utah.gov/news/utah-wildlife-news/1137-salmonella-outbreak-clean-bird-feeders.html; Utah DWR: Tips to keep deer out of your yard during a drought year (2026)|https://wildlife.utah.gov/news/2026/06/02/tips-to-keep-deer-out-of-your-garden-and-yard-during-a-drought-year; TownLift: Bear incidents more than double in Utah (Aug 2026)|https://townlift.com/2026/08/bear-incidents-more-than-double-in-utah-as-drought-pushes-animals-into-cities/; Salt Lake Tribune: Utah's bears are out in force (DWR guidance on bird feeders)|https://www.sltrib.com/news/2019/07/17/utahs-bears-are-out-force/; KPCW: Utah DWR asks people not to feed deer (2023)|https://www.kpcw.org/summit-county/2023-02-15/utah-dwr-please-dont-feed-the-deer; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Gambel oak range|https://plants.usda.gov/plant-profile/QUGA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Utah feeders are mostly western birds: house finches, goldfinches, chickadees, juncos, magpies and scrub-jays, with quail in many valley neighborhoods. Winter is the busy season along the Wasatch Front. In recent dry years, bears have been coming down into foothill neighborhoods in record numbers, which changes when and how to feed.
 
@@ -137,24 +137,25 @@ How many of the 25 birds on this page eat each food:
 
 ::box tiles numbered
 - **Wasatch Front (Salt Lake City, Ogden, Provo):** house finches, goldfinches, magpies, collared-doves and big winter junco flocks. Foothill neighborhoods along the benches see bears and deer at feeders.
-- **Northern Utah and Cache Valley:** [black-capped chickadees](/birds/black-capped-chickadee/), American goldfinches and colder winters.
-- **Mountains and Park City:** [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches and [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/); deer at feeders in hard winters.
-- **Southern Utah (St. George and the red-rock country):** desert birds like Gambel's quail and Abert's towhees, lesser goldfinches and [black-chinned hummingbirds](/birds/black-chinned-hummingbird/).
+- **Northern Utah and Cache Valley:** black-capped chickadees, American goldfinches and colder winters.
+- **Mountains and Park City:** [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/), Cassin's finches and broad-tailed hummingbirds; deer at feeders in hard winters.
+- **Southern Utah (St. George and the red-rock country):** desert birds like [Gambel's quail](/birds/gambels-quail/) and Abert's towhees, lesser goldfinches and black-chinned hummingbirds.
 ::endbox
+
+## Feeder birds by city in Utah
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Salt Lake City ¦ California quail live in old neighborhoods. Bench-side homes should watch for bears and deer. ¦ Black-chinned early April to early October; Broad-tailed mid-April to late September ¦ [California quail](/birds/california-quail/), [black-capped chickadees](/birds/black-capped-chickadee/) ¦ 
+::city Ogden and Logan ¦ Colder and greener. Catbirds nest along the creeks, and tree sparrows visit in winter. ¦ Black-chinned mid-April to late September; Broad-tailed mid-April to mid-September ¦ [American tree sparrows](/birds/american-tree-sparrow/), [gray catbirds](/birds/gray-catbird/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city Provo ¦ Mountain birds drop into town in winter. Quail and scrub-jays live on the edges. ¦ Black-chinned early April to late September; Broad-tailed mid-April to mid-September ¦ [California quail](/birds/california-quail/), [black-capped chickadees](/birds/black-capped-chickadee/) ¦ 
+::city Park City ¦ High and snowy. Steller's jays and up to four hummingbirds, but also bears and deer. ¦ Black-chinned mid-April to mid-September; Broad-tailed mid-April to mid-September ¦ [fox sparrows](/birds/fox-sparrow/), [black-capped chickadees](/birds/black-capped-chickadee/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city St. George ¦ Mojave Desert birds: verdins, roadrunners and Anna's hummingbirds all year. Black-capped chickadees don't live here. ¦ Anna's all year; Black-chinned late March to early October ¦ [verdins](/birds/verdin/), greater roadrunners, [cactus wrens](/birds/cactus-wren/) ¦ [black-capped chickadees](/birds/black-capped-chickadee/), [black-billed magpies](/birds/black-billed-magpie/)
+::city Moab ¦ Red-rock country where shade and water count most. Black-chinned hummingbirds nest along the river. ¦ Black-chinned mid-April to mid-September; Broad-tailed mid-April to mid-September ¦  ¦ [California quail](/birds/california-quail/)
 
 ## Native plants for Utah birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Utah.
-
-::box tiles
-- **[Gambel oak](https://plants.usda.gov/plant-profile/QUGA)** (*Quercus gambelii*): acorns for jays, and thick cover for towhees.
-- **[Utah serviceberry](https://plants.usda.gov/plant-profile/AMUT)** (*Amelanchier utahensis*): summer berries for robins, waxwings and tanagers; handles dry soil.
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Firecracker penstemon](https://plants.usda.gov/plant-profile/PEEA)** (*Penstemon eatonii*): bright red spring spikes for hummingbirds in dry yards.
-- **[Skunkbush sumac](https://plants.usda.gov/plant-profile/RHTR)** (*Rhus trilobata*): red berries for quail, robins and flickers; needs almost no water.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Gambel oak, Utah serviceberry, golden currant, firecracker penstemon and skunkbush sumac. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Utah
 
@@ -162,7 +163,7 @@ The US Fish and Wildlife Service says most nesting in Utah happens between April
 
 ::months 4-8 ¦ 4-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Utah
 
@@ -179,10 +180,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Utah feeders
 
-::season Dec–Feb ¦ Peak season: juncos, white-crowned sparrows, finches ¦ Feed, clean monthly, add water
-::season Mar–Apr ¦ Bears leave dens; hummingbirds return ¦ In foothill neighborhoods, take feeders down
-::season May–Aug ¦ Grosbeaks, buntings and hummingbirds; bears roam in dry years ¦ Flowers and water; feeders only away from bear areas
-::season Sep–Nov ¦ Winter sparrows and juncos return ¦ Restart feeders once bears den
+::month January ¦ Inversions trap cold air on the Wasatch Front. Birds need steady food and thawed water. ¦  ¦ 
+::month February ¦ Look for rosy-finches in mountain towns after heavy snow. Clean feeders this month. ¦  ¦ 
+::month March ¦ Bears leave dens in the foothills. Take feeders in on the benches. ¦  ¦ 
+::month April ¦ Black-chinned and broad-tailed hummingbirds return. Hang nectar away from bear areas. ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/) ¦ 
+::month May ¦ Lazuli buntings and grosbeaks arrive in the scrub oak. Offer water and a little millet. ¦  ¦ 
+::month June ¦ Baby quail cross the street in lines. Keep cats in and seed low. ¦  ¦ 
+::month July ¦ Rufous hummingbirds arrive and chase everyone. Hang feeders out of sight of each other. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month August ¦ Dry years send bears toward town. Keep foothill feeders stored. ¦  ¦ 
+::month September ¦ Hummingbirds thin out by month's end. White-crowned sparrows return. ¦  ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/)
+::month October ¦ Juncos drop from the high country. Rake up hulls and start fresh. ¦  ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/)
+::month November ¦ Restart feeders once bears are denned. Magpies and jays grab peanuts first. ¦  ¦ 
+::month December ¦ Mule deer may gather at feeders in deep snow. DWR says to take feeders down if they do. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -210,6 +219,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which hummingbirds stay in Utah in winter?
+
+Around St. George, [Anna's hummingbirds](/birds/annas-hummingbird/) can be seen all year, along with a few Costa's. In Salt Lake City and the north, hummingbirds are mostly here from April into September or early October.
+
+### Why are St. George's feeder birds so different from Salt Lake City's?
+
+St. George sits in the Mojave Desert, so it has verdins, cactus wrens, Gambel's quail and [hooded orioles](/birds/hooded-oriole/). Salt Lake City has black-capped chickadees, magpies and California quail, which are rare or missing in the far southwest.
 
 ### Is it illegal to feed wildlife in Utah?
 

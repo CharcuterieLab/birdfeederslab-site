@@ -5,14 +5,14 @@ card: "Kansas"
 description: "Common backyard feeder birds in Kansas by season, including Harris's sparrows, what to feed them, and Kansas Wildlife and Parks tips."
 imageAlt: "Illustrated chart of backyard birds in Kansas: Northern cardinal, Black-capped chickadee, Carolina chickadee, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Harris's sparrow"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Kansas's most common feeder birds are the northern cardinal, black-capped chickadee, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, house finch, American goldfinch and mourning and Eurasian collared-doves, with dark-eyed juncos, Harris's sparrows and American tree sparrows in winter. Kansas Wildlife and Parks recommends sunflower seed and advises avoiding milo unless you want house sparrows."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (east)
 hero: hide
 related: /states/oklahoma/, /states/missouri/, /states/nebraska/, /states/colorado/
-sources: Kansas Department of Wildlife and Parks: Bird Feeders|https://ksoutdoors.com/Services/Wildlife-Diversity/Bird-Feeders; Kansas Department of Wildlife and Parks: Kansas Bird Feeders (PDF)|https://ftp.ksoutdoors.com/content/download/984/4832/file/KSbrdFders.pdf; K-State Research and Extension: Backyard birds need food, water during winter (2023)|https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-backyard-birds.html; Kansas Fish and Game (1981): Guide to a Winter Windowsill, who's at the Kansas birdfeeders (PDF)|https://history.ksoutdoors.com/content/download/6908/30151/file/1981%20-%20JF%20-%20Guide%20to%20a%20Winter%20Windowsill%20-%20who%27s%20at%20the%20Kansas%20birdfeeders.pdf; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Kansas Department of Wildlife and Parks: Bird Feeders|https://ksoutdoors.com/Services/Wildlife-Diversity/Bird-Feeders; Kansas Department of Wildlife and Parks: Kansas Bird Feeders (PDF)|https://ftp.ksoutdoors.com/content/download/984/4832/file/KSbrdFders.pdf; K-State Research and Extension: Backyard birds need food, water during winter (2023)|https://www.ksre.k-state.edu/news/stories/2023/01/horticulture-backyard-birds.html; Kansas Fish and Game (1981): Guide to a Winter Windowsill, who's at the Kansas birdfeeders (PDF)|https://history.ksoutdoors.com/content/download/6908/30151/file/1981%20-%20JF%20-%20Guide%20to%20a%20Winter%20Windowsill%20-%20who%27s%20at%20the%20Kansas%20birdfeeders.pdf; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and [blue jays](/birds/blue-jay/) are everywhere, and winter brings one of the state's signature birds, the [Harris's sparrow](/birds/harriss-sparrow/), which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
+Kansas feeders sit where eastern woodland birds meet Great Plains birds. Cardinals, chickadees and [blue jays](/birds/blue-jay/) are everywhere, and winter brings one of the state's signature birds, the Harris's sparrow, which spends the winter mainly in the southern Great Plains. With no bear rules to worry about, Kansans can feed year-round.
 
 ## Most common backyard birds in Kansas
 
@@ -135,32 +135,32 @@ Kansas Wildlife and Parks' advice is practical: sunflower seed bought in bulk wo
 ::map /images/states/maps/kansas.svg ¦ Map of Kansas with numbered areas: 1 Eastern Kansas, 2 Central Kansas, 3 Western Kansas
 
 ::box tiles numbered
-- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), Baltimore orioles and [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/).
+- **Eastern Kansas (Kansas City, Topeka, Lawrence):** woodland birds, tufted titmice, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), Baltimore orioles and ruby-throated hummingbirds.
 - **Central Kansas (Wichita, Salina):** a mix of eastern and western birds; big winter flocks of Harris's sparrows and juncos.
 - **Western Kansas:** prairie and high-plains birds, Bullock's orioles, white-crowned sparrows and fewer woodland species.
 ::endbox
 
+## Feeder birds by city in Kansas
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Kansas City suburbs ¦ Eastern woodland birds, including pileated woodpeckers and titmice. The best variety in the state. ¦ Ruby-throated mid-April to mid-October ¦ [pileated woodpeckers](/birds/pileated-woodpecker/), [eastern towhees](/birds/eastern-towhee/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Topeka and Lawrence ¦ River-bottom trees hold titmice and towhees. Good for orioles in early May. ¦ Ruby-throated late April to early October ¦ [pileated woodpeckers](/birds/pileated-woodpecker/), [eastern towhees](/birds/eastern-towhee/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Wichita ¦ Carolina chickadees reach here from the south, and painted buntings nest nearby. Watch both kinds of chickadee. ¦ Ruby-throated late April to early October ¦ [Carolina chickadees](/birds/carolina-chickadee/), [painted buntings](/birds/painted-bunting/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Manhattan ¦ Flint Hills prairie with wooded draws. Harris's sparrows are dependable in winter. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Garden City ¦ High plains with Bullock's orioles in the cottonwoods. Regular hummingbirds are few, so put water first. ¦ few or none ¦ [Bullock's orioles](/birds/bullocks-oriole/), [white-winged doves](/birds/white-winged-dove/) ¦ [tufted titmice](/birds/tufted-titmouse/)
+
 ## Native plants for Kansas birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Kansas.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-- **[Eastern redcedar](https://plants.usda.gov/plant-profile/JUVI)** (*Juniperus virginiana*): blue winter berries for waxwings and robins; thick shelter in wind and snow.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, common hackberry, chokecherry (leaves and pits are poisonous to livestock and pets), maximilian sunflower and eastern redcedar. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Kansas
 
-Most yard birds in Kansas nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in Kansas nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Kansas tips: wind, cold and fillers
 
@@ -175,10 +175,18 @@ Kansas has no bear rules for bird feeders, so you can feed whenever you like. A 
 
 ## A year at Kansas feeders
 
-::season Dec–Feb ¦ Peak season: Harris's sparrows, juncos, tree sparrows, cardinals ¦ Feed before storms; suet and water
-::season Mar–May ¦ Winter sparrows leave; orioles and hummingbirds arrive ¦ Add oranges, jelly and nectar in the east
-::season Jun–Aug ¦ Nesting season; painted buntings in the south ¦ Water and millet
-::season Sep–Nov ¦ Winter sparrows return ¦ Restart winter feeding
+::month January ¦ Harris's sparrows wear their full black bibs. Scatter millet near brush and out of the wind. ¦  ¦ 
+::month February ¦ Meadowlarks, your state bird, start singing on fence posts. Keep feeders full through late blizzards. ¦  ¦ 
+::month March ¦ Sandhill cranes pass overhead. Clean feeders before the spring turnover. ¦  ¦ 
+::month April ¦ Tree sparrows leave and hummingbirds reach the east. Hang nectar in the second half of the month. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Harris's sparrows and orioles overlap for a week. Oranges up, millet still down. ¦ [Bullock's orioles](/birds/bullocks-oriole/) ¦ [Harris's sparrows](/birds/harriss-sparrow/), [white-crowned sparrows](/birds/white-crowned-sparrow/)
+::month June ¦ Painted buntings sing in the south-central hills. Add water before the heat. ¦  ¦ 
+::month July ¦ Hot wind dries out everything. Refill birdbaths twice a day if you can. ¦  ¦ 
+::month August ¦ Bullock's orioles leave the west early. Goldfinches raid sunflower fields. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::month September ¦ Hummingbirds pass through, even far to the west. Keep nectar up all month. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Winter sparrows arrive in one big wave. Restart millet and sunflower. ¦ [Harris's sparrows](/birds/harriss-sparrow/), [dark-eyed juncos](/birds/dark-eyed-junco/), [white-crowned sparrows](/birds/white-crowned-sparrow/), [spotted towhees](/birds/spotted-towhee/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Flocks settle by hedgerows. Put a brush pile near your feeder. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Ice is the enemy. Knock it off perches and fill feeders before storms. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which chickadee is in Wichita?
+
+Wichita is near the line, and you may have either. Carolina chickadees come up from the south, while [black-capped chickadees](/birds/black-capped-chickadee/) cover most of the rest of Kansas, including Topeka, Manhattan and the Kansas City suburbs.
+
+### When do Harris's sparrows arrive and leave in Kansas?
+
+They arrive in October and stay into early May. By spring the adults have a full black face and bib. Millet and sunflower hearts on the ground, close to brush, are the best offering.
 
 ### What is the big black-faced sparrow at my Kansas feeder in winter?
 

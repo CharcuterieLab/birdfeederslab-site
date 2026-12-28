@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Manitoba by season, what to feed t
 imageAlt: "Illustrated chart of backyard birds in Manitoba: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Common redpoll"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Manitoba's most common feeder birds include the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, black-billed magpie, house finch and house sparrow, with common redpolls, pine and evening grosbeaks and Bohemian waxwings in winter. The province says bird feeders are one of the most common causes of bear conflicts and asks people to remove them from April to November."
 facts: Provincial bird=Great grey owl (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, summer | Watch out for=Black bears; feeders down April–November
 hero: hide
 related: /provinces/saskatchewan/, /provinces/ontario/, /states/minnesota/, /problems/bears-and-bird-feeders/
-sources: Government of Manitoba: Black bear advisory (June 2020)|https://news.gov.mb.ca/news/print,index.html?item=48522; Government of Manitoba: Province reminds Manitobans to be bear smart (2016)|https://news.gov.mb.ca/news/print,index.html?item=38050; CBC: Black bear rescuer urges people to put bird feeders away|https://amp.cbc.ca/lite/story/1.5647085; Manitoba Co-operator: Feeding birds (Farmit Manitoba)|https://www.manitobacooperator.ca/tag/bird-feeding/feed; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of Manitoba: Black bear advisory (June 2020)|https://news.gov.mb.ca/news/print,index.html?item=48522; Government of Manitoba: Province reminds Manitobans to be bear smart (2016)|https://news.gov.mb.ca/news/print,index.html?item=38050; CBC: Black bear rescuer urges people to put bird feeders away|https://amp.cbc.ca/lite/story/1.5647085; Manitoba Co-operator: Feeding birds (Farmit Manitoba)|https://www.manitobacooperator.ca/tag/bird-feeding/feed; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Manitoba winter feeders are a small, hardy crowd: chickadees, nuthatches, woodpeckers, jays and magpies, joined in good years by redpolls, grosbeaks and waxwings. Black bears live in the forests around Winnipeg's east side, the Interlake and the north, and the province has said plainly that bird feeders are one of the most common causes of bear conflicts.
 
@@ -135,22 +135,21 @@ Manitoba Co-operator's bird writer calls black oil sunflower the best food to of
 ::box tiles numbered
 - **Winnipeg and the Red River Valley:** jays, chickadees, house finches and big waxwing flocks; bears are uncommon in the city.
 - **Eastern Manitoba and the Whiteshell (Pinawa, Lac du Bonnet):** boreal edge birds and many black bears.
-- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, [Canada jays](/birds/canada-jay/) and bears.
+- **The Interlake, Parkland and north (Dauphin, The Pas, Thompson):** grosbeaks, redpolls, Canada jays and bears.
 ::endbox
+
+## Feeder birds by city in Manitoba
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Winnipeg ¦ River-bottom elms and oaks attract orioles in summer and waxwings in winter. Bears are uncommon. ¦ Ruby-throated mid-May to mid-September ¦ [house finches](/birds/house-finch/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Brandon ¦ Assiniboine valley trees in farm country. Orchard orioles nest nearby. ¦ Ruby-throated mid-May to mid-September ¦ [orchard orioles](/birds/orchard-oriole/), [house finches](/birds/house-finch/) ¦ 
+::city The Whiteshell ¦ Canadian Shield: Canada jays, boreal chickadees and many bears. Follow the April to November rule closely. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/), [pine warblers](/birds/pine-warbler/), [boreal chickadees](/birds/boreal-chickadee/) ¦ [house finches](/birds/house-finch/)
+::city Dauphin and The Pas ¦ Parkland and northern forest with grosbeaks and Canada jays. Winters are long and feeders are busy. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/), [boreal chickadees](/birds/boreal-chickadee/) ¦ 
 
 ## Native plants for Manitoba birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Manitoba.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), red-osier dogwood and maximilian sunflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Manitoba
 
@@ -158,7 +157,7 @@ Canada's nesting calendar runs from mid-April to late August around Winnipeg, fr
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Manitoba
 
@@ -174,10 +173,18 @@ Black Bear Rescue Manitoba has cared for cubs orphaned after their mothers were 
 
 ## A year at Manitoba feeders
 
-::season Dec–Mar ¦ Feeding season: chickadees, nuthatches, jays, redpolls, grosbeaks ¦ Feed, with feeders 2 m up
-::season April ¦ Bears wake ¦ Remove feeders
-::season May–Oct ¦ Orioles, hummingbirds, nesting birds ¦ Birdhouses, birdbaths, plants
-::season Late November ¦ Bears den ¦ Put feeders back up
+::month January ¦ −30 mornings. Fill feeders the night before and keep them at least two metres up. ¦  ¦ 
+::month February ¦ Redpolls and grosbeaks peak in flight years. Suet disappears quickly. ¦  ¦ 
+::month March ¦ Great grey owls, your provincial bird, hunt open edges in the southeast. Start winding down seed. ¦  ¦ 
+::month April ¦ Feeders down from April to November, the province says. Rake up every hull. ¦  ¦ 
+::month May ¦ Orioles, wrens and hummingbirds arrive mid-month. Put up birdhouses early. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/) ¦ 
+::month June ¦ Lake flies feed the swallows. Leave shrubs uncut. ¦  ¦ 
+::month July ¦ Goldfinches nest. Plant coneflowers and sunflowers. ¦  ¦ 
+::month August ¦ Hummingbirds fuel up on jewelweed. Keep the birdbath fresh. ¦  ¦ 
+::month September ¦ Summer birds leave and juncos arrive. Geese fill Oak Hammock Marsh. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/)
+::month October ¦ Winter finches drift south. Bears are still feeding. ¦  ¦ 
+::month November ¦ Late in the month bears den. Hang feeders out of reach. ¦  ¦ 
+::month December ¦ Waxwings visit mountain-ash in the city. Leave the fruit on. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -203,6 +210,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Can I put out hummingbird feeders in Manitoba in summer?
+
+The province asks people to remove bird feeders from April to November because of bears. In Winnipeg, where bears are uncommon, many people still offer nectar from mid-May to mid-September. Elsewhere, use flowers.
+
+### Where can I see Canada jays in Manitoba?
+
+In the Whiteshell and in the forest around Dauphin and The Pas. They're not expected in Winnipeg or Brandon.
 
 ### When should I take down bird feeders in Manitoba?
 

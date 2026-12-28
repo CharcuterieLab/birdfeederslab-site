@@ -5,14 +5,14 @@ card: "Nebraska"
 description: "Common backyard feeder birds in Nebraska by season, what to feed them, and Nebraska Extension tips on seed mixes and winter feeding."
 imageAlt: "Illustrated chart of backyard birds in Nebraska: Northern cardinal, Black-capped chickadee, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Nebraska's most common feeder birds are the northern cardinal, black-capped chickadee, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, house finch, American goldfinch and mourning and Eurasian collared-doves, with dark-eyed juncos, Harris's and American tree sparrows and pine siskins in winter. Nebraska Extension says 15 to 20 or more species commonly visit backyard feeders."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (east)
 hero: hide
 related: /states/kansas/, /states/iowa/, /states/colorado/, /birds/dark-eyed-junco/
-sources: Nebraska Extension: Backyard Wildlife: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/backard-wildlife-feeding-birds; Nebraska Extension in Lancaster County: Feeding Birds in Winter|https://lancaster.unl.edu/feeding-birds-winter; University of Nebraska–Lincoln: Backyard bird feeding tips (seed mix)|https://newsroom.unl.edu/announce/stories/62705; Nebraska Game and Parks: Bird-friendly backyards|https://birdtrail.outdoornebraska.gov/birdfriendlybackyards; NEBRASKAland Magazine: winter birding (pine siskins at Wildcat Hills)|https://mag.outdoornebraska.gov/i/1488009/47; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Nebraska Extension: Backyard Wildlife: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/backard-wildlife-feeding-birds; Nebraska Extension in Lancaster County: Feeding Birds in Winter|https://lancaster.unl.edu/feeding-birds-winter; University of Nebraska–Lincoln: Backyard bird feeding tips (seed mix)|https://newsroom.unl.edu/announce/stories/62705; Nebraska Game and Parks: Bird-friendly backyards|https://birdtrail.outdoornebraska.gov/birdfriendlybackyards; NEBRASKAland Magazine: winter birding (pine siskins at Wildcat Hills)|https://mag.outdoornebraska.gov/i/1488009/47; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Nebraska has nearly 400 bird species, and Nebraska Extension says 15 to 20 or more commonly visit backyard feeders. Eastern woodland birds dominate Omaha and Lincoln, while the Panhandle gets western birds. Winter brings juncos, [Harris's sparrows](/birds/harriss-sparrow/) and finches, and there are no bear rules to plan around.
+Nebraska has nearly 400 bird species, and Nebraska Extension says 15 to 20 or more commonly visit backyard feeders. Eastern woodland birds dominate Omaha and Lincoln, while the Panhandle gets western birds. Winter brings juncos, Harris's sparrows and finches, and there are no bear rules to plan around.
 
 ## Most common backyard birds in Nebraska
 
@@ -133,32 +133,32 @@ Nebraska Extension suggests a simple homemade mix of **50% black oil sunflower, 
 ::map /images/states/maps/nebraska.svg ¦ Map of Nebraska with numbered areas: 1 Eastern Nebraska, 2 Central Nebraska and the Platte River, 3 The Panhandle and Pine Ridge
 
 ::box tiles numbered
-- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) and Harris's sparrows in winter.
+- **Eastern Nebraska (Omaha, Lincoln):** woodland birds, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), Baltimore orioles, rose-breasted grosbeaks and Harris's sparrows in winter.
 - **Central Nebraska and the Platte River:** a mix of eastern and western birds; the Platte is famous for spring sandhill crane migration.
-- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and black-headed grosbeaks, and big winter flocks of pine siskins at places like Wildcat Hills.
+- **The Panhandle and Pine Ridge:** western birds such as Bullock's orioles and [black-headed grosbeaks](/birds/black-headed-grosbeak/), and big winter flocks of [pine siskins](/birds/pine-siskin/) at places like Wildcat Hills.
 ::endbox
+
+## Feeder birds by city in Nebraska
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Omaha ¦ Missouri River woods with titmice, Carolina wrens and towhees, birds that thin out to the west. ¦ Ruby-throated early May to late September ¦ [tufted titmice](/birds/tufted-titmouse/), [eastern towhees](/birds/eastern-towhee/), [Carolina wrens](/birds/carolina-wren/) ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::city Lincoln ¦ Older tree-lined streets draw fox sparrows and hummingbirds. Orioles come readily to oranges. ¦ Ruby-throated early May to late September ¦ [eastern towhees](/birds/eastern-towhee/), [Carolina wrens](/birds/carolina-wren/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Kearney and Grand Island ¦ Right on the Platte flyway. Hummingbirds are mostly late-summer migrants here. ¦ Ruby-throated mid-August to mid-September ¦  ¦ 
+::city North Platte ¦ East meets west. Bullock's and Baltimore orioles both occur, and sometimes interbreed. ¦ few or none ¦ [Bullock's orioles](/birds/bullocks-oriole/) ¦ 
+::city Scottsbluff ¦ Panhandle birds: magpies, lazuli buntings and black-headed grosbeaks. Ruby-throats are rare. ¦ few or none ¦ [Bullock's orioles](/birds/bullocks-oriole/), [lazuli buntings](/birds/lazuli-bunting/), [black-billed magpies](/birds/black-billed-magpie/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
 
 ## Native plants for Nebraska birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Nebraska.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Narrow-leaved coneflower](https://plants.usda.gov/plant-profile/ECAN2)** (*Echinacea angustifolia*): prairie seed heads for goldfinches and sparrows.
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, common hackberry, chokecherry (leaves and pits are poisonous to livestock and pets), narrow-leaved coneflower and maximilian sunflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Nebraska
 
-Most yard birds in Nebraska nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in Nebraska nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Nebraska tips: wind, cold and native plants
 
@@ -173,10 +173,18 @@ Nebraska has no bear rules for bird feeders, so you can feed all year. Local tip
 
 ## A year at Nebraska feeders
 
-::season Dec–Feb ¦ Peak season: juncos, Harris's and tree sparrows, siskins ¦ Keep feeders full; suet and water
-::season Mar–May ¦ Sandhill cranes on the Platte; orioles and hummingbirds by May ¦ Add oranges, jelly and nectar
-::season Jun–Aug ¦ Nesting season ¦ Water and native plants
-::season Sep–Nov ¦ Winter sparrows return ¦ Restart winter feeding
+::month January ¦ Tree sparrows, juncos and Harris's sparrows feed below while siskins hang above. Keep water open. ¦  ¦ 
+::month February ¦ Sandhill cranes begin arriving on the Platte. Late-winter storms still bury feeders. ¦  ¦ 
+::month March ¦ Crane migration peaks. In the yard, grackles return, so offer safflower. ¦  ¦ 
+::month April ¦ Tree sparrows leave. Clean feeders and put out nest boxes. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles arrive in the first week, Baltimore in the east and Bullock's in the west. Oranges suit both. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [Bullock's orioles](/birds/bullocks-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [Harris's sparrows](/birds/harriss-sparrow/)
+::month June ¦ Dickcissels sing over the prairie. Leave milkweed and coneflowers alone. ¦  ¦ 
+::month July ¦ Hot and dry. A shaded birdbath is the best thing in the yard. ¦  ¦ 
+::month August ¦ Goldfinches nest late and Bullock's orioles leave early. Keep seed heads standing. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::month September ¦ Hummingbirds pass through central and eastern Nebraska. Keep nectar fresh. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Harris's sparrows and tree sparrows return. Scatter millet by brush. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [Harris's sparrows](/birds/harriss-sparrow/), [American tree sparrows](/birds/american-tree-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Siskins may gather in the Panhandle. Add nyjer to the lineup. ¦  ¦ 
+::month December ¦ Nebraska Game and Parks says winter is when feeders matter most. Fill them before storms. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which oriole will I see in Omaha, North Platte and Scottsbluff?
+
+Baltimore orioles in Omaha and Lincoln, and Bullock's orioles in Scottsbluff. North Platte is in the middle, where the two meet and interbreed, so you may see birds with features of both.
+
+### Will a hummingbird feeder work in central Nebraska?
+
+Mostly in late summer. Around Kearney and Grand Island, ruby-throats are most likely from mid-August to mid-September as they migrate. Omaha and Lincoln see them from early May to late September.
 
 ### What is Nebraska's state bird?
 

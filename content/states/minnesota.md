@@ -5,12 +5,12 @@ card: "Minnesota"
 description: "Common backyard feeder birds in Minnesota by season, from the Twin Cities to the North Shore, and Minnesota DNR advice on bird feeders and bears."
 imageAlt: "Illustrated chart of backyard birds in Minnesota: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Minnesota's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, plus juncos, redpolls, pine siskins and, some winters, evening and pine grosbeaks. The Minnesota DNR says to remove bird feeders when bears are active, typically late March to early November."
 facts: State bird=Common loon (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north and the outer suburbs
 hero: hide
 related: /states/wisconsin/, /states/michigan/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: Minnesota DNR: Bears and homes|https://dnr.state.mn.us/livingwith_wildlife/bears/homes.html; Minnesota DNR: Prevent conflicts with bears this spring by being BearWise (March 2026)|https://www.dnr.state.mn.us/news/2026/03/23/prevent-conflicts-bears-spring-being-bearwise; Minnesota DNR: Prevent conflicts with bears this spring (2024, "bird feeders can become bear feeders")|https://dnr.state.mn.us/news/2024/03/25/prevent-conflicts-bears-spring-being-bearwise; MPR News: Bear biologist explains population trends as hibernation ends (2025)|https://www.mprnews.org/episode/2025/04/23/its-a-great-time-to-be-a-bear-biologist-explains-population-trends-as-hibernation-ends; KAXE: Be wise about bears, DNR reminds Minnesotans (2023)|https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2023-05-10/be-wise-about-bears-dnr-reminds-minnesotans; Minnesota DNR: Bird feeding tips|https://dnr.state.mn.us/birdfeeding; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Minnesota DNR: Bears and homes|https://dnr.state.mn.us/livingwith_wildlife/bears/homes.html; Minnesota DNR: Prevent conflicts with bears this spring by being BearWise (March 2026)|https://www.dnr.state.mn.us/news/2026/03/23/prevent-conflicts-bears-spring-being-bearwise; Minnesota DNR: Prevent conflicts with bears this spring (2024, "bird feeders can become bear feeders")|https://dnr.state.mn.us/news/2024/03/25/prevent-conflicts-bears-spring-being-bearwise; MPR News: Bear biologist explains population trends as hibernation ends (2025)|https://www.mprnews.org/episode/2025/04/23/its-a-great-time-to-be-a-bear-biologist-explains-population-trends-as-hibernation-ends; KAXE: Be wise about bears, DNR reminds Minnesotans (2023)|https://www.kaxe.org/show/91-7-kaxe-90-5-kbxe-morning-show/2023-05-10/be-wise-about-bears-dnr-reminds-minnesotans; Minnesota DNR: Bird feeding tips|https://dnr.state.mn.us/birdfeeding; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Minnesota is one of the best winter feeder states in the country. Long, cold winters keep feeders busy for five months, and in irruption years the north fills with redpolls, siskins and grosbeaks. Bears live across the northern half of the state and now turn up in the outer Twin Cities suburbs, so spring is when Minnesota feeders come down.
 
@@ -140,27 +140,27 @@ How many of the 23 birds on this page eat each food:
 - **The north woods and the North Shore (Duluth, the Arrowhead):** boreal birds, evening and [pine grosbeaks](/birds/pine-grosbeak/), redpolls and [Canada jays](/birds/canada-jay/) in winter, fewer cardinals and plenty of bears.
 ::endbox
 
+## Feeder birds by city in Minnesota
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Minneapolis and St. Paul ¦ Cardinals and red-bellied woodpeckers are regulars. Bears have been seen in the outer-ring suburbs, so keep an ear out. ¦ Ruby-throated early May to late September ¦ [orchard orioles](/birds/orchard-oriole/), [house finches](/birds/house-finch/) ¦ 
+::city Rochester ¦ Bluff country with orchard orioles in summer and a small bear population nearby. ¦ Ruby-throated early May to late September ¦ [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city St. Cloud ¦ Lake country and farmland meet. Orioles come readily to jelly in the first weeks of May. ¦ Ruby-throated mid-May to mid-September ¦ [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Duluth ¦ Lake Superior keeps spring cold and brings huge hawk flights in fall. Bears walk through town. ¦ Ruby-throated mid-May to mid-September ¦ [pine warblers](/birds/pine-warbler/) ¦ 
+::city Bemidji ¦ Deep forest birds, magpies on the open edges, and plenty of bears. Feed from Thanksgiving to March. ¦ Ruby-throated mid-May to mid-September ¦ [black-billed magpies](/birds/black-billed-magpie/), [pine warblers](/birds/pine-warbler/) ¦ 
+
 ## Native plants for Minnesota birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Minnesota.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Nannyberry](https://plants.usda.gov/plant-profile/VILE)** (*Viburnum lentago*): dark berries that hang into winter for robins, waxwings and cardinals.
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, Allegheny serviceberry, nannyberry, red columbine and wild bergamot. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Minnesota
 
-Most yard birds in Minnesota nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
+Most yard birds in Minnesota nest from about April through August, mostly May to July. A cold spring pushes that later.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Minnesota
 
@@ -176,10 +176,18 @@ The DNR's bear biologist has said they usually start asking people to pull feede
 
 ## A year at Minnesota feeders
 
-::season Dec–Mar ¦ Peak season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years ¦ Keep feeders full; suet and open water
-::season Late Mar–Apr ¦ Bears leave dens ¦ Take feeders down in bear country
-::season May–Aug ¦ Orioles, grosbeaks, hummingbirds, nesting birds ¦ Flowers, water, nest boxes; feeders only where bears aren't a problem
-::season Sep–Nov ¦ Juncos and tree sparrows return; watch for irruptive finches ¦ Restart feeders once bears den, around Thanksgiving
+::month January ¦ Redpolls, siskins and grosbeaks peak in flight years. High-fat foods matter most on nights below zero. ¦  ¦ 
+::month February ¦ Chickadees begin their spring song, even in snow. Keep hearts and suet stocked through the last deep cold. ¦  ¦ 
+::month March ¦ Bears leave dens late in the month. Get ready to pull feeders in the north. ¦  ¦ 
+::month April ¦ DNR staff start asking for feeders down around mid-April. Tree sparrows and juncos pass through. ¦  ¦ 
+::month May ¦ Orioles and hummingbirds arrive by mid-month. Jelly and oranges disappear fast in the Twin Cities. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Loons, your state bird, are on nests. In yards, house wrens sing from every box. ¦  ¦ 
+::month July ¦ Mosquito season feeds the birds. Offer clean water and skip the seed in bear country. ¦  ¦ 
+::month August ¦ Goldfinches nest late. Leave thistles and coneflowers standing. ¦  ¦ 
+::month September ¦ Hawks stream past Duluth and hummingbirds leave by month's end. Clean and store nectar feeders after that. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [indigo buntings](/birds/indigo-bunting/)
+::month October ¦ Tree sparrows arrive from the tundra. Blue jays carry off acorns by the throatful. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/)
+::month November ¦ Bears den around Thanksgiving, so up-north feeding can resume. Look for the first grosbeaks. ¦  ¦ 
+::month December ¦ Deep cold brings daily regulars. Use a feeder with a wide roof to shed snow. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -208,6 +216,14 @@ Feeder birds change across borders. Compare:
 
 ## Questions
 
+### When do hummingbirds arrive in Duluth compared with the Twin Cities?
+
+The Twin Cities usually see them in the first week or so of May. Duluth and Bemidji are closer to mid-May. In all three, most are gone by the end of September.
+
+### Are there cardinals in Duluth or Bemidji?
+
+A few, and they're slowly spreading north. They're common in the Twin Cities and Rochester but still scarce in the northern third of the state.
+
 ### When should I take down bird feeders in Minnesota?
 
 In bear country, when bears become active, typically late March to early November. The DNR's bear biologist suggests keeping feeders down from about Easter until Thanksgiving.
@@ -218,7 +234,7 @@ The common loon, a lake bird that doesn't visit feeders.
 
 ### What are the small red-capped finches at my Minnesota feeder in winter?
 
-Probably common redpolls. They come south from the Arctic in irruption years and love nyjer and sunflower hearts.
+Probably [common redpolls](/birds/common-redpoll/). They come south from the Arctic in irruption years and love nyjer and sunflower hearts.
 
 ### Are there bears in the Twin Cities?
 

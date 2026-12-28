@@ -5,12 +5,12 @@ card: "New Jersey"
 description: "Common backyard feeder birds in New Jersey by season, what to feed them, and NJ Fish & Wildlife advice to feed only from December 1 to April 1 in bear country."
 imageAlt: "Illustrated chart of backyard birds in New Jersey: American goldfinch, Northern cardinal, Carolina chickadee, Black-capped chickadee, Tufted titmouse, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "New Jersey's most common feeder birds are the northern cardinal, Carolina and black-capped chickadees, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch (the state bird), house finch and mourning dove, with juncos and white-throated sparrows in winter. In bear areas, NJ Fish & Wildlife advises feeding birds only from December 1 to April 1, during daylight hours."
 facts: State bird=American goldfinch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears in the north and west
 hero: hide
 related: /states/new-york/, /states/pennsylvania/, /birds/american-goldfinch/, /problems/bears-and-bird-feeders/
-sources: NJDEP news release: fall activity for bears begins (feed birds December 1 to April 1)|https://www.nj.gov/dep/newsrel/2012/12_0118.htm; NJ Fish & Wildlife: Be Bear Aware (PDF)|https://nj.gov/dep/fgw/pdf/bebearaware.pdf; NJDEP news release: tips to reduce encounters with black bears (fine for feeding bears)|https://www.nj.gov/dep/newsrel/2017/17_0031.htm; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: NJDEP news release: fall activity for bears begins (feed birds December 1 to April 1)|https://www.nj.gov/dep/newsrel/2012/12_0118.htm; NJ Fish & Wildlife: Be Bear Aware (PDF)|https://nj.gov/dep/fgw/pdf/bebearaware.pdf; NJDEP news release: tips to reduce encounters with black bears (fine for feeding bears)|https://www.nj.gov/dep/newsrel/2017/17_0031.htm; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 New Jersey packs a lot into a small state: the Kittatinny Ridge in the northwest, suburbs and cities in the middle, Pine Barrens in the south and Cape May, one of the most famous migration spots in North America. The state bird, the [American goldfinch](/birds/american-goldfinch/), is at feeders all year. In the north and west, bears set the feeding calendar.
 
@@ -137,32 +137,32 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/new-jersey.svg ¦ Map of New Jersey with numbered areas: 1 North and northwest, 2 Central New Jersey and the suburbs, 3 South Jersey, the Pine Barrens and the shore
 
 ::box tiles numbered
-- **North and northwest (Sussex, Passaic, Morris, Warren and Hunterdon counties):** [black-capped chickadees](/birds/black-capped-chickadee/), snowy winters and the state's densest bears. NJ Fish & Wildlife's December–April feeding window matters most here.
-- **Central New Jersey and the suburbs:** the classic mix, with [Carolina chickadees](/birds/carolina-chickadee/) taking over from black-cappeds as you go south. Bears do wander into suburbs, especially in late spring.
+- **North and northwest (Sussex, Passaic, Morris, Warren and Hunterdon counties):** black-capped chickadees, snowy winters and the state's densest bears. NJ Fish & Wildlife's December–April feeding window matters most here.
+- **Central New Jersey and the suburbs:** the classic mix, with Carolina chickadees taking over from black-cappeds as you go south. Bears do wander into suburbs, especially in late spring.
 - **South Jersey, the Pine Barrens and the shore:** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), and Cape May's famous migrations in spring and fall.
 ::endbox
 
+## Feeder birds by city in New Jersey
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Newark and Jersey City ¦ Dense blocks and small yards suit window and pole feeders. Street trees still pull in migrants each May. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/) ¦ 
+::city Sussex County and the Highlands ¦ The heart of bear country. The December 1 to April 1 window matters most here, along with cleaning up seed daily. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/), [American tree sparrows](/birds/american-tree-sparrow/) ¦ [Carolina chickadees](/birds/carolina-chickadee/)
+::city Princeton and Trenton ¦ The chickadee line runs near here. Most are Carolinas, and some birds are hybrids. ¦ Ruby-throated late April to early October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Pine Barrens ¦ Pitch pines and sandy soil bring pine warblers in spring. Feeders are quieter in summer, so add water. ¦ Ruby-throated mid-April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Cape May ¦ One of the great migration spots on the continent. Mockingbirds, wrens and wintering warblers use yards all winter. ¦ Ruby-throated late April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ [black-capped chickadees](/birds/black-capped-chickadee/)
+
 ## Native plants for New Jersey birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to New Jersey.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, highbush blueberry, common winterberry (berries are toxic to people and pets), American holly (berries are toxic to people and pets) and wild bergamot. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in New Jersey
 
-Most yard birds in New Jersey nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in New Jersey nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in New Jersey
 
@@ -179,10 +179,18 @@ Feeding a black bear on purpose is illegal in New Jersey and carries a fine of u
 
 ## A year at New Jersey feeders
 
-::season Dec–Mar ¦ Peak season: juncos, white-throated sparrows, goldfinches, all the residents ¦ Feed in daylight; bring feeders in at night in bear areas
-::season Apr–May ¦ Bears active; huge spring migration, orioles and hummingbirds arrive ¦ In bear country, feeders down by April 1; nectar and oranges only where bears aren't a problem
-::season Jun–Aug ¦ Nesting season; goldfinches nest late ¦ Water, native plants and nest boxes
-::season Sep–Nov ¦ Fall migration peaks, especially at Cape May ¦ Plant for fall birds; restart seed feeders December 1
+::month January ¦ Goldfinches, your state bird, are here in dull olive. In bear country, feed in daylight and bring feeders in at night. ¦  ¦ 
+::month February ¦ Fox sparrows scratch under shrubs on mild days. Leave leaf litter where they can kick through it. ¦  ¦ 
+::month March ¦ Ospreys return to the shore. This is the last month for feeders in bear country, which come down by April 1. ¦  ¦ 
+::month April ¦ Feeders down April 1 in the northwest. At month's end, hummingbirds reach the Pine Barrens and shore. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [gray catbirds](/birds/gray-catbird/), [house wrens](/birds/house-wren/) ¦ 
+::month May ¦ Orioles and catbirds arrive while warblers drip from the oaks. Set out oranges where bears aren't a worry. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Young bears wander through the suburbs. Keep seed indoors and let a birdbath do the work. ¦  ¦ 
+::month July ¦ Goldfinches begin nesting. Plant or keep coneflower, thistle and sunflower for them. ¦  ¦ 
+::month August ¦ Shorebirds are already heading south. In the yard, change nectar every two days in the heat. ¦  ¦ 
+::month September ¦ Cape May comes alive with hawks and songbirds after each cold front. Keep nectar up for stragglers. ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and white-throats arrive in numbers. Rake leaves under shrubs, not into bags. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Yellow-rumped warblers work the bayberries along the coast. Bear-country feeders wait for December 1. ¦ [fox sparrows](/birds/fox-sparrow/) ¦ [house wrens](/birds/house-wren/)
+::month December ¦ Feeding season opens December 1. Hang feeders from a wire at least 10 feet up in the north. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -208,6 +216,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Which chickadee lives in North Jersey and which in South Jersey?
+
+Black-capped chickadees live in the northwest, including Sussex County. Carolina chickadees take over by the time you reach Princeton and Trenton, and they're the only ones you'd expect at Cape May. In between, the two interbreed.
+
+### Can I feed birds all year in Cape May or the shore towns?
+
+Bears are uncommon there, so many people do. The December to April window from NJ Fish & Wildlife is aimed at bear country, mainly the northwest. Wherever you live, stop if a bear is reported nearby.
+
 ### When can I feed birds in New Jersey?
 
 NJ Fish & Wildlife advises feeding birds only from December 1 to April 1 in bear country, during daylight hours, with feeders brought in at night. In parts of the state without bears, you can feed longer, but keep feeders clean.
@@ -215,10 +231,6 @@ NJ Fish & Wildlife advises feeding birds only from December 1 to April 1 in bear
 ### What is New Jersey's state bird?
 
 The American goldfinch, called the eastern goldfinch in the state law. It stays all year and loves nyjer and sunflower hearts.
-
-### Does New Jersey have black-capped or Carolina chickadees?
-
-Both. Black-capped chickadees live in the north and Carolina chickadees in central and southern New Jersey.
 
 ### Is it illegal to feed bears in New Jersey?
 

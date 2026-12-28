@@ -5,14 +5,14 @@ card: "Pennsylvania"
 description: "Common backyard feeder birds in Pennsylvania by season, what to feed them, and Game Commission advice on bird feeders in bear country."
 imageAlt: "Illustrated chart of backyard birds in Pennsylvania: Black-capped chickadee, Carolina chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Pennsylvania's most common feeder birds are chickadees (black-capped in the north, Carolina in the south), tufted titmice, white-breasted nuthatches, downy and red-bellied woodpeckers, northern cardinals, blue jays, American goldfinches, house finches and mourning doves, plus juncos and white-throated sparrows in winter. The Pennsylvania Game Commission recommends removing feeders when bears are active."
 facts: State bird=Ruffed grouse (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Bears statewide
 hero: hide
 related: /states/new-york/, /states/ohio/, /birds/carolina-chickadee/, /problems/bears-and-bird-feeders/
-sources: Pennsylvania Game Commission: Living with Pennsylvania Black Bears|https://pgc.pa.gov/Wildlife/WildlifeSpecies/BlackBear/Pages/LivingwithBlackBears.aspx; Pennsylvania Game Commission: Six Things You Can Do for Wildlife|https://pa.gov/agencies/pgc/about-us/get-involved/six-things-you-can-do-for-wildlife; Pennsylvania Game Commission: Five Things You Can Do for Wildlife (bird feeders)|https://www.pgc.pa.gov/InformationResources/GetInvolved/Pages/Five-Things-You-Can-Do-For-Wildlife.aspx; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Pennsylvania Game Commission: Living with Pennsylvania Black Bears|https://pgc.pa.gov/Wildlife/WildlifeSpecies/BlackBear/Pages/LivingwithBlackBears.aspx; Pennsylvania Game Commission: Six Things You Can Do for Wildlife|https://pa.gov/agencies/pgc/about-us/get-involved/six-things-you-can-do-for-wildlife; Pennsylvania Game Commission: Five Things You Can Do for Wildlife (bird feeders)|https://www.pgc.pa.gov/InformationResources/GetInvolved/Pages/Five-Things-You-Can-Do-For-Wildlife.aspx; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see [black-capped chickadees](/birds/black-capped-chickadee/); in Philadelphia, Pittsburgh and the south you'll see [Carolina chickadees](/birds/carolina-chickadee/), and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
+Pennsylvania sits right where northern and southern birds meet. In the north and the mountains you'll see [black-capped chickadees](/birds/black-capped-chickadee/); in Philadelphia, Pittsburgh and the south you'll see Carolina chickadees, and in between they hybridize. Bears live across most of the state, so spring is when Pennsylvania feeders come down.
 
 ## Most common backyard birds in Pennsylvania
 
@@ -143,27 +143,28 @@ How many of the 24 birds on this page eat each food:
 - **Northeast (Poconos) and northwest:** snowy winters, big junco and goldfinch flocks, and plenty of bears.
 ::endbox
 
+## Feeder birds by city in Pennsylvania
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Philadelphia ¦ Mild and leafy, with Carolina chickadees at feeders all year and few bears. Row-home yards do well with window feeders. ¦ Ruby-throated late April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Pittsburgh ¦ Hills and hollows hold a chickadee mix here. Carolinas are common, and black-cappeds are close by. ¦ Ruby-throated late April to early October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Harrisburg and Lancaster ¦ Farm country with big flocks of blackbirds and sparrows in winter. Safflower helps keep grackles off. ¦ Ruby-throated late April to early October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city State College ¦ Ridge-and-valley country, mostly black-capped chickadees. Bears are frequent visitors in spring. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Scranton and the Poconos ¦ Snowy, wooded and full of bears. Feeding works best in the deep-winter months here. ¦ Ruby-throated late April to early October ¦  ¦ [Carolina chickadees](/birds/carolina-chickadee/)
+::city Erie ¦ Lake Erie brings heavy snow and heavy spring migration. Hang feeders high enough to stay clear of drifts. ¦ Ruby-throated late April to early October ¦  ¦ [Carolina chickadees](/birds/carolina-chickadee/)
+
 ## Native plants for Pennsylvania birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Pennsylvania.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, common winterberry (berries are toxic to people and pets), wild bergamot and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Pennsylvania
 
-Most yard birds in Pennsylvania nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Pennsylvania nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Pennsylvania
 
@@ -180,10 +181,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/) for bear-resista
 
 ## A year at Pennsylvania feeders
 
-::season Dec–Feb ¦ Peak feeder season: juncos, sparrows, finches and all the residents ¦ Keep feeders full, add suet and a heated birdbath
-::season Mar–Apr ¦ Bears leave dens; first migrants ¦ In bear country, take feeders down at the first sign of bears
-::season May–Aug ¦ Hummingbirds, orioles, grosbeaks, nesting birds ¦ Plants, water and nest boxes; any feeders in at night
-::season Sep–Nov ¦ Juncos and sparrows return ¦ Restart feeding after bears den, usually late November or December
+::month January ¦ Juncos, tree sparrows and cardinals fill the ground at dawn and dusk. Stamp down a patch of snow and scatter millet. ¦  ¦ 
+::month February ¦ Great Backyard Bird Count month. Chickadees start their two-note spring song on sunny mornings. ¦  ¦ 
+::month March ¦ First phoebes and blackbirds. Take feeders down at the first bear sign, which can come this month. ¦  ¦ 
+::month April ¦ Juncos leave and the first hummingbirds arrive at the very end. In bear country, seed feeders should be in. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Rose-breasted grosbeaks pass through and orioles settle in tall sycamores. Put out oranges where bears aren't a worry. ¦ [indigo buntings](/birds/indigo-bunting/) ¦ [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Second broods start for bluebirds and wrens. Check nest boxes weekly and keep water shallow. ¦  ¦ 
+::month July ¦ Bring in every feeder at night, nectar included. The Game Commission advises against summer feeding in bear country. ¦  ¦ 
+::month August ¦ Goldfinches feed late broods on seeds. Let coneflowers and sunflowers go to seed instead of deadheading. ¦  ¦ 
+::month September ¦ Hawks stream along the ridges while hummingbirds slip out. Leave nectar up a while after your last sighting. ¦ [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ White-throated sparrows and juncos return. Rake leaves under shrubs and leave them there for ground birds. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Tree sparrows arrive in farm country. Wait for bears to den, usually late this month or December. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Statewide feeding season is on. Christmas Bird Counts begin, so note what visits. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -212,13 +221,17 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Which chickadee do I have in Pittsburgh, State College or Philadelphia?
+
+Carolina chickadees are the usual ones around Philadelphia, and black-capped chickadees are the usual ones around State College, Scranton and Erie. Pittsburgh has both. Near the line they interbreed, so some birds can't be named by looks alone.
+
+### Do I really have to bring in hummingbird feeders at night in Pennsylvania?
+
+If you feed in summer in bear country, the Game Commission says to bring all feeders in at night, and it includes hummingbird feeders. In places without bears, you can leave them up.
+
 ### When should I take bird feeders down in Pennsylvania?
 
 When bears become active in spring, usually March or April. The Game Commission recommends removing feeders when bears are active and bringing any summer feeders in at night.
-
-### Does Pennsylvania have black-capped or Carolina chickadees?
-
-Both. Black-capped chickadees live in the north and the mountains, Carolina chickadees in the southeast and southwest, and they hybridize in a band across the middle of the state.
 
 ### What is the best bird seed for Pennsylvania?
 

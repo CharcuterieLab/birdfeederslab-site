@@ -5,12 +5,12 @@ card: "Arkansas"
 description: "Common backyard feeder birds in Arkansas by season, what to feed them, and Arkansas Game and Fish advice on bears and bird feeders."
 imageAlt: "Illustrated chart of backyard birds in Arkansas: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Indigo bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Arkansas's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, white-breasted nuthatch, red-bellied and downy woodpeckers, house finch and mourning dove, with goldfinches, juncos and white-throated sparrows in winter. It's illegal to feed bears in Arkansas outside bear season, and the AGFC says to put bird feeders away when a nuisance bear is around."
 facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears in the Ozarks and Ouachitas
 hero: hide
 related: /states/missouri/, /states/oklahoma/, /states/tennessee/, /problems/bears-and-bird-feeders/
-sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Arkansas Game and Fish Commission: Young bears may drop by for snacks|https://agfc.com/?p=10740; Arkansas Game and Fish Commission: Illegal to feed bears except during season (relocation story)|https://agfc.com/?p=7852; Arkansas Game and Fish Commission: Avoid an un-bear-able situation this spring|https://www.agfc.com/news/avoid-an-un-bear-able-situation-this-spring/; THV11: Arkansas Game and Fish says 6,000 bears in Arkansas|https://www.thv11.com/article/life/arkansas-game-and-fish-bear-season/527-95e6d623-670e-4712-b8fd-6b2227553a38; University of Arkansas Extension: Bears are out and about (June 2026)|https://uaex.uada.edu/media-resources/news/2026/june/06-29-2026-ark-arkansas-bears.aspx; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Arkansas was once called the Bear State, and thanks to restoration work it has about 6,000 black bears again, according to the Arkansas Game and Fish Commission (AGFC). Its feeders get the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/), plus winter goldfinches and sparrows.
 
@@ -142,27 +142,27 @@ How many of the 23 birds on this page eat each food:
 - **The Delta (east):** farmland birds, big winter sparrow and blackbird flocks, and a smaller bear population in the river bottoms.
 ::endbox
 
+## Feeder birds by city in Arkansas
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Little Rock ¦ The first ruby-throats reach here at the end of March. Pines on the west side hold brown-headed nuthatches. ¦ Ruby-throated late March to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Fayetteville and Bentonville ¦ Ozark woods and growing suburbs. Young bears have turned up on the university campus. ¦ Ruby-throated early April to mid-October ¦  ¦ 
+::city Fort Smith ¦ River valley with a western feel. Harris's sparrows and painted buntings both show up. ¦ Ruby-throated early April to mid-October ¦ [Harris's sparrows](/birds/harriss-sparrow/), [painted buntings](/birds/painted-bunting/) ¦ 
+::city Hot Springs ¦ Ouachita pines are home to nuthatches and pine warblers. They're also home to bears. ¦ Ruby-throated early April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Jonesboro ¦ Delta edge with huge blackbird flocks. Use safflower and cages when they arrive. ¦ Ruby-throated mid-April to mid-October ¦  ¦ 
+
 ## Native plants for Arkansas birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Arkansas.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, American beautyberry, purple coneflower and cardinal flower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Arkansas
 
-Most yard birds in Arkansas nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Arkansas nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Arkansas
 
@@ -181,10 +181,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Arkansas feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, juncos, sparrows ¦ Keep feeders full; suet and water
-::season Mar–Apr ¦ Hummingbirds return ¦ Put up sugar water
-::season May–Aug ¦ Young bears roam; nesting season ¦ In bear country, empty seed feeders until late summer
-::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding
+::month January ¦ Goldfinches and juncos peak. Freezing rain is the usual trouble, so use a covered feeder. ¦  ¦ 
+::month February ¦ Bluebirds pick boxes. Wild plum is about to bloom. ¦  ¦ 
+::month March ¦ Harris's sparrows leave the northwest. Hummingbirds reach Little Rock at the end of the month. ¦  ¦ [Harris's sparrows](/birds/harriss-sparrow/)
+::month April ¦ Buntings and orchard orioles arrive. Have nectar and millet out statewide. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/), [painted buntings](/birds/painted-bunting/), [orchard orioles](/birds/orchard-oriole/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month May ¦ Nuisance bear calls start rising. In bear country, empty seed feeders until late summer. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Summer tanagers and buntings nest. Keep feeders clean and portions small. ¦  ¦ 
+::month July ¦ Delta heat makes water the main event. Refill it every morning. ¦  ¦ 
+::month August ¦ Painted buntings and orchard orioles head out early. Hummingbirds build. ¦  ¦ [painted buntings](/birds/painted-bunting/), [orchard orioles](/birds/orchard-oriole/)
+::month September ¦ Hummingbirds peak and swifts funnel into chimneys. Two feeders are better than one. ¦  ¦ 
+::month October ¦ Juncos and white-throats arrive. Restart suet and nyjer. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Ducks fill the flooded rice fields. In yards, pine warblers take suet. ¦ [Harris's sparrows](/birds/harriss-sparrow/) ¦ 
+::month December ¦ Peak feeding season. Watch for purple finches, which look dipped in raspberry juice. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -212,6 +220,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Are there painted buntings in Arkansas?
+
+Yes, in parts of the state in summer, and the area around Fort Smith is one of the better places. They arrive in April and are mostly gone by August. White millet near brushy cover is the best way to attract them.
+
+### What should I do with my feeders in May in the Ozarks?
+
+Empty them in bear country. The Arkansas Game and Fish Commission says nuisance calls start rising in May and suggests emptying wildlife feeders until late summer. Water and nest boxes still bring birds in.
 
 ### Is it illegal to feed bears in Arkansas?
 

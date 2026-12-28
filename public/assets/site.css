@@ -557,3 +557,25 @@ label.sf-hint { display: block; }
 .month-strip a[aria-current] { background: var(--blue); color: var(--white); }
 @media (max-width: 640px) { .cal { grid-template-columns: 1fr 1fr; gap: 8px; } .cal a { padding: 10px 12px; } .cal strong { font-size: 17px; } .cal a > span { font-size: 13.5px; } .cal .cal-tag { position: static; display: inline-block; margin-bottom: 4px; } .month-strip { display: grid; grid-template-columns: repeat(6, 1fr); } .month-strip a { min-width: 0; padding: 9px 0; } }
 @media print { .month-strip { display: none; } }
+
+/* ---------- State pages: city cards and 12-month list (Dec 28) ---------- */
+.prose .citygrid, .prose .yearlist { list-style: none; padding: 0; margin: 18px 0; }
+.citygrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+.prose .city, .prose .ym { margin: 0; }
+.city { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.city-name { display: block; font-family: var(--display); font-size: 20px; line-height: 1.25; color: var(--ink); }
+.city p { margin: 6px 0 10px; font-size: 15px; line-height: 1.5; }
+.city dl { margin: 0; border-top: 1px solid var(--line); }
+.city dl div { padding: 8px 0 0; font-size: 14.5px; line-height: 1.45; }
+.city dt { font-weight: 700; color: var(--ink); }
+.city dd { margin: 0; color: var(--ink-2); }
+.yearlist { border: 1px solid var(--line); border-radius: 14px; background: var(--white); overflow: hidden; }
+.ym { display: grid; grid-template-columns: 116px 1fr; gap: 4px 16px; padding: 13px 18px; }
+.ym + .ym { border-top: 1px solid var(--line); }
+.ym-name { font-family: var(--display); font-size: 17px; color: var(--ink); }
+.ym-body p { margin: 0; font-size: 15.5px; line-height: 1.5; }
+.ym-body .ym-move { margin-top: 5px; font-size: 14.5px; }
+.ym-move b { font-weight: 700; color: var(--ink); }
+.ym-move b::after { content: ':'; }
+.ym.is-now { background: var(--orange-soft); }
+@media (max-width: 560px) { .ym { grid-template-columns: 1fr; padding: 12px 14px; } }

@@ -5,12 +5,12 @@ card: "Delaware"
 description: "Common backyard feeder birds in Delaware by season, what to feed them, and tips from Delaware extension and DNREC for healthy feeders."
 imageAlt: "Illustrated chart of backyard birds in Delaware: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, White-breasted nuthatch, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Delaware's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Delaware has no bear rules, so you can feed all year; just keep feeders clean."
 facts: State bird=Blue Hen chicken | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to September | Watch out for=Songbird illness alerts from DNREC
 hero: hide
 related: /states/maryland/, /states/new-jersey/, /states/pennsylvania/, /birds/carolina-chickadee/
-sources: DNREC: Lifting advisory on bird feeders and baths as songbird mortality decreases (2021)|https://news.delaware.gov/?p=165580; University of Delaware Cooperative Extension: Winterizing your garden (2024)|https://udel.edu/academics/colleges/canr/news/2024/october/winterizing-your-garden; Delaware Cooperative Extension (Master Gardeners): Feeding the birds in winter|https://delawaremastergardener.blogspot.com/2011/12/feeding-birds-in-winter.html; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: DNREC: Lifting advisory on bird feeders and baths as songbird mortality decreases (2021)|https://news.delaware.gov/?p=165580; University of Delaware Cooperative Extension: Winterizing your garden (2024)|https://udel.edu/academics/colleges/canr/news/2024/october/winterizing-your-garden; Delaware Cooperative Extension (Master Gardeners): Feeding the birds in winter|https://delawaremastergardener.blogspot.com/2011/12/feeding-birds-in-winter.html; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Delaware packs Piedmont woods, farmland and the Delaware Bay coast into a small state, and its feeders get the Mid-Atlantic mix: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/) all year, plus juncos and sparrows in winter. The state bird is the Blue Hen, a chicken, and Delaware has no bear rules to worry about.
 
@@ -134,32 +134,31 @@ How many of the 23 birds on this page eat each food:
 ::map /images/states/maps/delaware.svg ¦ Map of Delaware with numbered areas: 1 New Castle County, 2 Kent County, 3 Sussex County and the beaches
 
 ::box tiles numbered
-- **New Castle County (Wilmington and the Piedmont):** woodland birds, [Baltimore orioles](/birds/baltimore-oriole/) and the most variety.
+- **New Castle County (Wilmington and the Piedmont):** woodland birds, Baltimore orioles and the most variety.
 - **Kent County (Dover):** farmland and bayshore birds; big winter sparrow flocks.
 - **Sussex County and the beaches:** pine woods with brown-headed nuthatches in the south, coastal wintering birds and milder winters.
 ::endbox
 
+## Feeder birds by city in Delaware
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Wilmington ¦ Piedmont hills and big trees. The state's best spot for Baltimore orioles. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city Newark ¦ Rose-breasted grosbeaks stop here in spring. White Clay Creek's woods feed nearby yards. ¦ Ruby-throated late April to mid-October ¦ [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ 
+::city Dover ¦ Farm and marsh country. Sparrow flocks are the winter show. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city Lewes and Rehoboth Beach ¦ Pines bring brown-headed nuthatches, and mild winters keep warblers around. ¦ Ruby-throated mid-April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+
 ## Native plants for Delaware birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Delaware.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, highbush blueberry, common winterberry (berries are toxic to people and pets), American holly (berries are toxic to people and pets) and trumpet honeysuckle. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Delaware
 
-Most yard birds in Delaware nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Delaware nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Delaware tips: keep feeders clean and consistent
 
@@ -172,10 +171,18 @@ Delaware has no bear rules for bird feeders. Two local tips:
 
 ## A year at Delaware feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, cardinals ¦ Keep feeders full; suet and water
-::season Mar–May ¦ Migration; orioles and hummingbirds arrive ¦ Add oranges, jelly and nectar
-::season Jun–Aug ¦ Nesting season ¦ Clean feeders often in the heat
-::season Sep–Nov ¦ Fall migration; juncos return ¦ Restart winter foods
+::month January ¦ White-throats and juncos crowd shrubby yards. Once you start winter feeding, keep it steady. ¦  ¦ 
+::month February ¦ Snow geese fill the fields near the bay. Bluebirds check nest boxes. ¦  ¦ 
+::month March ¦ Ospreys and phoebes return. Clean feeders before spring. ¦  ¦ 
+::month April ¦ Juncos leave. Hummingbirds arrive in the second half of the month. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [gray catbirds](/birds/gray-catbird/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month May ¦ Shorebirds feast on horseshoe crab eggs while orioles sing upstate. Set out oranges the first week. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Purple martins feed young. Offer mealworms to bluebirds. ¦  ¦ 
+::month July ¦ Sticky heat. Clean feeders weekly and shade the nectar. ¦  ¦ 
+::month August ¦ Hummingbirds multiply. Look for young ones at jewelweed. ¦  ¦ 
+::month September ¦ Warblers and hawks pass down the coast. Keep nectar up. ¦ [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and white-throats return. Leave leaves under shrubs. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Snow geese return in huge flocks. Restart suet for woodpeckers and wrens. ¦  ¦ 
+::month December ¦ Yellow-rumps eat bayberries at the beach. Suet brings them inland. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -201,6 +208,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Where in Delaware can I see brown-headed nuthatches?
+
+In the pine woods of southern Delaware, around Lewes and Rehoboth Beach. This is close to the northern edge of their range, so they're not expected in Wilmington or Newark.
+
+### When do Baltimore orioles arrive in Delaware?
+
+Around the end of April, mainly in the north near Wilmington and Newark. Put oranges and jelly out by about April 25. Most have left by September.
+
 ### What is Delaware's state bird?
 
 The Blue Hen, a breed of chicken. Wild feeder birds in Delaware include cardinals, Carolina chickadees and titmice.
@@ -211,7 +226,7 @@ Not for bears. Take them down only if DNREC issues a songbird illness advisory o
 
 ### Does Delaware have black-capped or Carolina chickadees?
 
-Carolina chickadees. Black-capped chickadees live farther north.
+Carolina chickadees. [Black-capped chickadees](/birds/black-capped-chickadee/) live farther north.
 
 ### What is the best bird seed in Delaware?
 

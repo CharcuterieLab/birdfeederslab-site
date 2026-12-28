@@ -5,12 +5,12 @@ card: "Vermont"
 description: "Common backyard feeder birds in Vermont by season, what to feed them, and Vermont Fish and Wildlife advice to take feeders down from mid-March to December."
 imageAlt: "Illustrated chart of backyard birds in Vermont: Black-capped chickadee, Tufted titmouse, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Vermont's most common feeder birds are the black-capped chickadee, tufted titmouse, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and mourning dove, with juncos, redpolls, siskins and evening grosbeaks in some winters. Vermont Fish and Wildlife asks Vermonters to take feeders down between mid-March and December, and says feeding bears is illegal."
 facts: State bird=Hermit thrush (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in nearly every town; feeders down mid-March–December
 hero: hide
 related: /states/new-hampshire/, /states/new-york/, /states/maine/, /problems/bears-and-bird-feeders/
-sources: Vermont Fish and Wildlife: Bears are waking up, take down birdfeeders|https://vtfishandwildlife.com/press-releases/bears-are-waking-vermonters-should-take-down-birdfeeders-and-secure-other-food; Vermont Business Magazine: Vermont F&W: It's time to remove bird feeders|https://vermontbiz.com/node/180397; Vermont Agency of Natural Resources: Remove bird feeders by April 1 (2021)|https://anr.vermont.gov/anr/node/1753; Maine Public: Bears waking from hibernation weeks early across Vermont (2025)|https://www.mainepublic.org/2025-03-17/bears-are-waking-from-hibernation-weeks-early-across-vermont; VTDigger: New Vermont law: don't feed the bears|https://vtdigger.org/?p=423363; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Vermont Fish and Wildlife: Bears are waking up, take down birdfeeders|https://vtfishandwildlife.com/press-releases/bears-are-waking-vermonters-should-take-down-birdfeeders-and-secure-other-food; Vermont Business Magazine: Vermont F&W: It's time to remove bird feeders|https://vermontbiz.com/node/180397; Vermont Agency of Natural Resources: Remove bird feeders by April 1 (2021)|https://anr.vermont.gov/anr/node/1753; Maine Public: Bears waking from hibernation weeks early across Vermont (2025)|https://www.mainepublic.org/2025-03-17/bears-are-waking-from-hibernation-weeks-early-across-vermont; VTDigger: New Vermont law: don't feed the bears|https://vtdigger.org/?p=423363; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Vermont feeders are classic northern New England: chickadees, titmice, nuthatches, woodpeckers and jays all winter, with redpolls and grosbeaks in irruption years. State biologists say bears now live in every Vermont town outside the Champlain Islands, so feeding birds in Vermont is a December-to-March activity. The state bird, the hermit thrush, is a forest songbird that doesn't visit feeders.
 
@@ -141,27 +141,27 @@ Feed from December to mid-March.
 - **Southern Vermont and the Northeast Kingdom:** bears in every town; the Kingdom gets the most northern finches.
 ::endbox
 
+## Feeder birds by city in Vermont
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Burlington ¦ The lake keeps winters milder, with cardinals and a few Carolina wrens. The Champlain Islands are the one area said to be free of bears. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/) ¦ 
+::city Montpelier and Stowe ¦ Ski country with deep snow and northern finches. Bears live in every town here. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Rutland ¦ Valley farms and wooded hills. Carolina wrens make it through mild winters. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/) ¦ 
+::city Brattleboro ¦ The warm southeast corner along the Connecticut River. Spring arrives here first. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/) ¦ 
+::city Northeast Kingdom ¦ Canada jays and the most northern finches in the state. Bears too. ¦ Ruby-throated early May to late September ¦ [Canada jays](/birds/canada-jay/) ¦ 
+
 ## Native plants for Vermont birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Vermont.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Vermont
 
-Most yard birds in Vermont nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Vermont nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Vermont
 
@@ -177,10 +177,18 @@ The department says, put bluntly, that most Vermonters live in bear country, and
 
 ## A year at Vermont feeders
 
-::season Dec–mid-Mar ¦ Feeding season: chickadees, nuthatches, jays; redpolls and grosbeaks in irruption years ¦ Feed; suet and heated water
-::season Mid-March ¦ Bears wake ¦ Take feeders down and clean up spilled seed
-::season Apr–Nov ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
-::season Dec ¦ Bears denned ¦ Put feeders back up
+::month January ¦ Evening and pine grosbeaks visit in flight years. Sunflower on a wide tray suits both. ¦  ¦ 
+::month February ¦ Chickadees sing and sugaring season nears. Feeders have about a month left. ¦  ¦ 
+::month March ¦ Take feeders in by mid-month and rake up seed. Bears are waking earlier than they used to. ¦  ¦ 
+::month April ¦ Hermit thrushes, your state bird, return. The feeders stay stored. ¦  ¦ 
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive in the first half. Apple blossoms and columbine feed them. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Thrushes sing at dusk. Keep dogs and mowers away from field nests. ¦  ¦ 
+::month July ¦ Bee balm draws hummingbirds. Refill the birdbath in dry spells. ¦  ¦ 
+::month August ¦ Goldfinches nest on thistle time. Leave the seed heads. ¦  ¦ 
+::month September ¦ Hawks cross the ridges and hummingbirds leave by month's end. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Tree sparrows arrive in the Champlain Valley. Bears are eating beechnuts and acorns. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Wait for December. Bringing feeders in at night doesn't work, the state says, because of spilled seed. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Feeders up. Suet, sunflower and nyjer cover everyone. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -206,6 +214,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Is anywhere in Vermont safe from bears for summer feeding?
+
+State biologists point to the Champlain Islands as the one area free of bears. Everywhere else, Vermont Fish and Wildlife asks people to take feeders down between mid-March and December.
+
+### Where can I see Canada jays in Vermont?
+
+In the spruce forests of the Northeast Kingdom. They live there all year and are bold around people, but they rarely turn up at feeders in Burlington or the southern valleys.
 
 ### When should I take down bird feeders in Vermont?
 

@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Quebec by season, what to feed the
 imageAlt: "Illustrated chart of backyard birds in Quebec: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Quebec's most common feeder birds are the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal (in the south), mourning dove and dark-eyed junco, with redpolls, siskins, pine and evening grosbeaks in some winters. Quebec's wildlife ministry asks people to remove bird feeders during the periods when black bears are around."
 facts: Provincial bird=Snowy owl (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=An estimated 70,000–75,000 black bears
 hero: hide
 related: /provinces/ontario/, /provinces/new-brunswick/, /states/vermont/, /problems/bears-and-bird-feeders/
-sources: Gouvernement du Québec: Cohabiter avec l'ours noir (PDF, in French)|https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/ours-noir-cohabiter.pdf; Gouvernement du Québec: Vivre en sécurité avec l'ours noir (in French)|https://www.quebec.ca/nouvelles/actualites/details/vivre-en-securite-avec-lours-noir-834; Gouvernement du Québec: Plan de gestion de l'ours noir (in French)|https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/gestion-especes-fauniques/plans-gestion/ours-noir; MFFP: Spatial and temporal distribution of nuisance black bear reports in Quebec (PDF, in French)|https://mffp.gouv.qc.ca/documents/faune/distribution-signalements-ours-noirs-2015.pdf; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Gouvernement du Québec: Cohabiter avec l'ours noir (PDF, in French)|https://cdn-contenu.quebec.ca/cdn-contenu/faune/documents/animaux/ours-noir-cohabiter.pdf; Gouvernement du Québec: Vivre en sécurité avec l'ours noir (in French)|https://www.quebec.ca/nouvelles/actualites/details/vivre-en-securite-avec-lours-noir-834; Gouvernement du Québec: Plan de gestion de l'ours noir (in French)|https://www.quebec.ca/agriculture-environnement-et-ressources-naturelles/biodiversite/faune/gestion-faune-habitats-fauniques/gestion-especes-fauniques/plans-gestion/ours-noir; MFFP: Spatial and temporal distribution of nuisance black bear reports in Quebec (PDF, in French)|https://mffp.gouv.qc.ca/documents/faune/distribution-signalements-ours-noirs-2015.pdf; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Quebec feeders are a winter institution, with chickadees (mésange à tête noire), nuthatches, jays and goldfinches from Montreal to the Gaspé, and pine and [evening grosbeaks](/birds/evening-grosbeak/) in good finch years. Quebec also has one of the largest black bear populations in eastern North America, estimated by the province at 70,000 to 75,000 bears, so in most of the province feeding birds is a winter activity.
 
@@ -139,19 +139,19 @@ How many of the 21 birds on this page eat each food:
 - **Quebec City, Saguenay, Bas-Saint-Laurent and the Gaspé:** boreal birds, grosbeaks and redpolls in winter.
 ::endbox
 
+## Feeder birds by city in Quebec
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Montreal ¦ The province's mildest feeder city, with cardinals and red-bellied woodpeckers. Bears are few. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/), [eastern towhees](/birds/eastern-towhee/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Quebec City ¦ Snowy and windy above the river. Hummingbirds arrive about mid-May, a week or so after Montreal. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Gatineau ¦ Ottawa River valley at the edge of the Gatineau hills, where bears are common. ¦ Ruby-throated early May to mid-September ¦ [eastern towhees](/birds/eastern-towhee/) ¦ 
+::city Sherbrooke ¦ Eastern Townships hills with titmice near their northern edge. Bears live in the woods all around. ¦ Ruby-throated early May to mid-September ¦ [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Saguenay ¦ Boreal birds and long winters. Canada jays and grosbeaks are the draw. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+
 ## Native plants for Quebec birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Quebec.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[American mountain ash](https://plants.usda.gov/plant-profile/SOAM3)** (*Sorbus americana*): orange berries that bring waxwings, robins and [pine grosbeaks](/birds/pine-grosbeak/) in winter.
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, Allegheny serviceberry, American mountain ash, red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Quebec
 
@@ -159,7 +159,7 @@ Canada's nesting calendar runs from mid-April to late August along the St. Lawre
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Quebec
 
@@ -173,10 +173,18 @@ In practice, that means feeding from about December through March in bear countr
 
 ## A year at Quebec feeders
 
-::season Dec–Mar ¦ Peak season: chickadees, nuthatches, jays; grosbeaks and redpolls ¦ Feed; suet and heated water
-::season Apr ¦ Bears leave dens ¦ Remove feeders in bear country
-::season May–Oct ¦ Hummingbirds, orioles, grosbeaks ¦ Flowers, water and nest boxes
-::season Nov ¦ Bears den; juncos pass through ¦ Put feeders back once bears are denned
+::month January ¦ Pine grosbeaks and redpolls arrive in flight years. Leave crabapples on the tree for them. ¦  ¦ 
+::month February ¦ Deep cold. Chickadees need fat, so keep suet and peanuts stocked. ¦  ¦ 
+::month March ¦ Cardinals sing around Montreal. In bear country, start using up the last seed. ¦  ¦ 
+::month April ¦ Bears leave dens. Put feeders and seed away outside the city. ¦  ¦ 
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive around mid-month. Plant columbine and bee balm. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Warblers nest across the forest. A shallow bath brings them out of the trees. ¦  ¦ 
+::month July ¦ Hummingbirds visit gardens all day. Flowers do the work of a feeder. ¦  ¦ 
+::month August ¦ Goldfinches nest in the south. Leave seed heads standing. ¦  ¦ 
+::month September ¦ Hummingbirds leave by mid to late month. Snow geese gather on the St. Lawrence. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month October ¦ Tree sparrows arrive on farmland. Bears are still active. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month November ¦ Once bears den, feeders can return. Juncos are passing through. ¦  ¦ 
+::month December ¦ Snowy owls, your provincial bird, may appear over open fields. Fill feeders before storms. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -205,6 +213,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### When do hummingbirds arrive in Montreal and Quebec City?
+
+Early May around Montreal and about mid-May in Quebec City and Saguenay. Most have left by mid to late September. In bear areas, choose flowers over sugar water.
+
+### Does Montreal have cardinals all year?
+
+Yes. [Northern cardinals](/birds/northern-cardinal/) live in Montreal and the southern lowlands in every season and are slowly spreading. Safflower or black oil sunflower near evergreens suits them.
 
 ### When should I take down bird feeders in Quebec?
 

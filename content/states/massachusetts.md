@@ -5,12 +5,12 @@ card: "Massachusetts"
 description: "Common backyard feeder birds in Massachusetts by season, what to feed them, and why MassWildlife now says to take bird feeders down when bears are around."
 imageAlt: "Illustrated chart of backyard birds in Massachusetts: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Massachusetts's most common feeder birds are the black-capped chickadee (the state bird), tufted titmouse, white-breasted nuthatch, downy and hairy woodpeckers, northern cardinal, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. MassWildlife calls bird feeders the number one human food for bears in the state and asks people where bears are seen to take them down."
 facts: State bird=Black-capped chickadee | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears spreading east
 hero: hide
 related: /states/new-york/, /birds/black-capped-chickadee/, /problems/bears-and-bird-feeders/, /seasons/winter-finch-irruptions/
-sources: MassWildlife: Prevent conflicts with black bears|https://www.mass.gov/info-details/prevent-conflicts-with-black-bears; MassWildlife: Take precautions: Black bears are active and searching for food (March 2025)|https://www.mass.gov/news/black-bears-are-active-and-searching-for-food-take-precautions; Lowell Sun via PressReader: Black bears wicked hungry (MassWildlife interview)|https://www.pressreader.com/usa/the-sun-lowell/20230311/281539410180159; CBS Boston: Black bears are emerging from dens in Massachusetts|https://www.cbsnews.com/boston/news/black-bears-massachusetts-season; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: MassWildlife: Prevent conflicts with black bears|https://www.mass.gov/info-details/prevent-conflicts-with-black-bears; MassWildlife: Take precautions: Black bears are active and searching for food (March 2025)|https://www.mass.gov/news/black-bears-are-active-and-searching-for-food-take-precautions; Lowell Sun via PressReader: Black bears wicked hungry (MassWildlife interview)|https://www.pressreader.com/usa/the-sun-lowell/20230311/281539410180159; CBS Boston: Black bears are emerging from dens in Massachusetts|https://www.cbsnews.com/boston/news/black-bears-massachusetts-season; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Massachusetts has some of the busiest winter feeders in New England. The state bird, the [black-capped chickadee](/birds/black-capped-chickadee/), is usually the first bird to find a new feeder. The big change in recent years is bears: MassWildlife says the state now has more than 4,500 black bears, and they're moving east toward Boston.
 
@@ -143,27 +143,27 @@ How many of the 24 birds on this page eat each food:
 - **Cape Cod and the Islands:** milder winters, coastal sparrows and few if any bears.
 ::endbox
 
+## Feeder birds by city in Massachusetts
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Boston ¦ Triple-decker porches and small yards do fine with one tube feeder. MassWildlife says bears are slowly moving this way. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Worcester ¦ Bears are now common here. The state asks Worcester County residents to keep feeders down. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Springfield and the Pioneer Valley ¦ River valley farmland with great sparrows and plenty of bears. Plants and water are the safer choice. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city The Berkshires ¦ High, snowy and wooded. The state's best chance of northern finches, and its surest bear country. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Cape Cod ¦ Mild and sandy. Few if any bears, and hummingbirds may stay into mid-October. ¦ Ruby-throated early May to mid-October ¦  ¦ 
+
 ## Native plants for Massachusetts birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Massachusetts.
-
-::box tiles
-- **[Northern red oak](https://plants.usda.gov/plant-profile/QURU)** (*Quercus rubra*): hosts caterpillars for nesting songbirds; acorns for jays and woodpeckers.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** northern red oak, highbush blueberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Massachusetts
 
-Most yard birds in Massachusetts nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Massachusetts nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Massachusetts
 
@@ -179,10 +179,18 @@ MassWildlife's bear project leader has called bird feeders the number one human-
 
 ## A year at Massachusetts feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, juncos, sparrows, finches ¦ Feed if you're outside bear areas; suet and water
-::season Mar ¦ Bears leave dens ¦ In bear areas, feeders down now
-::season Apr–Aug ¦ Migrants and nesting birds; orioles and hummingbirds from May ¦ Plants, water and nest boxes
-::season Sep–Nov ¦ Juncos and sparrows return; irruptive finches ¦ Outside bear areas, restart feeders when it gets cold
+::month January ¦ Chickadees, your state bird, cache hundreds of seeds. Shelled peanuts and suet carry them through single digits. ¦  ¦ 
+::month February ¦ Skunk cabbage pokes up and cardinals sing. Bears may stir on warm days in the west. ¦  ¦ 
+::month March ¦ Bears leave dens. If you're in bear country, any feeder still up should come down now. ¦  ¦ 
+::month April ¦ Fox sparrows and phoebes pass through. Put out nest boxes for bluebirds and tree swallows. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive in the first ten days. Have oranges ready outside bear areas. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ 
+::month June ¦ Catbirds mew from every hedge. Hold off on trimming until young have left. ¦  ¦ 
+::month July ¦ Dry spells empty birdbaths. Scrub and refill every other day. ¦  ¦ 
+::month August ¦ Goldfinches nest while everyone else winds down. Leave seed heads for them. ¦  ¦ 
+::month September ¦ Hummingbirds thin out by month's end, though the Cape holds a few longer. Keep nectar fresh. ¦ [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ White-throats and juncos arrive on north winds. Let leaves stay under shrubs. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Tree sparrows reach farm fields. Wild turkeys may visit, so keep seed off the ground. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [gray catbirds](/birds/gray-catbird/)
+::month December ¦ Outside bear areas, winter feeding is in full swing. Add a heated birdbath. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -209,6 +217,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Can I put up a bird feeder in Worcester or Springfield, Massachusetts?
+
+MassWildlife advises against it. Its warnings name Worcester County and western Massachusetts, and it says there's no safe time of year for feeders in bear country. Try native plants, nest boxes and a birdbath.
+
+### Is Cape Cod safe for feeding birds all year?
+
+Bears are few or absent on the Cape, so most people can. Take feeders down for a couple of weeks if you see sick birds, and keep the ground clean so you don't attract rats or coyotes.
 
 ### What is the state bird of Massachusetts?
 

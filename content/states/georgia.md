@@ -5,12 +5,12 @@ card: "Georgia"
 description: "Common backyard feeder birds in Georgia by season, what to feed them, and Georgia DNR BearWise advice on taking feeders down when bears are active."
 imageAlt: "Illustrated chart of backyard birds in Georgia: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Brown-headed nuthatch, Ruby-throated hummingbird, Painted bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Georgia's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, brown-headed and white-breasted nuthatches, red-bellied and downy woodpeckers, blue jay, house finch, mourning dove and eastern bluebird, with goldfinches, white-throated sparrows and chipping sparrows in winter. The Georgia DNR asks residents to remove bird feeders when bears are active."
 facts: State bird=Brown thrasher | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October | Watch out for=Bears in the north and metro Atlanta
 hero: hide
 related: /states/north-carolina/, /states/florida/, /problems/bears-and-bird-feeders/, /birds/carolina-wren/
-sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring Sightings Not Unusual|https://georgiawildlife.com/black-bears-georgia-spring-sightings-not-unusual; Georgia State Parks: Be Ready for Black Bear Sightings This Spring|https://gastateparks.org/be-ready-black-bear-sightings-spring-be-bearwise-and-know-what-do; CBS Atlanta: Bear in Sandy Springs as Georgia DNR urges residents to remove bird feeders|https://www.cbsnews.com/atlanta/news/black-bear-caught-on-camera-roaming-sandy-springs-neighborhood-as-georgia-dnr-urges-residents-to-remove-bird-feeders/; Albany Herald (Georgia DNR release): It's the time of the year to become BearWise|https://albanyherald.com/?p=261112; Albany Herald (Georgia DNR release): Georgia black bear population estimated at 4,100|https://albanyherald.com/?p=215871; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; Cornell Lab: Brown Thrasher|https://www.allaboutbirds.org/guide/Brown_Thrasher/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Georgia DNR Wildlife Resources Division: Black Bears in Georgia: Spring Sightings Not Unusual|https://georgiawildlife.com/black-bears-georgia-spring-sightings-not-unusual; Georgia State Parks: Be Ready for Black Bear Sightings This Spring|https://gastateparks.org/be-ready-black-bear-sightings-spring-be-bearwise-and-know-what-do; CBS Atlanta: Bear in Sandy Springs as Georgia DNR urges residents to remove bird feeders|https://www.cbsnews.com/atlanta/news/black-bear-caught-on-camera-roaming-sandy-springs-neighborhood-as-georgia-dnr-urges-residents-to-remove-bird-feeders/; Albany Herald (Georgia DNR release): It's the time of the year to become BearWise|https://albanyherald.com/?p=261112; Albany Herald (Georgia DNR release): Georgia black bear population estimated at 4,100|https://albanyherald.com/?p=215871; Cornell Lab: Brown-headed Nuthatch|https://www.allaboutbirds.org/guide/Brown-headed_Nuthatch/; Cornell Lab: Brown Thrasher|https://www.allaboutbirds.org/guide/Brown_Thrasher/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Georgia feeders are busy all year, and winter adds goldfinches and sparrows from the north. Pine woods across the state bring the tiny [brown-headed nuthatch](/birds/brown-headed-nuthatch/), a Southern specialty. Bears live in the North Georgia mountains, along the coast and in central Georgia, and young bears increasingly wander into metro Atlanta.
 
@@ -77,7 +77,7 @@ From about November to April, northern birds fill Georgia feeders. Goldfinches c
 
 ## Spring and summer birds
 
-Spring and summer bring hummingbirds and buntings. [Painted buntings](/birds/painted-bunting/) nest along the coast.
+Spring and summer bring hummingbirds and buntings. Painted buntings nest along the coast.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird painted-bunting ¦ /birds/painted-bunting/ ¦ Painted bunting ¦ [white millet](/foods/white-proso-millet/) ¦ Coastal Georgia in summer
@@ -141,27 +141,27 @@ How many of the 25 birds on this page eat each food:
 - **Coastal plain and coast:** brown-headed nuthatches in the pines, painted buntings in summer, and bears around the Okefenokee and coastal swamps.
 ::endbox
 
+## Feeder birds by city in Georgia
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Atlanta ¦ A city of tall trees. Brown thrashers, your state bird, scratch in the leaves, so leave some under the shrubs. ¦ Ruby-throated late March to late October ¦  ¦ [painted buntings](/birds/painted-bunting/)
+::city Blue Ridge and Dahlonega ¦ Mountain yards keep juncos all year at the highest spots. Bears are common, so feed in winter only. ¦ Ruby-throated early April to mid-October ¦  ¦ [painted buntings](/birds/painted-bunting/)
+::city Augusta ¦ Savannah River country, warm enough for painted buntings to turn up in summer. Pines bring nuthatches. ¦ Ruby-throated late March to mid-October ¦ [painted buntings](/birds/painted-bunting/) ¦ 
+::city Macon ¦ The fall line, where Piedmont hardwoods meet southern pines. Watch for brown-headed nuthatches in small, squeaky groups. ¦ Ruby-throated mid-March to late October ¦  ¦ 
+::city Savannah ¦ Live oaks, marsh and painted buntings. Hummingbirds stay into November, and juncos rarely make it this far. ¦ Ruby-throated mid-March to early November ¦ [painted buntings](/birds/painted-bunting/) ¦ 
+
 ## Native plants for Georgia birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Georgia.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), then berries for finches and robins.
-- **[American holly](https://plants.usda.gov/plant-profile/ILOP)** (*Ilex opaca*): evergreen cover, and berries for robins, bluebirds and waxwings (plant a male and a female).
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, American beautyberry, trumpet honeysuckle and American holly (berries are toxic to people and pets). [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Georgia
 
-Most yard birds in Georgia nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
+Most yard birds in Georgia nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Georgia
 
@@ -179,10 +179,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Georgia feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, sparrows, juncos (north), pine warblers ¦ Keep nyjer, suet and millet full
-::season Mar–May ¦ Hummingbirds return in March; winter birds leave by April; bears wake up ¦ Put up sugar water; take seed feeders down in bear areas
-::season Jun–Aug ¦ Nesting season; painted buntings on the coast; young bears roam ¦ Water, nectar and plants; small amounts of seed where there are no bears
-::season Sep–Nov ¦ Fall migration; winter birds return in November ¦ Restart winter feeding once bears den
+::month January ¦ Siskins and goldfinches can empty a tube in a day. Pine warblers join them for suet and hearts. ¦  ¦ 
+::month February ¦ Purple martins return and bluebirds inspect boxes. Clean out nest boxes early in the month. ¦  ¦ 
+::month March ¦ Hummingbirds arrive: mid-March on the coast, late March in Atlanta. Bears wake too, so mountain feeders come down. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) ¦ 
+::month April ¦ Juncos and sapsuckers leave. Indigo buntings and rose-breasted grosbeaks stop for sunflower on their way north. ¦ [painted buntings](/birds/painted-bunting/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/)
+::month May ¦ Painted buntings settle along the coast. Offer white millet in a caged feeder near thick cover. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Young bears roam into north metro Atlanta. Take seed in at once if one is reported nearby. ¦  ¦ 
+::month July ¦ Afternoon storms soak seed. Use a covered feeder and throw out anything that smells sour. ¦  ¦ 
+::month August ¦ Hummingbird numbers climb as young birds join in. Two small feeders beat one big one. ¦  ¦ 
+::month September ¦ Peak ruby-throat migration. Keep nectar fresh and leave late flowers standing. ¦  ¦ 
+::month October ¦ White-throated sparrows return to shrubby yards. Rake a patch of leaves under cover and scatter millet. ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-bellied sapsuckers](/birds/yellow-bellied-sapsucker/) ¦ [painted buntings](/birds/painted-bunting/), [indigo buntings](/birds/indigo-bunting/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Last ruby-throats leave, but keep one feeder up in case a wintering hummingbird finds it. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month December ¦ Many bears den from around Thanksgiving, so mountain yards can feed again. Add suet and nyjer. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -209,6 +217,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Where can I see painted buntings in Georgia?
+
+Along the coast in summer, especially around Savannah and the barrier islands, with some inland near Augusta. They're rarely seen in Atlanta or the mountains. White millet near dense shrubs is what they like best.
+
+### When should hummingbird feeders go up in Atlanta compared with Savannah?
+
+Have one ready by mid-March in Savannah and by about the third week of March in Atlanta. In the mountains around Blue Ridge, early April is usually soon enough. Skip nectar where bears are active.
 
 ### What is the state bird of Georgia?
 

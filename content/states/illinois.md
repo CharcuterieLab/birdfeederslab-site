@@ -5,12 +5,12 @@ card: "Illinois"
 description: "Common backyard feeder birds in Illinois by season, from Chicago to Southern Illinois, and what to feed them, according to Illinois Extension and the DNR."
 imageAlt: "Illustrated chart of backyard birds in Illinois: Northern cardinal, Black-capped chickadee, Carolina chickadee, Tufted titmouse, White-breasted nuthatch, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "The most common feeder birds in Illinois are the northern cardinal (the state bird), black-capped chickadee, white-breasted nuthatch, downy, hairy and red-bellied woodpeckers, blue jay, American goldfinch, house finch and mourning dove, with dark-eyed juncos and American tree sparrows in winter. Black oil sunflower and suet feed most of them."
 facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October
 hero: hide
 related: /states/ohio/, /states/michigan/, /birds/dark-eyed-junco/, /birds/northern-cardinal/
-sources: University of Illinois Extension: What's the best thing to feed birds?|https://extension.illinois.edu/blogs/good-growing/2021-01-28-whats-best-thing-feed-birds; University of Illinois Extension: The dark-eyed junco in Illinois winters|https://extension.illinois.edu/blogs/naturalist-news/2021-12-21-funky-fidgety-wild-bird-illinois-winters-dark-eyed-junco; Chicago Botanic Garden: Feed the Birds|https://chicagobotanic.org/birds/feeding; Illinois DNR, OutdoorIllinois: Snow Birds of the Feathered Variety (PDF)|https://dnr.illinois.gov/content/dam/soi/en/web/dnr/oi/documents/dec10snowbirds.pdf; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: University of Illinois Extension: What's the best thing to feed birds?|https://extension.illinois.edu/blogs/good-growing/2021-01-28-whats-best-thing-feed-birds; University of Illinois Extension: The dark-eyed junco in Illinois winters|https://extension.illinois.edu/blogs/naturalist-news/2021-12-21-funky-fidgety-wild-bird-illinois-winters-dark-eyed-junco; Chicago Botanic Garden: Feed the Birds|https://chicagobotanic.org/birds/feeding; Illinois DNR, OutdoorIllinois: Snow Birds of the Feathered Variety (PDF)|https://dnr.illinois.gov/content/dam/soi/en/web/dnr/oi/documents/dec10snowbirds.pdf; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; Illinois DNR: Eurasian tree sparrow (PDF)|https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/cdindex/eurasiantreesparrow.pdf; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Illinois feeders are at their best from November to March, when juncos arrive "with the first flurries" and northern finches sometimes drop in. The state bird, the [northern cardinal](/birds/northern-cardinal/), is at feeders all year. Southern Illinois has a more southern mix of birds than Chicago, so what you see depends partly on where you are.
 
@@ -134,32 +134,32 @@ How many of the 25 birds on this page eat each food:
 ::map /images/states/maps/illinois.svg ¦ Map of Illinois with numbered areas: 1 Chicago and Northern Illinois, 2 Central Illinois, 3 Southern Illinois
 
 ::box tiles numbered
-- **Chicago and Northern Illinois:** [black-capped chickadees](/birds/black-capped-chickadee/), three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
+- **Chicago and Northern Illinois:** black-capped chickadees, three feeder woodpeckers (the Chicago Botanic Garden lists downy, hairy and red-bellied, with downy the most common), snowy winters and the best chance of redpolls and siskins.
 - **Central Illinois:** farm country with big winter flocks of juncos, tree sparrows and goldfinches. Shelterbelts and shrubs near feeders matter more here.
-- **Southern Illinois:** [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/), more tufted titmice, and milder winters.
+- **Southern Illinois:** Carolina chickadees and [Carolina wrens](/birds/carolina-wren/), more tufted titmice, and milder winters.
 ::endbox
+
+## Feeder birds by city in Illinois
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Chicago ¦ The lakefront is a migration highway in May, and city yards share in it. Turn off porch lights on big nights. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Rockford ¦ The Rock River valley holds more woodland birds than the fields around it. Winters here are the state's longest. ¦ Ruby-throated early May to early October ¦  ¦ 
+::city Peoria and Bloomington ¦ Eurasian tree sparrows are regular here, a bird most of the country never sees. Look for the black cheek spot. ¦ Ruby-throated late April to mid-October ¦ [Eurasian tree sparrows](/birds/eurasian-tree-sparrow/) ¦ 
+::city Springfield ¦ Central farm country. A windbreak or hedge near the feeder matters as much as the seed. ¦ Ruby-throated late April to early October ¦ [Eurasian tree sparrows](/birds/eurasian-tree-sparrow/) ¦ 
+::city Carbondale ¦ Shawnee hills country with southern birds: Carolina chickadees, mockingbirds and pine warblers. ¦ Ruby-throated mid-April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/), [pine warblers](/birds/pine-warbler/), [northern mockingbirds](/birds/northern-mockingbird/) ¦ [black-capped chickadees](/birds/black-capped-chickadee/)
 
 ## Native plants for Illinois birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Illinois.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Common hackberry](https://plants.usda.gov/plant-profile/CEOC)** (*Celtis occidentalis*): fall and winter berries for robins, flickers and waxwings; tough shade tree.
-- **[Downy serviceberry](https://plants.usda.gov/plant-profile/AMAR3)** (*Amelanchier arborea*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, common hackberry, downy serviceberry, purple coneflower and red columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Illinois
 
-Most yard birds in Illinois nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in Illinois nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Illinois tips: winter is the main season
 
@@ -169,15 +169,23 @@ Illinois has no bear rules to worry about for backyard feeders, so you can feed 
 - **Start before the cold.** Juncos and tree sparrows arrive in late fall and settle where they find food early.
 - **Keep it going.** Once you start in winter, keep feeders full through cold snaps and snow. See [feeding birds before a snowstorm](/seasons/feeding-birds-before-a-snowstorm/).
 - **Water.** A [heated birdbath](/best/heated-birdbaths/) is one of the best things you can add in an Illinois winter.
-- **House sparrows and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
+- **[House sparrows](/birds/house-sparrow/) and starlings** are common in towns and farm areas. Safflower and a [starling-resistant suet feeder](/problems/keep-starlings-off-bird-feeders/) help.
 ::endbox
 
 ## A year at Illinois feeders
 
-::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches; cardinals bright against snow ¦ Feeders full before storms; suet and water
-::season Mar–May ¦ Juncos leave; spring migration brings orioles, grosbeaks and hummingbirds ¦ Add oranges, jelly and sugar water by late April
-::season Jun–Aug ¦ Nesting cardinals, wrens and goldfinches (they nest late) ¦ Keep nyjer up for goldfinches; clean feeders often
-::season Sep–Nov ¦ Hummingbirds leave by early October; juncos return ¦ Restart suet; check for irruptive finches
+::month January ¦ Lake-effect cold up north, sleet down south. Fill feeders the evening before a storm, not during it. ¦  ¦ 
+::month February ¦ Cardinals start pairing up and share seeds beak to beak. Clean out bluebird boxes now. ¦  ¦ 
+::month March ¦ Grackles and red-winged blackbirds flood back. Switch to safflower and caged feeders until they spread out. ¦  ¦ 
+::month April ¦ Tree sparrows leave and hummingbirds reach the state's southern tip. Hang nectar statewide by late April. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Best month of the year. Oranges and jelly for orioles, sunflower for grosbeaks, and binoculars by the window. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ House wrens sing nonstop and catbirds nest in thick shrubs. Offer mealworms and fresh water. ¦  ¦ 
+::month July ¦ Hot, dry spells make the birdbath your busiest feeder. Change the water every two days. ¦  ¦ 
+::month August ¦ Goldfinches nest now, later than almost anything else. Keep nyjer fresh and leave the thistles. ¦  ¦ 
+::month September ¦ Hummingbirds crowd jewelweed and feeders on their way south. Add a second nectar feeder. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and white-throats arrive. Scatter millet near cover before the first hard frost. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/), [house wrens](/birds/house-wren/)
+::month November ¦ Harvest is done, and farm-country flocks move to yards. Put suet and a heated birdbath out. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ The full winter crew is here. Watch nyjer feeders for siskins among the goldfinches. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -205,6 +213,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### What is the sparrow with a black cheek spot in central Illinois?
+
+Most likely a Eurasian tree sparrow. The birds spread from a release in St. Louis in 1870 and are now regular around Springfield and Peoria. House sparrows lack the clean white cheek with a black spot.
+
+### Where does the chickadee change in Illinois?
+
+Black-capped chickadees cover the northern and central parts of the state, including Chicago, Peoria and Springfield. Around Carbondale and the southern tip you'll have Carolina chickadees instead.
 
 ### What is the state bird of Illinois?
 

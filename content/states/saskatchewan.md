@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Saskatchewan by season, what to fe
 imageAlt: "Illustrated chart of backyard birds in Saskatchewan: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Common redpoll"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Saskatchewan's most common feeder birds include the black-capped chickadee, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, black-billed magpie, blue jay, house finch and house sparrow, with common redpolls, pine grosbeaks, Bohemian waxwings and snow buntings in winter. The Ministry of Environment says to use bird feeders only in winter, while bears hibernate."
 facts: Provincial bird=Sharp-tailed grouse (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, summer | Watch out for=Black bears in the north, the parkland and river valleys
 hero: hide
 related: /provinces/alberta/, /provinces/manitoba/, /states/north-dakota/, /problems/bears-and-bird-feeders/
-sources: Government of Saskatchewan: Be bear aware (May 2024)|https://saskatchewan.ca/government/news-and-media/2024/may/16/be-bear-aware; Government of Saskatchewan: Bear-proofing your yard (PDF)|https://www.saskatchewan.ca/-/media/news-release-backgrounders/2020/may/bear-proofing-your-yard.pdf; Government of Saskatchewan: Be bear aware (May 2022)|https://saskatchewan.ca/government/news-and-media/2022/may/17/be-bear-aware; CKOM: Bears emerging; illegal to feed bears and large predators|https://www.ckom.com/?p=1053832; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of Saskatchewan: Be bear aware (May 2024)|https://saskatchewan.ca/government/news-and-media/2024/may/16/be-bear-aware; Government of Saskatchewan: Bear-proofing your yard (PDF)|https://www.saskatchewan.ca/-/media/news-release-backgrounders/2020/may/bear-proofing-your-yard.pdf; Government of Saskatchewan: Be bear aware (May 2022)|https://saskatchewan.ca/government/news-and-media/2022/may/17/be-bear-aware; CKOM: Bears emerging; illegal to feed bears and large predators|https://www.ckom.com/?p=1053832; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Saskatchewan feeders are a winter lifeline. Chickadees, nuthatches and woodpeckers hold on through deep cold, and flocks of redpolls, [pine grosbeaks](/birds/pine-grosbeak/) and [Bohemian waxwings](/birds/bohemian-waxwing/) move in from the north. Black bears live in the northern forest and south into the aspen parkland and river valleys, so the province asks people to keep feeding to the months when bears are asleep.
 
@@ -135,19 +135,18 @@ How many of the 19 birds on this page eat each food:
 - **Prince Albert and the north:** boreal birds and black bears throughout the forest.
 ::endbox
 
+## Feeder birds by city in Saskatchewan
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Regina ¦ A planted urban forest in open prairie, so migrants pile in. Orchard orioles have a foothold here. ¦ Ruby-throated mid-May to mid-September ¦ [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Saskatoon ¦ The South Saskatchewan River brings woodland birds into the city, and sometimes bears. ¦ Ruby-throated mid-May to early September ¦  ¦ 
+::city Moose Jaw ¦ Open country and wind. Shrubs and a brush pile turn a yard into a shelter. ¦ Ruby-throated mid-August to early September ¦  ¦ 
+::city Prince Albert ¦ Edge of the boreal forest: Canada jays, boreal chickadees and pileated woodpeckers. Black bears too. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/), [boreal chickadees](/birds/boreal-chickadee/), [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+
 ## Native plants for Saskatchewan birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Saskatchewan.
-
-::box tiles
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
-- **[Silver buffaloberry](https://plants.usda.gov/plant-profile/SHAR)** (*Shepherdia argentea*): red berries and thorny shelter for robins, waxwings and sharp-tailed grouse.
-- **[Narrow-leaved coneflower](https://plants.usda.gov/plant-profile/ECAN2)** (*Echinacea angustifolia*): prairie seed heads for goldfinches and sparrows.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), red-osier dogwood, silver buffaloberry and narrow-leaved coneflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Saskatchewan
 
@@ -155,7 +154,7 @@ Canada's nesting calendar runs from mid-April to late August across the prairie 
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Saskatchewan
 
@@ -167,10 +166,18 @@ It's also illegal in Saskatchewan to feed bears and other large predators, such 
 
 ## A year at Saskatchewan feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, redpolls, grosbeaks, waxwings ¦ Feed; suet and heated water
-::season Late Mar–Apr ¦ Bears wake ¦ Take feeders down in bear areas
-::season May–Sep ¦ Orioles, hummingbirds, nesting birds ¦ Flowers, water and nest boxes
-::season Oct–Nov ¦ Winter finches arrive; bears den ¦ Put feeders back once bears are denned
+::month January ¦ Redpolls and grosbeaks in flight years. Feed early, because birds burn their reserves overnight. ¦  ¦ 
+::month February ¦ Snow buntings swirl over farmyards. Scatter a little seed on packed snow. ¦  ¦ 
+::month March ¦ Bears wake late in the month. Get ready to pull feeders in the north and the river valleys. ¦  ¦ 
+::month April ¦ Feeders down where bears live. Sharp-tailed grouse, your provincial bird, dance on their leks. ¦  ¦ 
+::month May ¦ Orioles and hummingbirds arrive after mid-month. Oranges first, then flowers. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [house wrens](/birds/house-wren/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month June ¦ Prairie potholes are full of ducklings. House wrens fill nest boxes. ¦  ¦ 
+::month July ¦ Dry heat. A birdbath on open prairie draws birds from far off. ¦  ¦ 
+::month August ¦ Hummingbirds pass through before early September. Let sunflowers ripen. ¦  ¦ 
+::month September ¦ Juncos and sparrows move through. Cranes and geese gather in the fields. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [house wrens](/birds/house-wren/)
+::month October ¦ Winter finches begin arriving. Bears are still out in the north. ¦  ¦ 
+::month November ¦ Feeding season opens as bears den. Hang suet and sunflower. ¦  ¦ 
+::month December ¦ Bohemian waxwings strip city berries. Heated water draws them down. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -196,6 +203,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### When should I expect hummingbirds in Regina and Saskatoon?
+
+From about mid-May until early or mid-September. They're ruby-throated, and the parkland and river valleys are best. Around Moose Jaw they're most likely in late August.
+
+### Where does the boreal forest begin for feeder birds in Saskatchewan?
+
+Around Prince Albert. From there north you can see Canada jays, boreal chickadees and pileated woodpeckers, which you wouldn't expect at feeders in Regina or Moose Jaw.
 
 ### When can I use bird feeders in Saskatchewan?
 

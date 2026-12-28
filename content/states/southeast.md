@@ -140,7 +140,7 @@ Good starters for much of the region. Your state's page lists five checked again
 
 ## When birds nest in the Southeast
 
-Most yard birds in the Southeast nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and [Carolina wrens](/birds/carolina-wren/) go first; summer visitors follow about a month later.
+Most yard birds in the Southeast nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
@@ -155,7 +155,7 @@ Most yard birds in the Southeast nest from about March into August. NC State Ext
 
 ### What is the most common feeder bird in the Southeast?
 
-The northern cardinal. It lives in every state here all year and eats sunflower and safflower.
+The [northern cardinal](/birds/northern-cardinal/). It lives in every state here all year and eats sunflower and safflower.
 
 ### When should I put out hummingbird feeders in the Southeast?
 

@@ -5,12 +5,12 @@ card: "Mississippi"
 description: "Common backyard feeder birds in Mississippi by season, including winter hummingbirds on the coast, and MDWFP advice on bears and bird feeders."
 imageAlt: "Illustrated chart of backyard birds in Mississippi: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Indigo bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Mississippi's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, brown-headed nuthatch, red-bellied and downy woodpeckers, house finch and mourning dove, with goldfinches, chipping sparrows and pine warblers in winter. MDWFP recommends storing bird feeders where bears are active."
 facts: State bird=Northern mockingbird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October; some winter on the coast | Watch out for=Bears in the southwest, southeast and Delta
 hero: hide
 related: /states/louisiana/, /states/alabama/, /states/arkansas/, /problems/bears-and-bird-feeders/
-sources: MDWFP: Bears in Springtime|https://www.mdwfp.com/media/news/wildlife-hunting/bears-in-springtime/; MDWFP: Living with bears / human-wildlife conflicts|https://www.mdwfp.com/wildlife-hunting/black-bear-program/living-with-bears-human-wildlife-conflicts/; Clarke County Tribune: MDWFP encourages residents to be BearWise this summer|https://www.clarkecountytrib.com/mdwfp-encourages-residents-be-bearwise-summer; MDWFP: Tracking success, black bear research|https://mdwfp.com/news/tracking-success-mdwfp-advances-black-bear-research; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: MDWFP: Bears in Springtime|https://www.mdwfp.com/media/news/wildlife-hunting/bears-in-springtime/; MDWFP: Living with bears / human-wildlife conflicts|https://www.mdwfp.com/wildlife-hunting/black-bear-program/living-with-bears-human-wildlife-conflicts/; Clarke County Tribune: MDWFP encourages residents to be BearWise this summer|https://www.clarkecountytrib.com/mdwfp-encourages-residents-be-bearwise-summer; MDWFP: Tracking success, black bear research|https://mdwfp.com/news/tracking-success-mdwfp-advances-black-bear-research; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Mississippi feeders have the classic Deep South lineup: cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice, [Carolina wrens](/birds/carolina-wren/) and brown-headed nuthatches in the pines. Winter brings goldfinches, sparrows and warblers, and the Gulf Coast gets wintering hummingbirds. Black bears, once nearly gone, are coming back in several parts of the state.
 
@@ -76,7 +76,7 @@ From about November to March, northern birds join the residents.
 
 ## Spring and summer birds
 
-Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), buntings and orioles.
+Summer brings ruby-throated hummingbirds, buntings and orioles.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
@@ -141,27 +141,27 @@ How many of the 23 birds on this page eat each food:
 - **The Gulf Coast:** mild winters, wintering hummingbirds and warblers, and Louisiana black bears in the southeast.
 ::endbox
 
+## Feeder birds by city in Mississippi
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Jackson ¦ Big pines and mature yards make this good for nuthatches and woodpeckers. Hummingbirds arrive by late March. ¦ Ruby-throated late March to mid-October ¦  ¦ 
+::city Tupelo and Oxford ¦ The state's coldest winters bring fox sparrows and white-breasted nuthatches. ¦ Ruby-throated early April to mid-October ¦ [white-breasted nuthatches](/birds/white-breasted-nuthatch/), [fox sparrows](/birds/fox-sparrow/), [hairy woodpeckers](/birds/hairy-woodpecker/) ¦ 
+::city Hattiesburg ¦ Longleaf pine country. Listen for the squeaky-toy calls of brown-headed nuthatches. ¦ Ruby-throated mid-March to late October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/) ¦ 
+::city Biloxi and Gulfport ¦ First landfall for spring migrants. Hummingbirds may be here into November, and some all winter. ¦ Ruby-throated mid-March to early November ¦ [white-winged doves](/birds/white-winged-dove/) ¦ 
+::city Greenville and the Delta ¦ Wide farmland with painted buntings in summer and white-crowned sparrows in winter. Few pines, so few nuthatches. ¦ Ruby-throated early April to mid-October ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/), [painted buntings](/birds/painted-bunting/) ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/)
+
 ## Native plants for Mississippi birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Mississippi.
-
-::box tiles
-- **[Southern live oak](https://plants.usda.gov/plant-profile/QUVI)** (*Quercus virginiana*): evergreen cover all year, plus insects for warblers, wrens and titmice.
-- **[Yaupon holly](https://plants.usda.gov/plant-profile/ILVO)** (*Ilex vomitoria*): winter berries for robins, bluebirds, mockingbirds and waxwings; evergreen cover.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for ruby-throated hummingbirds, then berries for finches and robins.
-- **[Coralbean](https://plants.usda.gov/plant-profile/ERHE4)** (*Erythrina herbacea*): red spring spikes for the first hummingbirds (seeds are poisonous).
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** southern live oak, yaupon holly (berries are toxic to people and pets), American beautyberry, trumpet honeysuckle and coralbean (seeds are poisonous). [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Mississippi
 
-Most yard birds in Mississippi nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Mississippi nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Mississippi
 
@@ -177,10 +177,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Mississippi feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, sparrows, warblers; wintering hummingbirds on the coast ¦ Fill nyjer, suet and nectar
-::season Mar–May ¦ Hummingbirds return; bears active ¦ Store seed feeders in bear areas
-::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes
-::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding; keep nectar up on the coast
+::month January ¦ Yellow-rumps and goldfinches everywhere. On the coast, check nectar feeders for a rufous hummingbird. ¦  ¦ 
+::month February ¦ Martins return and cardinals pair up. Clean bluebird boxes. ¦  ¦ 
+::month March ¦ Ruby-throats arrive, coast first. Store seed feeders where bears are active. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) ¦ 
+::month April ¦ Buntings and orchard orioles flood in off the Gulf. Fresh water helps tired birds. ¦ [indigo buntings](/birds/indigo-bunting/), [painted buntings](/birds/painted-bunting/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::month May ¦ White-throats and yellow-rumps leave. Switch from suet to mealworms. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Mockingbirds, your state bird, defend berry bushes from everything. Give them room. ¦  ¦ 
+::month July ¦ Heat and humidity peak. Offer one day's seed and shaded water. ¦  ¦ 
+::month August ¦ Hummingbirds multiply as young leave nests. Orchard orioles slip away. ¦  ¦ [orchard orioles](/birds/orchard-oriole/)
+::month September ¦ Gulf Coast hummingbird migration peaks. Fill every feeder you own. ¦  ¦ 
+::month October ¦ First white-throats and yellow-rumps. Restart suet as nights cool. ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Delta fields fill with blackbirds and geese. Protect small birds with a caged feeder. ¦  ¦ [indigo buntings](/birds/indigo-bunting/)
+::month December ¦ Leave a nectar feeder up on the coast. Inland, nyjer and suet do the work. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -206,6 +214,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### When should I put out hummingbird feeders in Mississippi?
+
+By about March 10 on the coast, March 20 around Jackson, and April 1 around Tupelo and Oxford. Leave one up all winter near Biloxi and Gulfport.
+
+### Why don't I see brown-headed nuthatches in the Delta?
+
+They need pine woods, and the Delta is mostly farmland and river-bottom hardwoods. Around Hattiesburg, Jackson and the coast they're regular all year.
 
 ### What is Mississippi's state bird?
 

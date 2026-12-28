@@ -5,12 +5,12 @@ card: "Maine"
 description: "Common backyard feeder birds in Maine by season, what to feed them, and Maine IFW advice to take bird feeders down from April 1 to November 1."
 imageAlt: "Illustrated chart of backyard birds in Maine: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Maine's most common feeder birds are the black-capped chickadee (the state bird), red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and mourning dove, plus juncos, pine siskins, common redpolls and evening and pine grosbeaks in some winters. Maine IFW asks people to take bird feeders down between April 1 and November 1, when bears are most active."
 facts: State bird=Black-capped chickadee | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Nov 1
 hero: hide
 related: /states/massachusetts/, /states/new-york/, /birds/black-capped-chickadee/, /seasons/winter-finch-irruptions/
-sources: Maine IFW: Living with Black Bears|https://www.maine.gov/ifw/fish-wildlife/wildlife/living-with-wildlife/avoid-resolve-conflict/bears.html; Maine IFW: Remove backyard attractants (bear biologist)|https://www.maine.gov/ifw/news-events/single-release.html?id=619927; Maine IFW: Bear Conflicts brochure (PDF, 2021)|https://www1.maine.gov/ifw/docs/21-MDIFW-9-Bear-Conflicts-Reprint-2021.pdf; Bangor Daily News: Bears are out of their dens, time to move bird feeders indoors (2021)|https://bangordailynews.com/2021/04/02/outdoors/bears-are-out-of-their-dens-so-its-time-to-move-bird-feeders-indoors/; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Maine IFW: Living with Black Bears|https://www.maine.gov/ifw/fish-wildlife/wildlife/living-with-wildlife/avoid-resolve-conflict/bears.html; Maine IFW: Remove backyard attractants (bear biologist)|https://www.maine.gov/ifw/news-events/single-release.html?id=619927; Maine IFW: Bear Conflicts brochure (PDF, 2021)|https://www1.maine.gov/ifw/docs/21-MDIFW-9-Bear-Conflicts-Reprint-2021.pdf; Bangor Daily News: Bears are out of their dens, time to move bird feeders indoors (2021)|https://bangordailynews.com/2021/04/02/outdoors/bears-are-out-of-their-dens-so-its-time-to-move-bird-feeders-indoors/; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Maine's state bird, the [black-capped chickadee](/birds/black-capped-chickadee/), is the star of every Maine feeder. Long winters bring nuthatches, woodpeckers, jays and, in good years, flocks of redpolls, siskins and grosbeaks from the north woods. Maine also has the largest black bear population in the eastern US, so feeding here is a winter activity.
 
@@ -138,32 +138,32 @@ Feed from November 1 to April 1.
 ::map /images/states/maps/maine.svg ¦ Map of Maine with numbered areas: 1 Southern and coastal Maine, 2 Central Maine, 3 The north woods and Aroostook County
 
 ::box tiles numbered
-- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) spreading north; bears are increasingly common here too, according to IFW.
+- **Southern and coastal Maine (Portland, the Midcoast):** cardinals, titmice and red-bellied woodpeckers spreading north; bears are increasingly common here too, according to IFW.
 - **Central Maine (Augusta, Bangor):** a mix of southern and northern birds and big winter finch flocks.
-- **The north woods and Aroostook County:** boreal birds, [Canada jays](/birds/canada-jay/), evening and [pine grosbeaks](/birds/pine-grosbeak/) in irruption years, and plenty of bears.
+- **The north woods and Aroostook County:** boreal birds, Canada jays, evening and [pine grosbeaks](/birds/pine-grosbeak/) in irruption years, and plenty of bears.
 ::endbox
+
+## Feeder birds by city in Maine
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Portland ¦ Mildest winters in the state, with cardinals, Carolina wrens and mockingbirds. IFW says bears are increasing here too. ¦ Ruby-throated early May to early October ¦ [northern mockingbirds](/birds/northern-mockingbird/), [Carolina wrens](/birds/carolina-wren/), [eastern towhees](/birds/eastern-towhee/) ¦ 
+::city Bangor ¦ River city between the coast and the big woods. Finch flocks pass through in flight years. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Augusta ¦ Red-bellied woodpeckers and house finches reach here from the south. Tree-lined streets do well. ¦ Ruby-throated early May to late September ¦ [eastern towhees](/birds/eastern-towhee/), [house finches](/birds/house-finch/), [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) ¦ 
+::city Bar Harbor ¦ Spruce and sea air. Expect red-breasted nuthatches all year and crossbills in some winters. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Aroostook County ¦ The County has Canada jays, deep cold and bears. Hummingbirds stay only from mid-May to mid-September. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/) ¦ 
 
 ## Native plants for Maine birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Maine.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Lowbush blueberry](https://plants.usda.gov/plant-profile/VAAN)** (*Vaccinium angustifolium*): low summer berries for robins, sparrows and thrushes; good in poor, acidic soil.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Staghorn sumac](https://plants.usda.gov/plant-profile/RHTY)** (*Rhus typhina*): red fruit clusters that feed bluebirds, robins and chickadees late in winter.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, lowbush blueberry, common winterberry (berries are toxic to people and pets), staghorn sumac and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Maine
 
-Most yard birds in Maine nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Maine nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Maine
 
@@ -180,10 +180,18 @@ IFW's bear biologist says most bears have left their dens by early April, which 
 
 ## A year at Maine feeders
 
-::season Nov 1–Mar ¦ Feeding season: chickadees, nuthatches, woodpeckers; redpolls and grosbeaks in irruption years ¦ Feed; suet and heated water
-::season April 1 ¦ Bears leave dens ¦ Take feeders down, rake up seed, store seed indoors
-::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
-::season Nov 1 ¦ Bears den ¦ Put feeders back up
+::month January ¦ Pine grosbeaks work the crabapples in flight years. Chickadees, your state bird, visit all day. ¦  ¦ 
+::month February ¦ Deep snow and long nights. Suet and shelled peanuts are the best fuel. ¦  ¦ 
+::month March ¦ Last month to feed. Start using up seed so nothing is left by April 1. ¦  ¦ 
+::month April ¦ Feeders down by April 1 and seed raked up. Phoebes and woodcocks return. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles, catbirds and hummingbirds arrive as apple trees bloom. Plant for them instead of hanging seed. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::month June ¦ Warblers sing from every spruce. Black flies feed them well. ¦  ¦ 
+::month July ¦ Loons call at night and hummingbirds visit bee balm. Keep a birdbath filled. ¦  ¦ 
+::month August ¦ Shorebirds crowd the mudflats. Goldfinches nest in the yard's edges. ¦  ¦ 
+::month September ¦ Hummingbirds leave, first from Aroostook. Leave late flowers standing. ¦  ¦ 
+::month October ¦ Tree sparrows and juncos arrive. Feeders stay in until November 1. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Feeders can go up November 1. Watch for the first redpolls and evening grosbeaks. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Short days and full feeders. Knock snow off roofs and trays. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -208,6 +216,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### How long do hummingbirds stay in Portland compared with Aroostook County?
+
+In Portland, from early May to early October. In Aroostook County, only from about mid-May to mid-September. In bear season, Maine IFW wants feeders down, so rely on bee balm, columbine and jewelweed.
+
+### Can I see Canada jays at a feeder in Maine?
+
+In the north woods and Aroostook County, yes. They're bold, gray and fluffy, and they come for suet. They're not expected around Portland or Augusta.
 
 ### When can I feed birds in Maine?
 

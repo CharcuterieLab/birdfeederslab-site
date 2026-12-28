@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in New Brunswick by season, what to f
 imageAlt: "Illustrated chart of backyard birds in New Brunswick: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Rose-breasted grosbeak, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "New Brunswick's most common feeder birds are the black-capped chickadee (the provincial bird), red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, dark-eyed junco, mourning dove and purple finch, with pine siskins, redpolls and evening grosbeaks in some winters. Black bears live throughout mainland New Brunswick, so feeders are safest from about December to March."
 facts: Provincial bird=Black-capped chickadee (a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears throughout the mainland
 hero: hide
 related: /provinces/nova-scotia/, /provinces/quebec/, /states/maine/, /birds/black-capped-chickadee/
-sources: Government of New Brunswick: Be aware of black bears (PDF)|https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Wildlife/be-aware-of-black-bears.pdf; Government of New Brunswick: Spring and early summer are the most common times for black bear sightings (2017)|https://mynbpropertyassessment.ca/content/gnb/en/departments/erd/news/news_release.2017.06.0835.html; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of New Brunswick: Be aware of black bears (PDF)|https://www2.gnb.ca/content/dam/gnb/Departments/nr-rn/pdf/en/Wildlife/be-aware-of-black-bears.pdf; Government of New Brunswick: Spring and early summer are the most common times for black bear sightings (2017)|https://mynbpropertyassessment.ca/content/gnb/en/departments/erd/news/news_release.2017.06.0835.html; Cornell Lab: Black-capped Chickadee|https://www.allaboutbirds.org/guide/Black-capped_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 New Brunswick is the one province whose official bird is a feeder regular: the [black-capped chickadee](/birds/black-capped-chickadee/). Winter feeders here also draw nuthatches, jays, goldfinches and, in good years, [evening grosbeaks](/birds/evening-grosbeak/) and redpolls. The black bear is found throughout the province's mainland, and the government says spring and early summer are the most common times for bear sightings.
 
@@ -134,22 +134,21 @@ How many of the 21 birds on this page eat each food:
 ::box tiles numbered
 - **Fredericton and the Saint John River valley:** the most variety, including orioles in summer and cardinals in a few towns.
 - **Moncton, Dieppe and the southeast:** chickadees, jays and goldfinches; bears turn up on the edges of town.
-- **The north and Acadian Peninsula:** boreal birds, [Canada jays](/birds/canada-jay/) and grosbeaks in winter.
+- **The north and Acadian Peninsula:** boreal birds, Canada jays and grosbeaks in winter.
 ::endbox
+
+## Feeder birds by city in New Brunswick
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Moncton ¦ Marsh and forest edges. Bears turn up at the city's edges in spring. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Fredericton ¦ The river valley brings orioles and pine warblers that are scarce elsewhere in the province. ¦ Ruby-throated mid-May to mid-September ¦ [pine warblers](/birds/pine-warbler/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ 
+::city Saint John ¦ Bay of Fundy fog keeps summers cool and winters softer. Hummingbirds stay latest here. ¦ Ruby-throated mid-May to late September ¦  ¦ 
+::city Bathurst and Miramichi ¦ Boreal chickadees and Canada jays live close by. Winters are long and snowy. ¦ Ruby-throated mid-May to mid-September ¦ [boreal chickadees](/birds/boreal-chickadee/), [Canada jays](/birds/canada-jay/) ¦ 
 
 ## Native plants for New Brunswick birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to New Brunswick.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Lowbush blueberry](https://plants.usda.gov/plant-profile/VAAN)** (*Vaccinium angustifolium*): low summer berries for robins, sparrows and thrushes; good in poor, acidic soil.
-- **[American mountain ash](https://plants.usda.gov/plant-profile/SOAM3)** (*Sorbus americana*): orange berries that bring waxwings, robins and [pine grosbeaks](/birds/pine-grosbeak/) in winter.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), lowbush blueberry and American mountain ash. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in New Brunswick
 
@@ -157,7 +156,7 @@ Canada's nesting calendar runs from mid-April to late August in New Brunswick.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in New Brunswick
 
@@ -169,10 +168,18 @@ In bear country, that means feeding from about December through March and puttin
 
 ## A year at New Brunswick feeders
 
-::season Dec–Mar ¦ Feeding season: chickadees, nuthatches, jays; finches in irruption years ¦ Feed; suet and water
-::season Apr ¦ Bears wake ¦ Take feeders down
-::season May–Oct ¦ Hummingbirds, grosbeaks, orioles ¦ Flowers, water and nest boxes
-::season Nov ¦ Bears den ¦ Put feeders back once bears are denned
+::month January ¦ Chickadees, your provincial bird, come at first light. Suet and peanuts get them through the night. ¦  ¦ 
+::month February ¦ Snow is deep in the north. Shovel a feeding spot for ground birds. ¦  ¦ 
+::month March ¦ Sap is running and crows are nesting. Finish the last of the seed. ¦  ¦ 
+::month April ¦ Bears wake. Put feeders and seed away. ¦  ¦ 
+::month May ¦ Hummingbirds, grosbeaks and catbirds arrive around mid-month. Flowers do the feeding now. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Warblers nest in the spruce. Keep a birdbath near cover. ¦  ¦ 
+::month July ¦ Goldfinches feed on dandelion and thistle. Leave a wild corner. ¦  ¦ 
+::month August ¦ Sandpipers fill the Bay of Fundy. In the yard, hummingbirds bulk up. ¦  ¦ 
+::month September ¦ Hummingbirds leave by month's end. Jays carry off acorns. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month October ¦ Tree sparrows arrive. Bears are still feeding. ¦  ¦ [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Feeders can go back up once bears den. Watch for evening grosbeaks. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Finches and jays keep feeders busy. Clear snow after each storm. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -198,6 +205,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Where in New Brunswick can I see Baltimore orioles?
+
+Along the Saint John River valley, especially around Fredericton, from mid-May into summer. They're scarce in the north and along the eastern shore.
+
+### Which chickadees live around Bathurst and Miramichi?
+
+Black-capped chickadees, the provincial bird, come to feeders. Boreal chickadees, with brown caps, live in the spruce forest nearby and visit now and then in winter.
 
 ### What is New Brunswick's provincial bird?
 

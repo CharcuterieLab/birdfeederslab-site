@@ -5,12 +5,12 @@ card: "Michigan"
 description: "Common backyard feeder birds in Michigan by season, from Detroit to the Upper Peninsula, and Michigan DNR advice on bird feeders and bears."
 imageAlt: "Illustrated chart of backyard birds in Michigan: Black-capped chickadee, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Blue jay, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Michigan's most common feeder birds are the black-capped chickadee, white-breasted nuthatch, downy and hairy woodpeckers, blue jay, northern cardinal, American goldfinch, house finch and mourning dove, plus juncos, tree sparrows and, in some winters, redpolls, siskins and evening grosbeaks. In bear country (the Upper Peninsula and northern Lower Peninsula), the Michigan DNR advises removing feeders in spring, summer and fall."
 facts: State bird=American robin (rarely eats seed) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears in the north
 hero: hide
 related: /states/illinois/, /states/ohio/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: Michigan DNR: Michigan is bear country, and here they come (March 2026)|https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/12/michigan-is-bear-country-and-here-they-come; Michigan DNR: As bears push further south in Michigan, here's how we can coexist|https://content.govdelivery.com/accounts/MIDNR/bulletins/3dacd45; Michigan DNR: Help keep Michigan black bears at a distance|https://content.govdelivery.com/accounts/MIDNR/bulletins/1a20e93; Michigan DNR: Bear-havior: Preventing problem bear behavior this spring|https://content.govdelivery.com/accounts/MIDNR/bulletins/3515a50; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Michigan DNR: Michigan is bear country, and here they come (March 2026)|https://www.michigan.gov/dnr/about/newsroom/releases/2026/03/12/michigan-is-bear-country-and-here-they-come; Michigan DNR: As bears push further south in Michigan, here's how we can coexist|https://content.govdelivery.com/accounts/MIDNR/bulletins/3dacd45; Michigan DNR: Help keep Michigan black bears at a distance|https://content.govdelivery.com/accounts/MIDNR/bulletins/1a20e93; Michigan DNR: Bear-havior: Preventing problem bear behavior this spring|https://content.govdelivery.com/accounts/MIDNR/bulletins/3515a50; Audubon Great Lakes: Winter Bird Feeding 101|https://www.audubon.org/great-lakes/news/winter-bird-feeding-101; Cornell Lab: American Robin|https://www.allaboutbirds.org/guide/American_Robin/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Michigan is two feeder states in one. Southern Lower Michigan has cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) like Ohio. The north woods and the Upper Peninsula get boreal birds and, in good years, flocks of redpolls, siskins and [evening grosbeaks](/birds/evening-grosbeak/). The north is also bear country, which changes when you can feed.
 
@@ -135,32 +135,32 @@ How many of the 23 birds on this page eat each food:
 ::map /images/states/maps/michigan.svg ¦ Map of Michigan with numbered areas: 1 Southern Lower Peninsula, 2 Northern Lower Peninsula, 3 Upper Peninsula
 
 ::box tiles numbered
-- **Southern Lower Peninsula (Detroit, Grand Rapids, Lansing):** cardinals, tufted titmice, red-bellied woodpeckers and [Carolina wrens](/birds/carolina-wren/) creeping north. Bears are rare but are pushing south into mid-Michigan.
+- **Southern Lower Peninsula (Detroit, Grand Rapids, Lansing):** cardinals, tufted titmice, red-bellied woodpeckers and Carolina wrens creeping north. Bears are rare but are pushing south into mid-Michigan.
 - **Northern Lower Peninsula:** a mix of southern and northern birds, more red-breasted nuthatches and purple finches, and about 2,000 bears.
-- **Upper Peninsula:** boreal birds, evening grosbeaks and pine grosbeaks in irruption years, fewer cardinals, and most of Michigan's bears (about 10,000).
+- **Upper Peninsula:** boreal birds, evening grosbeaks and [pine grosbeaks](/birds/pine-grosbeak/) in irruption years, fewer cardinals, and most of Michigan's bears (about 10,000).
 ::endbox
+
+## Feeder birds by city in Michigan
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Detroit and Ann Arbor ¦ Big trees and river corridors bring red-bellied woodpeckers and titmice. Bears aren't a concern, so you can feed all year. ¦ Ruby-throated late April to early October ¦ [Carolina wrens](/birds/carolina-wren/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Grand Rapids ¦ Lake Michigan snow makes for busy winter feeders. Carolina wrens are regular here now, so offer suet and shelter. ¦ Ruby-throated early May to early October ¦ [Carolina wrens](/birds/carolina-wren/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Lansing ¦ Mid-state yards get southern birds and northern visitors. Orchard orioles nest nearby, along with Baltimores. ¦ Ruby-throated early May to late September ¦ [Carolina wrens](/birds/carolina-wren/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Traverse City ¦ Cherry orchards, forest edges and bears. Feed in winter, then switch to plants and water by spring. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Marquette and the U.P. ¦ Canada jays, boreal birds and most of Michigan's bears. Titmice are rare this far north. ¦ Ruby-throated mid-May to mid-September ¦ [Canada jays](/birds/canada-jay/) ¦ [tufted titmice](/birds/tufted-titmouse/)
 
 ## Native plants for Michigan birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Michigan.
-
-::box tiles
-- **[Northern red oak](https://plants.usda.gov/plant-profile/QURU)** (*Quercus rubra*): hosts caterpillars for nesting songbirds; acorns for jays and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when ruby-throated hummingbirds arrive in spring; seeds for finches.
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** northern red oak, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), red columbine and wild bergamot. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Michigan
 
-Most yard birds in Michigan nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
+Most yard birds in Michigan nest from about April through August, mostly May to July. A cold spring pushes that later.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Michigan
 
@@ -174,10 +174,18 @@ In southern Michigan, where bears are still uncommon, you can usually feed all y
 
 ## A year at Michigan feeders
 
-::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches; irruptions up north ¦ Keep feeders full; suet and water
-::season Mar–Apr ¦ Bears leave dens; first migrants ¦ Up north, take feeders down and rake up seed
-::season May–Aug ¦ Orioles, grosbeaks, hummingbirds, nesting birds ¦ Oranges, jelly and nectar where bears aren't a problem; plants and water
-::season Sep–Nov ¦ Juncos and sparrows return; watch for irruptive finches ¦ Restart feeding up north once bears den, usually late November or December
+::month January ¦ Pine grosbeaks and redpolls may reach the U.P. in flight years. Down south, tree sparrows and juncos own the ground. ¦  ¦ 
+::month February ¦ Woodpeckers start drumming. Lake-effect snow is still deep in the west, so keep one feeder under cover. ¦  ¦ 
+::month March ¦ Bears begin waking up north. Rake up seed and take feeders down in the U.P. and northern Lower Peninsula. ¦  ¦ 
+::month April ¦ Tree sparrows and juncos head north. Clean feeders before the spring crowd arrives. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ 
+::month May ¦ Orioles and grosbeaks arrive in the first days. Oranges and grape jelly go out by May 1 downstate. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ Hummingbirds are on nests smaller than a walnut. Keep nectar fresh and skip pruning. ¦  ¦ 
+::month July ¦ Northern feeders stay down for bears. Everywhere else, water in shade is the best draw. ¦  ¦ 
+::month August ¦ Goldfinches feed thistle to late broods. Leave coneflowers and sunflowers uncut. ¦  ¦ 
+::month September ¦ Hummingbirds leave, the U.P. first. Keep nectar up two weeks past your last one. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [Baltimore orioles](/birds/baltimore-oriole/), [indigo buntings](/birds/indigo-bunting/)
+::month October ¦ Juncos arrive statewide and white-throats pass through. Scatter millet along hedges. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Tree sparrows settle in. Watch for evening grosbeaks up north, and don't rush feeders where bears are still out. ¦  ¦ 
+::month December ¦ Bears are usually denned by now, so northern feeding can resume. Add suet and open water. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Are there tufted titmice in the Upper Peninsula?
+
+Rarely. Titmice are birds of the southern Lower Peninsula and get scarcer as you go north. In Marquette your small gray regulars will be chickadees and nuthatches, with Canada jays in the spruce.
+
+### When do hummingbirds reach each part of Michigan?
+
+Around Detroit, expect the first ones at the end of April or in early May. Traverse City follows in early May and the Marquette area closer to mid-May. They leave the U.P. by mid to late September.
 
 ### When should I take bird feeders down in Michigan?
 

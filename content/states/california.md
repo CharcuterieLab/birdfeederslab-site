@@ -5,12 +5,12 @@ card: "California"
 description: "Common backyard feeder birds in California by season and region, what to feed them, and state guidance on bears and house finch eye disease."
 imageAlt: "Illustrated chart of backyard birds in California: House finch, Lesser goldfinch, California scrub-jay, California towhee, Mourning dove, Allen's hummingbird, Hooded oriole, White-crowned sparrow"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "The most common feeder birds in California include house finches, lesser goldfinches, California scrub-jays, California towhees, mourning doves, dark-eyed juncos, white-crowned sparrows and Anna's hummingbirds, which stay all year. Black oil sunflower, nyjer and white millet cover nearly all of them. Mountain, coastal and desert yards get different birds, and in bear country the state wildlife agency says to take feeders down."
 facts: State bird=California quail | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=All year (Anna's) | Watch out for=Bears in the mountains; house finch eye disease
 hero: hide
 related: /birds/california-scrub-jay/, /birds/house-finch/, /states/texas/, /problems/bears-and-bird-feeders/
-sources: Audubon California: Top 10 Birds in California|https://www.audubon.org/california/news/top-10-birds-california; California Department of Fish and Wildlife: Human-Wildlife Conflicts: Black Bears|https://wildlife.ca.gov/HWC/Black-Bears; California Department of Fish and Wildlife: California Outdoors Q&A (songbirds)|https://wildlife.ca.gov/COQA/tag/songbirds; California Department of Fish and Wildlife: Bear brochure (PDF)|https://dpw.lacounty.gov/epd/swims/docs/CDFW%20Bear%20Brochure.pdf; Cornell Lab: California Towhee|https://www.allaboutbirds.org/guide/California_Towhee/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; Golden Gate Bird Alliance: Tree Care and Bird Safety|https://goldengatebirdalliance.org/conservation/make-the-city-safe-for-wildlife/tree-care-and-bird-safety/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Coast live oak range|https://plants.usda.gov/plant-profile/QUAG; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Audubon California: Top 10 Birds in California|https://www.audubon.org/california/news/top-10-birds-california; California Department of Fish and Wildlife: Human-Wildlife Conflicts: Black Bears|https://wildlife.ca.gov/HWC/Black-Bears; California Department of Fish and Wildlife: California Outdoors Q&A (songbirds)|https://wildlife.ca.gov/COQA/tag/songbirds; California Department of Fish and Wildlife: Bear brochure (PDF)|https://dpw.lacounty.gov/epd/swims/docs/CDFW%20Bear%20Brochure.pdf; Cornell Lab: California Towhee|https://www.allaboutbirds.org/guide/California_Towhee/; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Golden Gate Bird Alliance: Tree Care and Bird Safety|https://goldengatebirdalliance.org/conservation/make-the-city-safe-for-wildlife/tree-care-and-bird-safety/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Coast live oak range|https://plants.usda.gov/plant-profile/QUAG; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 California has one of the longest bird lists of any state, and its feeders look nothing like those back East. There are no cardinals or [blue jays](/birds/blue-jay/) here. Instead you get scrub-jays, towhees, lesser goldfinches and hummingbirds that stay all year. What you see depends heavily on whether you live on the coast, in a valley, in the mountains or in the desert.
 
@@ -115,9 +115,9 @@ How many of the 20 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for finches, chickadees, titmice and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser and American goldfinches. In many California yards it is the busiest feeder.
 - **[White millet](/foods/white-proso-millet/)** on the ground or a low platform for towhees, sparrows, juncos and doves. The Cornell Lab notes that millet draws [California towhees](/birds/california-towhee/) into the open.
-- **[Peanuts](/foods/peanuts/)** for scrub-jays and [Steller's jays](/birds/stellers-jay/).
+- **[Peanuts](/foods/peanuts/)** for scrub-jays and Steller's jays.
 - **[Suet](/foods/suet/)** for [bushtits](/birds/bushtit/), woodpeckers and titmice; use no-melt suet in hot inland summers.
-- **Sugar water** all year for [Anna's hummingbirds](/birds/annas-hummingbird/). Change it every few days in warm weather.
+- **Sugar water** all year for [Anna's hummingbirds](/birds/annas-hummingbird/). See [how often to change it](/hummingbirds/how-often-to-change-hummingbird-nectar/).
 
 ::box cta
 **Plan your feeders in one minute.** The Seed Finder already has California's common feeder birds picked. Change them, and get a short list of the seeds and feeders to buy.
@@ -131,24 +131,25 @@ How many of the 20 birds on this page eat each food:
 
 ::box tiles numbered
 - **Coast and Bay Area:** chestnut-backed chickadees, Anna's and Allen's hummingbirds, scrub-jays and juncos all year.
-- **Central Valley and inland valleys:** house finches, lesser goldfinches, white-crowned and golden-crowned sparrows in winter, California towhees and Nuttall's woodpeckers.
+- **Central Valley and inland valleys:** house finches, lesser goldfinches, white-crowned and golden-crowned sparrows in winter, California towhees and [Nuttall's woodpeckers](/birds/nuttalls-woodpecker/).
 - **Mountains (Sierra Nevada, Tahoe, San Bernardinos):** Steller's jays, mountain chickadees and juncos. This is also bear country, so read the rules below before you put up a feeder.
 - **Deserts:** Gambel's quail, cactus wrens, verdins and Costa's hummingbirds. Water draws more birds than seed here.
 ::endbox
 
+## Feeder birds by city in California
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city San Francisco Bay Area ¦ Chestnut-backed chickadees and juncos stay all year here. Fog and mild days mean nectar feeders never need to come down. ¦ Anna's all year ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), pygmy nuthatches, [Steller's jays](/birds/stellers-jay/) ¦ 
+::city Los Angeles ¦ Allen's hummingbirds now live here all year, and hooded orioles nest in fan palms. Nectar and oranges earn their spot. ¦ Anna's all year; Black-chinned late March to mid-September ¦ [Allen's hummingbirds](/birds/allens-hummingbird/), [hooded orioles](/birds/hooded-oriole/) ¦ 
+::city San Diego ¦ Canyons run right through the city, so expect towhees, scrub-jays and Costa's hummingbirds even on small lots. ¦ Anna's all year; Black-chinned late March to mid-September ¦ [Allen's hummingbirds](/birds/allens-hummingbird/), [Costa's hummingbirds](/birds/costas-hummingbird/), [hooded orioles](/birds/hooded-oriole/) ¦ 
+::city Sacramento ¦ Valley oaks bring Nuttall's woodpeckers and oak titmice. Winter tule fog makes a covered feeder worth having. ¦ Anna's all year; Black-chinned late March to late September ¦ [downy woodpeckers](/birds/downy-woodpecker/), [golden-crowned sparrows](/birds/golden-crowned-sparrow/) ¦ [Allen's hummingbirds](/birds/allens-hummingbird/)
+::city Lake Tahoe ¦ Bear country. The local bear team asks people not to feed at all while bears are active, so make this a water-and-plants yard. ¦ Rufous late April to mid-September ¦ [mountain chickadees](/birds/mountain-chickadee/), pygmy nuthatches, [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ [hooded orioles](/birds/hooded-oriole/), [Allen's hummingbirds](/birds/allens-hummingbird/)
+::city Palm Springs ¦ True desert: quail, verdins and Costa's hummingbirds. A shaded, shallow water dish is the best feeder you can own. ¦ Anna's all year; Black-chinned mid-March to early October ¦ [verdins](/birds/verdin/), [Gambel's quail](/birds/gambels-quail/), [cactus wrens](/birds/cactus-wren/) ¦ 
+
 ## Native plants for California birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to California.
-
-::box tiles
-- **[Coast live oak](https://plants.usda.gov/plant-profile/QUAG)** (*Quercus agrifolia*): insects for oak titmice and bushtits, acorns for scrub-jays, cover all year.
-- **[Toyon](https://plants.usda.gov/plant-profile/HEAR5)** (*Heteromeles arbutifolia*): red winter berries for robins, waxwings and mockingbirds.
-- **[Red-flowering currant](https://plants.usda.gov/plant-profile/RISA)** (*Ribes sanguineum*): pink flowers just as rufous hummingbirds return, then berries for robins and towhees.
-- **[California fuchsia](https://plants.usda.gov/plant-profile/EPCA3)** (*Epilobium canum*): red flowers for hummingbirds in late summer and fall, when little else blooms.
-- **[Western columbine](https://plants.usda.gov/plant-profile/AQFO)** (*Aquilegia formosa*): red and yellow flowers for hummingbirds in spring and early summer.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** coast live oak, toyon, red-flowering currant, California fuchsia and western columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in California
 
@@ -156,7 +157,7 @@ Most California yard birds nest from February through August. Bird groups there 
 
 ::months 2-8 ¦ 3-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in California
 
@@ -168,10 +169,18 @@ Check hedges and trees before you trim. Federal law protects native birds' nests
 
 ## A year at California feeders
 
-::season Dec–Feb ¦ Peak sparrows, juncos, goldfinches; Anna's hummingbirds start nesting ¦ Keep millet, nyjer and sugar water fresh
-::season Mar–May ¦ Allen's hummingbirds, orioles and grosbeaks arrive; winter sparrows leave by April ¦ Add orange halves and a second nectar feeder
-::season Jun–Aug ¦ Fewer seed eaters; young scrub-jays and finches at feeders ¦ Smaller seed amounts; clean feeders weekly in heat
-::season Sep–Nov ¦ Sparrows and juncos return; fall migration ¦ Restart millet and nyjer; in bear country wait until November
+::month January ¦ Anna's males are already diving and singing, and some females are on nests. Keep nectar fresh through cold snaps. ¦  ¦ 
+::month February ¦ Allen's hummingbirds reach the coast. Hang a second feeder out of sight of the first to cut down on fighting. ¦  ¦ 
+::month March ¦ Hooded orioles return to palm-lined streets in the south. Put out orange halves and an oriole-size nectar feeder. ¦ [hooded orioles](/birds/hooded-oriole/) ¦ 
+::month April ¦ Golden-crowned and white-crowned sparrows sing before leaving. In bear country, feeders should already be down. ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::month May ¦ Black-headed grosbeaks work sunflower feeders in the foothills. Quiet yards are full of hidden nests, so hold off on pruning. ¦  ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/)
+::month June ¦ Young scrub-jays and finches beg at feeders. Shift to smaller portions and wash feeders weekly. ¦  ¦ 
+::month July ¦ Inland heat peaks. Shade the birdbath and change nectar every day or two in the Central Valley and deserts. ¦  ¦ 
+::month August ¦ Rufous hummingbirds head south through the mountains. Tahoe feeders stay down while bears are active. ¦  ¦ 
+::month September ¦ The first golden-crowned sparrows arrive late in the month. Sweep up old hulls and set out fresh millet. ¦  ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Yellow-rumped warblers and white-crowned sparrows settle in. Restart nyjer and millet at low elevations. ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/) ¦ [hooded orioles](/birds/hooded-oriole/)
+::month November ¦ Bear-country feeding can begin now, hung out of reach. Check house finches for swollen or crusty eyes. ¦  ¦ 
+::month December ¦ Toyon berries ripen and draw robins and waxwings. Leave the berries on and keep water nearby. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -197,13 +206,21 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Can I have hummingbirds at my feeder every month in California?
+
+In most lowland towns, yes. Anna's hummingbirds stay all year from the Bay Area to San Diego, and Allen's also stay all year along much of the southern coast. Expect fewer in the high mountains in winter.
+
+### What is the small brown sparrow with a yellow crown under my feeder?
+
+Probably a golden-crowned sparrow, which spends the winter in California and leaves by May. It feeds on the ground, often mixed in with white-crowned sparrows, and likes white millet.
+
 ### What birds come to feeders in California?
 
 House finches, lesser goldfinches, California scrub-jays, California towhees, mourning doves and Anna's hummingbirds all year, plus white-crowned and golden-crowned sparrows, juncos and yellow-rumped warblers in winter.
 
 ### Should I keep my hummingbird feeder up in winter in California?
 
-Yes, in most of the state. Anna's hummingbirds live in California all year and many start nesting in winter. Keep the nectar fresh and clean the feeder every few days.
+Yes, in most of the state. Anna's hummingbirds live in California all year and many start nesting in winter.
 
 ### Are there cardinals in California?
 

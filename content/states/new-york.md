@@ -5,12 +5,12 @@ card: "New York"
 description: "Common backyard feeder birds in New York by season, what to feed them, and DEC guidance to take feeders down by April 1 in bear country."
 imageAlt: "Illustrated chart of backyard birds in New York: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "New York's most common feeder birds are the black-capped chickadee, tufted titmouse, white-breasted nuthatch, downy woodpecker, northern cardinal, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Black oil sunflower feeds nearly all of them. In bear country, the state DEC advises taking feeders down by April 1."
 facts: State bird=Eastern bluebird | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears (take feeders down by April 1)
 hero: hide
 related: /states/pennsylvania/, /problems/bears-and-bird-feeders/, /birds/black-capped-chickadee/, /seasons/winter-finch-irruptions/
-sources: NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (March 2021)|https://dec.ny.gov/news/press-releases/2021/3/dec-issues-guidance-to-reduce-conflicts-with-bears; NYS DEC: Guidance to Homeowners to Avoid Problems with Bears|https://content.govdelivery.com/accounts/NYSDEC/bulletins/1e73e14; NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (remove feeders through spring and summer)|https://content.govdelivery.com/accounts/NYSDEC/bulletins/3121f52; Cornell Lab: Eastern Bluebird|https://www.allaboutbirds.org/guide/Eastern_Bluebird/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (March 2021)|https://dec.ny.gov/news/press-releases/2021/3/dec-issues-guidance-to-reduce-conflicts-with-bears; NYS DEC: Guidance to Homeowners to Avoid Problems with Bears|https://content.govdelivery.com/accounts/NYSDEC/bulletins/1e73e14; NYS DEC: DEC Issues Guidance to Reduce Conflicts with Bears (remove feeders through spring and summer)|https://content.govdelivery.com/accounts/NYSDEC/bulletins/3121f52; Cornell Lab: Eastern Bluebird|https://www.allaboutbirds.org/guide/Eastern_Bluebird/; Cornell Lab: Ruby-throated Hummingbird|https://www.allaboutbirds.org/guide/Ruby-throated_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 New York is one of the best states for winter feeder watching. The same core birds visit feeders from Long Island to the Adirondacks, and cold winters bring finches and sparrows down from Canada. The main local rule is about bears: in bear country, feeders come down in spring.
 
@@ -122,7 +122,7 @@ How many of the 24 birds on this page eat each food:
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** in a tube or hopper feeds almost every New York feeder bird.
 - **[Suet](/foods/suet/)** from November to March for woodpeckers, nuthatches and chickadees.
 - **[Nyjer](/foods/nyjer/)** or **[sunflower hearts](/foods/sunflower-hearts/)** for goldfinches, siskins and redpolls.
-- **[White millet](/foods/white-proso-millet/)** on a low platform for juncos, tree sparrows and [white-throated sparrows](/birds/white-throated-sparrow/).
+- **[White millet](/foods/white-proso-millet/)** on a low platform for juncos, tree sparrows and white-throated sparrows.
 - **[Peanuts](/foods/peanuts/)** for [blue jays](/birds/blue-jay/), titmice and woodpeckers.
 - A **[heated birdbath](/best/heated-birdbaths/)** brings more birds than almost any food in a frozen New York winter.
 
@@ -140,30 +140,31 @@ How many of the 24 birds on this page eat each food:
 - **New York City and Long Island:** the warmest part of the state, with more [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [Carolina wrens](/birds/carolina-wren/) and wintering sparrows. Few bears, so feeders can stay up longer.
 - **Hudson Valley, Catskills and Southern Tier:** classic mixed-forest feeder birds, and bears. Expect DEC's April 1 guidance to apply.
 - **Central and Western New York:** big winter flocks of juncos, tree sparrows and goldfinches; snowy winters make feeders important.
-- **Adirondacks and the North Country:** northern finches in irruption years ([evening grosbeaks](/birds/evening-grosbeak/), redpolls, pine siskins), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
+- **Adirondacks and the North Country:** northern finches in irruption years ([evening grosbeaks](/birds/evening-grosbeak/), redpolls, [pine siskins](/birds/pine-siskin/)), red-breasted nuthatches and Canada jays in boreal areas. Prime bear country.
 ::endbox
+
+## Feeder birds by city in New York
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city New York City ¦ Street trees and pocket parks make every yard a rest stop in migration. Some catbirds and white-throats spend the winter here. ¦ Ruby-throated late April to mid-October ¦ [northern mockingbirds](/birds/northern-mockingbird/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Long Island ¦ Sandy soil and sea air keep winters mild. Mockingbirds and Carolina wrens stay all year, and hummingbirds linger into October. ¦ Ruby-throated late April to early October ¦ [northern mockingbirds](/birds/northern-mockingbird/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Albany and the Hudson Valley ¦ River towns get the full mix of north and south. Bears live in the surrounding hills, so follow the April 1 date. ¦ Ruby-throated early May to early October ¦ [northern mockingbirds](/birds/northern-mockingbird/) ¦ 
+::city Syracuse ¦ Lake-effect snow buries low feeders fast. Hang them high, and keep one under a porch roof or eave. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Buffalo and Rochester ¦ Lake Ontario and Lake Erie funnel spring migrants through local yards. May mornings here can be spectacular. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Lake Placid and the Adirondacks ¦ Boreal country: Canada jays and boreal chickadees live in the spruce. It's also bear country from spring through fall. ¦ Ruby-throated early May to mid-September ¦ [Canada jays](/birds/canada-jay/), [boreal chickadees](/birds/boreal-chickadee/) ¦ [house finches](/birds/house-finch/)
 
 ## Native plants for New York birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to New York.
-
-::box tiles
-- **[Northern red oak](https://plants.usda.gov/plant-profile/QURU)** (*Quercus rubra*): hosts caterpillars for nesting songbirds; acorns for jays and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when ruby-throated hummingbirds arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** northern red oak, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in New York
 
-Most yard birds in New York nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
+Most yard birds in New York nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in New York
 
@@ -181,10 +182,18 @@ If you live in New York City or on Long Island, where bears are rare, you can us
 
 ## A year at New York feeders
 
-::season Dec–Feb ¦ Peak season: juncos, tree sparrows, finches, all the residents ¦ Keep feeders full before storms; add suet and water
-::season Mar ¦ Birds still need food; bears wake up late in the month ¦ In bear country, plan to take feeders down by April 1
-::season Apr–Aug ¦ Migrants and nesting birds; hummingbirds from about May ¦ Plants, water and nest boxes; nectar feeders only where bears aren't a problem
-::season Sep–Nov ¦ Juncos and sparrows return; fall migration ¦ Put feeders back up once bears are denning, usually December
+::month January ¦ Look for redpolls and siskins mixed in with goldfinches upstate. Clear snow off trays after every storm. ¦  ¦ 
+::month February ¦ Cardinals begin singing before dawn. Late winter is lean, so keep black oil sunflower and suet full. ¦  ¦ 
+::month March ¦ Red-winged blackbirds return and bears stir late in the month. Plan to have feeders in by April 1 in bear country. ¦  ¦ 
+::month April ¦ Feeders down by April 1 where bears live. In the city and on Long Island, add sugar water late in the month. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive within days of each other. Set out oranges and jelly the first week. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) ¦ 
+::month June ¦ Fledglings are everywhere. If you find one hopping on the grass, leave it, because a parent is usually near. ¦  ¦ 
+::month July ¦ Goldfinches wait until now to nest. Leave thistles and coneflowers standing for them. ¦  ¦ 
+::month August ¦ Hummingbirds bulk up for the trip south. Nectar feeders are safest in parts of the state without bears. ¦  ¦ 
+::month September ¦ Orioles are gone and white-throated sparrows trickle in. Clean every feeder before the fall rush. ¦ [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and white-throats settle under shrubs. Bears are eating hard now, so upstate feeders stay put away. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/)
+::month November ¦ Tree sparrows arrive from the Arctic. Hold off on bear-country feeders until bears are denned. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [gray catbirds](/birds/gray-catbird/)
+::month December ¦ Feeding season opens across the state. Add a heated birdbath before the first deep freeze. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -213,6 +222,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Do New York City birds need feeders taken down for bears?
+
+Bears are rare in New York City and on Long Island, so most people there can feed longer than the April 1 cutoff used upstate. Your building may have its own feeder rules, and spilled seed attracts rats, so use a tray and sweep up.
+
+### Where in New York can I see Canada jays?
+
+In the Adirondacks, around spruce forest near places like Lake Placid. They're year-round birds of the boreal woods and rarely turn up at feeders elsewhere in the state.
 
 ### When should I take down bird feeders in New York?
 

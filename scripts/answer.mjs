@@ -121,6 +121,12 @@ export function monthsOf(label) {
 }
 
 export function nowHtml(body, { name, inline, esc, anchor, buildMonth }) {
+  // state pages: one "::month" row per month; region pages: "::season" rows
+  const mrows = body.split('\n').filter((l) => l.startsWith('::month ')).map((l) => l.slice(8).split('¦').map((x) => x.trim()));
+  if (mrows.length === 12) {
+    const items = mrows.map(([m, note, arr, dep], k) => `<div class="now-item" data-months="${k + 1}"${k + 1 === buildMonth ? '' : ' hidden'}><p>${inline(note)}</p>${arr ? `<p><strong>Arriving:</strong> ${inline(arr)}</p>` : ''}${dep ? `<p><strong>Leaving:</strong> ${inline(dep)}</p>` : ''}</div>`).join('');
+    return `<aside class="now" data-now><p class="now-title">Right now in ${esc(name)} <span data-now-month>· ${MONTH_NAMES[buildMonth]}</span></p>${items}${anchor ? `<a class="now-more" href="#${anchor}">See all 12 months</a>` : ''}</aside>`;
+  }
   const rows = body.split('\n').filter((l) => l.startsWith('::season ')).map((l) => l.slice(9).split('¦').map((x) => x.trim()));
   if (rows.length < 2) return '';
   const items = rows.map(([when, expect, todo]) => ({ when, expect, todo, months: monthsOf(when) })).filter((r) => r.months.length);
@@ -134,4 +140,4 @@ export function nowHtml(body, { name, inline, esc, anchor, buildMonth }) {
 }
 
 // Runs in the browser: show the rows for today's month (pages may be built weeks earlier).
-export const NOW_SCRIPT = `<script>(function(){var a=document.querySelector('[data-now]');if(!a)return;var m=new Date().getMonth()+1,N=['','January','February','March','April','May','June','July','August','September','October','November','December'];var it=[].slice.call(a.querySelectorAll('.now-item')),n=0;it.forEach(function(e){var ok=n<2&&e.getAttribute('data-months').split(',').indexOf(String(m))>-1;e.hidden=!ok;if(ok)n++;});a.hidden=!n;var s=a.querySelector('[data-now-month]');if(s)s.textContent='· '+N[m];})();</script>`;
+export const NOW_SCRIPT = `<script>(function(){var a=document.querySelector('[data-now]');if(!a)return;var m=new Date().getMonth()+1,N=['','January','February','March','April','May','June','July','August','September','October','November','December'];var it=[].slice.call(a.querySelectorAll('.now-item')),n=0;it.forEach(function(e){var ok=n<2&&e.getAttribute('data-months').split(',').indexOf(String(m))>-1;e.hidden=!ok;if(ok)n++;});a.hidden=!n;var s=a.querySelector('[data-now-month]');if(s)s.textContent='· '+N[m];document.addEventListener('DOMContentLoaded',function(){var e=document.querySelector('[data-ym="'+m+'"]');if(e)e.classList.add('is-now');});})();</script>`;

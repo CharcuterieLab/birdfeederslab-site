@@ -5,12 +5,12 @@ card: "Connecticut"
 description: "Common backyard feeder birds in Connecticut by season, what to feed them, and Connecticut's bear law and DEEP advice: feeders down by mid-March."
 imageAlt: "Illustrated chart of backyard birds in Connecticut: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Connecticut's most common feeder birds are the black-capped chickadee, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, northern cardinal, blue jay, American goldfinch, house finch and mourning dove, with juncos and white-throated sparrows in winter. Bears have been seen in every Connecticut town, and DEEP advises taking feeders down by mid-March and feeding only in winter."
 facts: State bird=American robin (rarely eats seed) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears statewide; feeders down by mid-March
 hero: hide
 related: /states/massachusetts/, /states/new-york/, /birds/black-capped-chickadee/, /problems/bears-and-bird-feeders/
-sources: CT DEEP: DEEP and Audubon CT urge residents to take down birdfeeders (April 2025)|https://portal.ct.gov/deep/news-releases/news-releases---2025/deep-and-audubon-ct-urge-residents-to-take-down-birdfeeders-and-be-bear-aware; CT DEEP: Bear Law FAQs (Public Act 23-77)|https://portal.ct.gov/deep/wildlife/bears/bear-law-faqs; CT DEEP: Guide to Winter Bird Feeding|https://portal.ct.gov/deep/wildlife/learn-about-wildlife/guide-to-winter-bird-feeding; CT DEEP: Continued bear awareness during fall (2023)|https://portal.ct.gov/DEEP/News-Releases/News-Releases---2023/DEEP-Encourages-Continued-Bear-Awareness-During-Fall-Bears-Increase-Food-Intake-and-Are-More-Active; WFSB: CT's new bear law is in effect (2023)|https://www.wfsb.com/2023/10/03/cts-new-bear-law-is-effect/?outputType=amp; NHPR/Connecticut Public: Black bears set a new record for home entries in CT (2025)|https://www.nhpr.org/2025-04-23/black-bears-set-a-new-record-for-home-entries-in-ct-heres-how-to-avoid-attracting-them; CT DEEP: Be bear aware as bears increase activity in spring (2026)|https://portal.ct.gov/deep/news-releases/news-releases---2026/deep-reminds-residents-to-be-bear-aware-as-bears-increase-activity-in-the-spring; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: CT DEEP: DEEP and Audubon CT urge residents to take down birdfeeders (April 2025)|https://portal.ct.gov/deep/news-releases/news-releases---2025/deep-and-audubon-ct-urge-residents-to-take-down-birdfeeders-and-be-bear-aware; CT DEEP: Bear Law FAQs (Public Act 23-77)|https://portal.ct.gov/deep/wildlife/bears/bear-law-faqs; CT DEEP: Guide to Winter Bird Feeding|https://portal.ct.gov/deep/wildlife/learn-about-wildlife/guide-to-winter-bird-feeding; CT DEEP: Continued bear awareness during fall (2023)|https://portal.ct.gov/DEEP/News-Releases/News-Releases---2023/DEEP-Encourages-Continued-Bear-Awareness-During-Fall-Bears-Increase-Food-Intake-and-Are-More-Active; WFSB: CT's new bear law is in effect (2023)|https://www.wfsb.com/2023/10/03/cts-new-bear-law-is-effect/?outputType=amp; NHPR/Connecticut Public: Black bears set a new record for home entries in CT (2025)|https://www.nhpr.org/2025-04-23/black-bears-set-a-new-record-for-home-entries-in-ct-heres-how-to-avoid-attracting-them; CT DEEP: Be bear aware as bears increase activity in spring (2026)|https://portal.ct.gov/deep/news-releases/news-releases---2026/deep-reminds-residents-to-be-bear-aware-as-bears-increase-activity-in-the-spring; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Northern red oak range|https://plants.usda.gov/plant-profile/QURU; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Connecticut has classic New England feeders: chickadees, titmice, nuthatches, cardinals and jays, with juncos and sparrows in winter. It also has one of the fastest-growing bear problems in the Northeast. Bears have been sighted in all 169 towns, and state wildlife officials now say Connecticut bird feeding should be a winter-only activity.
 
@@ -142,27 +142,27 @@ Connecticut feeding is a winter activity, roughly December to mid-March.
 - **Shoreline and Fairfield County:** milder winters, more [Carolina wrens](/birds/carolina-wren/) and wintering sparrows, and bears increasingly seen here too.
 ::endbox
 
+## Feeder birds by city in Connecticut
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Hartford ¦ Bears are common in these suburbs. Follow the mid-March to December rule closely. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city New Haven ¦ Harbor-side yards stay milder, with wrens and wintering sparrows. Long Island Sound slows the frost. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Stamford and Fairfield County ¦ Leafy and suburban with plenty of woodpeckers. Bears are turning up more often here too. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Litchfield Hills ¦ The state's coldest corner, and its bear stronghold. DEEP says it's best to avoid feeders where bears live. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Mystic and New London ¦ Shoreline air keeps hummingbirds around into mid-October. Expect yellow-rumps in bayberry all winter. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+
 ## Native plants for Connecticut birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Connecticut.
-
-::box tiles
-- **[Northern red oak](https://plants.usda.gov/plant-profile/QURU)** (*Quercus rubra*): hosts caterpillars for nesting songbirds; acorns for jays and woodpeckers.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** northern red oak, highbush blueberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Connecticut
 
-Most yard birds in Connecticut nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Connecticut nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Connecticut
 
@@ -181,10 +181,18 @@ Some Connecticut towns have their own feeding bans, so check your town's rules. 
 
 ## A year at Connecticut feeders
 
-::season Dec–mid-Mar ¦ Feeding season: chickadees, titmice, juncos, sparrows, finches ¦ Feed, clean up spilled seed, add a heated birdbath
-::season Mid-March ¦ Bears leave dens ¦ Take feeders down, clean and store them
-::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes; no feeders
-::season Nov ¦ Bears preparing to den ¦ Wait until December to put feeders back
+::month January ¦ Feeding season is short here, so make it count. Suet, sunflower and peanuts for chickadees and titmice. ¦  ¦ 
+::month February ¦ Cardinals sing on sunny mornings. In a mild winter, watch for bears waking early. ¦  ¦ 
+::month March ¦ Feeders down, cleaned and stored by mid-month. Fox sparrows still scratch under shrubs. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month April ¦ Phoebes and tree swallows return. Put up nest boxes and fill the birdbath. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::month May ¦ Orioles sing from the tops of tall trees. Grow columbine and honeysuckle for hummingbirds. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Robins, your state bird, are on a second nest. Leave the hedge trimmer in the shed. ¦  ¦ 
+::month July ¦ Catbirds feast on serviceberries. A dripping birdbath draws them in. ¦  ¦ 
+::month August ¦ Goldfinches nest. Coneflowers and Joe-Pye weed feed them and the hummingbirds. ¦  ¦ 
+::month September ¦ Hawks pass over the Litchfield Hills. Hummingbirds visit late salvia and jewelweed. ¦ [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ White-throats and juncos return to leaf piles. Bears are still active, so keep waiting. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Resist putting feeders out. DEEP says to wait until December. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ [gray catbirds](/birds/gray-catbird/)
+::month December ¦ Feeders can go back up. Clean up spilled seed each day. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -209,6 +217,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Do the December to March feeding dates apply on the Connecticut shoreline?
+
+DEEP's guidance is statewide. Bears have been sighted in all 169 towns, so shoreline residents are asked to follow it too. The risk is highest in the northwest and north-central towns.
+
+### What can I offer Connecticut birds from April to November instead of seed?
+
+A clean birdbath, nest boxes and native plants. Serviceberry feeds catbirds and robins in early summer, and cardinal flower and columbine feed hummingbirds without attracting bears the way sugar water can.
 
 ### Is it illegal to feed birds in Connecticut?
 

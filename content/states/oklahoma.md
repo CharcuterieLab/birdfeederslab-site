@@ -5,14 +5,14 @@ card: "Oklahoma"
 description: "Common backyard feeder birds in Oklahoma by season, including Harris's sparrows in winter, what to feed them, and ODWC advice on feeders and bears."
 imageAlt: "Illustrated chart of backyard birds in Oklahoma: Northern cardinal, Carolina chickadee, Tufted titmouse, Black-crested titmouse, Carolina wren, Ruby-throated hummingbird, Black-chinned hummingbird, Harris's sparrow"
 cluster: southwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Oklahoma's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, house finch, mourning and Eurasian collared-doves, red-bellied and downy woodpeckers, with juncos, Harris's sparrows, white-crowned sparrows and goldfinches in winter. In eastern Oklahoma bear country, ODWC suggests taking bird feeders down for summer and early fall."
 facts: State bird=Scissor-tailed flycatcher (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to October | Watch out for=Bears east of I-35, mostly the southeast
 hero: hide
 related: /states/texas/, /states/missouri/, /states/colorado/, /problems/bears-and-bird-feeders/
-sources: ODWC: Bear encounters more likely in spring, summer|https://www.wildlifedepartment.com/outdoor-news/bear-encounters-more-likely-spring-summer; ODWC: Oklahoma black bears more active in spring, summer|https://content.govdelivery.com/accounts/OKDWC/bulletins/1ebe6c4; ODWC: Bear Wise fact sheet (PDF)|https://www.wildlifedepartment.com/sites/default/files/2021-07/Bear%20Wise%20Fact%20Sheet.pdf; Outdoor Oklahoma (ODWC), May/June 2022: bear sightings closer to the Oklahoma City metro|https://wildlifedepartment.com/magazine/2022MayJune/files/basic-html/page13.html; Oklahoma State University Extension: What do eastern Oklahomans think of black bears?|https://extension.okstate.edu/fact-sheets/what-do-eastern-oklahomans-think-of-black-bears; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: ODWC: Bear encounters more likely in spring, summer|https://www.wildlifedepartment.com/outdoor-news/bear-encounters-more-likely-spring-summer; ODWC: Oklahoma black bears more active in spring, summer|https://content.govdelivery.com/accounts/OKDWC/bulletins/1ebe6c4; ODWC: Bear Wise fact sheet (PDF)|https://www.wildlifedepartment.com/sites/default/files/2021-07/Bear%20Wise%20Fact%20Sheet.pdf; Outdoor Oklahoma (ODWC), May/June 2022: bear sightings closer to the Oklahoma City metro|https://wildlifedepartment.com/magazine/2022MayJune/files/basic-html/page13.html; Oklahoma State University Extension: What do eastern Oklahomans think of black bears?|https://extension.okstate.edu/fact-sheets/what-do-eastern-oklahomans-think-of-black-bears; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/) are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the [Harris's sparrow](/birds/harriss-sparrow/). Bears have returned to the eastern hills and mountains.
+Oklahoma sits where eastern forest, prairie and the Southwest meet, so its feeders get a bit of everything. Cardinals, Carolina chickadees and [Carolina wrens](/birds/carolina-wren/) are everywhere. Winter brings a bird that's a specialty of the Southern Plains: the Harris's sparrow. Bears have returned to the eastern hills and mountains.
 
 ## Most common backyard birds in Oklahoma
 
@@ -76,7 +76,7 @@ Winter is the best time at Oklahoma feeders, when sparrows and finches arrive fr
 
 ## Spring and summer birds
 
-Summer brings hummingbirds, orioles and [painted buntings](/birds/painted-bunting/).
+Summer brings hummingbirds, orioles and painted buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Eastern and central Oklahoma
 ::bird black-chinned-hummingbird ¦ /birds/black-chinned-hummingbird/ ¦ Black-chinned hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Western Oklahoma
@@ -141,27 +141,27 @@ How many of the 24 birds on this page eat each food:
 - **Western Oklahoma and the Panhandle:** prairie birds, black-crested titmice in the southwest, white-crowned sparrows, black-chinned hummingbirds and few bears.
 ::endbox
 
+## Feeder birds by city in Oklahoma
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Oklahoma City ¦ Right on the line between east and west. Titmice and Carolina chickadees are here, with western sparrows in winter. ¦ Ruby-throated mid-April to mid-October ¦ [tufted titmice](/birds/tufted-titmouse/), [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Tulsa ¦ Green country with pileated woodpeckers and titmice. Bears live to the east. ¦ Ruby-throated mid-April to early October ¦ [pileated woodpeckers](/birds/pileated-woodpecker/), [tufted titmice](/birds/tufted-titmouse/) ¦ 
+::city Lawton ¦ Wichita Mountains country. Black-chinned hummingbirds and black-crested titmice replace eastern birds. ¦ Ruby-throated mid-April to early October; Black-chinned mid-April to mid-September ¦ [white-winged doves](/birds/white-winged-dove/), mountain bluebirds, [spotted towhees](/birds/spotted-towhee/) ¦ 
+::city McAlester and the southeast ¦ Ouachita pines hold brown-headed nuthatches and pine warblers, plus the state's largest bear population. ¦ Ruby-throated early April to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/), [pine warblers](/birds/pine-warbler/), [eastern towhees](/birds/eastern-towhee/) ¦ 
+::city The Panhandle ¦ High plains with orioles in cottonwoods and almost no titmice. Shelter and water do the most. ¦ few or none ¦ [Bullock's orioles](/birds/bullocks-oriole/), mountain bluebirds, [American tree sparrows](/birds/american-tree-sparrow/) ¦ [tufted titmice](/birds/tufted-titmouse/)
+
 ## Native plants for Oklahoma birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Oklahoma.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Eastern redcedar](https://plants.usda.gov/plant-profile/JUVI)** (*Juniperus virginiana*): blue winter berries for waxwings and robins; thick shelter in wind and snow.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, eastern redcedar, American beautyberry, maximilian sunflower and cardinal flower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Oklahoma
 
-Most yard birds in Oklahoma nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Oklahoma nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Oklahoma
 
@@ -173,10 +173,18 @@ ODWC's fact sheet also says not to place deer feeders within 80 yards of a home.
 
 ## A year at Oklahoma feeders
 
-::season Dec–Feb ¦ Peak season: Harris's sparrows, juncos, goldfinches ¦ Fill millet, nyjer and suet
-::season Mar–May ¦ Hummingbirds, orioles and buntings arrive; bears active in the east ¦ Put up nectar and oranges
-::season Jun–Sep ¦ Summer heat; bears roam ¦ In bear country, seed feeders down; water first
-::season Oct–Nov ¦ Winter sparrows return ¦ Restart winter feeding
+::month January ¦ Harris's sparrows and juncos own the ground. Ice storms are the danger, so fill up ahead of them. ¦  ¦ 
+::month February ¦ Robins and bluebirds strip the last cedar berries. Add mealworms and open water. ¦  ¦ 
+::month March ¦ Purple martins return. Rake up hulls before spring storms wash them into piles. ¦  ¦ 
+::month April ¦ Ruby-throats arrive in the east by mid-month and black-chins in the southwest. Hang nectar. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [painted buntings](/birds/painted-bunting/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month May ¦ Painted buntings sing across much of the state. White millet and brush nearby will bring them in. ¦  ¦ [Harris's sparrows](/birds/harriss-sparrow/), [white-crowned sparrows](/birds/white-crowned-sparrow/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Scissortails, your state bird, sit on every wire. In bear country, take seed in for the summer. ¦  ¦ 
+::month July ¦ Water first. Put a dish at ground level and one higher up. ¦  ¦ 
+::month August ¦ Orchard orioles are leaving. Hummingbirds begin to build. ¦  ¦ [orchard orioles](/birds/orchard-oriole/)
+::month September ¦ Hummingbirds peak. Keep nectar fresh in the lingering heat. ¦  ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [painted buntings](/birds/painted-bunting/)
+::month October ¦ White-crowned, white-throated and Harris's sparrows return. Restart millet. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-crowned sparrows](/birds/white-crowned-sparrow/), [white-throated sparrows](/birds/white-throated-sparrow/), [spotted towhees](/birds/spotted-towhee/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Spotted towhees kick through leaves in the west. Leave some down for them. ¦ [Harris's sparrows](/birds/harriss-sparrow/) ¦ 
+::month December ¦ Mixed sparrow flocks peak. Sort through them for something new. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,6 +212,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which hummingbirds live in Tulsa, Oklahoma City and Lawton?
+
+Ruby-throated hummingbirds are the ones to expect in Tulsa and Oklahoma City. Around Lawton you can see both ruby-throated and black-chinned. Females of the two look nearly the same.
+
+### Where can I find brown-headed nuthatches in Oklahoma?
+
+In the pine woods of the southeast, around McAlester and the Ouachitas. They don't live around Oklahoma City or in the west.
 
 ### What is the big sparrow with a black face at my Oklahoma feeder in winter?
 

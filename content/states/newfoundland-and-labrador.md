@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Newfoundland and Labrador, what to
 imageAlt: "Illustrated chart of backyard birds in Newfoundland and Labrador: Black-capped chickadee, Boreal chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, White-throated sparrow, Pine grosbeak"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Newfoundland and Labrador's most common feeder birds include the black-capped and boreal chickadees, red-breasted nuthatch, downy and hairy woodpeckers, blue jay, American goldfinch, pine siskin, dark-eyed junco and purple finch, with redpolls, pine grosbeaks and white-winged crossbills in some winters. The province's Wildlife Division says to remove bird feeders in April and put them back in November."
 facts: Provincial bird=Atlantic puffin (a seabird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Rare; mostly a few ruby-throated in summer | Watch out for=An estimated 6,000–10,000 black bears
 hero: hide
 related: /provinces/nova-scotia/, /provinces/quebec/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: Government of Newfoundland and Labrador: Black bears|https://www.gov.nl.ca/fal/wildlife/all-species/bear; NL Wildlife Division: Living with black bears (PDF)|https://www.gov.nl.ca/ffa/files/publications-wildlife-2d06453ad01.pdf; Government of Newfoundland and Labrador: Black bears population|https://www.gov.nl.ca/fal/?p=3790; Government of Newfoundland and Labrador: Take precautions to avoid black bears (2024)|https://www.gov.nl.ca/releases/2024/ffa-en/0919n07/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of Newfoundland and Labrador: Black bears|https://www.gov.nl.ca/fal/wildlife/all-species/bear; NL Wildlife Division: Living with black bears (PDF)|https://www.gov.nl.ca/ffa/files/publications-wildlife-2d06453ad01.pdf; Government of Newfoundland and Labrador: Black bears population|https://www.gov.nl.ca/fal/?p=3790; Government of Newfoundland and Labrador: Take precautions to avoid black bears (2024)|https://www.gov.nl.ca/releases/2024/ffa-en/0919n07/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Newfoundland and Labrador feeders are boreal: chickadees, nuthatches, juncos and finches, with [pine grosbeaks](/birds/pine-grosbeak/), redpolls and [white-winged crossbills](/birds/white-winged-crossbill/) when the cone crop fails. The provincial bird, the Atlantic puffin, lives at sea, not at feeders. Black bears are found across the province, though they're rarely seen on the Avalon Peninsula, and the Wildlife Division gives clear dates for feeders.
 
@@ -133,19 +133,18 @@ How many of the 19 birds on this page eat each food:
 - **Labrador (Happy Valley-Goose Bay, Labrador City):** chickadees, [Canada jays](/birds/canada-jay/), redpolls and pine grosbeaks; black bears around towns.
 ::endbox
 
+## Feeder birds by city in Newfoundland and Labrador
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city St. John's ¦ The mildest winters and the most feeders. Lost migrants, even orioles, turn up here in late fall. ¦ few or none ¦  ¦ 
+::city Gander ¦ Boreal forest birds and steady snow. Bears are around from spring to fall. ¦ few or none ¦  ¦ 
+::city Corner Brook ¦ Sheltered valley with mourning doves in winter. Bear sightings have risen in recent years. ¦ few or none ¦ [mourning doves](/birds/mourning-dove/) ¦ 
+::city Happy Valley–Goose Bay ¦ True subarctic: white-crowned sparrows in summer and redpolls in winter. ¦ few or none ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/), [chipping sparrows](/birds/chipping-sparrow/), [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+
 ## Native plants for Newfoundland and Labrador birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Newfoundland and Labrador.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Black spruce](https://plants.usda.gov/plant-profile/PIMA)** (*Picea mariana*): dense shelter, and cones for siskins, crossbills and chickadees.
-- **[Red-osier dogwood](https://plants.usda.gov/plant-profile/COSE16)** (*Cornus sericea*): white berries for robins, catbirds and flickers; thick cover near water.
-- **[Showy mountain ash](https://plants.usda.gov/plant-profile/SODE3)** (*Sorbus decora*): orange berries that bring waxwings, robins and pine grosbeaks in winter.
-- **[Lowbush blueberry](https://plants.usda.gov/plant-profile/VAAN)** (*Vaccinium angustifolium*): low summer berries for robins, sparrows and thrushes; good in poor, acidic soil.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, black spruce, red-osier dogwood, showy mountain ash and lowbush blueberry. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Newfoundland and Labrador
 
@@ -153,7 +152,7 @@ Canada's nesting calendar runs from mid-April to mid-August in Newfoundland, and
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Newfoundland and Labrador
 
@@ -171,10 +170,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Newfoundland and Labrador feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, nuthatch, finches; grosbeaks and crossbills some years ¦ Feed; suet and water
-::season April ¦ Bears wake ¦ Remove feeders
-::season May–Oct ¦ Nesting birds; bears active, especially in fall ¦ Flowers, water and nest boxes
-::season November ¦ Bears den ¦ Put feeders back up
+::month January ¦ Freezing rain and wind. Use a sheltered, covered feeder and offer suet. ¦  ¦ 
+::month February ¦ White-winged crossbills may already be nesting if cones are plentiful. Goldfinches crowd the nyjer. ¦  ¦ 
+::month March ¦ Juncos start to sing. This is the last month for feeders. ¦  ¦ 
+::month April ¦ Remove feeders now. Fox sparrows return and sing from the thickets. ¦ [fox sparrows](/birds/fox-sparrow/) ¦ 
+::month May ¦ Icebergs offshore and warblers inland. Plant for insects and berries. ¦  ¦ 
+::month June ¦ White-throated sparrows whistle day and night. Leave alder thickets standing. ¦  ¦ 
+::month July ¦ Puffins, your provincial bird, are feeding chicks offshore. At home, keep the birdbath clean. ¦  ¦ 
+::month August ¦ Berries ripen. Robins and waxwings follow them, and so do bears. ¦  ¦ 
+::month September ¦ Migrants gather on the headlands. Bears are fattening up. ¦  ¦ 
+::month October ¦ Juncos gather in yards. Don't put feeders back too early. ¦  ¦ 
+::month November ¦ Feeders can return this month. Pine grosbeaks may show up first. ¦  ¦ [fox sparrows](/birds/fox-sparrow/)
+::month December ¦ Blue jays and chickadees are the daily regulars. Fill feeders before storms. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -199,6 +206,14 @@ Feeder birds change across borders. Compare:
 
 ## Questions
 
+### Are there hummingbirds in Newfoundland?
+
+Very few. A handful of [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) turn up in summer, mostly in the west around Corner Brook. In St. John's and Labrador, don't expect one.
+
+### Why do unusual birds show up at feeders in St. John's in fall?
+
+The Avalon sticks far out into the Atlantic, so migrating birds blown off course often make landfall there. Late fall is the best time to check feeders for a surprise such as a [Baltimore oriole](/birds/baltimore-oriole/).
+
 ### When should I take down bird feeders in Newfoundland and Labrador?
 
 In April, according to the province's Wildlife Division, and put them back in November.
@@ -213,4 +228,4 @@ The Atlantic puffin, a seabird that nests on offshore islands.
 
 ### Which chickadees visit feeders in Newfoundland?
 
-[Black-capped chickadees](/birds/black-capped-chickadee/) and, in spruce forests, [boreal chickadees](/birds/boreal-chickadee/).
+Black-capped chickadees and, in spruce forests, boreal chickadees.

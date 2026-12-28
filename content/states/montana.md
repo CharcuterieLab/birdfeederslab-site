@@ -5,12 +5,12 @@ card: "Montana"
 description: "Common backyard feeder birds in Montana by season, what to feed them, and Montana FWP advice on bird feeders in black bear and grizzly country."
 imageAlt: "Illustrated chart of backyard birds in Montana: Black-capped chickadee, Mountain chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Calliope hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Montana's most common feeder birds include black-capped and mountain chickadees, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, northern flickers, house and Cassin's finches, pine siskins, American goldfinches, black-billed magpies and dark-eyed juncos, plus redpolls, evening and pine grosbeaks and Bohemian waxwings in winter. Montana FWP asks residents to remove bird feeders and other bear attractants by April 1; both black bears and grizzlies visit feeders."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to August | Watch out for=Black bears and grizzlies; feeders down by April 1
 hero: hide
 related: /states/idaho/, /states/wyoming/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: Montana FWP: Living in bear country|https://fwp.mt.gov/conservation/wildlife-management/bear/be-bear-aware/living-bear-country; Missoula Current: Time to remove food attractants as bears emerge (FWP)|https://missoulacurrent.com/food-attractants-bears; Montana FWP: Black bears removed near Bozeman|https://content.govdelivery.com/accounts/MTFWP/bulletins/42d134a; Daily Montanan: Bear activity ramping up with black bears, grizzlies (2024)|https://dailymontanan.com/2024/08/14/bear-activity-ramping-up-with-black-bears-grizzlies/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Montana FWP: Living in bear country|https://fwp.mt.gov/conservation/wildlife-management/bear/be-bear-aware/living-bear-country; Missoula Current: Time to remove food attractants as bears emerge (FWP)|https://missoulacurrent.com/food-attractants-bears; Montana FWP: Black bears removed near Bozeman|https://content.govdelivery.com/accounts/MTFWP/bulletins/42d134a; Daily Montanan: Bear activity ramping up with black bears, grizzlies (2024)|https://dailymontanan.com/2024/08/14/bear-activity-ramping-up-with-black-bears-grizzlies/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; US Fish and Wildlife Service, Utah: migratory bird recommendations (PDF)|https://www.fws.gov/sites/default/files/documents/Utah_Field_Office_Migratory_Bird_Recomendations_2020.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Saskatoon serviceberry range|https://plants.usda.gov/plant-profile/AMAL2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Montana feeders are at their best in the deep of winter, when chickadees, nuthatches and woodpeckers are joined by flocks of redpolls, grosbeaks and [Bohemian waxwings](/birds/bohemian-waxwing/). It's also the one state in the lower 48 where many backyards see both black bears and grizzlies, which makes Montana's feeder season short and its rules important.
 
@@ -141,23 +141,23 @@ Feed in winter, after bears have denned.
 
 ::box tiles numbered
 - **Northwest Montana (Kalispell, Whitefish, the Flathead):** abundant black bears and grizzlies; FWP regularly reports bears at bird feeders in Whitefish and Bigfork.
-- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, [Steller's jays](/birds/stellers-jay/) and big winter junco flocks; both bear species move into valley bottoms in spring.
+- **Western valleys (Missoula, Helena, Bozeman, Butte):** chickadees, Cassin's finches, Steller's jays and big winter junco flocks; both bear species move into valley bottoms in spring.
 - **Eastern plains (Billings, Great Falls, Miles City):** [blue jays](/birds/blue-jay/), prairie birds, tree sparrows and fewer bears.
 ::endbox
 
+## Feeder birds by city in Montana
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Missoula ¦ Mild valley winters and California quail in the neighborhoods. Bears come down the drainages each spring. ¦ Rufous late April to early September; Black-chinned mid-May to early September ¦ [California quail](/birds/california-quail/), [pileated woodpeckers](/birds/pileated-woodpecker/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city Bozeman ¦ High and cold. Steller's jays and up to three kinds of hummingbird in summer. ¦ Rufous passing through, mid-June to late August; Broad-tailed mid-May to early August ¦ [Steller's jays](/birds/stellers-jay/), [calliope hummingbirds](/birds/calliope-hummingbird/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Billings ¦ Plains and river cottonwoods with orchard orioles and blue jays. Bears are fewer but not absent. ¦ few or none ¦ [orchard orioles](/birds/orchard-oriole/) ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [Steller's jays](/birds/stellers-jay/)
+::city Kalispell and Whitefish ¦ Wet forest with chestnut-backed chickadees and varied thrushes, and grizzlies near town. ¦ Rufous late April to early September; Black-chinned mid-May to late August ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [varied thrushes](/birds/varied-thrush/), [pileated woodpeckers](/birds/pileated-woodpecker/) ¦ 
+::city Great Falls ¦ Open, windy plains. A windbreak brings in more birds than a second feeder. ¦ few or none ¦  ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [Steller's jays](/birds/stellers-jay/)
+
 ## Native plants for Montana birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Montana.
-
-::box tiles
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Common snowberry](https://plants.usda.gov/plant-profile/SYAL)** (*Symphoricarpos albus*): dense cover for juncos and sparrows; white berries for robins and thrushes.
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Narrow-leaved coneflower](https://plants.usda.gov/plant-profile/ECAN2)** (*Echinacea angustifolia*): prairie seed heads for goldfinches and sparrows.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Saskatoon serviceberry, chokecherry (leaves and pits are poisonous to livestock and pets), common snowberry, golden currant and narrow-leaved coneflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Montana
 
@@ -165,7 +165,7 @@ Most yard birds in Montana nest from about April through August, with May to Jul
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Montana
 
@@ -179,10 +179,18 @@ If you feed at all, do it only in winter, bring feeders in by April 1, and keep 
 
 ## A year at Montana feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, nuthatches, finches; redpolls, grosbeaks, waxwings ¦ Feed; suet and heated water
-::season Mar ¦ Bears leave dens and move to valley bottoms ¦ Take feeders down by April 1, earlier is better
-::season Apr–Oct ¦ Hummingbirds, grosbeaks, buntings; peak bear activity late summer ¦ Flowers, birdbaths, nest boxes
-::season Nov ¦ Bears den; winter finches arrive ¦ Put feeders back up once bears are denned
+::month January ¦ Bohemian waxwings swirl through towns and strip mountain-ash. Keep suet and sunflower out. ¦  ¦ 
+::month February ¦ Redpolls and grosbeaks linger in flight years. Fill feeders before arctic fronts. ¦  ¦ 
+::month March ¦ Bears move to valley bottoms mid-month. Have feeders in by April 1, and sooner in the northwest. ¦  ¦ 
+::month April ¦ Feeders and seed stay indoors. Meadowlarks, your state bird, sing from every post. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Calliope and rufous hummingbirds, orioles and buntings all arrive. Plant penstemon and paintbrush. ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::month June ¦ Snowmelt and nesting. A birdbath is safer than any feeder here. ¦  ¦ 
+::month July ¦ Hummingbirds work the mountain meadows. Keep pet food and seed locked up. ¦  ¦ 
+::month August ¦ Bullock's orioles leave early. Bears are busiest from late summer on. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/)
+::month September ¦ Hummingbirds are gone by month's end. Chokecherries bring waxwings, and bears too. ¦  ¦ [calliope hummingbirds](/birds/calliope-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Juncos and tree sparrows arrive. Hold off on seed. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month November ¦ Once bears den, hang sunflower and suet. Pine grosbeaks may be first in line. ¦  ¦ 
+::month December ¦ Chickadees and nuthatches come all day. Add heated water if you can. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -211,6 +219,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Which chickadees can I see in Whitefish, Bozeman and Billings?
+
+[Black-capped chickadees](/birds/black-capped-chickadee/) are in all three. [Mountain chickadees](/birds/mountain-chickadee/) are regular around Bozeman and Whitefish. Chestnut-backed chickadees live in the wet northwest forests near Whitefish and Kalispell.
+
+### Are hummingbird feeders safe in Montana?
+
+Not where bears live. FWP asks people to remove attractants by April 1, and sugar water is one of them. Around Billings and Great Falls hummingbirds are scarcer anyway, so flowers are the better plan statewide.
 
 ### When should I take down bird feeders in Montana?
 

@@ -5,12 +5,12 @@ card: "Rhode Island"
 description: "Common backyard feeder birds in Rhode Island by season, what to feed them, and RI DEM advice to remove feeders from early April to early November."
 imageAlt: "Illustrated chart of backyard birds in Rhode Island: Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Downy woodpecker, Red-bellied woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Rhode Island's most common feeder birds are the black-capped chickadee, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, northern cardinal, blue jay, American goldfinch, house finch, mourning dove and Carolina wren, with juncos and white-throated sparrows in winter. Black bears are returning, and RI DEM advises removing bird feeders by early April and waiting until early November to put them back."
 facts: State bird=Rhode Island Red (a chicken) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Returning black bears
 hero: hide
 related: /states/connecticut/, /states/massachusetts/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
-sources: RI DEM: Remove bird feeders by early April (press release)|https://www.ri.gov/press/view/30096; RI DEM: Bears emerge; take down bird feeders April to early November|https://www.ri.gov/press/view/27241; RI DEM: Remove potential food sources (bear sightings 2022)|https://www.ri.gov/press/view/43547; RI DEM: Almost every call is about bird feeders|https://www.ri.gov/press/view/35971; RI DEM: American Black Bear fact sheet (PDF)|https://dem.ri.gov/programs/bnatres/fishwild/pdf/blackbear.pdf; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: RI DEM: Remove bird feeders by early April (press release)|https://www.ri.gov/press/view/30096; RI DEM: Bears emerge; take down bird feeders April to early November|https://www.ri.gov/press/view/27241; RI DEM: Remove potential food sources (bear sightings 2022)|https://www.ri.gov/press/view/43547; RI DEM: Almost every call is about bird feeders|https://www.ri.gov/press/view/35971; RI DEM: American Black Bear fact sheet (PDF)|https://dem.ri.gov/programs/bnatres/fishwild/pdf/blackbear.pdf; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Rhode Island is small, but its feeders are busy: chickadees, titmice, cardinals, jays and [Carolina wrens](/birds/carolina-wren/) all year, with juncos and sparrows in winter. Its state bird is the Rhode Island Red, a chicken, so it won't be visiting your feeder. Black bears vanished from Rhode Island around 1800, but they're back, and RI DEM now asks residents to treat feeding as a winter activity.
 
@@ -139,27 +139,26 @@ How many of the 21 birds on this page eat each food:
 - **South County and the coast (Narragansett, South Kingstown):** Carolina wrens, wintering sparrows and warblers; a bear even raided feeders in Narragansett.
 ::endbox
 
+## Feeder birds by city in Rhode Island
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Providence ¦ City yards and porches do well with a single tube feeder. Bears are rare but have turned up in the East Bay. ¦ Ruby-throated late April to early October ¦  ¦ 
+::city Newport ¦ Island winters are mild and windy. Hummingbirds can stay into mid-October. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city South Kingstown and Narragansett ¦ Salt ponds and shrubland hold wintering warblers. A bear once raided feeders in Narragansett. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city Glocester and Coventry ¦ Rural woods and the state's most bear reports. Stick to the early April to early November break. ¦ Ruby-throated late April to early October ¦  ¦ 
+
 ## Native plants for Rhode Island birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Rhode Island.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Northern bayberry](https://plants.usda.gov/plant-profile/MOPE6)** (*Morella pensylvanica*): waxy gray berries for [yellow-rumped warblers](/birds/yellow-rumped-warbler/) and tree swallows; thrives in sandy coastal soil.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, highbush blueberry, common winterberry (berries are toxic to people and pets), northern bayberry and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Rhode Island
 
-Most yard birds in Rhode Island nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and [house wrens](/birds/house-wren/) follow in May, and goldfinches wait for summer.
+Most yard birds in Rhode Island nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Rhode Island
 
@@ -175,10 +174,18 @@ A DEM wildlife biologist has said that almost every bear call DEM gets is about 
 
 ## A year at Rhode Island feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, titmice, juncos, sparrows ¦ Feed; suet and water
-::season Early April ¦ Bears emerge ¦ Take feeders down; store seed indoors
-::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
-::season Early November ¦ Bears preparing to den ¦ Put feeders back up
+::month January ¦ Bay winds chill small birds fast. Suet and hulled sunflower help most. ¦  ¦ 
+::month February ¦ Fox sparrows kick through leaves late in the month. Cardinals begin to sing. ¦  ¦ 
+::month March ¦ Start winding down seed. Bears emerge by early April. ¦  ¦ 
+::month April ¦ Feeders in by early April. Ospreys return and hummingbirds follow late in the month. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::month May ¦ Orioles sing over every town green. Use native honeysuckle and columbine to bring hummingbirds in. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Catbirds are the voice of summer hedges. Leave berry bushes for them. ¦  ¦ 
+::month July ¦ Keep a birdbath in shade. Goldfinches begin to pair up. ¦  ¦ 
+::month August ¦ Terns and shorebirds crowd the beaches. In the yard, let seed heads stand. ¦  ¦ 
+::month September ¦ Migrants gather along the south shore. Yellow-rumps begin to appear. ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Peak sparrow month. White-throats and juncos fill the shrubs. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month November ¦ Feeders can return in early November. Start with sunflower and suet. ¦ [fox sparrows](/birds/fox-sparrow/) ¦ 
+::month December ¦ Yellow-rumps winter on bayberries by the coast. Suet will bring them to you. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -202,6 +209,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Does Rhode Island have Carolina wrens in winter?
+
+Yes. They stay all year and are most common near the coast, around Newport and South Kingstown. Suet, mealworms and a brush pile help them through cold spells.
+
+### How late do hummingbirds stay in Newport?
+
+Often into mid-October, about a week longer than in Providence. Bear guidance asks for feeders down from April to early November, so late-blooming salvia is a good stand-in.
 
 ### When should I take down bird feeders in Rhode Island?
 

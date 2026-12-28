@@ -5,12 +5,12 @@ card: "Arizona"
 description: "Common backyard feeder birds in Arizona by season, from the Sonoran Desert to Flagstaff, what to feed them, and Arizona's law on feeding wildlife."
 imageAlt: "Illustrated chart of backyard birds in Arizona: House finch, Lesser goldfinch, Gambel's quail, White-winged dove, Mourning dove, Black-chinned hummingbird, Broad-tailed hummingbird, White-crowned sparrow"
 cluster: southwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Arizona's most common desert feeder birds are house finches, lesser goldfinches, Gambel's quail, white-winged, mourning and Inca doves, Gila woodpeckers, curve-billed thrashers, cactus wrens, northern cardinals and Anna's and Costa's hummingbirds, with white-crowned sparrows in winter. Mountain towns get Steller's jays, pygmy nuthatches and mountain chickadees. Feeding wildlife is illegal in Arizona's most populous counties, but birds are exempt."
 facts: State bird=Cactus wren | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=All year in the low deserts | Watch out for=Javelina, rats and bears at spilled seed
 hero: hide
 related: /states/california/, /states/texas/, /birds/white-winged-dove/, /birds/house-finch/
-sources: Arizona Revised Statutes 13-2927: Unlawful feeding of wildlife|https://www.azleg.gov/ars/13/02927.htm; Arizona Game and Fish: Keep wildlife wild, eliminate attractants (Jan 2025)|https://www.azgfd.com/2025/01/06/keep-wildlife-wild-enjoy-from-a-distance-eliminate-attractants/; Arizona Game and Fish: Living with Bears|https://www.azgfd.com/?p=4263; Arizona Game and Fish: Be bear aware this Labor Day weekend (bird feeder tips)|https://www.azgfd.com/?p=21104; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; Cornell Lab: Gila Woodpecker|https://www.allaboutbirds.org/guide/Gila_Woodpecker/; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Velvet mesquite range|https://plants.usda.gov/plant-profile/PRVE; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Arizona Revised Statutes 13-2927: Unlawful feeding of wildlife|https://www.azleg.gov/ars/13/02927.htm; Arizona Game and Fish: Keep wildlife wild, eliminate attractants (Jan 2025)|https://www.azgfd.com/2025/01/06/keep-wildlife-wild-enjoy-from-a-distance-eliminate-attractants/; Arizona Game and Fish: Living with Bears|https://www.azgfd.com/?p=4263; Arizona Game and Fish: Be bear aware this Labor Day weekend (bird feeder tips)|https://www.azgfd.com/?p=21104; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; Cornell Lab: Gila Woodpecker|https://www.allaboutbirds.org/guide/Gila_Woodpecker/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Velvet mesquite range|https://plants.usda.gov/plant-profile/PRVE; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Arizona feeders look nothing like feeders back East. In Phoenix and Tucson you get quail, doves, desert woodpeckers, thrashers and hummingbirds all year. In Flagstaff and the mountains you get jays, nuthatches and chickadees. Southeast Arizona is one of the best places in the country for hummingbirds. The catch is that seed and water also draw javelina, pack rats and, in the high country, bears.
 
@@ -115,7 +115,7 @@ How many of the 24 birds on this page eat each food:
 ::bar [Nyjer](/foods/nyjer/) ¦ 3 ¦ 24 ¦ birds
 ::bar [Oranges, fruit and jelly](/diy/orange-bird-feeder/) ¦ 3 ¦ 24 ¦ birds
 
-- **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** in a hanging feeder for finches, cardinals, [pyrrhuloxias](/birds/pyrrhuloxia/) and grosbeaks.
+- **[Black oil sunflower](/foods/black-oil-sunflower/)** or **[sunflower hearts](/foods/sunflower-hearts/)** in a hanging feeder for finches, cardinals, pyrrhuloxias and grosbeaks.
 - **[Nyjer](/foods/nyjer/)** for lesser goldfinches.
 - **[White millet](/foods/white-proso-millet/)** for quail, doves and sparrows, but only in small amounts on a tray. Seed on the ground draws javelina and rats.
 - **Sugar water** all year in the low deserts. Change it every 1–2 days in summer heat.
@@ -135,22 +135,22 @@ How many of the 24 birds on this page eat each food:
 - **Phoenix, Tucson and the low deserts:** the desert mix above. Water draws as many birds as seed. State law bans feeding most wildlife here, but birds are exempt.
 - **Southeast Arizona (Sierra Vista, Patagonia, Madera Canyon):** hummingbird central, with many species in spring and summer, plus Mexican specialties at feeders.
 - **Prescott, Payson and the middle elevations:** a mix of desert and mountain birds, and bears in the oak and pine woods.
-- **Flagstaff, the White Mountains and the high country:** [Steller's jays](/birds/stellers-jay/), pygmy nuthatches, [mountain chickadees](/birds/mountain-chickadee/) and juncos all year, [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/) in summer, and bear country.
+- **Flagstaff, the White Mountains and the high country:** Steller's jays, pygmy nuthatches, mountain chickadees and juncos all year, broad-tailed hummingbirds in summer, and bear country.
 ::endbox
+
+## Feeder birds by city in Arizona
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Phoenix ¦ Inca doves, verdins and curve-billed thrashers live in older neighborhoods. Put water in the shade and refill it daily. ¦ Anna's all year; Black-chinned mid-March to mid-October ¦ [Inca doves](/birds/inca-dove/), [Costa's hummingbirds](/birds/costas-hummingbird/), [curve-billed thrashers](/birds/curve-billed-thrasher/) ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/)
+::city Tucson ¦ Saguaro country, with pyrrhuloxias and cactus wrens. The wildlife feeding law exempts birds, but not javelina under your feeder. ¦ Anna's all year; Black-chinned mid-March to mid-October ¦ [pyrrhuloxias](/birds/pyrrhuloxia/), [Costa's hummingbirds](/birds/costas-hummingbird/), [cactus wrens](/birds/cactus-wren/) ¦ 
+::city Sierra Vista ¦ Hummingbird capital. Up to half a dozen kinds in a day is realistic in August and September. ¦ Anna's all year; Black-chinned mid-March to mid-October ¦ [scaled quail](/birds/scaled-quail/), [pyrrhuloxias](/birds/pyrrhuloxia/), acorn woodpeckers ¦ 
+::city Prescott ¦ Mile-high mix of desert and pine birds. Bears come through the oaks, so bring feeders in at night. ¦ Anna's all year; Broad-tailed late March to early October ¦ pygmy nuthatches, [mountain chickadees](/birds/mountain-chickadee/), [Steller's jays](/birds/stellers-jay/) ¦ 
+::city Flagstaff ¦ Ponderosa country with Steller's jays, pygmy nuthatches and snow. Broad-tailed hummingbirds stay from April into October. ¦ Broad-tailed early April to early October; Rufous passing through, mid-June to late September ¦ pygmy nuthatches, [mountain chickadees](/birds/mountain-chickadee/), [Steller's jays](/birds/stellers-jay/) ¦ [Gila woodpeckers](/birds/gila-woodpecker/), [verdins](/birds/verdin/)
 
 ## Native plants for Arizona birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Arizona.
-
-::box tiles
-- **[Velvet mesquite](https://plants.usda.gov/plant-profile/PRVE)** (*Prosopis velutina*): shade, nest sites and insects for [verdins](/birds/verdin/), doves and quail.
-- **[Ocotillo](https://plants.usda.gov/plant-profile/FOSP2)** (*Fouquieria splendens*): red spring flowers that feed migrating hummingbirds, orioles and verdins.
-- **[Desert willow](https://plants.usda.gov/plant-profile/CHLI2)** (*Chilopsis linearis*): pink trumpet flowers for hummingbirds from spring into summer.
-- **[Chuparosa](https://plants.usda.gov/plant-profile/JUCA8)** (*Justicia californica*): red tubes that feed hummingbirds in winter and early spring.
-- **[Firecracker penstemon](https://plants.usda.gov/plant-profile/PEEA)** (*Penstemon eatonii*): bright red spring spikes for hummingbirds in dry yards.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** velvet mesquite, ocotillo, desert willow, chuparosa and firecracker penstemon. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Arizona
 
@@ -158,7 +158,7 @@ Low-desert birds start early. Arizona wildlife officials say nesting can begin i
 
 ::months 2-8 ¦ 3-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Arizona rules: feeding wildlife, javelina and bears
 
@@ -176,10 +176,18 @@ In practice:
 
 ## A year at Arizona feeders
 
-::season Dec–Feb ¦ Peak desert season: white-crowned sparrows, juncos, warblers; Anna's hummingbirds nesting ¦ Seed, nectar and water
-::season Mar–May ¦ Hummingbird migration; orioles return; bears active in the mountains ¦ Add a second nectar feeder; bring feeders in at night in bear country
-::season Jun–Sep ¦ Desert heat; white-winged doves; monsoon brings new food ¦ Water first; change nectar every 1–2 days
-::season Oct–Nov ¦ Winter sparrows arrive ¦ Restart millet trays (small amounts)
+::month January ¦ Anna's hummingbirds are nesting in Phoenix and Tucson. Bring nectar in on nights that freeze. ¦  ¦ 
+::month February ¦ Desert wildflowers start. Costa's hummingbirds court over washes, so leave chuparosa in bloom. ¦  ¦ 
+::month March ¦ Black-chinned and broad-tailed hummingbirds return. Hooded orioles inspect fan palms and nectar feeders. ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [hooded orioles](/birds/hooded-oriole/) ¦ [American goldfinches](/birds/american-goldfinch/)
+::month April ¦ Goldfinches and white-crowned sparrows pack up. Put a tray under every feeder before javelina find the spill. ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::month May ¦ White-winged doves crowd in for saguaro season. Mountain yards should bring feeders in at night for bears. ¦  ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/)
+::month June ¦ The driest, hottest stretch. Shade and water matter more than any seed you can buy. ¦  ¦ 
+::month July ¦ Monsoon storms arrive and so do rufous hummingbirds. Refresh nectar every day in the desert. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month August ¦ The best hummingbird month in the southeast canyons. Hang several feeders apart from each other. ¦  ¦ 
+::month September ¦ Hummingbirds are still streaming south. Watch for white-crowned sparrows late in the month. ¦ [white-crowned sparrows](/birds/white-crowned-sparrow/) ¦ [hooded orioles](/birds/hooded-oriole/)
+::month October ¦ Cooler mornings bring birds back to feeders. Restart millet in small amounts on a tray. ¦ [American goldfinches](/birds/american-goldfinch/) ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month November ¦ Juncos come down to the desert from the high country. Put out seed for one day at a time. ¦  ¦ 
+::month December ¦ Winter flocks peak. Cactus wrens roost in old nests, so leave those in the cholla. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -206,6 +214,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Where in Arizona can I see the most kinds of hummingbirds?
+
+Southeast Arizona, around Sierra Vista and the nearby canyons. August and September are best, when summer residents overlap with birds moving south from the Rockies.
+
+### Do Flagstaff and Phoenix share any feeder birds?
+
+A few, such as house finches and lesser goldfinches, but most differ. Phoenix has Gila woodpeckers, verdins and curve-billed thrashers. Flagstaff has Steller's jays, mountain chickadees and pygmy nuthatches, which rarely leave the pines.
 
 ### Is it legal to feed birds in Arizona?
 

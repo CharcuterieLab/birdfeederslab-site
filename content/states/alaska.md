@@ -5,12 +5,12 @@ card: "Alaska"
 description: "Common backyard feeder birds in Alaska, from Anchorage to Fairbanks and Juneau, what to feed them, and ADF&G rules: feeders down April through fall."
 imageAlt: "Illustrated chart of backyard birds in Alaska: Black-capped chickadee, Boreal chickadee, Chestnut-backed chickadee, Red-breasted nuthatch, Downy woodpecker, Rufous hummingbird, Varied thrush, Common redpoll"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Alaska's most common feeder birds include black-capped and boreal chickadees, red-breasted nuthatches, downy and hairy woodpeckers, dark-eyed juncos, pine siskins, common redpolls, pine grosbeaks, black-billed magpies, Steller's jays and Canada jays. Feeding bears, even unintentionally, is illegal in Alaska, and ADF&G says to take bird feeders down from April through October or later."
 facts: State bird=Willow ptarmigan (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=Rufous, Southeast and Southcentral in summer | Watch out for=Black and brown bears; feeders down April–October
 hero: hide
 related: /states/washington/, /states/montana/, /seasons/winter-finch-irruptions/, /problems/bears-and-bird-feeders/
-sources: ADF&G: Coexisting with Bears: Managing bear attractants|https://www.adfg.alaska.gov/index.cfm%3Fadfg%3Dlivingwithbears.bearharmony; ADF&G: Help prevent bear issues this summer (April 2021)|https://adfg.alaska.gov/static/applications/webintra/wcnews/2021/releases/04-27-2021b.pdf; ADF&G: Brown bear garbage door hanger (PDF)|https://adfg.alaska.gov/static/species/livingwithwildlife/bears/pdfs/brown_bear_garbage_door_hangar.pdf; Alaska Public Media: Anchorage asked to be bear aware (2024)|https://alaskapublic.org/news/2024-04-17/anchorage-asked-to-be-bear-aware-after-government-hill-encounter; Alaska's News Source: State reminds people to be bear aware in Anchorage (July 2026)|https://www.alaskasnewssource.com/2026/07/16/state-reminds-people-be-bear-aware-anchorage-heads-deeper-into-summer/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; US Fish and Wildlife Service: Alaska bird nesting season|https://www.fws.gov/alaska-bird-nesting-season; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: ADF&G: Coexisting with Bears: Managing bear attractants|https://www.adfg.alaska.gov/index.cfm%3Fadfg%3Dlivingwithbears.bearharmony; ADF&G: Help prevent bear issues this summer (April 2021)|https://adfg.alaska.gov/static/applications/webintra/wcnews/2021/releases/04-27-2021b.pdf; ADF&G: Brown bear garbage door hanger (PDF)|https://adfg.alaska.gov/static/species/livingwithwildlife/bears/pdfs/brown_bear_garbage_door_hangar.pdf; Alaska Public Media: Anchorage asked to be bear aware (2024)|https://alaskapublic.org/news/2024-04-17/anchorage-asked-to-be-bear-aware-after-government-hill-encounter; Alaska's News Source: State reminds people to be bear aware in Anchorage (July 2026)|https://www.alaskasnewssource.com/2026/07/16/state-reminds-people-be-bear-aware-anchorage-heads-deeper-into-summer/; Audubon: Why bird feed can be a gateway food for bears|https://www.audubon.org/magazine/why-bird-feed-can-be-gateway-food-bears; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; US Fish and Wildlife Service: Alaska bird nesting season|https://www.fws.gov/alaska-bird-nesting-season; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Alaska bird feeding is a winter sport. From October to April, feeders in Anchorage, Fairbanks and Juneau are busy with chickadees, redpolls, grosbeaks and woodpeckers that survive temperatures far below zero. Then the bears wake up. Alaska has black bears and brown bears in and around its cities, and state law treats feeding them, even by accident, as an offense.
 
@@ -70,7 +70,7 @@ Winter brings the finches.
 
 ## Spring and summer birds
 
-Summer feeders are off-limits in bear country. [Rufous hummingbirds](/birds/rufous-hummingbird/) can be attracted with flowers instead.
+Summer feeders are off-limits in bear country. Rufous hummingbirds can be attracted with flowers instead.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ flowers ¦ Southeast and Southcentral Alaska
 
@@ -127,24 +127,24 @@ Feed from about late November to the end of March, only when bears are denned.
 ::map /images/states/maps/alaska.svg ¦ Map of Alaska with numbered areas: 1 Anchorage and Southcentral, 2 Fairbanks and the Interior, 3 Juneau and Southeast
 
 ::box tiles numbered
-- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** [black-capped chickadees](/birds/black-capped-chickadee/), redpolls, magpies, [Steller's jays](/birds/stellers-jay/) and [pine grosbeaks](/birds/pine-grosbeak/); both black and brown bears in neighborhoods.
-- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and [Canada jays](/birds/canada-jay/) at extreme cold; black bears in summer.
+- **Anchorage and Southcentral (the Mat-Su, Kenai Peninsula):** [black-capped chickadees](/birds/black-capped-chickadee/), redpolls, magpies, Steller's jays and [pine grosbeaks](/birds/pine-grosbeak/); both black and brown bears in neighborhoods.
+- **Fairbanks and the Interior:** boreal and black-capped chickadees, redpolls and Canada jays at extreme cold; black bears in summer.
 - **Juneau and Southeast:** chestnut-backed chickadees, Steller's jays, varied thrushes and rufous hummingbirds; wetter, milder winters and many bears.
 ::endbox
 
+## Feeder birds by city in Alaska
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Anchorage ¦ Moose, bears and magpies share the neighborhood. The April 1 to November 15 break applies here. ¦ few or none ¦  ¦ 
+::city Mat-Su Valley ¦ Farm country with big waxwing and redpoll flocks. Keep feeders away from moose browse. ¦ few or none ¦  ¦ 
+::city Homer and the Kenai ¦ Coastal spruce with chestnut-backed chickadees and summer rufous hummingbirds. Brown bears are close. ¦ Rufous mid-May to early August ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [golden-crowned sparrows](/birds/golden-crowned-sparrow/) ¦ 
+::city Fairbanks ¦ Extreme cold. Boreal chickadees, Canada jays and redpolls are the winter regulars, and Steller's jays don't live here. ¦ few or none ¦ [chipping sparrows](/birds/chipping-sparrow/), [American tree sparrows](/birds/american-tree-sparrow/), [Canada jays](/birds/canada-jay/) ¦ [Steller's jays](/birds/stellers-jay/), [rufous hummingbirds](/birds/rufous-hummingbird/)
+::city Juneau ¦ Rainforest birds: varied thrushes, chestnut-backed chickadees and rufous hummingbirds. Black bears walk through town. ¦ Rufous mid-April to late August ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/), [song sparrows](/birds/song-sparrow/), [Steller's jays](/birds/stellers-jay/) ¦ [boreal chickadees](/birds/boreal-chickadee/), [Canada jays](/birds/canada-jay/)
+
 ## Native plants for Alaska birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Alaska.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Red elderberry](https://plants.usda.gov/plant-profile/SARA2)** (*Sambucus racemosa*): early red berries for robins, thrushes and grosbeaks.
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Fireweed](https://plants.usda.gov/plant-profile/CHAN9)** (*Chamerion angustifolium*): tall pink summer flowers for hummingbirds; fluff used in nests.
-- **[Western columbine](https://plants.usda.gov/plant-profile/AQFO)** (*Aquilegia formosa*): red and yellow flowers for hummingbirds in spring and early summer.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, red elderberry (raw berries, leaves and stems are poisonous), Saskatoon serviceberry, fireweed and western columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Alaska
 
@@ -152,7 +152,7 @@ The season is short. The US Fish and Wildlife Service lists April 15 to July 15 
 
 ::months 4-7 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Alaska
 
@@ -170,10 +170,18 @@ An ADF&G Anchorage biologist said in 2026 that many bear calls come from bears t
 
 ## A year at Alaska feeders
 
-::season Late Nov–Mar ¦ Feeding season: chickadees, redpolls, grosbeaks, woodpeckers ¦ Feed sunflower and suet; keep feeders clean
-::season April 1 ¦ Bears leave dens ¦ Take feeders down; clean up seed and hulls
-::season Apr–Oct ¦ Migrants, nesting birds, rufous hummingbirds ¦ Flowers and nest boxes only
-::season Nov ¦ Bears den, depending on weather ¦ Restart feeding once bears are denned (mid-to-late November)
+::month January ¦ Long nights mean every daylight hour counts. Put out sunflower and suet before dawn. ¦  ¦ 
+::month February ¦ Redpolls fill feeders in good years. Knock frost off ports each morning. ¦  ¦ 
+::month March ¦ Light returns and chickadees sing. Use up seed so nothing is left on March 31. ¦  ¦ 
+::month April ¦ Feeders down April 1. Clean up every hull. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month May ¦ Cranes and swans pass overhead. Plant for hummingbirds in Southeast. ¦  ¦ 
+::month June ¦ Nearly endless light and constant nesting. Leave brush and snags standing. ¦  ¦ 
+::month July ¦ Salmon are running and bears are busy. Keep seed stored inside. ¦  ¦ 
+::month August ¦ Rufous hummingbirds leave. Redpolls and siskins feed on birch and alder seed. ¦  ¦ [rufous hummingbirds](/birds/rufous-hummingbird/)
+::month September ¦ Swans and cranes gather to go. Bohemian waxwings begin to flock. ¦  ¦ 
+::month October ¦ First snow in many places. Bears are still out, so wait. ¦  ¦ 
+::month November ¦ Anchorage-area guidance says November 15 at the earliest. Check that bears near you have denned. ¦  ¦ 
+::month December ¦ Feeding season is on. A feeder near a window makes the dark days better. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -197,6 +205,14 @@ Feeder birds change across borders. Compare:
 
 ## Questions
 
+### Which chickadee is at my feeder in Anchorage, Fairbanks and Juneau?
+
+Black-capped chickadees are the common ones in Anchorage and Fairbanks, with boreal chickadees in the spruce. In Juneau you'll have chestnut-backed chickadees, which have a rich brown back.
+
+### Are there hummingbirds in Fairbanks?
+
+Not that you should expect. Rufous hummingbirds are summer birds of Southeast and the southern coast, from about April in Juneau and May around Homer until August.
+
 ### When can I feed birds in Alaska?
 
 Only in winter. ADF&G says not to feed birds from April through October, or into November depending on the weather. Anchorage-area guidance says April 1 to November 15.
@@ -211,4 +227,4 @@ The willow ptarmigan, a grouse of tundra and willow thickets. It doesn't visit b
 
 ### What birds come to feeders in Anchorage in winter?
 
-Black-capped chickadees, red-breasted nuthatches, downy and hairy woodpeckers, magpies, Steller's jays, common redpolls, pine siskins and pine grosbeaks.
+Black-capped chickadees, red-breasted nuthatches, downy and [hairy woodpeckers](/birds/hairy-woodpecker/), magpies, Steller's jays, [common redpolls](/birds/common-redpoll/), [pine siskins](/birds/pine-siskin/) and pine grosbeaks.

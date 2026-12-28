@@ -5,14 +5,14 @@ card: "Colorado"
 description: "Common backyard feeder birds in Colorado by season, from the Front Range to the mountains, and CPW advice: no bird feeders April 15 to November 15."
 imageAlt: "Illustrated chart of backyard birds in Colorado: House finch, Black-capped chickadee, Mountain chickadee, White-breasted nuthatch, Red-breasted nuthatch, Broad-tailed hummingbird, Rufous hummingbird, Dark-eyed junco"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Colorado's most common feeder birds include house finches, black-capped and mountain chickadees, dark-eyed juncos, white-breasted and red-breasted nuthatches, downy woodpeckers, northern flickers, blue jays and black-billed magpies on the Front Range, Steller's jays in the foothills, and American goldfinches and pine siskins. Colorado Parks and Wildlife (CPW) advises not hanging bird feeders from April 15 to November 15 because of bears."
 facts: State bird=Lark bunting (not a feeder bird) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to September (broad-tailed) | Watch out for=Bears; no feeders April 15–Nov 15
 hero: hide
 related: /states/utah/, /states/arizona/, /birds/stellers-jay/, /problems/bears-and-bird-feeders/
-sources: Colorado Parks and Wildlife: Spring is here and bear activity is increasing (April 2025)|https://cpw.state.co.us/news/04172025/spring-here-and-bear-activity-increasing-keep-food-sources-secured-reduce-conflicts; Colorado Parks and Wildlife: Protect your home from wildlife|https://cpw.state.co.us/protect-your-home-wildlife; Colorado Parks and Wildlife: Bears and Bird Feeders (PDF)|https://cpw.State.Co.Us/Documents/Education/LivingWithWildlife/Bears-and-Bird-Feeders.pdf; Aspen Times: Roaring Fork Valley needs to consider bird feeders bear feeders|https://aspentimes.com/news/roaring-fork-valley-needs-to-consider-bird-feeders-bear-feeders; Colorado Parks and Wildlife: Colorado saw more human-bear conflicts in 2024|https://cpw.state.co.us/news/02252025/colorado-saw-more-human-bear-conflicts-2024-cpw-provides-bear-media-kit-news-outlets; Cornell Lab: Broad-tailed Hummingbird|https://www.allaboutbirds.org/guide/Broad-tailed_Hummingbird/; Denver Audubon: Delay Tree Trimming to Protect Nests|https://denveraudubon.org/?p=14573; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Gambel oak range|https://plants.usda.gov/plant-profile/QUGA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Colorado Parks and Wildlife: Spring is here and bear activity is increasing (April 2025)|https://cpw.state.co.us/news/04172025/spring-here-and-bear-activity-increasing-keep-food-sources-secured-reduce-conflicts; Colorado Parks and Wildlife: Protect your home from wildlife|https://cpw.state.co.us/protect-your-home-wildlife; Colorado Parks and Wildlife: Bears and Bird Feeders (PDF)|https://cpw.State.Co.Us/Documents/Education/LivingWithWildlife/Bears-and-Bird-Feeders.pdf; Aspen Times: Roaring Fork Valley needs to consider bird feeders bear feeders|https://aspentimes.com/news/roaring-fork-valley-needs-to-consider-bird-feeders-bear-feeders; Colorado Parks and Wildlife: Colorado saw more human-bear conflicts in 2024|https://cpw.state.co.us/news/02252025/colorado-saw-more-human-bear-conflicts-2024-cpw-provides-bear-media-kit-news-outlets; Cornell Lab: Broad-tailed Hummingbird|https://www.allaboutbirds.org/guide/Broad-tailed_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Denver Audubon: Delay Tree Trimming to Protect Nests|https://denveraudubon.org/?p=14573; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Gambel oak range|https://plants.usda.gov/plant-profile/QUGA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Colorado feeders change with elevation. On the plains and the Front Range you get house finches, [blue jays](/birds/blue-jay/), magpies and big winter flocks of juncos. In the foothills and mountains you get [Steller's jays](/birds/stellers-jay/), [mountain chickadees](/birds/mountain-chickadee/) and nuthatches, and in some mountain towns, winter flocks of [rosy-finches](/birds/rosy-finches/). Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
+Colorado feeders change with elevation. On the plains and the Front Range you get house finches, blue jays, magpies and big winter flocks of juncos. In the foothills and mountains you get Steller's jays, [mountain chickadees](/birds/mountain-chickadee/) and nuthatches, and in some mountain towns, winter flocks of [rosy-finches](/birds/rosy-finches/). Bears live in the foothills and mountains, and CPW has a clear rule of thumb for when feeders come down.
 
 ## Most common backyard birds in Colorado
 
@@ -139,22 +139,22 @@ How many of the 25 birds on this page eat each food:
 - **Front Range cities (Denver, Colorado Springs, Fort Collins, Boulder):** house finches, blue jays, magpies, [black-capped chickadees](/birds/black-capped-chickadee/) and big winter junco flocks. Bears regularly come into foothill neighborhoods.
 - **Eastern plains:** prairie birds, blue jays, goldfinches and wintering sparrows; few bears.
 - **Mountains and mountain towns:** Steller's jays, mountain chickadees, pygmy nuthatches, Cassin's finches and, in some towns, winter rosy-finch flocks. Prime bear country.
-- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, white-crowned sparrows and lesser goldfinches.
+- **Western Slope (Grand Junction and the valleys):** magpies, scrub-jays, [white-crowned sparrows](/birds/white-crowned-sparrow/) and lesser goldfinches.
 ::endbox
+
+## Feeder birds by city in Colorado
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Denver and Boulder ¦ Blue jays from the east meet foothill birds from the west here. Bears reach the edge of Boulder every year. ¦ Broad-tailed late April to late September; Black-chinned early May to mid-September ¦ [blue jays](/birds/blue-jay/), [brown thrashers](/birds/brown-thrasher/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Colorado Springs ¦ Pines and scrub oak bring pygmy nuthatches and scrub-jays. Bears are regular on the west side. ¦ Broad-tailed mid-April to early October; Black-chinned late April to mid-September ¦ pygmy nuthatches, [Woodhouse's scrub-jays](/birds/woodhouses-scrub-jay/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city Fort Collins ¦ Older streets with big cottonwoods and ash hold the most birds. Tree sparrows visit the edges in winter. ¦ Broad-tailed late April to mid-September; Black-chinned mid-May to mid-September ¦ [orchard orioles](/birds/orchard-oriole/), [brown thrashers](/birds/brown-thrasher/), [blue jays](/birds/blue-jay/) ¦ 
+::city Grand Junction ¦ High desert with Gambel's quail and Woodhouse's scrub-jays. Black-chinned hummingbirds are the common ones. ¦ Black-chinned mid-April to late September; Broad-tailed mid-April to mid-September ¦ [Gambel's quail](/birds/gambels-quail/), [Woodhouse's scrub-jays](/birds/woodhouses-scrub-jay/), [bushtits](/birds/bushtit/) ¦ [blue jays](/birds/blue-jay/)
+::city Summit County and Vail ¦ Canada jays, Steller's jays and long winters. Towns may have their own feeder rules, so ask before hanging one. ¦ Broad-tailed late April to mid-September; Rufous passing through, late June to early September ¦ [Canada jays](/birds/canada-jay/), [fox sparrows](/birds/fox-sparrow/), [Steller's jays](/birds/stellers-jay/) ¦ [spotted towhees](/birds/spotted-towhee/), [blue jays](/birds/blue-jay/)
 
 ## Native plants for Colorado birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Colorado.
-
-::box tiles
-- **[Gambel oak](https://plants.usda.gov/plant-profile/QUGA)** (*Quercus gambelii*): acorns for jays, and thick cover for towhees.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Firecracker penstemon](https://plants.usda.gov/plant-profile/PEEA)** (*Penstemon eatonii*): bright red spring spikes for hummingbirds in dry yards.
-- **[Rocky Mountain juniper](https://plants.usda.gov/plant-profile/JUSC2)** (*Juniperus scopulorum*): berries for robins and waxwings; the best wind shelter for dry yards.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Gambel oak, chokecherry (leaves and pits are poisonous to livestock and pets), golden currant, firecracker penstemon and Rocky Mountain juniper. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Colorado
 
@@ -162,7 +162,7 @@ Denver Audubon says trees along the Front Range are likely to hold nests from Ap
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Colorado
 
@@ -181,10 +181,18 @@ Some towns, such as Aspen, have their own feeder rules, so check locally. See [b
 
 ## A year at Colorado feeders
 
-::season Nov 15–Mar ¦ Peak season: juncos, chickadees, nuthatches, finches; rosy-finches in some mountain towns ¦ Feed freely; suet and heated water
-::season Mar–Apr ¦ Bears wake up from mid-March ¦ Take feeders down by April 15
-::season Apr–Sep ¦ Broad-tailed hummingbirds, grosbeaks, buntings and orioles ¦ Flowers, water and nest boxes; no feeders in bear country
-::season Oct–Nov ¦ Juncos return; bears feeding heavily before denning ¦ Wait until November 15 to put feeders back
+::month January ¦ Rosy-finches swarm some mountain-town feeders after storms. On the Front Range, juncos of several colors feed together. ¦  ¦ 
+::month February ¦ Snow is still coming. Knock ice off suet cages and keep a heated birdbath plugged in. ¦  ¦ 
+::month March ¦ Bears start waking mid-month. Plan to have every feeder down by April 15. ¦  ¦ 
+::month April ¦ Take feeders down by April 15. Broad-tailed hummingbirds arrive, and males' wings give them away with a trill. ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [Bullock's orioles](/birds/bullocks-oriole/) ¦ 
+::month May ¦ Bullock's orioles, grosbeaks and lazuli buntings return. Offer water and flowers, not seed, in bear country. ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/) ¦ 
+::month June ¦ Nesting is in full swing in the foothills. Leave dead limbs up for woodpeckers. ¦  ¦ 
+::month July ¦ Rufous hummingbirds arrive and pick fights. Penstemon and bee balm feed them without bringing in bears. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month August ¦ Hummingbirds crowd mountain meadows. Afternoon storms refill birdbaths, so tip and scrub them. ¦  ¦ 
+::month September ¦ Hummingbirds leave by month's end. Bears are eating nearly nonstop, so keep feeders stored. ¦  ¦ [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [lazuli buntings](/birds/lazuli-bunting/)
+::month October ¦ Juncos and white-crowned sparrows return. It's still too early for feeders. ¦  ¦ 
+::month November ¦ Feeders can go back up after November 15. Start with black oil sunflower and suet. ¦  ¦ 
+::month December ¦ Mountain chickadees drift down to the plains in some winters. Look for the white eyebrow. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -213,6 +221,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which jay is in my Colorado yard?
+
+In Denver and on the plains, a crested blue-and-white bird is a blue jay. In the mountains, a dark crested one is a Steller's jay. In Grand Junction, a blue-gray jay with no crest is a Woodhouse's scrub-jay.
+
+### Can I hang a hummingbird feeder in Colorado in summer?
+
+Colorado Parks and Wildlife advises against hanging bird feeders from April 15 to November 15 because of bears. Red and tubular flowers such as penstemon are the safer choice, and broad-tailed hummingbirds love them.
 
 ### When can I put out bird feeders in Colorado?
 

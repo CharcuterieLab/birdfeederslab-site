@@ -6,12 +6,12 @@ description: "Common backyard feeder birds on Prince Edward Island by season and
 imageAlt: "Illustrated chart of backyard birds in Prince Edward Island: Blue jay, Black-capped chickadee, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Rose-breasted grosbeak, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Prince Edward Island's most common feeder birds are the blue jay (the provincial bird), black-capped chickadee, red-breasted nuthatch, downy and hairy woodpeckers, American goldfinch, mourning dove, dark-eyed junco and song sparrow, with pine siskins, redpolls and evening grosbeaks in some winters. PEI is Canada's only province without bears, so there are no bear rules for feeders."
 facts: Provincial bird=Blue jay (a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Nothing bear-related; keep feeders clean
 hero: hide
 related: /provinces/nova-scotia/, /provinces/new-brunswick/, /birds/blue-jay/, /birds/black-capped-chickadee/
-sources: Government of PEI: Birding on Prince Edward Island|https://www.princeedwardisland.ca/en/information/environment-energy-and-climate-action/birding-on-prince-edward-island; Tourism PEI: Are there bears in PEI?|https://www.tourismpei.com/askanislander/questions/are-there-bears-in-pei; CBC: There were bears on P.E.I. in bygone days|https://www.cbc.ca/1.5109653; CBC: No need to worry about P.E.I. wildlife in stormy weather|https://amp.cbc.ca/lite/story/1.5917413; Cornell Lab: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Government of PEI: Birding on Prince Edward Island|https://www.princeedwardisland.ca/en/information/environment-energy-and-climate-action/birding-on-prince-edward-island; Tourism PEI: Are there bears in PEI?|https://www.tourismpei.com/askanislander/questions/are-there-bears-in-pei; CBC: There were bears on P.E.I. in bygone days|https://www.cbc.ca/1.5109653; CBC: No need to worry about P.E.I. wildlife in stormy weather|https://amp.cbc.ca/lite/story/1.5917413; Cornell Lab: Blue Jay|https://www.allaboutbirds.org/guide/Blue_Jay/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Prince Edward Island's provincial bird is a feeder regular: the [blue jay](/birds/blue-jay/). Bird watching and bird feeding are common pastimes on the Island, where some 368 species have been recorded. Black bears once lived here but were gone by the 1900s, so PEI is the one province where bear rules don't apply to bird feeders.
 
@@ -133,19 +133,17 @@ How many of the 20 birds on this page eat each food:
 - **Eastern and western PEI woodlands:** nuthatches, purple finches and grosbeaks in irruption years.
 ::endbox
 
+## Feeder birds by city in Prince Edward Island
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Charlottetown ¦ City gardens and big trees. Jays and mourning doves are the most reliable visitors. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Summerside ¦ Farm country and wind. Tuck feeders behind a hedge or building. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+::city Souris and the east ¦ Woodlands and quiet shores with nuthatches and purple finches. Good for grosbeaks in flight years. ¦ Ruby-throated mid-May to mid-September ¦  ¦ 
+
 ## Native plants for Prince Edward Island birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Prince Edward Island.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Lowbush blueberry](https://plants.usda.gov/plant-profile/VAAN)** (*Vaccinium angustifolium*): low summer berries for robins, sparrows and thrushes; good in poor, acidic soil.
-- **[American mountain ash](https://plants.usda.gov/plant-profile/SOAM3)** (*Sorbus americana*): orange berries that bring waxwings, robins and [pine grosbeaks](/birds/pine-grosbeak/) in winter.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), lowbush blueberry and American mountain ash. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Prince Edward Island
 
@@ -153,7 +151,7 @@ Canada's nesting calendar runs from mid-April to late August on Prince Edward Is
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## PEI bird-feeding tips: no bears, so focus on consistency and cleanliness
 
@@ -169,10 +167,18 @@ Local tips:
 
 ## A year at Prince Edward Island feeders
 
-::season Dec–Feb ¦ Peak season: jays, chickadees, juncos; finches in irruption years ¦ Keep feeders full before storms
-::season Mar–May ¦ Migrants return; hummingbirds in May ¦ Add nectar in May
-::season Jun–Aug ¦ Nesting season ¦ Clean feeders often
-::season Sep–Nov ¦ Juncos and sparrows return ¦ Restart winter foods
+::month January ¦ Blue jays, your provincial bird, rule the feeder. Offer whole peanuts away from the main seed. ¦  ¦ 
+::month February ¦ Snow buntings swirl over the fields. Keep feeders full before every storm. ¦  ¦ 
+::month March ¦ Song sparrows begin to sing. Rake up winter hulls. ¦  ¦ 
+::month April ¦ Robins and sparrows return. No bears here, so feeders can stay. ¦  ¦ 
+::month May ¦ Hummingbirds arrive mid-month with catbirds. Hang nectar by May 10. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month June ¦ White-throats sing from the woodlots. Wash feeders more often as it warms. ¦  ¦ 
+::month July ¦ Goldfinches feed on thistle along the red-dirt lanes. Leave some standing. ¦  ¦ 
+::month August ¦ Hummingbirds peak at gardens. Change nectar every couple of days. ¦  ¦ 
+::month September ¦ Hummingbirds are gone by month's end. Clean and store the feeder. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::month October ¦ Juncos gather and catbirds leave. Restart suet. ¦  ¦ [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Tree sparrows reach farmland. Move feeders near spruce or shrubs for shelter. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Finches in flight years. Heated water is a rare treat for Island birds. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -196,6 +202,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### When should I put out a hummingbird feeder on PEI?
+
+By about May 10. Ruby-throated hummingbirds reach the Island around mid-May and leave by about mid to late September. With no bears, you can leave the feeder up overnight.
+
+### What seed keeps blue jays from emptying the feeder on PEI?
+
+Give them their own spot. Whole peanuts or sunflower on a tray away from the main feeder keeps them busy, while a tube with short perches or a caged feeder saves seed for chickadees and goldfinches.
 
 ### Are there bears on Prince Edward Island?
 

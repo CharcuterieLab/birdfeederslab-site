@@ -38,7 +38,7 @@ For nesting pairs, from our research-based picks. See every option in [the best 
 The National Wildlife Federation, citing entomologist Doug Tallamy, says **96 percent of land birds raise their young on insects**. One brood of Carolina chickadees needs **more than 5,000**, mostly caterpillars. No feeder can match that. You can still help a lot:
 
 - **Don't spray** for insects from April to August. Those caterpillars are baby food.
-- **Plant something native.** Oaks, cherries, willows and asters feed far more caterpillars than most garden-center plants.
+- **Plant something [native](/feeders/native-plants-for-birds/).** Oaks, cherries, willows and asters feed far more caterpillars than most garden-center plants.
 - **Leave a patch** of longer grass or leaves where bugs can live.
 
 ## Safe nesting materials

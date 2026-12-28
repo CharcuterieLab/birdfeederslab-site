@@ -5,12 +5,12 @@ card: "West Virginia"
 description: "Common backyard feeder birds in West Virginia by season, what to feed them, and WVDNR advice: take bird feeders down until late fall."
 imageAlt: "Illustrated chart of backyard birds in West Virginia: Northern cardinal, Carolina chickadee, Black-capped chickadee, Tufted titmouse, White-breasted nuthatch, Ruby-throated hummingbird, Rose-breasted grosbeak, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "West Virginia's most common feeder birds are the northern cardinal (the state bird), Carolina and black-capped chickadees, tufted titmouse, white-breasted nuthatch, downy and red-bellied woodpeckers, blue jay, American goldfinch, house finch, mourning dove and Carolina wren, with juncos and white-throated sparrows in winter. Deliberately feeding bears is illegal in West Virginia, and the WVDNR says to take bird feeders down and store them until late fall."
 facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About April to September | Watch out for=Bears statewide; the state animal
 hero: hide
 related: /states/virginia/, /states/pennsylvania/, /states/kentucky/, /problems/bears-and-bird-feeders/
-sources: WVDNR: Warns public about nuisance bear behavior (April 2022)|https://wvdnr.gov/wvdnr-warns-public-about-nuisance-bear-behavior/; WVDNR: Feeding bears puts people, property and bears at risk (2020)|https://wvdnr.gov/west-virginia-division-of-natural-resources-warns-feeding-bears-puts-people-property-and-bears-at-risk/; WVDNR: Increased nuisance bear activity around the state (2020)|https://wvdnr.gov/wvdnr-reports-increased-nuisance-bear-activity-around-the-state/; WVDNR: Reminds residents to remove bear attractants from property|https://wvdnr.gov/wvdnr-reminds-residents-to-remove-bear-attractants-from-property/; WVU Extension: Living with Black Bears in West Virginia|https://extension.wvu.edu/natural-resources/wildlife/black-bears; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: WVDNR: Warns public about nuisance bear behavior (April 2022)|https://wvdnr.gov/wvdnr-warns-public-about-nuisance-bear-behavior/; WVDNR: Feeding bears puts people, property and bears at risk (2020)|https://wvdnr.gov/west-virginia-division-of-natural-resources-warns-feeding-bears-puts-people-property-and-bears-at-risk/; WVDNR: Increased nuisance bear activity around the state (2020)|https://wvdnr.gov/wvdnr-reports-increased-nuisance-bear-activity-around-the-state/; WVDNR: Reminds residents to remove bear attractants from property|https://wvdnr.gov/wvdnr-reminds-residents-to-remove-bear-attractants-from-property/; WVU Extension: Living with Black Bears in West Virginia|https://extension.wvu.edu/natural-resources/wildlife/black-bears; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 West Virginia is mountain country, and its state bird and state animal both show up in backyards: the [northern cardinal](/birds/northern-cardinal/) at feeders all year, and the black bear, which is why West Virginia feeders come down in spring. Winter feeders are busy with chickadees, titmice, nuthatches, woodpeckers, juncos and sparrows.
 
@@ -138,32 +138,32 @@ Feed from late fall through winter.
 ::map /images/states/maps/west-virginia.svg ¦ Map of West Virginia with numbered areas: 1 The high Allegheny Mountains, 2 The Eastern Panhandle, 3 Charleston, Huntington and the southern coalfields
 
 ::box tiles numbered
-- **The high Allegheny Mountains (Snowshoe, Canaan Valley, the Monongahela):** [black-capped chickadees](/birds/black-capped-chickadee/), juncos and red-breasted nuthatches all year, and the most bears.
+- **The high Allegheny Mountains (Snowshoe, Canaan Valley, the Monongahela):** black-capped chickadees, juncos and red-breasted nuthatches all year, and the most bears.
 - **The Eastern Panhandle (Martinsburg, Harpers Ferry):** a Mid-Atlantic mix, milder winters.
-- **Charleston, Huntington and the southern coalfields:** [Carolina chickadees](/birds/carolina-chickadee/) and [Carolina wrens](/birds/carolina-wren/). The WVDNR's urban bear study found bears living in and around major cities.
+- **Charleston, Huntington and the southern coalfields:** Carolina chickadees and [Carolina wrens](/birds/carolina-wren/). The WVDNR's urban bear study found bears living in and around major cities.
 ::endbox
+
+## Feeder birds by city in West Virginia
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Charleston ¦ Carolina chickadees and wrens in every hollow. The state's urban study found bears living in and around the city. ¦ Ruby-throated mid-April to early October ¦  ¦ [black-capped chickadees](/birds/black-capped-chickadee/)
+::city Morgantown ¦ North enough for black-capped chickadees alongside Carolinas. Tree sparrows turn up in winter. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/), [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::city Martinsburg and Harpers Ferry ¦ Potomac country, warmer and drier than the mountains. Hummingbirds stay into mid-October. ¦ Ruby-throated late April to mid-October ¦  ¦ 
+::city Huntington ¦ Ohio River lowlands with the state's mildest winters. Expect southern birds all year. ¦ Ruby-throated mid-April to mid-October ¦  ¦ [black-capped chickadees](/birds/black-capped-chickadee/)
+::city Snowshoe and Canaan Valley ¦ Spruce and snow. Juncos, black-capped chickadees and red-breasted nuthatches all year, and more bears than anywhere. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/) ¦ [Carolina chickadees](/birds/carolina-chickadee/)
 
 ## Native plants for West Virginia birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to West Virginia.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[Wild bergamot](https://plants.usda.gov/plant-profile/MOFI)** (*Monarda fistulosa*): lavender summer flowers for hummingbirds; seed heads for goldfinches.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, Allegheny serviceberry, red columbine and wild bergamot. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in West Virginia
 
-Most yard birds in West Virginia nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
+Most yard birds in West Virginia nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in West Virginia
 
@@ -181,10 +181,18 @@ The WVDNR says trapping and relocating problem bears is logistically impossible,
 
 ## A year at West Virginia feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, titmice, juncos, sparrows ¦ Feed freely; suet and water
-::season Mid-March ¦ Bears leave dens ¦ Take feeders down, clean and store them
-::season Apr–Oct ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
-::season Nov ¦ Juncos and sparrows return; bears den ¦ Put feeders back up in late fall
+::month January ¦ Tree sparrows and juncos mix on farm edges. Keep suet out for the woodpeckers. ¦  ¦ 
+::month February ¦ Ravens tumble over the ridges. Bluebirds inspect boxes on warm days. ¦  ¦ 
+::month March ¦ Bears leave dens around mid-month. Take feeders down, clean them and store them until late fall. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month April ¦ Hummingbirds and buntings arrive. Plant red columbine and bee balm for them. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [indigo buntings](/birds/indigo-bunting/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::month May ¦ Grosbeaks sing in the mountains. Leave the feeders put away. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ Wood thrushes sing at dusk. A birdbath near shrubs brings them close. ¦  ¦ 
+::month July ¦ WVDNR says birds don't need feeding in summer. Let berry bushes do the work. ¦  ¦ 
+::month August ¦ Goldfinches on thistle, hummingbirds on jewelweed. No feeder required. ¦  ¦ 
+::month September ¦ Hawks stream over the Allegheny Front. Catbirds fill up on pokeberries. ¦  ¦ 
+::month October ¦ Juncos drop to the valleys. Bears are still foraging, so wait. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month November ¦ Feeders go back up in late fall once bears den. Start with black oil sunflower. ¦  ¦ [gray catbirds](/birds/gray-catbird/)
+::month December ¦ High-country snow pushes birds downhill. Heated water is a big draw. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
 
 ## See live counts for your area
 
@@ -211,6 +219,14 @@ Feeder birds change across state lines. Compare:
 ::endbox
 
 ## Questions
+
+### Which chickadee is at my feeder in Charleston, Morgantown or Snowshoe?
+
+Charleston and Huntington have Carolina chickadees. Snowshoe and Canaan Valley have black-capped chickadees. Morgantown can have both, including hybrids.
+
+### Can I leave a hummingbird feeder up in West Virginia in summer?
+
+The WVDNR asks people to take down all feeders, hummingbird feeders included, from spring until late fall. Bee balm, columbine and jewelweed bring in hummingbirds without drawing bears to your porch.
 
 ### Is it illegal to feed bears in West Virginia?
 

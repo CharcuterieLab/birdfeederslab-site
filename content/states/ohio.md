@@ -5,14 +5,14 @@ card: "Ohio"
 description: "Common backyard feeder birds in Ohio by season, what to feed them, and Ohio DNR tips on seed, goldfinches in winter and hummingbird nectar."
 imageAlt: "Illustrated chart of backyard birds in Ohio: Northern cardinal, Black-capped chickadee, Carolina chickadee, Tufted titmouse, White-breasted nuthatch, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Ohio's most common feeder birds are the northern cardinal (the state bird), chickadees (black-capped in the north, Carolina in the south), tufted titmice, white-breasted nuthatches, downy and red-bellied woodpeckers, blue jays, American goldfinches, house finches and mourning doves, plus juncos in winter. The Ohio DNR calls black oil sunflower the favorite seed of most Ohio birds."
 facts: State bird=Northern cardinal | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About late April to early October
 hero: hide
 related: /states/illinois/, /states/pennsylvania/, /birds/carolina-chickadee/, /foods/black-oil-sunflower/
-sources: Ohio Department of Natural Resources: Attracting Birds in Ohio (PDF)|https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/backyard-wildlife/Attracting%20Birds%20in%20Ohio%20pub037.pdf; Ohio State University, Fairfield County Master Gardeners: Winter Bird Feeding Tips|https://u.osu.edu/fairfieldmg/2024/01/20/winter-bird-feeding-tips-to-consider; Cincinnati Parks: Bird Feeding Tips|https://www.cincinnati-oh.gov/cincyparks/learn-explore/adventure-on-your-own/bird-feeding-tips/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Ohio Department of Natural Resources: Attracting Birds in Ohio (PDF)|https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/wildlife/backyard-wildlife/Attracting%20Birds%20in%20Ohio%20pub037.pdf; Ohio State University, Fairfield County Master Gardeners: Winter Bird Feeding Tips|https://u.osu.edu/fairfieldmg/2024/01/20/winter-bird-feeding-tips-to-consider; Cincinnati Parks: Bird Feeding Tips|https://www.cincinnati-oh.gov/cincyparks/learn-explore/adventure-on-your-own/bird-feeding-tips/; Cornell Lab: Carolina Chickadee|https://www.allaboutbirds.org/guide/Carolina_Chickadee/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Ohio is cardinal country: the state bird is at feeders all year in every county. The state sits on the line between northern and southern birds, so northern Ohio feeders get [black-capped chickadees](/birds/black-capped-chickadee/) and southern Ohio feeders get [Carolina chickadees](/birds/carolina-chickadee/). Winter brings juncos and sparrows, and goldfinches stay all winter.
+Ohio is cardinal country: the state bird is at feeders all year in every county. The state sits on the line between northern and southern birds, so northern Ohio feeders get black-capped chickadees and southern Ohio feeders get Carolina chickadees. Winter brings juncos and sparrows, and goldfinches stay all winter.
 
 ## Most common backyard birds in Ohio
 
@@ -63,7 +63,7 @@ These birds live in Ohio all year and visit feeders in most parts of the state.
 
 ## Winter visitors
 
-Juncos, tree sparrows and [white-throated sparrows](/birds/white-throated-sparrow/) arrive in fall, and the Ohio DNR notes that goldfinches don't leave in winter, so keep nyjer up all year.
+Juncos, tree sparrows and white-throated sparrows arrive in fall, and the Ohio DNR notes that goldfinches don't leave in winter, so keep nyjer up all year.
 
 ::bird dark-eyed-junco ¦ /birds/dark-eyed-junco/ ¦ Dark-eyed junco ¦ [white millet](/foods/white-proso-millet/), [sunflower hearts](/foods/sunflower-hearts/) ¦ Feeds on the ground
 ::bird american-tree-sparrow ¦ /birds/american-tree-sparrow/ ¦ American tree sparrow ¦ [white millet](/foods/white-proso-millet/) ¦ Farm edges and fields
@@ -142,43 +142,51 @@ The Ohio DNR's advice is simple: black oil sunflower is the favorite seed of mos
 - **Southern and southeastern Ohio:** Carolina chickadees, [Carolina wrens](/birds/carolina-wren/), more forest birds and, increasingly, black bears in the eastern hills. If a bear visits, take feeders down for a few weeks.
 ::endbox
 
+## Feeder birds by city in Ohio
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Cleveland ¦ Black-capped chickadee country, with the state's heaviest snow just to the east. The lake also slows spring, so juncos stay later. ¦ Ruby-throated late April to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/) ¦ [Carolina chickadees](/birds/carolina-chickadee/)
+::city Toledo ¦ Flat, open and close to the marshes. Spring migration here is among the best in the country. ¦ Ruby-throated early May to early October ¦ [black-capped chickadees](/birds/black-capped-chickadee/) ¦ [Carolina chickadees](/birds/carolina-chickadee/)
+::city Columbus ¦ Your chickadees are nearly all Carolinas, even though black-cappeds live not far north. Hummingbirds can linger into mid-October. ¦ Ruby-throated late April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+::city Cincinnati and Dayton ¦ The mildest winters in the state and the earliest hummingbirds. Carolina wrens and mockingbirds stay all year. ¦ Ruby-throated mid-April to mid-October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ [black-capped chickadees](/birds/black-capped-chickadee/)
+::city Athens ¦ Wooded hills with woodpeckers, titmice and the occasional wandering bear. Keep seed locked away in spring. ¦ Ruby-throated mid-April to early October ¦ [Carolina chickadees](/birds/carolina-chickadee/) ¦ 
+
 ## Native plants for Ohio birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Ohio.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Purple coneflower](https://plants.usda.gov/plant-profile/ECPU)** (*Echinacea purpurea*): seed heads that goldfinches pick at from late summer into winter.
-- **[Cardinal flower](https://plants.usda.gov/plant-profile/LOCA2)** (*Lobelia cardinalis*): tall red spikes for hummingbirds in late summer; likes damp soil.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, Allegheny serviceberry, purple coneflower and cardinal flower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Ohio
 
-Most yard birds in Ohio nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in Ohio nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## Ohio tips from the DNR
 
 ::box tiles
 - **Feeding all year is fine** in most of Ohio, but keep feeders full and clear of snow and ice in winter, especially early morning and late afternoon.
-- **Hummingbird nectar:** the DNR recommends 4 parts water to 1 part white sugar, boiled for 2 minutes and cooled. Hummingbirds migrate on schedule regardless of feeders, so it's fine to leave feeders up into fall.
-- **Hawks:** Cooper's hawks, sharp-shinned hawks and American kestrels may hunt at Ohio feeders. See [hawks at bird feeders](/problems/hawks-at-bird-feeders/).
+- **Hummingbird feeders:** the DNR says it's fine to leave them up into fall, because hummingbirds migrate on schedule either way. Use its simple mix of [4 parts water to 1 part sugar](/hummingbirds/hummingbird-nectar-recipe/).
+- **Hawks:** [Cooper's hawks](/birds/coopers-hawk/), sharp-shinned hawks and American kestrels may hunt at Ohio feeders. See [hawks at bird feeders](/problems/hawks-at-bird-feeders/).
 - **Disease:** the Ohio Division of Wildlife has lifted its earlier advice to stop feeding birds, but [clean feeders](/start/how-to-clean-a-bird-feeder/) regularly.
 ::endbox
 
 ## A year at Ohio feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, goldfinches, all the residents ¦ Keep feeders full and clear of snow; add suet and water
-::season Mar–May ¦ Spring migration; orioles and hummingbirds by late April ¦ Add oranges, jelly and sugar water
-::season Jun–Aug ¦ Nesting season; goldfinches nest late in summer ¦ Keep nyjer up; offer mealworms for bluebirds
-::season Sep–Nov ¦ Hummingbirds leave by early October; juncos return ¦ Leave nectar up for late migrants; restart suet
+::month January ¦ Lake-effect snow in the northeast, ice in the south. Clear trays early and again before dusk, when birds feed most. ¦  ¦ 
+::month February ¦ Cardinals, your state bird, start singing. Hang nest boxes for bluebirds before month's end. ¦  ¦ 
+::month March ¦ Woodcocks display and blackbirds return. If a bear shows up in the eastern hills, take feeders in for a few weeks. ¦  ¦ 
+::month April ¦ Tree sparrows leave and hummingbirds arrive, reaching the south first. Have nectar up by mid-April around Cincinnati and by late April up north. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Warblers crowd the Lake Erie shore and spill into yards. Put out oranges and jelly the first week. ¦  ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/)
+::month June ¦ House wrens and bluebirds are feeding young. Offer live mealworms in a shallow dish. ¦  ¦ 
+::month July ¦ Fledgling season. Fewer birds at seed is normal, so cut portions and wash feeders often. ¦  ¦ 
+::month August ¦ Goldfinches carry thistle down to line late nests. Leave some seed heads standing for them. ¦  ¦ 
+::month September ¦ Hummingbird traffic peaks. The DNR says it's fine to leave nectar up, because feeders don't delay migration. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ White-throats and juncos return. Restart suet and rake leaves under shrubs instead of bagging them. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/), [white-throated sparrows](/birds/white-throated-sparrow/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [gray catbirds](/birds/gray-catbird/), [house wrens](/birds/house-wren/)
+::month November ¦ Goldfinches are now olive-brown, not gone. Keep nyjer fresh and add black oil sunflower. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Christmas Bird Counts run across the state. Set out a heated birdbath before ponds freeze. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -206,6 +214,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Which chickadee do I have in Cleveland, Columbus or Cincinnati?
+
+In Cleveland and Toledo you almost certainly have black-capped chickadees. In Columbus, Cincinnati, Dayton and Athens the usual bird is the Carolina chickadee. The changeover runs across the state north of Columbus, and the two interbreed there.
+
+### Do I need to worry about bears at my feeder in Ohio?
+
+In most of the state, no. Black bears turn up mainly in the eastern and southeastern hills, and numbers are slowly rising. If one visits, take feeders down for a few weeks and clean up spilled seed.
+
 ### What is the best bird seed in Ohio?
 
 Black oil sunflower. The Ohio DNR calls it the favorite seed of most Ohio birds; add nyjer for goldfinches and suet in winter.
@@ -214,10 +230,6 @@ Black oil sunflower. The Ohio DNR calls it the favorite seed of most Ohio birds;
 
 Yes. The Ohio DNR notes they don't leave in fall. They molt to a drab olive color, so many people don't recognize them, but they keep using nyjer feeders all winter.
 
-### Does Ohio have black-capped or Carolina chickadees?
-
-Both. Black-capped chickadees live in northern Ohio and Carolina chickadees in the south, meeting across central Ohio.
-
 ### What is Ohio's state bird?
 
-The northern cardinal. It's at Ohio feeders all year.
+The [northern cardinal](/birds/northern-cardinal/). It's at Ohio feeders all year.

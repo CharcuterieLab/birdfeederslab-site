@@ -147,6 +147,20 @@ function markdown(src) {
       out.push(`<ol class="seasons">${rows.map(([when, expect, todo], k) => `<li class="season s${k + 1}"><strong class="season-when">${inline(when)}</strong><span class="season-label">Expect</span><p>${inline(expect)}</p><span class="season-label">Do</span><p>${inline(todo)}</p></li>`).join('')}</ol>`);
       continue;
     }
+    // "::month January ¦ note ¦ arriving ¦ leaving": 12-month list on state pages (states-source/local.py)
+    if (line.startsWith('::month ')) {
+      flush();
+      const rows = group(i, 'month'); i += rows.length - 1;
+      out.push(`<ol class="yearlist">${rows.map(([m, note, arr, dep], k) => `<li class="ym" data-ym="${k + 1}"><strong class="ym-name">${esc(m)}</strong><div class="ym-body"><p>${inline(note)}</p>${arr ? `<p class="ym-move"><b class="in">Arriving</b> ${inline(arr)}</p>` : ''}${dep ? `<p class="ym-move"><b class="out">Leaving</b> ${inline(dep)}</p>` : ''}</div></li>`).join('')}</ol>`);
+      continue;
+    }
+    // "::city Name ¦ note ¦ hummingbird dates ¦ more likely here ¦ unlikely here"
+    if (line.startsWith('::city ')) {
+      flush();
+      const rows = group(i, 'city'); i += rows.length - 1;
+      out.push(`<ul class="citygrid">${rows.map(([c, note, hum, more, rare]) => `<li class="city"><strong class="city-name">${esc(c)}</strong><p>${inline(note)}</p><dl>${more ? `<div><dt>More likely here</dt><dd>${inline(more)}</dd></div>` : ''}${rare ? `<div><dt>Unlikely here</dt><dd>${inline(rare)}</dd></div>` : ''}${hum ? `<div><dt>Hummingbirds</dt><dd>${inline(hum)}</dd></div>` : ''}</dl></li>`).join('')}</ul>`);
+      continue;
+    }
     // "::map /images/states/maps/ohio.svg ¦ alt text" (made by states-source/visuals.py)
     const mp = line.match(/^::map\s+(\S+)\s*¦\s*(.*)$/);
     if (mp) {
@@ -458,7 +472,7 @@ function renderArticle(p) {
   ${crumbHtml(items)}
   ${pn.top}
   <h1>${esc(pageTitle(p))}</h1>
-  <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? ' · Fact-checked against the sources listed below' : ''}</p>
+  <p class="byline">By <a href="/about/">${esc(site.author)}</a> · Updated ${fmtDate(fm.updated)}${sources.length ? (/^::city |^::month /m.test(p.body) ? ' · Sources are listed below' : ' · Fact-checked against the sources listed below') : ''}</p>
   ${(fm.disclosure === 'yes' || /^::pick|\(amazon:/m.test(p.body)) ? `<p class="disclosure">Research-based picks, not hands-on tests: see <a href="/how-we-choose/">how we choose</a>. ${esc(site.amazonDisclosure)} <a href="/disclosure/">Disclosure</a>.</p>` : ''}
   ${fm.answer ? answerHtml(fm.answer, { inline, esc, region: p.hub.slug === 'states' }) : ''}
   ${p.image && fm.hero !== 'hide' ? `<figure class="hero-img"><img src="${p.image}"${imgAttrs(p.image)} alt="${esc(fm.imageAlt || 'Illustration: ' + pageTitle(p))}"><figcaption>Illustration</figcaption></figure>` : ''}

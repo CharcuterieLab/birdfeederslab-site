@@ -5,12 +5,12 @@ card: "New Hampshire"
 description: "Common backyard feeder birds in New Hampshire by season, what to feed them, and NH Fish and Game advice: feeders down by April 1, back up December 1."
 imageAlt: "Illustrated chart of backyard birds in New Hampshire: Black-capped chickadee, Tufted titmouse, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: northeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "New Hampshire's most common feeder birds are the black-capped chickadee, tufted titmouse, red-breasted and white-breasted nuthatches, downy and hairy woodpeckers, blue jay, American goldfinch, northern cardinal and purple finch (the state bird), with juncos, pine siskins, redpolls and evening grosbeaks in some winters. NH Fish and Game asks residents to take feeders down by April 1, or by March 15 south of the White Mountains, and wait until about December 1 to put them back."
 facts: State bird=Purple finch | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September | Watch out for=Bears; feeders down April 1–Dec 1
 hero: hide
 related: /states/maine/, /states/vermont/, /birds/purple-finch/, /problems/bears-and-bird-feeders/
-sources: NH Fish and Game: Black Bears in New Hampshire|https://www.wildlife.nh.gov/wildlife-and-habitat/black-bears-new-hampshire; NH Fish and Game: Be responsible with bear attractants this spring (March 2025)|https://nhfishgame.com/2025/03/27/be-responsible-with-bear-attractants-this-spring/; AP via WHDH: Time to take down bird feeders in New Hampshire|https://whdh.com/news/time-to-take-down-bird-feeders-in-new-hampshire/; NHPR: Taking down bird feeders will keep bears out of the yard|https://www.nhpr.org/post/its-time-again-officials-say-taking-down-bird-feeders-will-keep-bears-out-yard; AP via Washington Times: Bird feeders should be down April 1 (2016)|https://www.washingtontimes.com/news/2016/apr/2/officials-say-bird-feeders-should-be-down-april-1-/; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: NH Fish and Game: Black Bears in New Hampshire|https://www.wildlife.nh.gov/wildlife-and-habitat/black-bears-new-hampshire; NH Fish and Game: Be responsible with bear attractants this spring (March 2025)|https://nhfishgame.com/2025/03/27/be-responsible-with-bear-attractants-this-spring/; AP via WHDH: Time to take down bird feeders in New Hampshire|https://whdh.com/news/time-to-take-down-bird-feeders-in-new-hampshire/; NHPR: Taking down bird feeders will keep bears out of the yard|https://www.nhpr.org/post/its-time-again-officials-say-taking-down-bird-feeders-will-keep-bears-out-yard; AP via Washington Times: Bird feeders should be down April 1 (2016)|https://www.washingtontimes.com/news/2016/apr/2/officials-say-bird-feeders-should-be-down-april-1-/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Maryland Extension: Songbirds (PDF)|https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/FS613_WMgtSongbirds.pdf; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 New Hampshire's state bird is a feeder bird: the [purple finch](/birds/purple-finch/), a raspberry-colored finch that loves black oil sunflower. Winter feeders here are full of chickadees, titmice, nuthatches and jays, and some years bring redpolls and [evening grosbeaks](/birds/evening-grosbeak/) down from the north. With more than 6,000 black bears, New Hampshire is also one of the states where "bird feeders become bear feeders" every spring.
 
@@ -139,30 +139,30 @@ Feed from about December 1 through March.
 ::box tiles numbered
 - **Southern New Hampshire (Nashua, Manchester, the Seacoast):** cardinals, titmice and [red-bellied woodpeckers](/birds/red-bellied-woodpecker/); bears wake earlier here, so Fish and Game suggests feeders down by March 15 or the first spring-like weather.
 - **Lakes Region and central NH:** classic north-woods-edge feeders and plenty of bears.
-- **The White Mountains and the North Country:** boreal birds, [Canada jays](/birds/canada-jay/), redpolls and grosbeaks in irruption years; feeders down by April 1.
+- **The White Mountains and the North Country:** boreal birds, Canada jays, redpolls and grosbeaks in irruption years; feeders down by April 1.
 ::endbox
+
+## Feeder birds by city in New Hampshire
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Manchester and Nashua ¦ The mildest part of the state. Mockingbirds live here, and Fish and Game suggests taking feeders in by March 15. ¦ Ruby-throated early May to early October ¦ [northern mockingbirds](/birds/northern-mockingbird/) ¦ 
+::city Portsmouth and the Seacoast ¦ Ocean air keeps winters softer and brings orchard orioles in summer. Juncos are mostly winter birds here. ¦ Ruby-throated early May to early October ¦ [northern mockingbirds](/birds/northern-mockingbird/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Concord ¦ Merrimack Valley farms and woods. A good mix of southern and northern birds. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city Hanover and Lebanon ¦ Connecticut River country with deep woods close by. Bears are part of the neighborhood. ¦ Ruby-throated early May to late September ¦  ¦ 
+::city North Conway and the White Mountains ¦ Canada jays greet hikers here. The take-down date is April 1, and bears are common. ¦ Ruby-throated early May to late September ¦ [Canada jays](/birds/canada-jay/) ¦ 
 
 ## Native plants for New Hampshire birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to New Hampshire.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Highbush blueberry](https://plants.usda.gov/plant-profile/VACO)** (*Vaccinium corymbosum*): summer berries for robins, catbirds, bluebirds and orioles.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Red columbine](https://plants.usda.gov/plant-profile/AQCA)** (*Aquilegia canadensis*): blooms when [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) arrive in spring; seeds for finches.
-- **[New England aster](https://plants.usda.gov/plant-profile/SYNO2)** (*Symphyotrichum novae-angliae*): late flowers full of insects; fluffy seeds for goldfinches and juncos.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, highbush blueberry, common winterberry (berries are toxic to people and pets), red columbine and New England aster. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in New Hampshire
 
-Most yard birds in New Hampshire nest from about April through August, and mid-May to mid-August is the busy stretch. Cardinals, chickadees and robins start first; catbirds and house wrens follow in May, and goldfinches wait for summer.
+Most yard birds in New Hampshire nest from about April through August, with the peak from mid-May on.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in New Hampshire
 
@@ -178,10 +178,18 @@ There's no penalty for leaving feeders up, according to the department, but bear
 
 ## A year at New Hampshire feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, nuthatches, purple finches; redpolls and grosbeaks in irruption years ¦ Feed; suet and heated water
-::season Mar ¦ Bears wake; earlier in the south ¦ Feeders down by March 15 in the south, April 1 statewide
-::season Apr–Nov ¦ Migrants and nesting birds ¦ Native plants, water and nest boxes
-::season Dec 1 ¦ Bears denned ¦ Put feeders back up
+::month January ¦ Purple finches, your state bird, may join the goldfinches. Males have a raspberry wash and females a bold white eyebrow. ¦  ¦ 
+::month February ¦ Chickadees sing on bright mornings. In the south, start planning for an early take-down. ¦  ¦ 
+::month March ¦ South of the White Mountains, feeders down by March 15 or the first spring-like stretch. ¦  ¦ 
+::month April ¦ Everything down by April 1 statewide. Clean and store it. ¦ [gray catbirds](/birds/gray-catbird/) ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles, grosbeaks and hummingbirds arrive in the first two weeks. Lilacs and apple blossoms feed them. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ 
+::month June ¦ Hermit thrushes sing at dusk. Leave brushy edges for nests. ¦  ¦ 
+::month July ¦ Loons on the lakes, hummingbirds on the bee balm. Keep the birdbath cool and clean. ¦  ¦ 
+::month August ¦ Goldfinches nest. Let the thistles stand. ¦  ¦ 
+::month September ¦ Broad-winged hawks pass by the thousands. Hummingbirds are gone by month's end or soon after. ¦  ¦ [Baltimore orioles](/birds/baltimore-oriole/)
+::month October ¦ Juncos and tree sparrows move in. Bears are still feeding, so wait. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Hold off until December 1 or lasting winter weather. Blue jays will be fine on acorns. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Feeders up. Sunflower, suet and heated water will bring the regulars back in days. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -207,6 +215,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### How do I tell a purple finch from a house finch in New Hampshire?
+
+A male purple finch looks dipped in raspberry juice, back included, while a male [house finch](/birds/house-finch/) is redder on the head and chest with brown streaks on the belly. Female purple finches have a bold white eyebrow.
+
+### Is the feeder take-down date different in the White Mountains?
+
+Yes. Fish and Game says April 1 for the White Mountains and north. South of there, it suggests March 15 or the first spring-like weather, whichever comes first.
 
 ### When should I take down bird feeders in New Hampshire?
 

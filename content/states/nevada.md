@@ -5,14 +5,14 @@ card: "Nevada"
 description: "Common backyard feeder birds in Nevada by season, from Las Vegas to Reno and Tahoe, what to feed them, and NDOW advice on feeders and bears."
 imageAlt: "Illustrated chart of backyard birds in Nevada: House finch, Lesser goldfinch, Gambel's quail, California quail, White-winged dove, Costa's hummingbird, Black-chinned hummingbird, White-crowned sparrow"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Nevada's feeder birds depend on where you live. In Las Vegas: house finches, lesser goldfinches, Gambel's quail, doves, verdins and Anna's and Costa's hummingbirds. In Reno and Tahoe: mountain chickadees, Steller's jays, dark-eyed juncos, California quail, house finches and pine siskins. The Nevada Department of Wildlife urges people to remove bird feeders, including hummingbird feeders, where bears have been seen."
 facts: State bird=Mountain bluebird (rarely at feeders) | Best first feeder=Woodlink Absolute II (hopper) | Best all-round seed=Black oil sunflower | Hummingbirds=All year in Las Vegas (Anna's) | Watch out for=Bears in western Nevada and Tahoe
 hero: hide
 related: /states/california/, /states/arizona/, /states/utah/, /problems/bears-and-bird-feeders/
-sources: KTVN 2 News: NDOW urges residents to remove bird feeders as bear activity picks up|https://www.2news.com/news/california/ndow-urges-residents-to-remove-bird-feeders-as-bear-activity-picks-up/article_76bfc7f5-4f31-4054-ab11-6567ad5e0547.html; California Department of Fish and Wildlife: Spring weather brings hungry bears to Tahoe region (Tahoe Interagency Bear Team)|https://wildlife.ca.gov/News/Archive/spring-weather-brings-hungry-bears-to-tahoe-region; California State Parks: Keep Tahoe Bears Wild (interagency release)|https://www.parks.ca.gov/NewsRelease/885; AP via News 3 LV: Don't feed the bears, but birds OK, Tahoe research shows|https://news3lv.com/news/offbeat/dont-feed-bears-birds-ok-tahoe-research-yellowstone-national-park-university-nevada-scientists-professor-vladimir-pravosudovs-chickadee-cognition-lab; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Desert willow range|https://plants.usda.gov/plant-profile/CHLI2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: KTVN 2 News: NDOW urges residents to remove bird feeders as bear activity picks up|https://www.2news.com/news/california/ndow-urges-residents-to-remove-bird-feeders-as-bear-activity-picks-up/article_76bfc7f5-4f31-4054-ab11-6567ad5e0547.html; California Department of Fish and Wildlife: Spring weather brings hungry bears to Tahoe region (Tahoe Interagency Bear Team)|https://wildlife.ca.gov/News/Archive/spring-weather-brings-hungry-bears-to-tahoe-region; California State Parks: Keep Tahoe Bears Wild (interagency release)|https://www.parks.ca.gov/NewsRelease/885; AP via News 3 LV: Don't feed the bears, but birds OK, Tahoe research shows|https://news3lv.com/news/offbeat/dont-feed-bears-birds-ok-tahoe-research-yellowstone-national-park-university-nevada-scientists-professor-vladimir-pravosudovs-chickadee-cognition-lab; Cornell Lab: Costa's Hummingbird|https://www.allaboutbirds.org/guide/Costas_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; KYMA: Arizona Game and Fish on nesting season|https://kyma.com/?p=1251466; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Desert willow range|https://plants.usda.gov/plant-profile/CHLI2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Nevada has two very different feeder worlds. Las Vegas and the south are Mojave Desert, with quail, doves, [verdins](/birds/verdin/) and hummingbirds all year. Reno, Carson City and Lake Tahoe sit against the Sierra Nevada, with [mountain chickadees](/birds/mountain-chickadee/), jays and juncos, and black bears that come right into neighborhoods. The state bird, the mountain bluebird, rarely visits feeders at all.
+Nevada has two very different feeder worlds. Las Vegas and the south are Mojave Desert, with quail, doves, verdins and hummingbirds all year. Reno, Carson City and Lake Tahoe sit against the Sierra Nevada, with [mountain chickadees](/birds/mountain-chickadee/), jays and juncos, and black bears that come right into neighborhoods. The state bird, the mountain bluebird, rarely visits feeders at all.
 
 ## Most common backyard birds in Nevada
 
@@ -135,24 +135,24 @@ How many of the 24 birds on this page eat each food:
 
 ::box tiles numbered
 - **Las Vegas and southern Nevada:** Mojave Desert birds: quail, doves, verdins, house finches, lesser goldfinches and hummingbirds all year. Water brings in as many birds as seed. No bear issues in the city.
-- **Reno, Carson City and western Nevada:** [California quail](/birds/california-quail/), house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
-- **Lake Tahoe:** mountain chickadees, [Steller's jays](/birds/stellers-jay/), juncos and Cassin's finches, and prime bear country.
+- **Reno, Carson City and western Nevada:** California quail, house finches, lesser goldfinches, magpies and juncos. Bears come down from the Carson Range into neighborhoods, especially in summer.
+- **Lake Tahoe:** mountain chickadees, Steller's jays, juncos and Cassin's finches, and prime bear country.
 - **Northern and eastern Nevada (Elko, Ely):** high-desert birds, magpies and pinyon jays, with cold winters.
 ::endbox
 
+## Feeder birds by city in Nevada
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Las Vegas ¦ Mojave yards get verdins, Gambel's quail and hummingbirds all year. Put your money into shade and water. ¦ Anna's all year; Black-chinned late March to mid-October ¦ [verdins](/birds/verdin/), [Gambel's quail](/birds/gambels-quail/), [white-winged doves](/birds/white-winged-dove/) ¦ [black-billed magpies](/birds/black-billed-magpie/), [California quail](/birds/california-quail/)
+::city Reno and Sparks ¦ Quail and scrub-jays in the neighborhoods, and bears coming down from the Carson Range in summer. ¦ Anna's all year; Black-chinned late April to mid-September ¦ [California scrub-jays](/birds/california-scrub-jay/), [golden-crowned sparrows](/birds/golden-crowned-sparrow/), [Steller's jays](/birds/stellers-jay/) ¦ 
+::city Incline Village and Lake Tahoe ¦ Prime bear country. The interagency team asks people to take feeders down completely. ¦ Rufous mid-April to mid-September; Black-chinned early May to late August ¦ pygmy nuthatches, [fox sparrows](/birds/fox-sparrow/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city Carson City ¦ Foothill birds and pygmy nuthatches in the pines. Bears pass through, so ask neighbors about sightings. ¦ Black-chinned mid-April to mid-September; Rufous mid-April to mid-September ¦ [California scrub-jays](/birds/california-scrub-jay/), pygmy nuthatches, [Steller's jays](/birds/stellers-jay/) ¦ 
+::city Elko ¦ Cold high desert with magpies. Broad-tailed hummingbirds visit in summer, while Anna's are rare. ¦ Black-chinned late April to mid-September; Broad-tailed early May to mid-August ¦ [black-billed magpies](/birds/black-billed-magpie/) ¦ [Anna's hummingbirds](/birds/annas-hummingbird/)
+
 ## Native plants for Nevada birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Nevada.
-
-::box tiles
-- **[Desert willow](https://plants.usda.gov/plant-profile/CHLI2)** (*Chilopsis linearis*): pink trumpet flowers for hummingbirds from spring into summer.
-- **[Utah serviceberry](https://plants.usda.gov/plant-profile/AMUT)** (*Amelanchier utahensis*): summer berries for robins, waxwings and tanagers; handles dry soil.
-- **[Golden currant](https://plants.usda.gov/plant-profile/RIAU)** (*Ribes aureum*): spring flowers for hummingbirds, then berries for robins and finches.
-- **[Firecracker penstemon](https://plants.usda.gov/plant-profile/PEEA)** (*Penstemon eatonii*): bright red spring spikes for hummingbirds in dry yards.
-- **[Skunkbush sumac](https://plants.usda.gov/plant-profile/RHTR)** (*Rhus trilobata*): red berries for quail, robins and flickers; needs almost no water.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** desert willow, Utah serviceberry, golden currant, firecracker penstemon and skunkbush sumac. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Nevada
 
@@ -160,7 +160,7 @@ Timing depends on elevation. Las Vegas yards can have nests by late winter, like
 
 ::months 2-8 ¦ 4-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Nevada
 
@@ -174,10 +174,18 @@ Feeding bears, even unintentionally, can lead to fines and possible jail time in
 
 ## A year at Nevada feeders
 
-::season Dec–Feb ¦ Peak season: white-crowned sparrows, juncos, finches; Anna's hummingbirds nesting in Las Vegas ¦ Seed, nectar and water
-::season Mar–May ¦ Hummingbird migration; bears wake up in the Sierra ¦ Bring feeders in or take them down in bear areas
-::season Jun–Aug ¦ Desert heat in the south; peak bear calls in the west ¦ Water first; no feeders where bears have been seen
-::season Sep–Nov ¦ Winter sparrows arrive ¦ Restart feeders once bears den in the west
+::month January ¦ Anna's hummingbirds nest in Las Vegas. Up north, keep suet out for chickadees and flickers. ¦  ¦ 
+::month February ¦ Costa's hummingbirds display over desert washes. White-crowned sparrows are still everywhere. ¦  ¦ 
+::month March ¦ Black-chins reach the south. In the Sierra, bears are waking, so bring feeders in. ¦  ¦ 
+::month April ¦ Orioles and grosbeaks arrive in the western valleys. Set out oranges away from bear areas. ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [calliope hummingbirds](/birds/calliope-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/), [Bullock's orioles](/birds/bullocks-oriole/) ¦ 
+::month May ¦ Quail chicks appear. Put water at ground level with a rock for footing. ¦  ¦ 
+::month June ¦ Heat builds in the south. Move feeders and baths into full shade. ¦  ¦ 
+::month July ¦ One of the busiest bear months in western Nevada. Remove feeders, nectar included, if bears are around. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month August ¦ Rufous hummingbirds pass through on the way south. Refresh nectar daily in Las Vegas. ¦  ¦ 
+::month September ¦ Black-chins leave. White-crowned sparrows return late in the month. ¦  ¦ [black-chinned hummingbirds](/birds/black-chinned-hummingbird/), [calliope hummingbirds](/birds/calliope-hummingbird/), [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Pinyon jays roam for pine nuts. Restart millet in the valleys. ¦  ¦ 
+::month November ¦ Juncos spread through the desert. Tahoe feeders wait until bears are denned. ¦  ¦ 
+::month December ¦ Winter flocks peak. A dripping hose brings in more desert birds than a new feeder. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -205,6 +213,14 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Do hummingbirds live in Las Vegas all year?
+
+Yes. Anna's and [Costa's hummingbirds](/birds/costas-hummingbird/) can both be found in every season. Black-chinned hummingbirds join them from about late March to mid-October, and rufous pass through in late summer.
+
+### Which quail is in my Nevada yard?
+
+In Las Vegas it's Gambel's quail. In Reno and Carson City it's California quail, which has a scaly belly. Both have a curled topknot and walk in family groups called coveys.
+
 ### Do I need to take bird feeders down for bears in Reno or Tahoe?
 
 If bears have been seen in your area, yes. NDOW urges residents to remove bird feeders, including hummingbird feeders, and the Tahoe interagency bear team asks people to take them down completely.
@@ -213,10 +229,6 @@ If bears have been seen in your area, yes. NDOW urges residents to remove bird f
 
 The mountain bluebird. It eats mostly insects and rarely visits seed feeders, though it may take mealworms.
 
-### Should I leave my hummingbird feeder up in winter in Las Vegas?
-
-Yes. [Anna's hummingbirds](/birds/annas-hummingbird/) live in Las Vegas all year and start nesting in winter.
-
 ### What birds come to feeders in Las Vegas?
 
-House finches, lesser goldfinches, Gambel's quail, mourning, white-winged and collared-doves, verdins and Anna's and Costa's hummingbirds, plus white-crowned sparrows and juncos in winter.
+House finches, lesser goldfinches, Gambel's quail, mourning, white-winged and collared-doves, verdins and Anna's and Costa's hummingbirds, plus [white-crowned sparrows](/birds/white-crowned-sparrow/) and juncos in winter.

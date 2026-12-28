@@ -5,14 +5,14 @@ card: "Oregon"
 description: "Common backyard feeder birds in Oregon by season, west and east of the Cascades, what to feed them, and why feeding bears is illegal in Oregon."
 imageAlt: "Illustrated chart of backyard birds in Oregon: Black-capped chickadee, Chestnut-backed chickadee, Dark-eyed junco, House finch, Lesser goldfinch, Rufous hummingbird, Black-headed grosbeak, Golden-crowned sparrow"
 cluster: west
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Oregon's most common feeder birds include black-capped and chestnut-backed chickadees, dark-eyed juncos, house finches, lesser and American goldfinches, pine siskins, red-breasted nuthatches, Steller's and California scrub-jays, spotted towhees, song sparrows and Anna's hummingbirds, which stay all year west of the Cascades. Feeding bears, directly or indirectly, is illegal in Oregon, and ODFW says to remove bird feeders when bears are active."
 facts: State bird=Western meadowlark (rarely at feeders) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=All year west of the Cascades (Anna's) | Watch out for=Bears; illegal to feed them even indirectly
 hero: hide
 related: /states/washington/, /states/california/, /birds/california-scrub-jay/, /problems/bears-and-bird-feeders/
-sources: ODFW: Garbage bear problems in Hood River; against the law to feed wildlife (2022)|https://dfw.state.or.us/news/2022/06_June/062422c.asp; ODFW: Help keep bears wild|https://myodfw.com/articles/help-keep-bears-wild; ODFW and Ashland Police: be BearWise (April 2025)|https://dfw.state.or.us/news/2025/04_Apr/043025b.asp; ODFW: Cottage Grove bear killed after being fed (April 2024)|https://www.dfw.state.or.us/news/2024/04_Apr/040424.asp; ODFW: Feeding bears is against state law (2019)|https://dfw.state.or.us/news/2019/08_Aug/082219b.asp; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; City of Portland: How To Protect Nesting Birds|https://www.portland.gov/bes/nesting-birds-bmps; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: ODFW: Garbage bear problems in Hood River; against the law to feed wildlife (2022)|https://dfw.state.or.us/news/2022/06_June/062422c.asp; ODFW: Help keep bears wild|https://myodfw.com/articles/help-keep-bears-wild; ODFW and Ashland Police: be BearWise (April 2025)|https://dfw.state.or.us/news/2025/04_Apr/043025b.asp; ODFW: Cottage Grove bear killed after being fed (April 2024)|https://www.dfw.state.or.us/news/2024/04_Apr/040424.asp; ODFW: Feeding bears is against state law (2019)|https://dfw.state.or.us/news/2019/08_Aug/082219b.asp; Cornell Lab: Anna's Hummingbird|https://www.allaboutbirds.org/guide/Annas_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; City of Portland: How To Protect Nesting Birds|https://www.portland.gov/bes/nesting-birds-bmps; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Oregon white oak range|https://plants.usda.gov/plant-profile/QUGA4; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
-Oregon has two feeder worlds. West of the Cascades, mild wet winters bring chickadees, juncos, towhees, scrub-jays and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies and [mountain chickadees](/birds/mountain-chickadee/). Bears live in much of the state, including the edges of towns like Ashland and Hood River, and Oregon law treats attracting them seriously.
+Oregon has two feeder worlds. West of the Cascades, mild wet winters bring chickadees, juncos, towhees, scrub-jays and hummingbirds that stay all year. East of the Cascades, cold dry winters bring quail, magpies and mountain chickadees. Bears live in much of the state, including the edges of towns like Ashland and Hood River, and Oregon law treats attracting them seriously.
 
 ## Most common backyard birds in Oregon
 
@@ -76,7 +76,7 @@ Winter brings sparrows from the north and thrushes and finches down from the mou
 
 ## Spring and summer birds
 
-Spring and summer bring [rufous hummingbirds](/birds/rufous-hummingbird/) and [black-headed grosbeaks](/birds/black-headed-grosbeak/).
+Spring and summer bring rufous hummingbirds and black-headed grosbeaks.
 
 ::bird rufous-hummingbird ¦ /birds/rufous-hummingbird/ ¦ Rufous hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ Arrives in early spring
 ::bird black-headed-grosbeak ¦ /birds/black-headed-grosbeak/ ¦ Black-headed grosbeak ¦ [black oil sunflower](/foods/black-oil-sunflower/) ¦ Visits sunflower feeders
@@ -135,25 +135,25 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/oregon.svg ¦ Map of Oregon with numbered areas: 1 Portland and the Willamette Valley, 2 The coast, 3 Southern Oregon, 4 East of the Cascades
 
 ::box tiles numbered
-- **Portland and the Willamette Valley:** chestnut-backed chickadees, bushtits, scrub-jays, lesser goldfinches, spotted towhees and Anna's hummingbirds all year; golden-crowned sparrows and varied thrushes in winter.
+- **Portland and the Willamette Valley:** chestnut-backed chickadees, bushtits, scrub-jays, lesser goldfinches, [spotted towhees](/birds/spotted-towhee/) and [Anna's hummingbirds](/birds/annas-hummingbird/) all year; golden-crowned sparrows and varied thrushes in winter.
 - **The coast:** mild, wet winters, Steller's jays and chestnut-backed chickadees, and frequent bear problems around coastal towns.
 - **Southern Oregon (Medford, Ashland):** California-like birds, and bears coming into town every spring and fall.
-- **East of the Cascades (Bend, Pendleton, the high desert):** California quail, black-billed magpies, mountain chickadees, pinyon jays and colder winters.
+- **East of the Cascades (Bend, Pendleton, the high desert):** California quail, [black-billed magpies](/birds/black-billed-magpie/), mountain chickadees, pinyon jays and colder winters.
 ::endbox
+
+## Feeder birds by city in Oregon
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Portland ¦ Doug-firs and rain. Chestnut-backed chickadees, bushtits and Anna's all year make winter the best season. ¦ Anna's all year; Rufous mid-March to early September ¦  ¦ 
+::city Salem and Eugene ¦ White oaks bring acorn woodpeckers and scrub-jays. Valley fog calls for a roof over the seed. ¦ Anna's all year; Rufous mid-March to early September ¦ acorn woodpeckers ¦ 
+::city Medford and Ashland ¦ Warm and dry with oak titmice and California towhees. Bears come into town every spring and fall. ¦ Anna's all year; Rufous mid-March to mid-September ¦ [oak titmice](/birds/oak-titmouse/), [California towhees](/birds/california-towhee/), [calliope hummingbirds](/birds/calliope-hummingbird/) ¦ 
+::city Bend ¦ High desert pines hold pygmy nuthatches and mountain chickadees. Nights freeze even in June, so check water. ¦ Anna's all year; Rufous mid-April to mid-September ¦ pygmy nuthatches, mountain bluebirds, [mountain chickadees](/birds/mountain-chickadee/) ¦ 
+::city Coos Bay and the coast ¦ Salt air, wind and mild winters. Rufous hummingbirds arrive earlier here than anywhere else in the state. ¦ Anna's all year; Rufous mid-February to late August ¦ [chestnut-backed chickadees](/birds/chestnut-backed-chickadee/) ¦ 
 
 ## Native plants for Oregon birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Oregon.
-
-::box tiles
-- **[Oregon white oak](https://plants.usda.gov/plant-profile/QUGA4)** (*Quercus garryana*): insects for nuthatches and bushtits; acorns for jays and woodpeckers.
-- **[Red-flowering currant](https://plants.usda.gov/plant-profile/RISA)** (*Ribes sanguineum*): pink flowers just as rufous hummingbirds return, then berries for robins and towhees.
-- **[Tall Oregon grape](https://plants.usda.gov/plant-profile/MAAQ2)** (*Mahonia aquifolium*): early flowers for hummingbirds; blue berries for robins, waxwings and towhees.
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Western columbine](https://plants.usda.gov/plant-profile/AQFO)** (*Aquilegia formosa*): red and yellow flowers for hummingbirds in spring and early summer.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** Oregon white oak, red-flowering currant, tall Oregon grape, Saskatoon serviceberry and western columbine. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Oregon
 
@@ -161,7 +161,7 @@ The City of Portland lists April 15 to July 31 as the main nesting season, with 
 
 ::months 2-8 ¦ 4-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Oregon
 
@@ -179,10 +179,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Oregon feeders
 
-::season Dec–Feb ¦ Peak season: juncos, sparrows, siskins, varied thrushes; Anna's hummingbirds nesting ¦ Keep feeders clean; protect nectar from freezing
-::season Mar–May ¦ Rufous hummingbirds and grosbeaks arrive; bears active ¦ Take seed and suet feeders down in bear areas
-::season Jun–Aug ¦ Nesting season ¦ Water, native plants and nest boxes
-::season Sep–Nov ¦ Bears feeding heavily; winter sparrows return ¦ Wait until bears den to restart feeders in bear areas
+::month January ¦ Varied thrushes come to town when the hills get snow. Halved apples on the ground help them. ¦  ¦ 
+::month February ¦ Rufous hummingbirds reach the coast. Anna's are already nesting in the valley. ¦  ¦ 
+::month March ¦ Red-flowering currant opens for hummingbirds. Take seed and suet in where bears are waking. ¦ [rufous hummingbirds](/birds/rufous-hummingbird/) ¦ 
+::month April ¦ Grosbeaks and orioles return. Golden-crowned sparrows are fattening up to leave. ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/), [Bullock's orioles](/birds/bullocks-oriole/) ¦ [varied thrushes](/birds/varied-thrush/)
+::month May ¦ Lazuli buntings sing in brushy foothills. Ashland-area feeders should be in for bears. ¦ [lazuli buntings](/birds/lazuli-bunting/) ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/)
+::month June ¦ Young bushtits and chickadees travel in family groups. Leave shrubs unpruned. ¦  ¦ 
+::month July ¦ Dry season. In the valley, water is the thing most yards are missing. ¦  ¦ 
+::month August ¦ Band-tailed pigeons strip elderberries. Rufous hummingbirds are heading south. ¦  ¦ [Bullock's orioles](/birds/bullocks-oriole/), [lazuli buntings](/birds/lazuli-bunting/)
+::month September ¦ Golden-crowned and fox sparrows return late in the month. Bears begin heavy fall feeding. ¦ [golden-crowned sparrows](/birds/golden-crowned-sparrow/), [fox sparrows](/birds/fox-sparrow/) ¦ [rufous hummingbirds](/birds/rufous-hummingbird/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Rain is back, so switch to covered feeders. In bear areas, keep them stored. ¦ [varied thrushes](/birds/varied-thrush/) ¦ 
+::month November ¦ Juncos and siskins gather. Clean feeders weekly in wet weather. ¦  ¦ 
+::month December ¦ Freezing east winds hit Portland. Thaw nectar for Anna's morning and midday. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -209,13 +217,17 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### Which hummingbirds stay in Oregon all winter?
+
+Anna's hummingbirds, mainly west of the Cascades in Portland, Salem, Eugene and along the coast. They've spread to Bend too. Rufous hummingbirds arrive between mid-February on the coast and mid-April in Bend, and leave by September.
+
+### What titmouse lives in southern Oregon?
+
+The oak titmouse, a plain gray-brown bird with a short crest. It lives in oak woodland around Medford and Ashland, near the northern edge of its range. It isn't expected in Portland.
+
 ### Is it illegal to attract bears with a bird feeder in Oregon?
 
 It can be. Oregon law bans feeding bears directly or indirectly (ORS 496.730), and ODFW says violations can bring a Class A misdemeanor citation. Remove feeders when bears are active.
-
-### Should I keep my hummingbird feeder up in winter in Oregon?
-
-West of the Cascades, yes. Anna's hummingbirds live there all year. Bring the feeder in at night or use a heated feeder in freezing weather.
 
 ### What is Oregon's state bird?
 

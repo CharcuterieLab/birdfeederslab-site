@@ -5,12 +5,12 @@ card: "Alabama"
 description: "Common backyard feeder birds in Alabama by season, what to feed them, and Alabama Wildlife and Freshwater Fisheries advice on bears and bird feeders."
 imageAlt: "Illustrated chart of backyard birds in Alabama: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Brown-headed nuthatch, Ruby-throated hummingbird, Indigo bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Alabama's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, brown-headed nuthatch, red-bellied and downy woodpeckers, blue jay, house finch and mourning dove, with goldfinches, chipping sparrows and pine warblers in winter. The state bird, the northern flicker ("yellowhammer"), visits suet feeders. Alabama officials advise removing bird feeders at the first sign of bear activity."
 facts: State bird=Northern flicker (yellowhammer) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About March to October; some winter | Watch out for=Bears in the northeast and southwest
 hero: hide
 related: /states/georgia/, /states/tennessee/, /birds/northern-flicker/, /problems/bears-and-bird-feeders/
-sources: Outdoor Alabama (ADCNR): Black bears and nuisance bears|https://outdooralabama.com/node/1314; Alabama Cooperative Extension: Black Bears in Alabama: History, Biology and Reducing Conflict|https://www.aces.edu/blog/topics/forestry-wildlife/black-bears-in-alabama-history-biology-reducing-conflict/; Alabama State Parks: Alabama Black Bears|https://alapark.com/BlackBears; Yahoo/McClatchy: Video shows bear take on bird feeder in Alabama (ADCNR advice)|https://sports.yahoo.com/video-shows-bear-bird-feeder-192432202.html; Alabama Cooperative Extension: Living with Black Bears in Alabama (PDF, 2026)|https://www.aces.edu/wp-content/uploads/2026/02/FOR-2198_Living-with-Black-Bears-in-Alabama_022026bL-G.pdf; Cornell Lab: Northern Flicker|https://www.allaboutbirds.org/guide/Northern_Flicker/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Outdoor Alabama (ADCNR): Black bears and nuisance bears|https://outdooralabama.com/node/1314; Alabama Cooperative Extension: Black Bears in Alabama: History, Biology and Reducing Conflict|https://www.aces.edu/blog/topics/forestry-wildlife/black-bears-in-alabama-history-biology-reducing-conflict/; Alabama State Parks: Alabama Black Bears|https://alapark.com/BlackBears; Yahoo/McClatchy: Video shows bear take on bird feeder in Alabama (ADCNR advice)|https://sports.yahoo.com/video-shows-bear-bird-feeder-192432202.html; Alabama Cooperative Extension: Living with Black Bears in Alabama (PDF, 2026)|https://www.aces.edu/wp-content/uploads/2026/02/FOR-2198_Living-with-Black-Bears-in-Alabama_022026bL-G.pdf; Cornell Lab: Northern Flicker|https://www.allaboutbirds.org/guide/Northern_Flicker/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: White oak range|https://plants.usda.gov/plant-profile/QUAL; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Alabama feeders are busy all year, with the classic Southern mix of cardinals, [Carolina chickadees](/birds/carolina-chickadee/), titmice and [Carolina wrens](/birds/carolina-wren/). Winter brings goldfinches, sparrows and warblers from the north, and the Gulf Coast is known for hummingbirds that spend the winter. Bears live in two parts of the state, so the bear rules depend on where you are.
 
@@ -76,7 +76,7 @@ From about November to March, northern birds join the residents.
 
 ## Spring and summer birds
 
-Summer brings [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) and buntings.
+Summer brings ruby-throated hummingbirds and buntings.
 
 ::bird ruby-throated-hummingbird ¦ /birds/ruby-throated-hummingbird/ ¦ Ruby-throated hummingbird ¦ [sugar water](/hummingbirds/hummingbird-nectar-recipe/), flowers ¦ About March to October
 ::bird indigo-bunting ¦ /birds/indigo-bunting/ ¦ Indigo bunting ¦ [nyjer](/foods/nyjer/), [white millet](/foods/white-proso-millet/) ¦ Statewide in summer
@@ -140,27 +140,27 @@ How many of the 23 birds on this page eat each food:
 - **South Alabama and the Gulf Coast (Mobile):** [pine warblers](/birds/pine-warbler/), brown-headed nuthatches, wintering hummingbirds and Alabama's original bear population in the southwest.
 ::endbox
 
+## Feeder birds by city in Alabama
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Huntsville ¦ Tennessee Valley winters bring white-crowned and fox sparrows that rarely reach the coast. Bears are increasing to the east. ¦ Ruby-throated early April to mid-October ¦ [fox sparrows](/birds/fox-sparrow/), [white-crowned sparrows](/birds/white-crowned-sparrow/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ 
+::city Birmingham ¦ Ridge-top neighborhoods with mature oaks and pines. White-breasted nuthatches are at home here. ¦ Ruby-throated late March to mid-October ¦ [white-breasted nuthatches](/birds/white-breasted-nuthatch/), [hairy woodpeckers](/birds/hairy-woodpecker/) ¦ 
+::city Montgomery ¦ Black Belt prairie to the south and pines to the north. Expect a good mix of sparrows in winter. ¦ Ruby-throated late March to mid-October ¦  ¦ 
+::city Mobile ¦ Mild enough for hummingbirds from early spring to November, and a few all winter. Bears live in the river swamps. ¦ Ruby-throated mid-March to early November ¦ [white-winged doves](/birds/white-winged-dove/) ¦ 
+::city Dothan ¦ Wiregrass pine country. Brown-headed nuthatches travel in chattering groups. ¦ Ruby-throated mid-March to late October ¦  ¦ 
+
 ## Native plants for Alabama birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Alabama.
-
-::box tiles
-- **[White oak](https://plants.usda.gov/plant-profile/QUAL)** (*Quercus alba*): hosts hundreds of kinds of caterpillars, the food most songbirds feed their young; acorns for jays and woodpeckers.
-- **[Flowering dogwood](https://plants.usda.gov/plant-profile/COFL2)** (*Cornus florida*): red fall berries for bluebirds, robins, cardinals and woodpeckers.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Yaupon holly](https://plants.usda.gov/plant-profile/ILVO)** (*Ilex vomitoria*): winter berries for robins, bluebirds, mockingbirds and waxwings; evergreen cover.
-- **[Trumpet honeysuckle](https://plants.usda.gov/plant-profile/LOSE)** (*Lonicera sempervirens*): red tubes for ruby-throated hummingbirds, then berries for finches and robins.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** white oak, flowering dogwood, American beautyberry, yaupon holly (berries are toxic to people and pets) and trumpet honeysuckle. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Alabama
 
-Most yard birds in Alabama nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Alabama nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Alabama
 
@@ -174,10 +174,18 @@ Black bears are Alabama's state mammal, and the state's laws protect them. Alaba
 
 ## A year at Alabama feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, sparrows, warblers; wintering hummingbirds on the coast ¦ Fill nyjer, suet and millet; keep nectar up on the coast
-::season Mar–May ¦ Hummingbirds return; bears active in bear areas ¦ Put up sugar water; take seed feeders down if bears are nearby
-::season Jun–Aug ¦ Nesting season; orioles and buntings ¦ Water, plants and nest boxes
-::season Sep–Nov ¦ Fall migration; winter birds return ¦ Restart winter feeding
+::month January ¦ Winter hummingbirds hang on along the Gulf. Farther north, goldfinches crowd the nyjer. ¦  ¦ 
+::month February ¦ Yellowhammers, your state bird, start drumming on gutters and poles. Suet may lure them off your house. ¦  ¦ 
+::month March ¦ Ruby-throats arrive, first in Mobile and by late March in Birmingham. Buntings follow soon after. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/) ¦ 
+::month April ¦ Orchard orioles and grosbeaks pass through. If bears are around, take seed feeders in for spring and summer. ¦ [indigo buntings](/birds/indigo-bunting/), [orchard orioles](/birds/orchard-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [dark-eyed juncos](/birds/dark-eyed-junco/)
+::month May ¦ Tired migrants drop in after Gulf storms. Leave fresh water and fruit out. ¦  ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Bluebirds are on second broods. Offer mealworms in the morning. ¦  ¦ 
+::month July ¦ Heat spoils suet and nectar. Use no-melt cakes, or skip suet until October. ¦  ¦ 
+::month August ¦ Orchard orioles are already gone. Hummingbird numbers climb. ¦  ¦ [orchard orioles](/birds/orchard-oriole/)
+::month September ¦ Peak hummingbird month. Fort Morgan and Dauphin Island see them stream past. ¦  ¦ 
+::month October ¦ Cold fronts bring yellow-rumps and white-throats. Restart suet. ¦ [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ 
+::month November ¦ Juncos reach north Alabama. On the coast, keep one nectar feeder up for wintering hummingbirds. ¦ [dark-eyed juncos](/birds/dark-eyed-junco/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [indigo buntings](/birds/indigo-bunting/)
+::month December ¦ Pine warblers sing on warm days. Keep nyjer dry in the winter rain. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -204,9 +212,17 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### What does a yellowhammer eat at an Alabama feeder?
+
+Suet, mostly. The yellowhammer is the [northern flicker](/birds/northern-flicker/), and it spends much of its time on the ground eating ants. A suet cake hung low and a patch of unsprayed lawn are the best invitations.
+
+### When do hummingbirds arrive in Mobile, Birmingham and Huntsville?
+
+About mid-March in Mobile, late March in Birmingham and early April in Huntsville. They can stay into early November near the Gulf, so leave feeders up late there.
+
 ### What is Alabama's state bird?
 
-The [northern flicker](/birds/northern-flicker/), known in Alabama as the yellowhammer. It eats ants on the ground and comes to suet feeders.
+The northern flicker, known in Alabama as the yellowhammer. It eats ants on the ground and comes to suet feeders.
 
 ### Are there bears in Alabama?
 

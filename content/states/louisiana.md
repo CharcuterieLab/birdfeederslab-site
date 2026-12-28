@@ -5,12 +5,12 @@ card: "Louisiana"
 description: "Common backyard feeder birds in Louisiana by season, including winter hummingbirds, what to feed them, and LDWF Bear Wise advice on feeders."
 imageAlt: "Illustrated chart of backyard birds in Louisiana: Northern cardinal, Carolina chickadee, Tufted titmouse, Carolina wren, Blue jay, Ruby-throated hummingbird, Painted bunting, American goldfinch"
 cluster: southeast
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Louisiana's most common feeder birds are the northern cardinal, Carolina chickadee, tufted titmouse, Carolina wren, blue jay, mourning and white-winged doves, red-bellied and downy woodpeckers and house finches, with goldfinches, chipping sparrows, pine warblers and wintering hummingbirds in the cold months. LDWF asks people in bear areas to take down bird feeders, or hang them at least 10 feet high and pick up spilled seed."
 facts: State bird=Brown pelican (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=All year in the south; ruby-throats March to October | Watch out for=Louisiana black bears in the Atchafalaya and Tensas areas
 hero: hide
 related: /states/texas/, /states/alabama/, /birds/carolina-wren/, /problems/bears-and-bird-feeders/
-sources: Louisiana Department of Wildlife and Fisheries: Louisiana Bear Wise|https://www.wlf.louisiana.gov/page/louisiana-bear-wise; Louisiana Department of Wildlife and Fisheries: Louisiana black bear|https://www.wlf.louisiana.gov/page/louisiana-black-bear; LDWF: Bearwise.org offers resources to prevent conflicts|https://www.wlf.louisiana.gov/news/bearwiseorg-offers-resources-to-prevent-conflicts-and-resolve-bear-problems; US Fish and Wildlife Service: Louisiana black bear post-delisting fact sheet (PDF)|https://fws.gov/sites/default/files/documents/2024-08/louisiana_black_bear_post-delisting_fact_sheet.pdf; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: Louisiana Department of Wildlife and Fisheries: Louisiana Bear Wise|https://www.wlf.louisiana.gov/page/louisiana-bear-wise; Louisiana Department of Wildlife and Fisheries: Louisiana black bear|https://www.wlf.louisiana.gov/page/louisiana-black-bear; LDWF: Bearwise.org offers resources to prevent conflicts|https://www.wlf.louisiana.gov/news/bearwiseorg-offers-resources-to-prevent-conflicts-and-resolve-bear-problems; US Fish and Wildlife Service: Louisiana black bear post-delisting fact sheet (PDF)|https://fws.gov/sites/default/files/documents/2024-08/louisiana_black_bear_post-delisting_fact_sheet.pdf; Cornell Lab: Rufous Hummingbird|https://www.allaboutbirds.org/guide/Rufous_Hummingbird/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; NC State Extension: Songbirds|https://content.ces.ncsu.edu/songbirds; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Southern live oak range|https://plants.usda.gov/plant-profile/QUVI; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 Louisiana feeders are at their best in winter, when goldfinches, sparrows and warblers arrive and some yards host hummingbirds all season. The rest of the year belongs to cardinals, [Carolina wrens](/birds/carolina-wren/), titmice and doves. Louisiana also has its own bear: the Louisiana black bear, the state mammal, which lives in the Atchafalaya Basin, the Tensas River area and along the coast.
 
@@ -120,7 +120,7 @@ How many of the 23 birds on this page eat each food:
 - **[Safflower](/foods/safflower/)** if grackles, doves or squirrels take over.
 - **[Suet](/foods/suet/)** in winter for warblers, woodpeckers and wrens; no-melt suet the rest of the year.
 - **[Nyjer](/foods/nyjer/)** from November to March for goldfinches.
-- **[White millet](/foods/white-proso-millet/)** in a small caged feeder for [painted buntings](/birds/painted-bunting/).
+- **[White millet](/foods/white-proso-millet/)** in a small caged feeder for painted buntings.
 - **Sugar water all winter** in south Louisiana for wintering hummingbirds.
 
 ::box cta
@@ -139,27 +139,27 @@ How many of the 23 birds on this page eat each food:
 - **New Orleans and the coast:** mild winters, the best wintering hummingbird yards, and bears in some coastal parishes.
 ::endbox
 
+## Feeder birds by city in Louisiana
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city New Orleans ¦ Courtyards with flowers can host wintering hummingbirds. Keep feeders clean and out of strong sun. ¦ Ruby-throated mostly mid-March to October, with a few in winter; Rufous early November to early March ¦  ¦ 
+::city Baton Rouge ¦ Big live oaks and mild winters. Rufous hummingbirds turn up from late fall to mid-March. ¦ Ruby-throated mostly mid-March to October, with a few in winter; Rufous late October to mid-March ¦  ¦ 
+::city Lafayette ¦ Prairie and swamp meet here. White-winged doves are common, so try safflower or caged feeders. ¦ Ruby-throated mostly mid-March to October, with a few in winter; Rufous late October to mid-March ¦ [white-winged doves](/birds/white-winged-dove/) ¦ 
+::city Shreveport ¦ The Piney Woods bring nuthatches, juncos and real frosts. Ruby-throats arrive in late March. ¦ Ruby-throated late March to mid-October ¦ [white-breasted nuthatches](/birds/white-breasted-nuthatch/), [brown-headed nuthatches](/birds/brown-headed-nuthatch/), [fox sparrows](/birds/fox-sparrow/) ¦ 
+::city Monroe ¦ Delta farmland nearby and bears in the river bottoms. Fox sparrows join winter flocks. ¦ Ruby-throated mid-March to mid-October ¦ [brown-headed nuthatches](/birds/brown-headed-nuthatch/), [white-breasted nuthatches](/birds/white-breasted-nuthatch/), [fox sparrows](/birds/fox-sparrow/) ¦ [rufous hummingbirds](/birds/rufous-hummingbird/)
+
 ## Native plants for Louisiana birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Louisiana.
-
-::box tiles
-- **[Southern live oak](https://plants.usda.gov/plant-profile/QUVI)** (*Quercus virginiana*): evergreen cover all year, plus insects for warblers, wrens and titmice.
-- **[Yaupon holly](https://plants.usda.gov/plant-profile/ILVO)** (*Ilex vomitoria*): winter berries for robins, bluebirds, mockingbirds and waxwings; evergreen cover.
-- **[American beautyberry](https://plants.usda.gov/plant-profile/CAAM2)** (*Callicarpa americana*): purple fall berries for mockingbirds, thrashers, robins and cardinals.
-- **[Turk's cap](https://plants.usda.gov/plant-profile/MAAR14)** (*Malvaviscus arboreus*): red flowers for hummingbirds from late spring to fall, even in shade.
-- **[Coralbean](https://plants.usda.gov/plant-profile/ERHE4)** (*Erythrina herbacea*): red spring spikes for the first hummingbirds (seeds are poisonous).
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** southern live oak, yaupon holly (berries are toxic to people and pets), American beautyberry, Turk's cap and coralbean (seeds are poisonous). [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in Louisiana
 
-Most yard birds in Louisiana nest from about March into August. NC State Extension calls April through June the main nesting season in the Southeast. Cardinals, chickadees and Carolina wrens go first; summer visitors follow about a month later.
+Most yard birds in Louisiana nest from about March into August, and April through June is the busy stretch.
 
 ::months 3-8 ¦ 4-6
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Louisiana
 
@@ -171,10 +171,18 @@ The Louisiana black bear is a subspecies found in Louisiana, western Mississippi
 
 ## A year at Louisiana feeders
 
-::season Dec–Feb ¦ Peak season: goldfinches, sparrows, warblers, wintering hummingbirds ¦ Fill nyjer, suet and nectar
-::season Mar–May ¦ Ruby-throated hummingbirds and buntings return; bears active ¦ Take seed feeders down in bear areas
-::season Jun–Aug ¦ Nesting season ¦ Water, plants and nest boxes; change nectar every 1–2 days
-::season Sep–Nov ¦ Fall migration; winter birds and hummingbirds arrive ¦ Keep nectar up into winter
+::month January ¦ Rufous hummingbirds hold winter territories in the south. Keep nectar out on freezing nights and thaw it at dawn. ¦  ¦ 
+::month February ¦ Purple martins are back. Goldfinches begin to brighten. ¦  ¦ 
+::month March ¦ Wintering rufous leave as ruby-throats build. Bears are active, so follow Bear Wise advice nearby. ¦ [indigo buntings](/birds/indigo-bunting/) ¦ 
+::month April ¦ Migrants crash into coastal woods after storms. Painted buntings and orchard orioles arrive. ¦ [painted buntings](/birds/painted-bunting/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::month May ¦ Last goldfinches and white-throats leave. Rake up old seed before the humidity hits. ¦  ¦ [American goldfinches](/birds/american-goldfinch/), [chipping sparrows](/birds/chipping-sparrow/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/)
+::month June ¦ Mockingbirds and cardinals raise young in dense shrubs. Leave hedges alone. ¦  ¦ 
+::month July ¦ Change nectar every day or two. Let the hose drip into the birdbath. ¦  ¦ 
+::month August ¦ Orchard orioles slip away early. Ruby-throats begin to build. ¦  ¦ 
+::month September ¦ Hummingbirds fuel up for the Gulf crossing. Full, clean feeders matter most now. ¦  ¦ [orchard orioles](/birds/orchard-oriole/)
+::month October ¦ Winter birds arrive with fronts. Rufous hummingbirds may appear, so keep nectar up. ¦ [chipping sparrows](/birds/chipping-sparrow/), [white-throated sparrows](/birds/white-throated-sparrow/), [yellow-rumped warblers](/birds/yellow-rumped-warbler/) ¦ [painted buntings](/birds/painted-bunting/)
+::month November ¦ Yellow-rumps are everywhere, eating wax myrtle berries. Suet brings them close. ¦ [American goldfinches](/birds/american-goldfinch/) ¦ [indigo buntings](/birds/indigo-bunting/)
+::month December ¦ Leave nectar up all winter in the south. Up north, juncos join the flock. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -200,9 +208,13 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
-### Do hummingbirds stay in Louisiana in winter?
+### Which hummingbird stays in Louisiana for the winter?
 
-Some do, especially in south Louisiana. Most wintering hummingbirds are rufous, and a clean nectar feeder left up from fall through winter gives you the best chance.
+Most often the rufous hummingbird, which is coppery orange. It's regular around New Orleans, Baton Rouge and Lafayette from about November to mid-March, and scarce around Monroe. Ruby-throats can also stay.
+
+### Is winter bird feeding different in Shreveport and New Orleans?
+
+Yes. Shreveport gets juncos, fox sparrows and white-breasted nuthatches with its colder winters. New Orleans rarely sees juncos but has a much better chance of a winter hummingbird.
 
 ### What is Louisiana's state bird?
 

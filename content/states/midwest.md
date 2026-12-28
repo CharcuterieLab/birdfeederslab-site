@@ -140,7 +140,7 @@ Good starters for much of the region. Your state's page lists five checked again
 
 ## When birds nest in the Midwest
 
-Most yard birds in the Midwest nest from about March or April through August, and May to July is the busy stretch. In Illinois, for example, the University of Illinois puts the season at early March to the end of August. Doves and cardinals start early; goldfinches are among the last.
+Most yard birds in the Midwest nest from about March or April through August. May to July is busiest.
 
 ::months 3-8 ¦ 5-7
 

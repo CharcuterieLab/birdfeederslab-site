@@ -5,12 +5,12 @@ card: "South Dakota"
 description: "Common backyard feeder birds in South Dakota by season, from Sioux Falls to the Black Hills, and what to feed them through a prairie winter."
 imageAlt: "Illustrated chart of backyard birds in South Dakota: Black-capped chickadee, White-breasted nuthatch, Red-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Baltimore oriole, Dark-eyed junco"
 cluster: midwest
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "South Dakota's most common feeder birds are the black-capped chickadee, white-breasted and red-breasted nuthatches, downy and hairy woodpeckers, blue jay, northern cardinal (east), house finch, American goldfinch and Eurasian collared-dove, with dark-eyed juncos, American tree sparrows, Harris's sparrows, pine siskins and redpolls in winter. South Dakota has no bear rules for feeders, so winter feeding is easy."
 facts: State bird=Ring-necked pheasant (introduced) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=About May to September (mostly migrants)
 hero: hide
 related: /states/north-dakota/, /states/nebraska/, /states/minnesota/, /states/wyoming/
-sources: OutdoorHub (SD Game, Fish and Parks): Feed winter birds and be a winter scientist in South Dakota|https://www.outdoorhub.com/news/2011/10/19/feed-winter-birds-and-be-a-winter-scientist-in-south-dakota/; KKRC: Feeding South Dakota birds in the winter (The Outdoor Campus)|https://973kkrc.com/feeding-south-dakota-birds-in-the-winter/; Dakota News Now: Winter birding, attracting feathered friends (2026)|https://www.dakotanewsnow.com/2026/11/18/winter-birding-attracting-feathered-friends-your-yard/; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
+sources: OutdoorHub (SD Game, Fish and Parks): Feed winter birds and be a winter scientist in South Dakota|https://www.outdoorhub.com/news/2011/10/19/feed-winter-birds-and-be-a-winter-scientist-in-south-dakota/; KKRC: Feeding South Dakota birds in the winter (The Outdoor Campus)|https://973kkrc.com/feeding-south-dakota-birds-in-the-winter/; Dakota News Now: Winter birding, attracting feathered friends (2026)|https://www.dakotanewsnow.com/2026/11/18/winter-birding-attracting-feathered-friends-your-yard/; Cornell Lab: Harris's Sparrow|https://www.allaboutbirds.org/guide/Harriss_Sparrow/; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; University of Illinois Wildlife Medical Clinic: How to Help this Nesting Season|https://vetmed.illinois.edu/vetmed-wildlife-blog/how-to-help-this-nesting-season/; NestWatch (Cornell Lab): when breeding season winds down|https://nestwatch.org/?p=19193; USDA PLANTS: Bur oak range|https://plants.usda.gov/plant-profile/QUMA2; Audubon: Why Native Plants Matter|https://www.audubon.org/content/why-native-plants-matter
 ---
 South Dakota winters are long, windy and cold, which makes feeders busy from November to April. Eastern South Dakota gets cardinals and [blue jays](/birds/blue-jay/); the Black Hills get mountain birds like pygmy nuthatches and red crossbills. The state bird, the ring-necked pheasant, is an introduced game bird that sometimes eats spilled corn in rural yards.
 
@@ -134,32 +134,32 @@ How many of the 24 birds on this page eat each food:
 ::map /images/states/maps/south-dakota.svg ¦ Map of South Dakota with numbered areas: 1 Eastern South Dakota, 2 Central South Dakota and the Missouri River, 3 The Black Hills and western South Dakota
 
 ::box tiles numbered
-- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) in the southeast, [Baltimore orioles](/birds/baltimore-oriole/) and [Harris's sparrows](/birds/harriss-sparrow/) in migration.
+- **Eastern South Dakota (Sioux Falls, Brookings, Aberdeen):** cardinals, blue jays, red-bellied woodpeckers in the southeast, Baltimore orioles and Harris's sparrows in migration.
 - **Central South Dakota and the Missouri River:** prairie birds, pheasants in rural yards and big winter tree sparrow flocks.
-- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and [Bullock's orioles](/birds/bullocks-oriole/).
+- **The Black Hills and western South Dakota (Rapid City, Spearfish):** mountain birds such as red-breasted and pygmy nuthatches, red crossbills, magpies and Bullock's orioles.
 ::endbox
+
+## Feeder birds by city in South Dakota
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Sioux Falls ¦ Woodland along the Big Sioux brings red-bellied woodpeckers and indigo buntings. Magpies and western orioles don't reach here. ¦ Ruby-throated mid-May to mid-September ¦ [indigo buntings](/birds/indigo-bunting/), [eastern towhees](/birds/eastern-towhee/), [red-bellied woodpeckers](/birds/red-bellied-woodpecker/) ¦ [black-billed magpies](/birds/black-billed-magpie/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::city Aberdeen ¦ Prairie-pothole country. Hummingbirds are mainly late-summer visitors. ¦ Ruby-throated mid-August to mid-September ¦ [Baltimore orioles](/birds/baltimore-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/) ¦ [black-headed grosbeaks](/birds/black-headed-grosbeak/), [Bullock's orioles](/birds/bullocks-oriole/)
+::city Pierre ¦ River cottonwoods mix east and west, with spotted towhees and lazuli buntings nearby. ¦ few or none ¦ [spotted towhees](/birds/spotted-towhee/), [Baltimore orioles](/birds/baltimore-oriole/), [orchard orioles](/birds/orchard-oriole/) ¦ 
+::city Rapid City ¦ Gateway to the hills. Bullock's orioles, mountain bluebirds and juncos all year. ¦ few or none ¦ [Bullock's orioles](/birds/bullocks-oriole/), mountain bluebirds, [lazuli buntings](/birds/lazuli-bunting/) ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
+::city Spearfish and the Black Hills ¦ Mountain chickadees, Canada jays and broad-tailed hummingbirds, all rare in the rest of the state. ¦ Broad-tailed mid-May to mid-August ¦ [Canada jays](/birds/canada-jay/), [mountain chickadees](/birds/mountain-chickadee/), [Steller's jays](/birds/stellers-jay/) ¦ [Baltimore orioles](/birds/baltimore-oriole/), [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/)
 
 ## Native plants for South Dakota birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to South Dakota.
-
-::box tiles
-- **[Bur oak](https://plants.usda.gov/plant-profile/QUMA2)** (*Quercus macrocarpa*): tough prairie oak full of caterpillars; acorns for jays and woodpeckers.
-- **[Chokecherry](https://plants.usda.gov/plant-profile/PRVI)** (*Prunus virginiana*): dark summer cherries for robins, waxwings, orioles and grosbeaks (leaves and pits are poisonous to livestock and pets).
-- **[Saskatoon serviceberry](https://plants.usda.gov/plant-profile/AMAL2)** (*Amelanchier alnifolia*): summer berries for robins, waxwings, grosbeaks and tanagers.
-- **[Narrow-leaved coneflower](https://plants.usda.gov/plant-profile/ECAN2)** (*Echinacea angustifolia*): prairie seed heads for goldfinches and sparrows.
-- **[Maximilian sunflower](https://plants.usda.gov/plant-profile/HEMA2)** (*Helianthus maximiliani*): tall fall flowers, then weeks of seed for goldfinches and sparrows.
-::endbox
-
-Find more for your ZIP code in [Audubon's native plants database](https://www.audubon.org/native-plants). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** bur oak, chokecherry (leaves and pits are poisonous to livestock and pets), Saskatoon serviceberry, narrow-leaved coneflower and maximilian sunflower. [See what each one gives birds](/feeders/native-plants-for-birds/). Audubon's [plant finder](https://www.audubon.org/native-plants) lists more by ZIP code.
 
 ## When birds nest in South Dakota
 
-Most yard birds in South Dakota nest from about April through August, and May to July is the busy stretch. Cold springs push everything later. Doves and chickadees start early; goldfinches wait for summer seeds.
+Most yard birds in South Dakota nest from about April through August, mostly May to July. A cold spring pushes that later.
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Federal law protects native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Federal law protects active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## South Dakota tips: wind, cold and consistency
 
@@ -174,10 +174,18 @@ South Dakota has no bear rules for bird feeders. Local tips:
 
 ## A year at South Dakota feeders
 
-::season Dec–Feb ¦ Peak season: chickadees, nuthatches, juncos, tree sparrows, redpolls ¦ Feed before storms; suet and heated water
-::season Mar–May ¦ Harris's sparrows pass through; orioles arrive in May ¦ Add oranges and jelly
-::season Jun–Aug ¦ Nesting season ¦ Water and native plants
-::season Sep–Nov ¦ Winter sparrows and finches arrive ¦ Restart winter feeding
+::month January ¦ Tree sparrows, juncos and siskins feed through the cold. Fill feeders before blizzards. ¦  ¦ 
+::month February ¦ Redpolls peak in flight years. Clear drifts from trays and keep suet out. ¦  ¦ 
+::month March ¦ Horned larks sing over bare fields. Clean feeders during a thaw. ¦  ¦ 
+::month April ¦ Tree sparrows leave. Harris's sparrows begin passing through the east. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Orioles arrive, Baltimore east and Bullock's west. Put oranges out in the first week. ¦ [Baltimore orioles](/birds/baltimore-oriole/), [Bullock's orioles](/birds/bullocks-oriole/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [black-headed grosbeaks](/birds/black-headed-grosbeak/) ¦ 
+::month June ¦ Prairie birds are nesting. Water beats seed in the dry west. ¦  ¦ 
+::month July ¦ Black Hills yards hear broad-tailed hummingbirds. Shade the birdbath. ¦  ¦ 
+::month August ¦ Hummingbirds begin passing through the east. Hang nectar mid-month. ¦  ¦ 
+::month September ¦ Harris's sparrows return and hummingbirds leave. Restart millet. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [Baltimore orioles](/birds/baltimore-oriole/), [black-headed grosbeaks](/birds/black-headed-grosbeak/)
+::month October ¦ Tree sparrows arrive. Build a windbreak before the ground freezes. ¦ [American tree sparrows](/birds/american-tree-sparrow/), [Harris's sparrows](/birds/harriss-sparrow/) ¦ 
+::month November ¦ Last Harris's sparrows move on. Pheasants, your state bird, come for spilled corn in rural yards. ¦  ¦ 
+::month December ¦ Heated water is rare in a Dakota winter, and birds find it fast. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -206,13 +214,21 @@ Feeder birds change across state lines. Compare:
 
 ## Questions
 
+### When should I put out nectar in Sioux Falls, Aberdeen and Rapid City?
+
+Mid-May in Sioux Falls, where some hummingbirds stay the season. In Aberdeen, mid-August to mid-September is best. Rapid City sees few, but [broad-tailed hummingbirds](/birds/broad-tailed-hummingbird/) nest in the nearby Black Hills.
+
+### Which birds live in the Black Hills but not in Sioux Falls?
+
+Mountain chickadees, Canada jays, pygmy nuthatches and broad-tailed hummingbirds. Sioux Falls has cardinals, red-bellied woodpeckers and Baltimore orioles instead.
+
 ### What is South Dakota's state bird?
 
 The ring-necked pheasant, an introduced game bird. It may eat spilled corn in rural yards but doesn't use feeders.
 
 ### What birds come to feeders in South Dakota in winter?
 
-Chickadees, nuthatches, downy and hairy woodpeckers, blue jays, house finches and goldfinches, plus juncos, tree sparrows and, in some winters, redpolls and siskins.
+Chickadees, nuthatches, downy and [hairy woodpeckers](/birds/hairy-woodpecker/), blue jays, house finches and goldfinches, plus juncos, tree sparrows and, in some winters, redpolls and siskins.
 
 ### Do I need to take bird feeders down in South Dakota?
 

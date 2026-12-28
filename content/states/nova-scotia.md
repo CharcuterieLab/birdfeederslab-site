@@ -6,12 +6,12 @@ description: "Common backyard feeder birds in Nova Scotia by season, what to fee
 imageAlt: "Illustrated chart of backyard birds in Nova Scotia: Black-capped chickadee, Red-breasted nuthatch, White-breasted nuthatch, Downy woodpecker, Hairy woodpecker, Ruby-throated hummingbird, Rose-breasted grosbeak, Dark-eyed junco"
 cluster: canada
 folder: provinces
-updated: 2026-12-22
+updated: 2026-12-28
 answer: "Nova Scotia's most common feeder birds are the black-capped chickadee, red-breasted nuthatch, downy and hairy woodpeckers, blue jay, American goldfinch, dark-eyed junco, mourning dove and song sparrow, with pine siskins, redpolls and evening grosbeaks in some winters. The Department of Natural Resources asks people not to use bird feeders in bear season, April to October."
 facts: Provincial bird=Osprey (not a feeder bird) | Best first feeder=Squirrel Buster Plus (tube) | Best all-round seed=Black oil sunflower | Hummingbirds=Ruby-throated, about May to September | Watch out for=Black bears in every county
 hero: hide
 related: /provinces/new-brunswick/, /provinces/prince-edward-island/, /states/maine/, /problems/bears-and-bird-feeders/
-sources: Nova Scotia Natural Resources: Black bear (PDF)|https://novascotia.ca/natr/wildlife/living-with-wildlife/pdf/black-bear.pdf; Nova Scotia: Prevent bear encounters this spring (May 2022)|https://news.novascotia.ca/en/2022/05/04/prevent-bear-encounters-spring; Nova Scotia: Avoiding wildlife encounters in your yard (2019)|https://news.novascotia.ca/en/2019/05/09/avoiding-wildlife-encounters-your-yard; Nova Scotia: Black bears background (PDF)|https://novascotia.ca/spring-bear-hunt-engagement/docs/background-bears-en.pdf; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
+sources: Nova Scotia Natural Resources: Black bear (PDF)|https://novascotia.ca/natr/wildlife/living-with-wildlife/pdf/black-bear.pdf; Nova Scotia: Prevent bear encounters this spring (May 2022)|https://news.novascotia.ca/en/2022/05/04/prevent-bear-encounters-spring; Nova Scotia: Avoiding wildlife encounters in your yard (2019)|https://news.novascotia.ca/en/2019/05/09/avoiding-wildlife-encounters-your-yard; Nova Scotia: Black bears background (PDF)|https://novascotia.ca/spring-bear-hunt-engagement/docs/background-bears-en.pdf; BirdNET Geomodel (Cornell Lab and Chemnitz University of Technology): city and month estimates|https://github.com/birdnet-team/geomodel; Environment and Climate Change Canada: Nesting periods|https://www.canada.ca/en/environment-climate-change/services/avoiding-harm-migratory-birds/general-nesting-periods/nesting-periods.html; USDA PLANTS: Paper birch range|https://plants.usda.gov/plant-profile/BEPA; Birds Canada: Gardening for Birds|https://birdscanada.org/gardening-for-birds
 ---
 Nova Scotia feeders are busy with chickadees, nuthatches, jays and goldfinches through the winter, and the Atlantic coast brings a few surprises in mild years. Black bears live in every county, and the province's Department of Natural Resources responded to 983 bear incidents in 2021 alone, so feeding here is a November-to-March activity.
 
@@ -135,19 +135,18 @@ How many of the 20 birds on this page eat each food:
 - **Cape Breton and the north shore:** boreal birds, grosbeaks and redpolls in winter.
 ::endbox
 
+## Feeder birds by city in Nova Scotia
+
+Find the place closest to you. Dates and likely birds are estimates from the BirdNET location model, which learned from bird sightings people reported, so expect a week or two either way.
+
+::city Halifax ¦ Harbour city with mild, wet winters. Use a covered feeder, because rain spoils more seed than snow. ¦ Ruby-throated early May to early October ¦  ¦ 
+::city Annapolis Valley ¦ Orchards and farmland bring red-bellied woodpeckers and orioles, along with many bear reports. ¦ Ruby-throated early May to late September ¦ [red-bellied woodpeckers](/birds/red-bellied-woodpecker/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [Baltimore orioles](/birds/baltimore-oriole/) ¦ 
+::city Lunenburg and the South Shore ¦ Coastal spruce and fishing villages. Hummingbirds linger into early October. ¦ Ruby-throated early May to early October ¦  ¦ 
+::city Sydney and Cape Breton ¦ Boreal edge with fox sparrows and boreal chickadees. The province's best finch winters. ¦ Ruby-throated mid-May to mid-September ¦ [fox sparrows](/birds/fox-sparrow/), [boreal chickadees](/birds/boreal-chickadee/) ¦ 
+
 ## Native plants for Nova Scotia birds
 
-Feeders help adult birds, but most songbirds raise their young on insects, and native plants are where those insects live. These five are native to Nova Scotia.
-
-::box tiles
-- **[Paper birch](https://plants.usda.gov/plant-profile/BEPA)** (*Betula papyrifera*): tiny winter seeds for redpolls, siskins and chickadees.
-- **[Allegheny serviceberry](https://plants.usda.gov/plant-profile/AMLA)** (*Amelanchier laevis*): early summer berries for robins, catbirds, orioles and waxwings.
-- **[Common winterberry](https://plants.usda.gov/plant-profile/ILVE)** (*Ilex verticillata*): bright winter berries for robins, bluebirds and waxwings (plant a male and a female).
-- **[Lowbush blueberry](https://plants.usda.gov/plant-profile/VAAN)** (*Vaccinium angustifolium*): low summer berries for robins, sparrows and thrushes; good in poor, acidic soil.
-- **[American mountain ash](https://plants.usda.gov/plant-profile/SOAM3)** (*Sorbus americana*): orange berries that bring waxwings, robins and [pine grosbeaks](/birds/pine-grosbeak/) in winter.
-::endbox
-
-Find more for your area in Birds Canada's [Gardening for Birds plant list](https://birdgardens.ca/). A local native plant nursery can tell you which ones suit your soil.
+**Five to start with:** paper birch, Allegheny serviceberry, common winterberry (berries are toxic to people and pets), lowbush blueberry and American mountain ash. [See what each one gives birds](/feeders/native-plants-for-birds/). Birds Canada's [Gardening for Birds list](https://birdgardens.ca/) has more.
 
 ## When birds nest in Nova Scotia
 
@@ -155,7 +154,7 @@ Canada's nesting calendar runs from early April on the southeastern shore near H
 
 ::months 4-8 ¦ 5-7
 
-Check hedges and trees before you trim. Canada's Migratory Birds Regulations protect most native birds' nests while they hold eggs or young. Want birds to nest in your yard? See [nest box sizes by bird](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
+Canadian rules protect most active nests, so look before you trim. More help: [feeding in nesting season](/seasons/feeding-birds-during-nesting-season/), [nest box sizes](/nest-boxes/nest-box-sizes/) and [when to put up birdhouses](/nest-boxes/when-to-put-up-birdhouses/).
 
 ## When to take down bird feeders in Nova Scotia
 
@@ -173,10 +172,18 @@ See [bears and bird feeders](/problems/bears-and-bird-feeders/).
 
 ## A year at Nova Scotia feeders
 
-::season Nov–Mar ¦ Feeding season: chickadees, nuthatches, jays, juncos; finches in irruption years ¦ Feed; suet and water
-::season April ¦ Bears active ¦ Take feeders down
-::season May–Sep ¦ Hummingbirds and nesting birds ¦ Flowers, water and nest boxes
-::season Late Oct–Nov ¦ Bears den ¦ Put feeders back up
+::month January ¦ Nor'easters pin birds down for a day or two. Stock feeders the night before. ¦  ¦ 
+::month February ¦ Blue jays and mourning doves clean up under feeders. Add suet for the woodpeckers. ¦  ¦ 
+::month March ¦ Last full month for feeders. Song sparrows start to sing. ¦  ¦ 
+::month April ¦ Bear season, April to October. Take feeders down and store seed inside. ¦  ¦ [American tree sparrows](/birds/american-tree-sparrow/)
+::month May ¦ Hummingbirds arrive in the first half. Plant columbine and bee balm for them. ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [rose-breasted grosbeaks](/birds/rose-breasted-grosbeak/), [gray catbirds](/birds/gray-catbird/) ¦ 
+::month June ¦ White-throated sparrows whistle from every spruce edge. Leave brush piles in place. ¦  ¦ 
+::month July ¦ Fog and blossoms. Goldfinches begin to nest late in the month. ¦  ¦ 
+::month August ¦ Shorebirds crowd the Fundy mudflats. Hummingbirds are busy in gardens. ¦  ¦ 
+::month September ¦ Hummingbirds leave by month's end or early October. Keep late flowers standing. ¦  ¦ 
+::month October ¦ Yellow-rumps and sparrows pour through. Feeders wait a little longer. ¦  ¦ [ruby-throated hummingbirds](/birds/ruby-throated-hummingbird/), [gray catbirds](/birds/gray-catbird/)
+::month November ¦ Feeders can return as bears den. Tree sparrows reach farmland. ¦ [American tree sparrows](/birds/american-tree-sparrow/) ¦ 
+::month December ¦ Look for pine grosbeaks in crabapples in flight years. Sunflower suits them. ¦  ¦ 
 
 ## See live counts for your area
 
@@ -200,6 +207,14 @@ Feeder birds change across borders. Compare:
 ::endbox
 
 ## Questions
+
+### Do feeders really need to come down in Halifax?
+
+The province's advice covers April to October everywhere, and black bears live in every county. In the city core they're unusual, but suburbs near the woods do see them.
+
+### What can I offer hummingbirds in Nova Scotia during bear season?
+
+Flowers. The Department of Natural Resources suggests natural alternatives such as flowers in place of feeders. Columbine, bee balm and jewelweed cover the season from May to September.
 
 ### When should I take down bird feeders in Nova Scotia?
 
