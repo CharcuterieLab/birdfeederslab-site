@@ -704,7 +704,7 @@
       ],
       [
         "There is a baby bird on the ground",
-        "/seasons/baby-birds-at-feeders/",
+        "/problems/found-a-baby-bird/",
         "Leave it or help it?"
       ],
       [
@@ -798,9 +798,19 @@
     "helpTitle": "Need an answer right now?",
     "help": [
       [
+        "I found a baby bird",
+        "/problems/found-a-baby-bird/",
+        "Leave it, put it back or call"
+      ],
+      [
         "I found an injured bird",
         "/problems/injured-bird-what-to-do/",
         "What to do in the first hour"
+      ],
+      [
+        "A bird nested on my front door",
+        "/problems/bird-nest-in-door-wreath/",
+        "Eggs or no eggs decides it"
       ],
       [
         "A bird hit my window",

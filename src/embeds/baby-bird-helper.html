@@ -1,0 +1,117 @@
+<style>
+.bb{border:2px solid #1D4F91;border-radius:18px;background:#fff;padding:20px;margin:22px 0}
+.bb *{box-sizing:border-box}
+.bb [hidden]{display:none!important}
+.bb-p:focus{outline:none}
+.bb .bb-q{font:800 24px/1.25 'Bricolage Grotesque','Segoe UI',sans-serif;color:#14202E;margin:0 0 6px}
+.bb .bb-h{margin:0 0 14px;font-size:16px;color:#273444}
+.bb-a{display:grid;gap:10px}
+.bb-a button{display:block;width:100%;text-align:left;font:inherit;font-size:17px;line-height:1.4;padding:14px 16px;min-height:54px;border:1.5px solid #B9C6D6;border-radius:12px;background:#F8FAFC;color:#14202E;cursor:pointer}
+.bb-a button:hover{border-color:#1D4F91;background:#E7EEF8}
+.bb button:focus-visible,.bb a:focus-visible{outline:3px solid #E8833A;outline-offset:2px}
+.bb-a b{display:block}
+.bb-a span{color:#273444;font-size:15.5px}
+.bb .bb-tag{display:inline-block;margin:0 0 10px;padding:5px 12px;border-radius:999px;font-size:14px;font-weight:800;color:#fff;background:#1D4F91}
+.bb .now .bb-tag{background:#A93226}.bb .ok .bb-tag{background:#2C6E45}
+.bb-p ol{margin:0 0 14px;padding-left:22px}
+.bb-p li{margin:0 0 8px;font-size:17px;line-height:1.5}
+.bb .bb-go{display:inline-block;background:#1D4F91;color:#fff;font-weight:700;padding:13px 18px;border-radius:12px;text-decoration:none;margin:0 10px 8px 0}
+.bb .bb-note{font-size:15.5px;margin:4px 0 0}
+.bb-nav{display:flex;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid #DCE3EC}
+.bb-nav button{font:inherit;font-size:15.5px;font-weight:600;background:none;border:0;color:#1D4F91;text-decoration:underline;min-height:44px;padding:8px 10px 8px 0;cursor:pointer}
+</style>
+<div class="bb" data-baby-bird role="region" aria-label="Baby bird helper">
+<noscript><p>This helper needs JavaScript. The chart and steps below give the same answers.</p></noscript>
+<div class="bb-p" data-p="q1" tabindex="-1">
+<p class="bb-q">First: is it hurt?</p>
+<p class="bb-h">Look without touching. Any one of these counts: bleeding, a drooping wing, shivering, limp or cold, flies on it, it hit a window, or a <strong>cat or dog</strong> had it, even if you see no wound.</p>
+<div class="bb-a"><button type="button" data-go="call"><b>Yes, or I think so</b></button><button type="button" data-go="q2"><b>No, it looks unhurt</b></button></div>
+</div>
+<div class="bb-p" data-p="q2" tabindex="-1" hidden>
+<p class="bb-q">What kind of bird is it?</p>
+<div class="bb-a"><button type="button" data-go="q3"><b>A small bird, or I'm not sure</b><span>Robin, sparrow, finch, wren, jay, dove</span></button><button type="button" data-go="duck"><b>A fluffy chick that can walk and run</b><span>Duckling, gosling, quail or killdeer</span></button><button type="button" data-go="raptor"><b>An owl, hawk or other large bird</b><span>Hooked bill, strong feet or a long bill</span></button></div>
+</div>
+<div class="bb-p" data-p="q3" tabindex="-1" hidden>
+<p class="bb-q">How many feathers does it have?</p>
+<div class="bb-a"><button type="button" data-go="q4"><b>Bare skin, or almost none</b><span>Pink or gray skin, maybe a little fuzz. Eyes may be closed</span></button><button type="button" data-go="q5"><b>Some feathers, but it can't hop</b><span>Spiky or patchy feathers. It can't grip your finger</span></button><button type="button" data-go="q6"><b>Mostly feathered, with a stubby tail</b><span>It can hop, flutter or hold on to a twig</span></button></div>
+</div>
+<div class="bb-p" data-p="q4" tabindex="-1" hidden>
+<p class="bb-q">Can you find its nest and reach it safely?</p>
+<p class="bb-h">Look in the shrubs and branches right above. Nests are well hidden.</p>
+<div class="bb-a"><button type="button" data-go="nest"><b>Yes</b></button><button type="button" data-go="bare"><b>No, or the nest is gone</b></button></div>
+</div>
+<div class="bb-p" data-p="q5" tabindex="-1" hidden>
+<p class="bb-q">Can you find its nest and reach it safely?</p>
+<p class="bb-h">Look in the shrubs and branches right above. Nests are well hidden.</p>
+<div class="bb-a"><button type="button" data-go="nest"><b>Yes</b></button><button type="button" data-go="basket"><b>No, or the nest is gone</b></button></div>
+</div>
+<div class="bb-p" data-p="q6" tabindex="-1" hidden>
+<p class="bb-q">Is it in danger where it is?</p>
+<p class="bb-h">A cat or dog nearby, a road, a sidewalk or a mower.</p>
+<div class="bb-a"><button type="button" data-go="bush"><b>Yes</b></button><button type="button" data-go="leave"><b>No</b></button></div>
+</div>
+<div class="bb-p now" data-p="call" tabindex="-1" hidden>
+<p class="bb-tag">Get help now</p><p class="bb-q">Box it and call a wildlife rehabilitator</p>
+<ol><li>Lay a light cloth over the bird and lift it gently into a small box with air holes and a soft cloth inside.</li><li>Close the box. Keep it warm, dark and quiet, away from pets and children.</li><li><strong>No food and no water.</strong></li><li>Call. If a cat had it, don't wait to see how it does. It needs treatment even with no wound.</li></ol>
+<a class="bb-go" href="https://ahnow.org/" rel="noopener" target="_blank">Find help near you (U.S.)</a>
+<p class="bb-note">In Canada, or if no one answers, see <a href="#who-to-call">who to call</a>. Owl, hawk, heron or goose? Don't pick it up. Call first.</p>
+</div>
+<div class="bb-p" data-p="duck" tabindex="-1" hidden>
+<p class="bb-tag">Reunite it</p><p class="bb-q">Help it find its mother</p>
+<ol><li>These chicks walk and feed themselves soon after hatching, but they still need their mother.</li><li>If you can see or hear her, set the chick close by so she can hear it. Then back well away.</li><li>Watch from a distance for up to an hour.</li><li>If she doesn't come, or you can't find her, put the chick in a box with air holes and call a wildlife rehabilitator.</li></ol>
+<a class="bb-go" href="https://ahnow.org/" rel="noopener" target="_blank">Find help near you (U.S.)</a>
+<p class="bb-note">Trapped in a storm drain or pool? Call your city or state wildlife office.</p>
+</div>
+<div class="bb-p" data-p="raptor" tabindex="-1" hidden>
+<p class="bb-tag">Don't pick it up</p><p class="bb-q">Watch from a distance, then call</p>
+<ol><li>Stay back. Even young owls and hawks can hurt you, and a parent may be guarding.</li><li><strong>Has real feathers and moves around?</strong> It's probably fine. Young owls and hawks leave the nest before they can fly. Leave it be.</li><li><strong>Still covered in fluff, or in danger?</strong> Call a rehabilitator or your state wildlife agency before you touch it.</li></ol>
+<a class="bb-go" href="https://ahnow.org/" rel="noopener" target="_blank">Find help near you (U.S.)</a>
+</div>
+<div class="bb-p" data-p="nest" tabindex="-1" hidden>
+<p class="bb-tag">Put it back</p><p class="bb-q">Return it to the nest</p>
+<ol><li>If it feels cool, hold it gently in your cupped hands until it's warm. A parent may push out a cold chick.</li><li>Set it in the nest. Your scent won't make the parents leave it.</li><li>Check the ground for brothers and sisters.</li><li>Go indoors and watch for an hour. Parents can be sneaky, so look closely.</li></ol>
+<p class="bb-note">No parent after an hour, or it falls out again? <a href="#who-to-call">Call a rehabilitator</a>.</p>
+</div>
+<div class="bb-p now" data-p="bare" tabindex="-1" hidden>
+<p class="bb-tag">Call today</p><p class="bb-q">It's too young for a homemade nest</p>
+<ol><li>A chick with no feathers can't stay warm in a basket, so it needs its own nest or a rehabilitator.</li><li>Put it in a small box lined with tissue or soft cloth. Set one end of the box on a heating pad turned to low, or tuck in a warm water bottle wrapped in a towel.</li><li><strong>No food and no water.</strong></li><li>Call now. These chicks can't wait long.</li></ol>
+<a class="bb-go" href="https://ahnow.org/" rel="noopener" target="_blank">Find help near you (U.S.)</a>
+<p class="bb-note"><a href="#who-to-call">More ways to find help</a></p>
+</div>
+<div class="bb-p" data-p="basket" tabindex="-1" hidden>
+<p class="bb-tag">Make a new nest</p><p class="bb-q">Hang a small basket close by</p>
+<ol><li>Use a small, shallow basket, or a margarine tub with holes poked in the bottom.</li><li>Line it with dry grass. No string, yarn or lint.</li><li>Fix it firmly in the same tree or shrub, as close to the old nest as you can.</li><li>Put the chick in, go indoors and watch for an hour.</li></ol>
+<p class="bb-note">No parent after an hour, or it's getting dark or cold? <a href="#who-to-call">Call a rehabilitator</a>. Don't leave it out overnight alone.</p>
+</div>
+<div class="bb-p ok" data-p="bush" tabindex="-1" hidden>
+<p class="bb-tag">Move it a few feet</p><p class="bb-q">Lift it into the nearest thick bush</p>
+<ol><li>Pick it up gently and set it on a branch in the closest shrub. Keep it near where you found it, so its parents can hear it.</li><li>Don't put it back in the nest. It will hop straight out.</li><li>Keep cats indoors and dogs on a leash for the next several days.</li></ol>
+<p class="bb-note">Then walk away. The parents are feeding it, and they stay hidden while you're there.</p>
+</div>
+<div class="bb-p ok" data-p="leave" tabindex="-1" hidden>
+<p class="bb-tag">Leave it alone</p><p class="bb-q">Good news: this is normal</p>
+<ol><li>It's a <strong>fledgling</strong>, a young bird that has left the nest and is learning to fly.</li><li>Its parents are close and still feeding it, even if you can't see them.</li><li>Keep cats indoors and dogs on a leash. It may stay on the ground for a few days, or up to a week.</li></ol>
+<p class="bb-note">Not sure they're coming? Look for <a href="#are-the-parents-still-around">signs that it's being fed</a>.</p>
+</div>
+<div class="bb-nav" hidden><button type="button" data-back>Go back</button><button type="button" data-reset>Start over</button></div>
+</div>
+<script>
+(function(){
+  var r=document.querySelector('[data-baby-bird]');if(!r)return;
+  var ps=[].slice.call(r.querySelectorAll('.bb-p')),nav=r.querySelector('.bb-nav'),path=['q1'];
+  function show(focus){
+    var id=path[path.length-1],cur;
+    ps.forEach(function(p){var on=p.getAttribute('data-p')===id;p.hidden=!on;if(on)cur=p;});
+    nav.hidden=path.length<2;
+    if(focus&&cur){cur.focus({preventScroll:true});var h=document.querySelector('header'),y=(h&&getComputedStyle(h).position==='sticky'?h.offsetHeight:0)+12,t=r.getBoundingClientRect().top;if(t<y||t>innerHeight*0.6)scrollTo(0,scrollY+t-y);}
+  }
+  r.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b||!r.contains(b))return;
+    if(b.hasAttribute('data-go'))path.push(b.getAttribute('data-go'));
+    else if(b.hasAttribute('data-back'))path.pop();
+    else path=['q1'];
+    show(true);
+  });
+  show(false);
+})();
+</script>

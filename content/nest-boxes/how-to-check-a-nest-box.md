@@ -31,7 +31,7 @@ Watch the nest without opening the box. See every option in [the best nest box c
 2. **Check the weather.** Postpone on cold, damp or rainy days, when eggs and young chill quickly.
 3. **Watch first.** If you see a parent leave, that's a good moment to go.
 4. **Approach noisily and tap the box.** Tap before opening and again once it's open, so a sitting bird can leave on its own. Don't force her off; come back later.
-5. **Open, look, close.** Count eggs or young, note what you see, and close the box. Aim for no more than a minute.
+5. **Open, look, close.** Count eggs or young, note what you see, and close the box. [Whose eggs are they?](/birds/bird-egg-identification/) Aim for no more than a minute.
 6. **Leave a different way.** NestWatch suggests not leaving a dead-end trail to the nest, and watching for cats, crows and jays that may follow you.
 
 ## When not to open the box
@@ -63,4 +63,4 @@ Late morning or afternoon. Avoid early mornings and dusk.
 
 ### When should I stop checking a nest box?
 
-When the young are fully feathered and alert. For bluebirds, Sialis says that's about 13 days after hatching.
+When the young are fully feathered and alert. For bluebirds, Sialis says that's about 13 days after hatching. For other birds, use our [nest calculator](/seasons/how-long-do-baby-birds-stay-in-the-nest/).

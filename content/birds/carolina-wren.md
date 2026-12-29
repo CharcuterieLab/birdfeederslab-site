@@ -78,7 +78,7 @@ Rarely. They prefer suet, mealworms and peanuts.
 
 ### Why is a wren nesting in my planter?
 
-Carolina wrens like sheltered nooks near houses. If you can, leave the nest alone until the young fledge, about two weeks after hatching.
+Carolina wrens like sheltered nooks near houses. If you can, leave the nest alone until the young fledge, about two weeks after hatching. On your front door? See [bird nest on a door wreath](/problems/bird-nest-in-door-wreath/).
 
 ### Do Carolina wrens sing in winter?
 

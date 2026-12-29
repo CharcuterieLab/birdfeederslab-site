@@ -21,6 +21,8 @@ Put up a nest box near a house, barn or busy feeder and there's a good chance a 
 | Eggs | Whitish to greenish, heavily speckled brown | Plain pale blue (sometimes white) | Plain white | White with fine reddish speckles |
 | Bird | Chunky; male has gray cap, black bib, chestnut nape | Blue and rusty orange | Iridescent blue-green above, white below | Small, brown, cocked tail |
 
+See them side by side in [whose eggs are these](/birds/bird-egg-identification/).
+
 If you aren't sure, don't touch the nest. Many native sparrows look similar, and their nests are protected. See [house sparrow](/birds/house-sparrow/) for ID help.
 
 ## What to buy

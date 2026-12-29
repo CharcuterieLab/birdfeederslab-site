@@ -1,0 +1,60 @@
+<style>
+.fl{border:2px solid #1D4F91;border-radius:18px;background:#fff;padding:20px;margin:22px 0}
+.fl *{box-sizing:border-box}.fl [hidden]{display:none!important}
+.fl-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.fl label{display:block;font-weight:700;font-size:16.5px;color:#14202E;min-width:0}
+.fl select,.fl input{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;font-size:16px;padding:11px 12px;min-height:48px;border:1.5px solid #8C98A5;border-radius:10px;background:#fff;color:#14202E;-webkit-appearance:none;appearance:none}
+.fl select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%231D4F91' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:38px}
+.fl :focus-visible{outline:3px solid #E8833A;outline-offset:2px}
+.fl-out{margin-top:18px;background:#E7EEF8;border-radius:14px;padding:18px}
+.fl-out p{margin:0}.fl-out .fl-k{font-size:15.5px;font-weight:700;color:#273444}
+.fl-out .fl-big{font:800 28px/1.2 'Bricolage Grotesque','Segoe UI',sans-serif;color:#153A6B;margin:4px 0 12px}
+.fl-out ul{margin:0;padding:0;list-style:none}.fl-out li{margin:0;padding:9px 0;border-top:1px solid #C5D3E8;font-size:16px;line-height:1.45}.fl-out li::before{content:none}
+.fl-note{margin:12px 0 0!important;font-size:15px;color:#52606F}
+</style>
+<div class="fl" data-fledge>
+<noscript><p>This calculator needs JavaScript. The table below has the same numbers.</p></noscript>
+<form class="fl-in" onsubmit="return false">
+<label>Which bird?<select data-k="bird"><option value="12,14,11,17,5">American goldfinch</option><option value="12,14,13,13,4" selected>American robin</option><option value="12,17,15,27,5">Barn swallow</option><option value="12,13,12,16,6">Black-capped chickadee</option><option value="17,18,17,21,4">Blue jay</option><option value="12,15,16,19,6">Carolina chickadee</option><option value="12,16,10,16,5">Carolina wren</option><option value="10,15,9,12,4">Chipping sparrow</option><option value="11,15,10,17,5">Common grackle</option><option value="12,12,18,21,5">Downy woodpecker</option><option value="11,19,17,21,5">Eastern bluebird</option><option value="15,16,16,20,5">Eastern phoebe</option><option value="12,12,21,23,5">European starling</option><option value="12,15,10,11,4">Gray catbird</option><option value="13,14,12,19,4">House finch</option><option value="10,14,10,14,5">House sparrow</option><option value="9,16,15,17,6">House wren</option><option value="14,14,12,15,2">Mourning dove</option><option value="11,13,7,13,3">Northern cardinal</option><option value="12,13,12,13,4">Northern mockingbird</option><option value="12,14,18,22,2">Ruby-throated hummingbird</option><option value="12,15,9,12,4">Song sparrow</option><option value="11,20,15,25,5">Tree swallow</option><option value="12,14,15,16,5">Tufted titmouse</option><option value="11,14,10,17,4">Not sure (small songbird)</option></select></label>
+<label>What did you see?<select data-k="see"><option value="found">Eggs, laid date unknown</option><option value="first">The very first egg</option><option value="hatch">Chicks that just hatched</option><option value="bare">Bare chicks, eyes closed</option><option value="spiky">Chicks with spiky feathers</option><option value="full">Fully feathered chicks</option></select></label>
+<label><span data-l>When did you see them?</span><input type="date" data-k="date"></label>
+<label data-n hidden>How many eggs in the end?<select data-k="n"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+</form>
+<div class="fl-out" aria-live="polite" hidden><p class="fl-k">They'll likely leave the nest</p><p class="fl-big" data-o="leave"></p><ul><li data-o="hatch"></li><li data-o="back"></li><li data-o="left"></li></ul></div>
+<p class="fl-note">An estimate from Cornell Lab's nesting times. Cold weather, food and late eggs can shift it by several days.</p>
+</div>
+<script>
+(function(){
+  var r=document.querySelector('[data-fledge]');if(!r)return;
+  function g(k){return r.querySelector('[data-k='+k+']')}function o(k){return r.querySelector('[data-o='+k+']')}
+  var M=['January','February','March','April','May','June','July','August','September','October','November','December'];
+  function add(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12)}
+  function f(d){return M[d.getMonth()]+' '+d.getDate()}
+  function span(a,b){return +a===+b?'around '+f(a):a.getMonth()===b.getMonth()?f(a)+' to '+b.getDate():f(a)+' to '+f(b)}
+  function iso(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+  var now=new Date(),today=add(now,0);g('date').value=iso(now);g('date').max=iso(now);
+  function run(e){
+    var v=g('bird').value.split(',').map(Number),s=g('see').value;
+    if(!e||e.target===g('bird'))g('n').value=v[4];
+    r.querySelector('[data-n]').hidden=s!=='first';
+    r.querySelector('[data-l]').textContent=s==='first'?'What day was the first egg?':s==='hatch'?'What day did they hatch?':'When did you see them?';
+    var p=g('date').value.split('-').map(Number),out=r.querySelector('.fl-out');
+    if(p.length!==3||!p[0]){out.hidden=true;return}
+    var D=new Date(p[0],p[1]-1,p[2],12),i0=v[0],i1=v[1],c0=v[2],c1=v[3],a,b,h0,h1;
+    if(i0===i1){i0--;i1++}if(c0===c1){c0--;c1++}
+    if(s==='first'){var n=+g('n').value;h0=add(D,Math.max(0,n-2)+i0);h1=add(D,n-1+i1);a=add(h0,c0);b=add(h1,c1)}
+    else if(s==='found'){h0=add(D,1);h1=add(D,i1+v[4]-1);a=add(h0,c0);b=add(h1,c1)}
+    else if(s==='hatch'){a=add(D,c0);b=add(D,c1)}
+    else if(s==='bare'){a=add(D,Math.max(2,c0-6));b=add(D,c1)}
+    else if(s==='spiky'){a=add(D,Math.max(1,c0-10));b=add(D,Math.max(4,c1-5))}
+    else{a=D;b=add(D,Math.max(3,c1-10))}
+    out.hidden=false;o('leave').textContent=s==='full'?'Any day, by about '+f(b):span(a,b);
+    o('hatch').hidden=!h0;if(h0)o('hatch').innerHTML='<strong>Hatching:</strong> '+(s==='found'?'any day up to about '+f(h1):span(h0,h1))+'.';
+    var k=add(a,-4);if(k<D)k=D;
+    o('back').innerHTML='<strong>Stop looking in from '+f(k)+'.</strong> Chicks that are nearly ready can jump too early if they\'re startled.';
+    var x=Math.round((b-today)/864e5);
+    o('left').innerHTML=x<0?'<strong>They have probably left already.</strong> If the nest is empty and quiet, it likely went well.':'<strong>Longest wait from today:</strong> about '+x+(x===1?' day.':' days.')+(s==='found'?' It could be much sooner. Check again when you see chicks.':'');
+  }
+  r.addEventListener('input',run);r.addEventListener('change',run);run();
+})();
+</script>

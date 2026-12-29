@@ -53,7 +53,9 @@ There's a full guide to telling them apart in [baby birds at your feeder](/seaso
 
 - **Feathered and hopping:** leave it, or lift it into a bush if a cat is near.
 - **Naked or barely feathered:** put it back in the nest. Your touch won't make the parents leave it.
-- **Hurt, or a cat had it:** call a wildlife rehabilitator now. See [what to do](/problems/injured-bird-what-to-do/).
+- **Hurt, or a cat had it:** call a wildlife rehabilitator now. 
+
+Not sure which it is? [Answer a few questions](/problems/found-a-baby-bird/).
 
 ## Your June list
 

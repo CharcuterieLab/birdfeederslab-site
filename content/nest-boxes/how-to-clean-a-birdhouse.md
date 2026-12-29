@@ -23,7 +23,7 @@ During the season, NestWatch recommends leaving nesting material in place until 
 
 ## How to clean it, step by step
 
-1. **Make sure it's empty.** Look for eggs, young or a female sitting. If you see any, close the box and come back later.
+1. **Make sure it's empty.** Not sure when they'll go? [Estimate the date](/seasons/how-long-do-baby-birds-stay-in-the-nest/). Look for eggs, young or a female sitting. If you see any, close the box and come back later.
 2. **Put on gloves and a dust mask.** Old nests can hold mites, blowfly larvae and mouse droppings. Maryland DNR and Clemson Extension both recommend gloves and a mask.
 3. **Open the door and lift out the old nest.** Use a putty knife or paint scraper if you can't see clearly inside; Sialis warns never to reach in blind.
 4. **Scrape out droppings and debris.**

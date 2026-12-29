@@ -72,6 +72,8 @@ Ready to put up a box? See [the best bluebird houses](/best/bluebird-houses/).
 
 For what to offer while they raise chicks, see [feeding birds in nesting season](/seasons/feeding-birds-during-nesting-season/).
 
+Blue eggs in your box? [Check whose they are](/birds/bird-egg-identification/).
+
 ## Questions
 
 ### Do bluebirds eat bird seed?

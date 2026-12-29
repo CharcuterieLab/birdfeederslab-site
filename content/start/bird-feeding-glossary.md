@@ -52,7 +52,7 @@ Bird feeding has its own vocabulary, and nobody hands you a dictionary with the 
 | **Clinger** | A bird that hangs on to feed, such as a woodpecker or nuthatch. |
 | **Cover** | Shrubs, trees or brush where birds can hide. Feeders do best about 10 feet from it. |
 | **Field marks** | The spots, stripes and shapes that tell you which bird it is. See [how to identify birds](/start/how-to-identify-backyard-birds/). |
-| **Fledgling** | A young bird that has left the nest but still gets fed by its parents. It often sits on the ground, and it usually doesn't need rescuing. |
+| **Fledgling** | A young bird that has left the nest but still gets fed by its parents. It often sits on the ground, and it [usually doesn't need rescuing](/problems/found-a-baby-bird/). |
 | **Ground feeder** | A bird that prefers to eat on the ground, such as a junco, dove or sparrow. |
 | **Hybrid** | A bird with parents of two different species. |
 | **Irruption** | Say ih-RUP-shun. A winter when northern birds, such as siskins and redpolls, move south in big numbers because food ran short. See [winter finch irruptions](/seasons/winter-finch-irruptions/). |

@@ -5,7 +5,7 @@ card: "Injured bird: what to do now"
 description: "What to do in the first hour if you find an injured bird, including after a window strike or cat attack: safe handling, what not to do and who to call."
 imageAlt: "Illustration: hands gently lowering a stunned white-throated sparrow into a small cardboard box lined with a soft cloth"
 cluster: health
-updated: 2026-12-23
+updated: 2026-12-28
 answer: "Gently cover the bird with a light towel and place it in a small cardboard box or paper bag with air holes. Close it and put it somewhere dark, quiet and warm, away from pets. Don't give food or water. Then call a wildlife rehabilitator, even if the bird seems better. If a cat touched it, it needs care right away. Don't pick up hawks, owls or herons: call for advice first."
 facts: First=Box, dark, quiet, warm | Food and water=None | Then=Call a wildlife rehabilitator | Cat attack=Always needs care, right away | Don't handle=Hawks, owls, herons
 related: /problems/birds-hitting-windows/, /problems/cats-and-bird-feeders/, /problems/sick-birds-at-feeder/, /problems/bird-trapped-in-house/
@@ -55,11 +55,11 @@ It needs a rehabilitator **even if you can't see a wound**. Cat bites and scratc
 
 | What it looks like | What to do |
 | --- | --- |
-| **Bare or just a few feathers** | Put it back in the nest if you can find it. If you can't reach it, fix a small basket nearby and watch for an hour or two |
+| **Bare or just a few feathers** | Put it back in the nest if you can. If you can't, a bare chick needs a rehabilitator, because it gets too cold in a homemade nest |
 | **Mostly feathered, short tail, hopping** | It's a fledgling learning to fly. Leave it, unless it's hurt or in danger |
 | **Bleeding, limp or caught by a cat** | Box it and call |
 
-Parents **won't** reject a chick because you touched it.
+Parents **won't** reject a chick because you touched it. For the exact steps, use our [baby bird helper](/problems/found-a-baby-bird/).
 
 ## If it's sick, not hurt
 
@@ -72,7 +72,7 @@ A fluffed-up, sleepy bird at the feeder with crusty eyes or growths is probably 
 - Pick up a **hawk, owl, heron, gull or other large bird**. They can injure you. Stand back and call
 - Leave it on the ground. Ants, cats and crows arrive fast
 
-Is it a young bird on the ground? See [baby birds at your feeder](/seasons/baby-birds-at-feeders/) for when to leave it and when to help.
+Is it a young bird on the ground? See [I found a baby bird](/problems/found-a-baby-bird/) for when to leave it and when to help.
 
 ## Questions
 

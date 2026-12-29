@@ -58,7 +58,7 @@ In the United States, [Animal Help Now](https://ahnow.org/) lists rescuers near 
 
 - Mend torn screens and keep the garage door shut
 - Cap the chimney and cover dryer and bathroom vents
-- Take down door wreaths in spring, or check them daily. Wrens and finches like to nest in them, and one opened door brings them in.
+- Take down door wreaths in spring, or check them daily. Wrens and finches like to nest in them, and one opened door brings them in. Already have one? See [a nest on your door wreath](/problems/bird-nest-in-door-wreath/).
 
 ## Questions
 

@@ -63,6 +63,7 @@ Drape it over a shrub, or fill a clean suet cage or an open basket. Keep pieces 
 ## Be a good neighbor to a nest
 
 - **Wait to trim hedges** until late summer. In the US, it's against federal law to destroy an active nest of almost any native bird.
+- **Nest on the front door?** Here's [what to do about a nest in a wreath](/problems/bird-nest-in-door-wreath/).
 - **Keep cats indoors,** above all in May, June and July.
 - **Look, but briefly.** For nest boxes, follow the [safe way to check a box](/nest-boxes/how-to-check-a-nest-box/).
 - **Move your walk or your mower** a few feet if a parent keeps scolding you.
@@ -76,6 +77,10 @@ You don't need to. Parents use feeders for a quick meal and still hunt insects f
 ### Can baby birds eat birdseed?
 
 Most can't manage it while they're in the nest. Doves and finches are the main exceptions, because they feed softened seed to their young.
+
+### How long until the chicks leave?
+
+About a month from the first egg for most small birds. [Get a likely date for yours](/seasons/how-long-do-baby-birds-stay-in-the-nest/).
 
 ### When is nesting season over?
 

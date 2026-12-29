@@ -60,7 +60,7 @@ A robin that keeps hitting the same window is fighting its reflection. See [how 
 
 Robins build mud-lined cup nests on branches, ledges and porch lights, and often raise two or three broods a year. They don't use enclosed nest boxes but will use a nesting shelf.
 
-See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting shelf sizes.
+Chicks leave about 13 days after hatching. See [a robin's nest, day by day](/seasons/robin-nest-day-by-day/) for the whole story, with your own dates. Not sure the blue eggs are a robin's? [Compare them here](/birds/bird-egg-identification/). Found a nest on your door? See [bird nest on a door wreath](/problems/bird-nest-in-door-wreath/). See the [nest box dimensions chart](/nest-boxes/nest-box-sizes/) for nesting shelf sizes.
 
 ## Where to see it by state and province
 

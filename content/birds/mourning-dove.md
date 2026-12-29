@@ -55,7 +55,7 @@ Chunky gray birds taking over? Those are [pigeons](/problems/pigeons-at-bird-fee
 
 ## Nesting
 
-Mourning doves build flimsy stick nests in trees, shrubs, gutters and ledges, and both parents feed the young **crop milk**, a nutritious secretion. They can raise several broods a year in warm regions.
+Mourning doves build flimsy stick nests in trees, shrubs, gutters and ledges, and both parents feed the young **crop milk**, a nutritious secretion. They can raise several broods a year in warm regions. If they chose your door, see [bird nest on a door wreath](/problems/bird-nest-in-door-wreath/).
 
 ## Where they live
 

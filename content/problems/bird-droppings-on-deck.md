@@ -42,7 +42,7 @@ Birds leave droppings where they **sit**, so look straight up from the mess.
 | **A branch** | Prune it back |
 | **A railing** | Run a tight line of fishing wire an inch or two above it, or add a slanted cap |
 | **A wire or gutter** | Fit a bird slope or slinky-style coil |
-| **A nest** | Wait until the young have gone, then block the spot |
+| **A nest** | Wait until the young have gone, then block the spot. [On a door wreath?](/problems/bird-nest-in-door-wreath/) |
 
 **If you want the feeder close,** switch to a [window feeder](/feeders/window-feeders/). It brings one or two small birds at a time and gives them less room to line up.
 

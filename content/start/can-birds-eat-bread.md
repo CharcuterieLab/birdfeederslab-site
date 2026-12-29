@@ -58,7 +58,7 @@ It's slightly better than white bread but still low in fat and protein. A crumb 
 
 ### Can baby birds eat bread?
 
-No. Nestlings need protein-rich insects. If you find a baby bird, contact a wildlife rehabilitator.
+No. Nestlings need protein-rich insects. Found one? See [what to do with a baby bird](/problems/found-a-baby-bird/).
 
 ### Is it illegal to feed ducks bread?
 

@@ -55,6 +55,8 @@ Mostly **seeds and grain**, plus **insects** in summer. At feeders they take **m
 
 Cowbirds are **native** and protected under the Migratory Bird Treaty Act. **Removing their eggs or chicks from nests is illegal** without a federal permit.
 
+Think there's a cowbird egg in a nest? [Compare it with 18 other birds' eggs](/birds/bird-egg-identification/), and leave it in place.
+
 ## Questions
 
 ### Is it legal to remove a cowbird egg from a nest?

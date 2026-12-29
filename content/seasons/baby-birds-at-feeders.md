@@ -5,10 +5,10 @@ card: "Young birds at feeders"
 description: "Fluffy birds begging at your feeder in June are fledglings. How to recognize them by species, what to feed, and what to do if one is sitting on the ground."
 imageAlt: "Illustration: a young cardinal with a dark bill begging from its father on a platform feeder in June"
 cluster: summer
-updated: 2026-12-26
+updated: 2026-12-28
 answer: "A bird that looks fluffy, has a short tail, flutters its wings and begs with an open mouth is a fledgling: a young bird that has left the nest and is still being fed by its parents. You will see them from late May to August. Keep feeders clean, offer sunflower hearts, no-melt suet and live mealworms, and keep cats indoors. A fledgling hopping on the ground is usually fine. Leave it alone and its parents will come."
 facts: When=Late May to August | Signs=Short tail, fluffy, begging, wide pale mouth corners | Good foods=Sunflower hearts, no-melt suet, mealworms | On the ground=Usually normal, leave it | Biggest danger=Cats
-related: /seasons/feeding-birds-during-nesting-season/, /problems/injured-bird-what-to-do/, /foods/live-mealworms/, /seasons/feeding-birds-in-june/
+related: /problems/found-a-baby-bird/, /seasons/feeding-birds-during-nesting-season/, /foods/live-mealworms/, /seasons/feeding-birds-in-june/
 sources: Audubon: When You Should, and Should Not, Rescue Baby Birds|https://www.audubon.org/magazine/when-you-should-and-should-not-rescue-baby-birds; Tufts Wildlife Clinic: Leave the Bird Alone|https://vet.tufts.edu/tufts-wildlife-clinic/leave-bird-alone; Cornell Lab of Ornithology: What to Feed Your Summer Bird Feeder Visitors|https://www.allaboutbirds.org/news/?p=7226
 ---
 One of the joys of feeding in early summer is watching a scruffy young woodpecker being shown how suet works. These birds confuse a lot of people, though. They don't look like the pictures in the field guide, and they can seem lost or sick.
@@ -46,20 +46,11 @@ One of the joys of feeding in early summer is watching a scruffy young woodpecke
 
 ## There's a baby bird on the ground
 
-Look at its feathers.
+- **Mostly feathered and hopping:** it's a fledgling and it's fine. Leave it, or lift it into a bush if a cat or road is close.
+- **Bare, or just a few feathers:** it needs its nest. Your touch won't make the parents leave.
+- **Hurt, cold, or a cat had it:** box it and call for help now.
 
-**It's mostly feathered and hopping.** It's a **fledgling**. It left the nest on purpose and spends a few days on the ground learning to fly. Audubon's advice is simple: walk away. A parent is usually near and may take up to an hour to come back. If a cat or a road is close, lift it into the nearest thick bush.
-
-**It has bare skin or few feathers, and can't hop.** It's a **nestling** and it needs its nest.
-
-1. Pick it up gently. It's a myth that parents reject a chick you've touched.
-2. Put it back in the nest if you can reach it.
-3. If you can't, line a small basket with dry grass and fix it in the same tree, as close to the nest as possible.
-4. Watch from indoors for an hour. If no parent comes, call a wildlife rehabilitator.
-
-**It's bleeding, cold, or a cat has had it.** Box it, keep it warm, dark and quiet, and call for help now. See [injured bird: what to do](/problems/injured-bird-what-to-do/).
-
-**Never give it food or water.** Food given the wrong way can end up in its lungs. In the US it's also against the law to raise a wild bird without a permit.
+Never give it food or water. **[Answer a few questions and get the exact steps](/problems/found-a-baby-bird/)**.
 
 ## Questions
 
