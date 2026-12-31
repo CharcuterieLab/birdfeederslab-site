@@ -3,7 +3,7 @@ title: "Rows of Small Holes in Your Tree? It Is a Sapsucker"
 h1: "Rows of small holes in your tree? Meet the sapsucker"
 card: "Rows of holes in your tree"
 description: "Neat rows of small holes in a tree trunk are the work of a sapsucker. How to be sure, whether your tree is in danger, and how to protect it safely."
-imageAlt: "Illustration: a yellow-bellied sapsucker on a maple trunk beside neat rows of small holes"
+imageAlt: "Illustration: a yellow-bellied sapsucker on a tree trunk beside four neat rows of small holes dripping sap"
 cluster: houses
 updated: 2026-12-23
 answer: "Neat, straight rows of shallow holes about a quarter inch wide are made by a sapsucker, a woodpecker that drinks sap. Most trees recover and need no help. If one tree is getting hit again and again, loosely wrap that part of the trunk in burlap or quarter-inch hardware cloth, then take burlap off once the bird has moved on. Don't seal the holes. Call an arborist if the holes nearly circle the trunk."

@@ -3,7 +3,7 @@ title: "How to Keep Deer Away From Bird Feeders"
 h1: "How to keep deer away from bird feeders"
 card: "Deer eating bird seed"
 description: "Deer can empty a bird feeder overnight. How high to hang it, which foods they leave alone, why it matters for disease and what your state may require."
-imageAlt: "Illustration: a white-tailed doe stretching her neck toward a bird feeder hung high on a pole at dusk"
+imageAlt: "Illustration: a white-tailed doe stretching her neck up to a hopper feeder on a pole at dusk"
 cluster: mammals
 updated: 2026-12-23
 answer: "Hang feeders so the bottom is at least 6 feet above the ground, or above the packed snow in winter. Clean up spilled seed every day and take feeders in at night, when deer usually come. Nyjer and suet tempt deer less than sunflower and corn. In some areas with chronic wasting disease, feeding deer is banned, even by accident, so check your state's rules."

@@ -3,7 +3,7 @@ title: "How to Attract Orioles: Oranges, Jelly, Nectar and Timing"
 h1: "How to attract orioles"
 card: "How to attract orioles"
 description: "How to attract orioles to your yard: when to put out feeders, how to serve oranges, grape jelly and nectar, which feeders and plants work, and what to avoid."
-imageAlt: "Illustration: a Baltimore oriole at an orange half and jelly cup beside a nectar feeder in a spring tree"
+imageAlt: "Illustration: two Baltimore orioles in a spring garden with a nectar feeder, an orange half and a cup of jelly"
 cluster: attract
 updated: 2026-12-23
 answer: "To attract orioles, put out orange halves, a small dish of grape jelly and a nectar feeder about a week before they arrive: mid-April in the South, late April in the North and early March in the desert Southwest. Hang feeders in the open near tall trees, use orange-colored feeders, keep jelly and nectar fresh, and keep feeding into summer, when parents bring their young."

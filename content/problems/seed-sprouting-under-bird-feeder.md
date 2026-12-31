@@ -3,7 +3,7 @@ title: "Seed Sprouting and Hulls Under Your Bird Feeder"
 h1: "Seed sprouting under your bird feeder (and dead grass)"
 card: "Sprouting seed and hulls"
 description: "Weeds, mystery plants and bare patches under a bird feeder come from spilled seed and hulls. How to clean it up, what to plant there and how to stop it."
-imageAlt: "Illustration: small sunflower and millet sprouts growing among seed hulls on the ground below a hanging bird feeder"
+imageAlt: "Illustration: sunflower and millet sprouts among seed hulls under a feeder, with a goldfinch and a hand rake"
 cluster: mess
 updated: 2026-12-23
 answer: "Spilled seed sprouts, and a thick layer of sunflower hulls can smother grass and hold back other plants. Rake up the hulls, then switch to shell-free seed such as sunflower hearts, which leave nothing to grow and little to rake. If you'd rather keep your usual seed, move the feeder over mulch, gravel or paving. Don't use weedkiller under a feeder."

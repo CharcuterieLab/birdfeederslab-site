@@ -3,7 +3,7 @@ title: "Do Bird Feeders Attract Snakes? Why and How to Prevent It"
 h1: "Do bird feeders attract snakes?"
 card: "Do bird feeders attract snakes?"
 description: "Do bird feeders attract snakes? Why snakes follow the rodents that eat spilled seed, which snakes to expect, and how to keep them away."
-imageAlt: "Illustration: a tidy feeding station with a seed tray and a clean lawn, a garter snake passing far off near a stone wall"
+imageAlt: "Illustration: a chickadee at a tube feeder with a seed tray over a clean lawn, and a small garter snake by a stone wall"
 cluster: predators
 updated: 2026-12-07
 answer: "Not directly. Snakes don't eat seed, but spilled seed draws mice, rats, chipmunks and voles, and those rodents draw snakes. Some climbing snakes, such as rat snakes, also raid nest boxes for eggs. To keep snakes away, stop the spill: use seed trays and no-mess food, clean up under feeders, store seed in sealed metal cans, remove woodpiles and clutter near feeders, and put predator guards on nest boxes."

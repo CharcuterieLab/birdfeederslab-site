@@ -3,7 +3,7 @@ title: "Flying Squirrels at Bird Feeders: The Overnight Seed Thieves"
 h1: "Flying squirrels at bird feeders"
 card: "Flying squirrels"
 description: "Bird feeder empty every morning despite a baffle? It may be flying squirrels. How to tell, why baffles don't stop gliders, and what to do (or enjoy)."
-imageAlt: "Illustration: a small flying squirrel with large dark eyes on a tube feeder at night under soft porch light"
+imageAlt: "Illustration: a flying squirrel with large dark eyes on a tube feeder at night as a second one glides in"
 cluster: squirrels
 updated: 2026-12-09
 answer: "If your feeder is emptied overnight even with a baffle, flying squirrels are a likely culprit. These small, big-eyed squirrels are common across much of North America but feed only at night, and they glide in from trees, sailing right past pole baffles. To stop them, bring feeders in or let them run empty by dusk. Many people simply enjoy watching them."

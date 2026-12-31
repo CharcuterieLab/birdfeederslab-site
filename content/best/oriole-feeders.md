@@ -3,7 +3,7 @@ title: "Best Oriole Feeders (2026): Jelly, Nectar and Oranges"
 h1: "The best oriole feeders"
 card: "Best oriole feeders"
 description: "Research-based oriole feeder picks: an all-in-one nectar, jelly and orange feeder, a covered jelly feeder, a glass nectar feeder, a long-lasting fruit feeder."
-imageAlt: "Illustration: an orange oriole nectar feeder, a jelly feeder and an orange-half feeder hanging in a spring tree"
+imageAlt: "Illustration: a male and a female Baltimore oriole at an orange feeder with nectar, grape jelly and an orange half"
 cluster: by-bird
 updated: 2026-12-20
 disclosure: yes

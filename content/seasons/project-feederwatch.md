@@ -3,7 +3,7 @@ title: "Project FeederWatch: Count Your Feeder Birds for Science"
 h1: "Project FeederWatch"
 card: "Project FeederWatch"
 description: "What Project FeederWatch is, how the November to April count works, what it costs to join, and how your backyard bird counts help scientists track birds."
-imageAlt: "Illustration: a notebook, pencil and binoculars on a windowsill overlooking busy winter feeders"
+imageAlt: "Illustration: a notebook of tally marks and binoculars on a windowsill overlooking a busy winter feeder"
 cluster: events
 updated: 2026-12-06
 answer: "Project FeederWatch is a winter-long count of the birds at your feeders, run by the Cornell Lab of Ornithology and Birds Canada. The season runs from November through April. You pick two consecutive count days whenever you like and record the most birds of each species seen at once. US participants pay an $18 yearly fee; Canadians participate with a donation of any amount to Birds Canada. You can join any time during the season."

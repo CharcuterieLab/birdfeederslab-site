@@ -3,7 +3,7 @@ title: "How to Help Migrating Birds That Stop in Your Yard"
 h1: "How to help migrating birds in your yard"
 card: "Helping migrating birds"
 description: "Tired migrating birds need four things from a yard: dark nights, safe windows, water and cover. Simple steps for spring and fall that cost little or nothing."
-imageAlt: "Illustration: warblers and a thrush resting in a leafy shrub beside a dripping birdbath at dawn"
+imageAlt: "Illustration: a yellow-rumped warbler, a yellow warbler and a wood thrush around a dripping birdbath at dawn"
 cluster: spring
 updated: 2026-12-26
 answer: "Turn off outdoor lights from 11 p.m. to 6 a.m. in migration season, mark the windows that birds hit, keep a shallow bath full of clean water, and leave shrubs and leaf litter where tired birds can hide and hunt for insects. Keep cats inside. Those five steps help far more species than seed does, because most migrants eat insects and fruit."

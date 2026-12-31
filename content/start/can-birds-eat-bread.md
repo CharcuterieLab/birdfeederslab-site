@@ -3,7 +3,7 @@ title: "Can Birds Eat Bread? Why It's a Bad Idea and What to Feed"
 h1: "Can birds eat bread?"
 card: "Can birds eat bread?"
 description: "Is bread bad for birds? Why bread is junk food for songbirds and ducks, the problems it causes, what to do with stale bread, and better foods to feed instead."
-imageAlt: "Illustration: a family at a pond scattering cracked corn and peas to ducks instead of bread"
+imageAlt: "Illustration: two mallards eating peas and cracked corn by a pond while a slice of bread sits untouched on a bench"
 cluster: safety
 updated: 2026-12-23
 answer: "Birds can eat bread, but they shouldn't. Bread fills them up with almost no fat or protein, moldy bread can make them sick, and leftover bread pollutes ponds and draws rats. For ducks and geese, a bread-heavy diet can contribute to angel wing, a wing deformity in young birds. Feed songbirds sunflower, suet or millet instead, and give ducks cracked corn, oats, peas or duck pellets."

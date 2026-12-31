@@ -3,7 +3,7 @@ title: "Bird Feeding Calendar: What to Put Out Each Month"
 h1: "Bird feeding calendar: what to put out each month"
 card: "Bird feeding calendar"
 description: "A year of bird feeding on one page: which foods to offer each month, when to hang nectar and suet, when to clean nest boxes, and how to shift it for your area."
-imageAlt: "Illustration: a wall calendar style scene of one backyard feeder shown in snow, blossom, summer green and autumn leaves"
+imageAlt: "Illustration: the same backyard feeder in winter, spring, summer and fall, with a cardinal, robin, goldfinch and blue jay"
 cluster: months
 updated: 2026-12-26
 answer: "Offer black oil sunflower and clean water all year. Add suet, peanuts and millet from October to April. Put nectar out from April to October, and oranges and a little jelly from late April to early June. Give live mealworms and crushed eggshells from March to July. Heat the bird bath from November to March. These dates suit the northern half of the US. In the South, start spring foods two to five weeks sooner."

@@ -3,7 +3,7 @@ title: "Best Nest Box Cameras (2026): Watch Birds Nest"
 h1: "The best nest box cameras"
 card: "Best nest box cameras"
 description: "Research-based nest box camera picks: a solar smart birdhouse with two cameras, and a small Wi-Fi camera that turns any birdhouse into a nest cam."
-imageAlt: "Illustration: a birdhouse with a small camera inside showing chickadee chicks on a phone screen"
+imageAlt: "Illustration: a chickadee feeding chicks in a cutaway nest box with a camera, and the same nest on a phone screen"
 cluster: gear
 updated: 2026-12-26
 disclosure: yes

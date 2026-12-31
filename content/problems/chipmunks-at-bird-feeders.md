@@ -3,7 +3,7 @@ title: "Chipmunks at Bird Feeders: How to Keep Them Out of the Seed"
 h1: "Chipmunks at bird feeders"
 card: "Chipmunks in your feeders?"
 description: "Why chipmunks stuff their cheeks at bird feeders, the damage they can do, and humane ways to keep them off: baffles, seed trays, safflower and cleanup."
-imageAlt: "Illustration: an eastern chipmunk with full cheek pouches sitting under a bird feeder"
+imageAlt: "Illustration: an eastern chipmunk with full cheek pouches on a stone below a baffled feeder with a cardinal and a titmouse"
 cluster: mammals
 updated: 2026-12-06
 answer: "Chipmunks fill their cheek pouches with fallen seed and climb low feeders, then cache the food in underground burrows. To keep them off, mount feeders on a pole with a baffle at least 4 feet up and away from jump-off points, use seed trays and no-mess food, clean up spilled seed, and try safflower or hot pepper-treated seed, which chipmunks like less."

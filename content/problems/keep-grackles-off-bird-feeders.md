@@ -3,7 +3,7 @@ title: "How to Keep Grackles and Blackbirds Off Bird Feeders"
 h1: "How to keep grackles off bird feeders"
 card: "Keep grackles off feeders"
 description: "How to stop common grackles, cowbirds and other blackbirds from emptying your feeders, with the feeders and foods that keep smaller songbirds fed."
-imageAlt: "Illustration: common grackles on the ground under a caged feeder where a chickadee feeds inside"
+imageAlt: "Illustration: three common grackles on the ground looking up at a caged feeder where a chickadee feeds inside"
 cluster: bully-birds
 updated: 2026-12-06
 answer: "Grackles, cowbirds and red-winged blackbirds travel in flocks and target cracked corn, millet, sunflower and seed on platforms or the ground. To discourage them, switch to safflower and nyjer, use caged or weight-activated feeders and tube feeders with short perches, and stop scattering seed on the ground. Flocks are biggest in early spring and fall migration and usually move on in a week or two."

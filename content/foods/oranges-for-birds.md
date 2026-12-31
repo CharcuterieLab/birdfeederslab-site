@@ -3,7 +3,7 @@ title: "Oranges for Birds: Who Eats Them and How to Serve"
 h1: "Oranges for birds"
 card: "Oranges"
 description: "Which birds eat oranges, how to cut and hang them, when to put them out, how often to change them, and what to do when only the ants show up."
-imageAlt: "Illustration: an oriole pecking at an orange half on a branch while a woodpecker waits below"
+imageAlt: "Illustration: a Baltimore oriole pecking an orange half while a red-bellied woodpecker clings to the trunk below"
 cluster: nectar-fruit
 updated: 2026-12-23
 answer: "Cut an orange in half across the middle and push it onto a nail, spike or broken twig with the cut side facing out. Orioles are the birds most likely to come, along with catbirds, mockingbirds, robins, tanagers and red-bellied woodpeckers. Put oranges out about a week before orioles are due in your area. Change them every day or two, before they dry out or grow mold."

@@ -3,7 +3,7 @@ title: "Avian Pox: Lumps on a Bird's Face or Feet"
 h1: "Avian pox: lumps on a bird's face or feet"
 card: "Avian pox: warty lumps"
 description: "Wart-like lumps on a bird's bill, eyelids, legs or feet are usually avian pox. How to recognize it, how it spreads and what to do with your bird feeders."
-imageAlt: "Illustration: a house finch with small wart-like growths on its foot and at the base of its bill"
+imageAlt: "Illustration: a female house finch with small dry bumps on its toes and at the base of its bill, and clear, normal eyes"
 cluster: health
 updated: 2026-12-23
 answer: "Wart-like lumps on a bird's bill, eyelids, legs or feet are usually avian pox, a virus spread by mosquitoes and shared perches. Take down feeders and birdbaths for at least two weeks and disinfect them. Tip out standing water. Mild cases often heal in weeks to months. People can't catch it, and you can't treat it at a feeder."

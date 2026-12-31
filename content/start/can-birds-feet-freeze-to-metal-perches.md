@@ -3,7 +3,7 @@ title: "Can Birds' Feet Freeze to Metal Perches? The Myth, Explained"
 h1: "Can birds' feet freeze to metal perches?"
 card: "Do birds' feet freeze to metal?"
 description: "Will birds' feet stick to metal feeder perches in winter? Why the myth is almost always false, the rare exception, and what to do if a bird ever gets stuck."
-imageAlt: "Illustration: a chickadee perched on a frosty metal feeder port in snow, feet tucked into its feathers"
+imageAlt: "Illustration: a fluffed-up chickadee standing on the frosty metal perch of a tube feeder in snow"
 cluster: safety
 updated: 2026-12-07
 answer: "Almost never. Birds' feet are covered in dry scales, have no sweat glands and contain very little moisture, so there's nothing to freeze to cold metal the way a wet tongue sticks to a frozen pole. Project FeederWatch has heard of only one case in more than 15 years. Metal feeders and perches are safe in winter, and you don't need plastic sleeves on the perches. If a bird ever does stick, pour warm water over the spot."

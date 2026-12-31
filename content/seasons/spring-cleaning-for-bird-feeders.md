@@ -3,7 +3,7 @@ title: "Spring Cleaning for Bird Feeders: A One-Hour Checklist"
 h1: "Spring cleaning for bird feeders and baths"
 card: "Spring cleaning checklist"
 description: "A one-hour spring cleaning checklist for bird feeders, baths and nest boxes: what to scrub, what to rake up, what to throw out and when to do it."
-imageAlt: "Illustration: a person scrubbing a tube feeder in a bucket outdoors with a rake and a clean birdbath nearby in early spring"
+imageAlt: "Illustration: gloved hands scrubbing a tube feeder over a bucket of soapy water in an early spring yard"
 cluster: spring
 updated: 2026-12-26
 answer: "Pick a mild day in March, before the new birds arrive. Throw out old seed, take every feeder apart, scrub it, soak it for 10 minutes in 1 part bleach to 9 parts water, rinse and let it dry fully. Rake up the hulls and droppings under the feeders and bin them. Scrub the bird bath, check poles and baffles, and make sure nest boxes are clean. It takes about an hour."

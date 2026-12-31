@@ -3,7 +3,7 @@ title: "Safflower vs Sunflower Seed: Which Is Better?"
 h1: "Safflower vs sunflower seed"
 card: "Safflower vs sunflower"
 description: "Safflower vs black oil sunflower: which birds eat each, which one squirrels, starlings and grackles skip, cost, and when to switch or mix the two."
-imageAlt: "Illustration: a pile of white safflower seed beside black oil sunflower seed with a cardinal between them"
+imageAlt: "Illustration: a cardinal standing between a pile of white safflower seed and a pile of black oil sunflower seed"
 cluster: seeds
 updated: 2026-12-20
 answer: "Black oil sunflower is the better all-round seed: almost every feeder bird eats it, and it's usually cheaper. Safflower is the better problem-solver: cardinals, chickadees, titmice, doves and house finches eat it, but squirrels, house sparrows, starlings and grackles often leave it alone. Start with sunflower; switch to safflower, or mix the two, if bully birds or squirrels take over."

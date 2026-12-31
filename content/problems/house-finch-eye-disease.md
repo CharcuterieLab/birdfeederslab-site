@@ -3,7 +3,7 @@ title: "House Finch Eye Disease: Signs and What to Do"
 h1: "House finch eye disease"
 card: "House finch eye disease"
 description: "A finch with red, swollen or crusty eyes likely has house finch eye disease. How to recognize it, how it spreads at feeders and what you can do to stop it."
-imageAlt: "Illustration: a house finch with one swollen, crusty eye sitting fluffed up on a tube feeder perch"
+imageAlt: "Illustration: a fluffed-up male house finch with a pink, swollen, half-closed eye on a tube feeder perch"
 cluster: health
 updated: 2026-12-23
 answer: "A finch with red, swollen, weepy or crusty eyes most likely has house finch eye disease, a bacterial infection. Take down your feeders and birdbaths, clean them in 1 part bleach to 9 parts water and keep them down for at least two weeks. Don't try to catch or treat the bird. People don't catch it. Some birds recover, but others go blind and starve or are caught by predators."

@@ -3,7 +3,7 @@ title: "Does Hot Pepper Bird Seed Keep Squirrels Away? New Research"
 h1: "Does hot pepper bird seed keep squirrels away?"
 card: "Hot pepper bird seed"
 description: "Does hot pepper (capsaicin) bird seed stop squirrels? Why birds can eat it, what a 2025 feeder study found, and when it's worth buying."
-imageAlt: "Illustration: a squirrel sniffing red-flecked seed on a platform feeder while a cardinal waits on a branch"
+imageAlt: "Illustration: a squirrel hesitating over pepper-flecked seed on a platform feeder while a cardinal eats it"
 cluster: squirrels
 updated: 2026-12-09
 answer: "Sometimes, but don't count on it. Birds barely sense capsaicin, so they eat hot pepper seed while most squirrels find it unpleasant. But squirrels can get used to it, and in a study reported by Audubon in 2025, hungry squirrels ate even the spiciest seed. Very hot seed also put off cardinals. Use hot pepper seed or suet as an extra, behind a baffle, not as your main squirrel defense."

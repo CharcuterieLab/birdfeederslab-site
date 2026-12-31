@@ -3,7 +3,7 @@ title: "Best Bluebird Houses (2026): East, West and Mountain"
 h1: "The best bluebird houses"
 card: "Best bluebird houses"
 description: "Research-based bluebird house picks: a cedar box with a viewing window, a budget box, one sized for the West, a recycled-plastic box and the guard to add."
-imageAlt: "Illustration: a male eastern bluebird bringing food to a cedar nest box on a metal pole in open grass"
+imageAlt: "Illustration: a male eastern bluebird with a caterpillar on the roof of a cedar nest box in an open field"
 cluster: by-bird
 updated: 2026-12-26
 disclosure: yes

@@ -3,7 +3,7 @@ title: "Water for Birds: Birdbath Basics for Every Season"
 h1: "Water for birds"
 card: "Water for birds: birdbath basics"
 description: "Why water attracts more birds than food, how to choose and place a birdbath, how deep it should be, how often to clean it, and how to keep water open in winter."
-imageAlt: "Illustration: a shallow stone birdbath with a robin bathing and goldfinches drinking near shrubs"
+imageAlt: "Illustration: two goldfinches drinking and a robin bathing in a shallow stone birdbath with pebbles"
 cluster: care
 updated: 2026-12-06
 answer: "Water attracts birds that never eat seed, so a birdbath is one of the best ways to bring more birds to your yard. Choose a shallow bath, 1 to 2 inches deep with sloped sides and a rough bottom, placed near shrubs but in the open. Change the water every day or two, scrub the bath weekly, and use a heated birdbath or a de-icer to keep water open in freezing weather."

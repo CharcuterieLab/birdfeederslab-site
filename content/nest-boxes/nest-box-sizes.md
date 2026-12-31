@@ -3,7 +3,7 @@ title: "Birdhouse Hole Size Chart: Nest Box Dimensions by Bird"
 h1: "Birdhouse hole sizes and nest box dimensions"
 card: "Hole size chart"
 description: "The right entrance hole, floor size and mounting height for chickadees, wrens, bluebirds, titmice, nuthatches, swallows and more."
-imageAlt: "Illustration: a row of wooden nest boxes with different entrance hole sizes"
+imageAlt: "Illustration: four wooden nest boxes on a red barn wall with entrance holes from small to large"
 cluster: basics
 updated: 2026-12-14
 answer: "The entrance hole decides who moves in. Use 1 1/8 inches for chickadees, 1 to 1 1/4 inches for house wrens, 1 1/4 inches for titmice, 1 1/4 to 1 3/8 inches for nuthatches, 1 3/8 inches for prothonotary warblers, 1 1/2 inches for eastern bluebirds and Carolina wrens, and 1 9/16 inches for western and mountain bluebirds. Most small songbirds need a floor of about 4 by 4 to 5 1/2 by 5 1/2 inches, with the hole 6 to 8 inches above the floor."

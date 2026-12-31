@@ -3,7 +3,7 @@ title: "Squirrel Buster Standard vs Plus: Which to Buy?"
 h1: "Squirrel Buster Standard vs Plus"
 card: "Squirrel Buster Standard vs Plus"
 description: "Squirrel Buster Standard vs Plus compared: size, seed, days between fills, cardinals, weight setting, price and limits, and which one suits your yard."
-imageAlt: "Illustration: a small and a large weight-activated tube feeder side by side, with a chickadee on one and a cardinal on the other"
+imageAlt: "Illustration: a small and a tall tube feeder side by side, with a chickadee, a cardinal and a squirrel looking up"
 cluster: by-situation
 updated: 2026-12-31
 disclosure: yes

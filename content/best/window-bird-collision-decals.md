@@ -3,7 +3,7 @@ title: "Best Window Decals and Tape to Stop Bird Strikes"
 h1: "The best window decals and tape to stop bird strikes"
 card: "Best window collision decals"
 description: "Research-based picks to stop birds hitting windows: Feather Friendly dot tape, CollidEscape tape and hanging cords, plus the 2-by-2 rule that makes any of them work."
-imageAlt: "Illustration: a window covered in a grid of small white dots with a chickadee perched safely nearby"
+imageAlt: "Illustration: a window covered in a grid of small white dots with a chickadee perched on a branch beside it"
 cluster: by-problem
 updated: 2026-12-26
 disclosure: yes

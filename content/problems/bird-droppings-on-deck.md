@@ -3,7 +3,7 @@ title: "Bird Droppings on Your Deck: Clean and Prevent Them"
 h1: "Bird droppings on your deck or patio"
 card: "Droppings on the deck"
 description: "How to clean bird droppings off a deck, railing or patio safely, and how to stop them building up by moving perches and feeders. Simple steps that work."
-imageAlt: "Illustration: a person in gloves wetting down a deck railing with a garden hose while sparrows perch in a tree"
+imageAlt: "Illustration: a person in rubber gloves rinsing a deck railing with a hose while house sparrows perch in a tree"
 cluster: mess
 updated: 2026-12-23
 answer: "Wet the droppings first, then wipe or scrub them away with soap and water. Never sweep, scrape or vacuum them dry, because the dust is what can make you sick. Wear gloves. To stop the mess, move the feeder at least 10 feet from the deck and make the railing or wire above it hard to sit on. For a thick, old pile, wear an N95 mask or hire a professional."

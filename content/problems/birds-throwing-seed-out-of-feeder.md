@@ -3,7 +3,7 @@ title: "Why Do Birds Throw Seed Out of the Feeder? How to Stop It"
 h1: "Why birds throw seed out of the feeder"
 card: "Why birds throw seed out"
 description: "Why birds flick seed out of feeders, which seeds get tossed, and how to cut the waste and mess with better seed, no-mess blends and seed trays."
-imageAlt: "Illustration: a house finch flicking seed out of a tube feeder while juncos and doves eat below"
+imageAlt: "Illustration: a house finch flicking seed out of a tube feeder while two juncos and a mourning dove eat below"
 cluster: mess
 updated: 2026-12-06
 answer: "Birds throw seed out because they're digging for the seeds they like best. Cheap mixes are full of milo, wheat, red millet and other fillers that most feeder birds reject, so they toss them aside. Switch to single seeds such as black oil sunflower, or no-mess blends of sunflower hearts and nuts; use a seed tray; and let ground birds like juncos and doves clean up the rest."

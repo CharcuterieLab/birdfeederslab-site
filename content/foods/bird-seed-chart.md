@@ -3,7 +3,7 @@ title: "Bird Seed Chart: Which Seed Attracts Which Birds"
 h1: "Bird seed chart: which seed attracts which birds"
 card: "Bird seed chart"
 description: "A bird seed chart for 21 feeder birds, plus a seed ID chart with 16 seeds at real size on your screen or printed, so you can name what is in the bag."
-imageAlt: "Illustration: small piles of sunflower, safflower, nyjer, millet, peanuts and corn arranged in a row with feeder birds above them"
+imageAlt: "Illustration: six piles of bird seed in a row, with a chickadee, cardinal, goldfinch and blue jay on a branch above"
 cluster: seeds
 updated: 2026-12-23
 answer: "Black oil sunflower is the seed the most feeder birds prefer, followed by sunflower hearts. White proso millet is the top seed for ground birds like juncos, sparrows and doves, nyjer is mainly for small finches, safflower suits cardinals, and peanuts draw jays, titmice, chickadees and woodpeckers. Cracked corn is eaten mostly by doves, ground birds and blackbirds. Use the chart to match seed to the birds you want."

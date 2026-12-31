@@ -3,7 +3,7 @@ title: "How to Keep Pigeons Away From Bird Feeders"
 h1: "How to keep pigeons away from bird feeders"
 card: "Pigeons taking over"
 description: "Pigeons can clear a feeder in minutes. Which seed to stop offering, which feeders shut them out and how to break the habit without hurting any birds."
-imageAlt: "Illustration: three rock pigeons on the ground below a caged tube feeder where chickadees are feeding"
+imageAlt: "Illustration: three pigeons on a patio looking up at a caged tube feeder where two chickadees are feeding"
 cluster: bully-birds
 updated: 2026-12-23
 answer: "Pigeons need flat places to land and love corn, millet and wheat. Take away both. Use a caged feeder, a tube with short perches and no tray, or one that closes under a heavy bird. Stop offering cracked corn and mixed seed, and sweep up spilled seed every day. Expect it to take a week or two. Nyjer in a finch tube is the safest food to offer meanwhile."

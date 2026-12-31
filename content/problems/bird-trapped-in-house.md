@@ -3,7 +3,7 @@ title: "Bird Trapped in Your House or Garage? Get It Out Safely"
 h1: "Bird trapped in your house or garage? Do this"
 card: "Bird trapped indoors"
 description: "A bird is loose in the house, garage or chimney. A calm, step-by-step way to get it out without hurting it, plus when to call for help and who to call."
-imageAlt: "Illustration: a small wren flying toward one bright open window in a darkened living room"
+imageAlt: "Illustration: a Carolina wren flying toward one bright open window in a darkened living room"
 cluster: houses
 updated: 2026-12-23
 answer: "Shut the bird in one room. Open one window or outside door as wide as it goes and take off the screen. Cover every other window and turn off all the lights, so the opening is the brightest thing in the room. Then leave and stay quiet. Many birds go within minutes, though it can take a few hours. Don't chase it."

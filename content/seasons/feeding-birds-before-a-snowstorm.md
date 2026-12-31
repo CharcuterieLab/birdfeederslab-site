@@ -3,7 +3,7 @@ title: "Feeding Birds Before a Snowstorm: Before, During and After"
 h1: "Feeding birds before a snowstorm"
 card: "Feeding birds before a snowstorm"
 description: "How to help birds through a snowstorm: fill feeders beforehand, offer high-fat foods, protect a feeding spot from snow, clear ground afterward and keep water open."
-imageAlt: "Illustration: birds crowding a full feeder as snow begins to fall"
+imageAlt: "Illustration: cardinals, a titmouse and juncos crowding a full feeder as a snowstorm begins"
 cluster: winter
 updated: 2026-12-01
 answer: "Birds often feed heavily just before a storm, so fill every feeder the day before, add extra suet and high-fat seed, and make sure at least one feeder or platform is sheltered from snow. After the storm, brush snow off feeders and platforms, clear a patch of ground and scatter seed for juncos and sparrows, and check that water is open."

@@ -3,7 +3,7 @@ title: "House Sparrows at Bird Feeders: How to Discourage Them"
 h1: "House sparrows at bird feeders"
 card: "Too many house sparrows?"
 description: "How to identify house sparrows, why they take over feeders and nest boxes, and the foods and feeders that discourage them while still feeding native birds."
-imageAlt: "Illustration: a group of house sparrows on a platform feeder with a chickadee waiting on a branch"
+imageAlt: "Illustration: five house sparrows crowding a platform feeder while a chickadee waits on a branch"
 cluster: bully-birds
 updated: 2026-12-23
 answer: "House sparrows are non-native birds that crowd feeders and take over nest boxes. They love millet, cracked corn, milo and bread. To discourage them, switch to safflower, nyjer and suet in upside-down feeders; stop ground and platform feeding; and use nest boxes and placement that favor bluebirds and chickadees."

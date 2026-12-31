@@ -3,7 +3,7 @@ title: "Best Hopper Bird Feeders (2027): 4 Top Picks"
 h1: "The best hopper bird feeders"
 card: "Best hopper feeders"
 description: "Research-based hopper feeder picks for cardinals, jays and mixed flocks: squirrel-resistant steel, recycled plastic and seed-plus-suet, with honest trade-offs."
-imageAlt: "Illustration: a cardinal, a blue jay and a chickadee on the ledge of a roofed hopper feeder on a pole"
+imageAlt: "Illustration: a cardinal and a blue jay on the ledge of a roofed hopper feeder with a chickadee on top"
 cluster: by-type
 updated: 2026-12-31
 disclosure: yes

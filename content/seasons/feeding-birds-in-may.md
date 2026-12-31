@@ -3,7 +3,7 @@ title: "Feeding Birds in May: The Best Month at the Feeder"
 h1: "Feeding birds in May"
 card: "Feeding birds in May"
 description: "A May bird feeding guide: what to put out for orioles, grosbeaks, buntings and hummingbirds, the Global Big Day bird count, and how to keep migrants safe."
-imageAlt: "Illustration: a rose-breasted grosbeak, an indigo bunting and a Baltimore oriole at feeders with orange halves among spring leaves"
+imageAlt: "Illustration: a rose-breasted grosbeak and an indigo bunting on a platform feeder with an oriole at an orange half above"
 cluster: months
 updated: 2026-12-26
 glance: "Orioles, grosbeaks and hummingbirds arrive"

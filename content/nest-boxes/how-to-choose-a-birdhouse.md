@@ -3,7 +3,7 @@ title: "What Makes a Good Birdhouse: 10 Features to Look For"
 h1: "How to choose a good birdhouse"
 card: "Choosing a birdhouse"
 description: "What separates a safe nest box from a decorative birdhouse: untreated wood, the right hole, no perch, vents, drainage and a door for cleaning."
-imageAlt: "Illustration: a cedar nest box with a sloped roof, side door and no perch, mounted on a pole"
+imageAlt: "Illustration: a decorative birdhouse with a perch beside a plain cedar nest box with vents and an open side door"
 cluster: basics
 updated: 2026-12-14
 answer: "A good birdhouse is made of untreated, unpainted wood at least 3/4 inch thick, has the right entrance hole for the bird you want, no perch, a sloped roof that overhangs the front, vent holes near the top, drainage holes in a recessed floor, a rough inside wall below the hole so young can climb out, and a side or front door you can open to check and clean it. Mount it on a pole with a predator guard."

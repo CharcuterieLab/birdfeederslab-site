@@ -3,7 +3,7 @@ title: "Found an Injured Bird? What to Do in the First Hour"
 h1: "Found an injured bird? What to do right now"
 card: "Injured bird: what to do now"
 description: "What to do in the first hour if you find an injured bird, including after a window strike or cat attack: safe handling, what not to do and who to call."
-imageAlt: "Illustration: hands gently lowering a stunned white-throated sparrow into a small cardboard box lined with a soft cloth"
+imageAlt: "Illustration: gloved hands lowering a stunned white-throated sparrow into a cardboard box lined with a soft cloth, with an air-holed lid beside it"
 cluster: health
 updated: 2026-12-28
 answer: "Gently cover the bird with a light towel and place it in a small cardboard box or paper bag with air holes. Close it and put it somewhere dark, quiet and warm, away from pets. Don't give food or water. Then call a wildlife rehabilitator, even if the bird seems better. If a cat touched it, it needs care right away. Don't pick up hawks, owls or herons: call for advice first."

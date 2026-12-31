@@ -3,7 +3,7 @@ title: "Squirrel Buster Plus vs Yankee Flipper: Which Wins?"
 h1: "Squirrel Buster Plus vs Yankee Flipper"
 card: "Squirrel Buster Plus vs Yankee Flipper"
 description: "Squirrel Buster Plus vs Droll Yankees Yankee Flipper compared: how each stops squirrels, capacity, upkeep, owner complaints, and which to buy."
-imageAlt: "Illustration: a squirrel sliding off a spinning feeder beside a closed weight-activated tube feeder"
+imageAlt: "Illustration: a chickadee on a mesh tube feeder beside a squirrel dangling from the perch ring of another feeder"
 cluster: by-situation
 updated: 2026-12-20
 disclosure: yes

@@ -3,7 +3,7 @@ title: "Christmas Bird Count 2026: Dates and How to Join"
 h1: "Christmas Bird Count"
 card: "Christmas Bird Count"
 description: "The 127th Audubon Christmas Bird Count runs December 14, 2026 to January 5, 2027. How it works, how to join a count circle, and how to count from your feeder."
-imageAlt: "Illustration: a family watching a snowy feeder through a window with binoculars and a notebook"
+imageAlt: "Illustration: a family at a frosted window with binoculars and a notebook, counting birds at a snowy feeder"
 cluster: events
 updated: 2026-12-06
 answer: "The 127th Audubon Christmas Bird Count runs from December 14, 2026 to January 5, 2027. Volunteers count every bird they see or hear in a 15-mile-wide circle on one day. You can join a field team or, if your home is inside a count circle, count birds at your feeder. Find a count with Audubon's online Circle Finder and contact its compiler ahead of time. Participation is free."

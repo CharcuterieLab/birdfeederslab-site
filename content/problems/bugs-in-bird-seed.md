@@ -3,7 +3,7 @@ title: "Bugs in Bird Seed: Moths, Weevils and How to Keep Them Out"
 h1: "Bugs in bird seed"
 card: "Bugs in your bird seed?"
 description: "What the moths, webbing and weevils in bird seed are, whether buggy seed is safe for birds, and how to store seed so pantry pests stay out of your house."
-imageAlt: "Illustration: a sealed metal can of bird seed in a cool garage, with a scoop resting on the lid"
+imageAlt: "Illustration: a sealed metal seed can beside an open paper bag of old seed with webbing and two small moths"
 cluster: insects
 updated: 2026-12-23
 answer: "Bugs in bird seed are usually Indian meal moths (small moths, larvae and silky webbing) or grain weevils. The insects themselves won't hurt birds, and birds will happily eat them, but infested seed loses nutrition and pests can spread into your kitchen. Store seed outside the house in sealed metal cans, buy only what you'll use in a month or two, freeze new bags for several days if pests are a problem, and empty and clean the container between bags."

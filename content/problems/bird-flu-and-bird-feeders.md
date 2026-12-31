@@ -3,7 +3,7 @@ title: "Bird Flu and Bird Feeders: Should You Take Feeders Down?"
 h1: "Bird flu and bird feeders"
 card: "Bird flu: take feeders down?"
 description: "What the current H5N1 bird flu outbreak means for backyard feeders, who should take feeders down, and how to feed songbirds safely while it continues."
-imageAlt: "Illustration: a person in gloves scrubbing a tube feeder beside a bucket on a winter porch"
+imageAlt: "Illustration: gloved hands scrubbing a wooden tray feeder over a bucket on a snowy porch while a cardinal and chickadees wait"
 cluster: health
 updated: 2026-12-06
 answer: "For most people, no. H5N1 bird flu has hit waterfowl, raptors and poultry hard, but infections in feeder songbirds are uncommon, and there's no general recommendation from US federal agencies to take songbird feeders down. The exceptions: if you keep chickens, ducks or other poultry, remove feeders and baths, and follow any state or local order to stop feeding. Everyone should clean feeders often and never handle sick or dead birds bare-handed."

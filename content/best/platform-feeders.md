@@ -3,7 +3,7 @@ title: "Best Platform Feeders (2026): Tray and Ground"
 h1: "The best platform feeders"
 card: "Best platform feeders"
 description: "Research-based platform and tray feeder picks: a recycled-plastic hanging tray, a 3-in-1 tray that sits on the ground or hangs, and a compact tray for small spaces."
-imageAlt: "Illustration: cardinals, juncos and a mourning dove on a hanging platform feeder with a mesh floor"
+imageAlt: "Illustration: a cardinal, a mourning dove and two juncos on a hanging platform feeder with a mesh floor"
 cluster: by-type
 updated: 2026-12-20
 disclosure: yes

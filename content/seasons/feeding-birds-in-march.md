@@ -3,7 +3,7 @@ title: "Feeding Birds in March: What to Put Out and Who Returns"
 h1: "Feeding birds in March"
 card: "Feeding birds in March"
 description: "A March bird feeding guide: keep suet and sunflower going, get ready for robins, bluebirds and the first hummingbirds, clean feeders and put up nest boxes."
-imageAlt: "Illustration: red-winged blackbirds and an American robin arriving at a yard with melting snow and a nest box"
+imageAlt: "Illustration: a red-winged blackbird singing on a fence post and a robin on thawing ground beside a nest box"
 cluster: months
 updated: 2026-12-26
 glance: "Spring cleaning, nest boxes up, first birds back"

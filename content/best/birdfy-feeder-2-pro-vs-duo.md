@@ -3,7 +3,7 @@ title: "Birdfy Feeder 2 Pro vs 2 Duo: Which to Buy?"
 h1: "Birdfy Feeder 2 Pro vs Feeder 2 Duo"
 card: "Birdfy 2 Pro vs 2 Duo"
 description: "Birdfy Feeder 2 Pro vs 2 Duo compared: what the extra side camera adds, picture quality, solar, bird ID, storage, owner complaints and who should pay more."
-imageAlt: "Illustration: two camera bird feeders side by side, one with a front camera and one with an extra side camera"
+imageAlt: "Illustration: a cardinal and a titmouse at a feeder with one front camera and one side camera"
 cluster: gear
 updated: 2026-12-31
 disclosure: yes

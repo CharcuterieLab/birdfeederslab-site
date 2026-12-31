@@ -3,7 +3,7 @@ title: "Best Tube Bird Feeders (2027): 5 Picks by Yard"
 h1: "The best tube bird feeders"
 card: "Best tube feeders"
 description: "Research-based tube feeder picks for yards with squirrels, baffled poles, busy flocks and small budgets, with sizes, days per fill, owner complaints and care."
-imageAlt: "Illustration: chickadees, a goldfinch and a nuthatch feeding at a clear tube feeder with metal ports"
+imageAlt: "Illustration: two chickadees, a goldfinch and a nuthatch feeding at a clear tube feeder with metal ports"
 cluster: by-type
 updated: 2026-12-31
 disclosure: yes

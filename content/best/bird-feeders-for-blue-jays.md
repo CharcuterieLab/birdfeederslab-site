@@ -3,7 +3,7 @@ title: "Best Bird Feeders for Blue Jays (2027)"
 h1: "The best bird feeders for blue jays"
 card: "Best feeders for blue jays"
 description: "Research-based blue jay feeder picks: a sturdy hopper, an open tray, whole-peanut and squirrel-proof peanut feeders, plus how to feed jays without a takeover."
-imageAlt: "Illustration: a blue jay with a peanut in its bill on a wide post-mounted tray feeder"
+imageAlt: "Illustration: a blue jay with a peanut in its bill on a wide wooden tray feeder"
 cluster: by-bird
 updated: 2026-12-31
 disclosure: yes
