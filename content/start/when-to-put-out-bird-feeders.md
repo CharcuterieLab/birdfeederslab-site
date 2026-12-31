@@ -5,13 +5,34 @@ card: "When to put out bird feeders"
 description: "The best time of year to put out bird feeders, whether to feed birds all year, when to take feeders down, and the special cases: bears, hummingbirds and disease."
 imageAlt: "Illustration: a feeder being hung on a pole in a yard with autumn leaves and the first juncos arriving"
 cluster: decide
-updated: 2026-12-06
+updated: 2026-12-30
 answer: "You can put out bird feeders any time of year. Fall, from September through November, is the easiest time to start, because migrants are arriving and natural food is getting scarce. Winter is when feeders help birds most. Feeding year-round is fine if you keep feeders clean. Take feeders down from spring to fall in bear country, and for two weeks whenever you see sick birds."
 facts: Best time to start=Fall | Most helpful=Winter | Year-round=Fine with regular cleaning | Bear country=Winter feeding only | Hummingbird feeders=Spring through fall
 related: /start/how-to-start-feeding-birds/, /seasons/winter-bird-feeding/, /problems/bears-and-bird-feeders/, /problems/sick-birds-at-feeder/
-sources: Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Why Do We Feed Birds, and Should We?|https://www.allaboutbirds.org/news/why-do-we-feed-birds-and-should-we-a-qa-with-the-experts/; BearWise: Remove Bird Feeders When Bears Are Active|https://bearwise.org/six-bearwise-basics/remove-birdfeeders/
+sources: Audubon: When to Expect Hummingbirds at Your Feeders and Flowers This Spring|https://www.audubon.org/magazine/when-expect-hummingbirds-your-feeders-and-flowers-spring; Project FeederWatch: Feeding Birds|https://feederwatch.org/learn/feeding-birds/; Cornell Lab: Why Do We Feed Birds, and Should We?|https://www.allaboutbirds.org/news/why-do-we-feed-birds-and-should-we-a-qa-with-the-experts/; BearWise: Remove Bird Feeders When Bears Are Active|https://bearwise.org/six-bearwise-basics/remove-birdfeeders/
 ---
 There's no wrong month to start feeding birds. But each season brings different birds and a few things to watch for.
+
+## Month by month, by region
+
+Find today's month, then read across to where you live.
+
+| Month | North, Canada | South | West |
+| --- | --- | --- | --- |
+| **Jan** | Start any time; fill before storms | Start any time | Start any time; nectar on the coast |
+| **Feb** | Hungriest month; keep feeders full | Nectar out late in the month on the Gulf Coast | Nectar out late in the month in the desert Southwest |
+| **Mar** | Seed and suet; bears start to wake | Nectar out by mid-March | Fresh nectar along the coast |
+| **Apr** | Nectar out by mid-April | Oranges and jelly by mid-April | Nectar out by late April in the Rockies |
+| **May** | Oranges and jelly by May 1 | Switch to no-melt suet | Sunflower and oranges; nectar in the high country |
+| **Jun** | Small fills, clean often | Hang feeders in shade | Water matters most |
+| **Jul** | Small fills, clean often | Water and nectar; no suet | Extra nectar in the Rockies |
+| **Aug** | Quiet at seed feeders; keep nectar up | Two or more nectar feeders | Extra nectar in the mountains |
+| **Sep** | **Start now** for fall migrants; millet late in the month | Nectar for the year's biggest rush | **Start now**; millet for new sparrows |
+| **Oct** | **Best month to start:** juncos arrive | Seed out; add millet and suet late in the month | Millet and sunflower |
+| **Nov** | Full winter menu | **Best month to start:** northern birds move in | Suet and sunflower |
+| **Dec** | Suet, sunflower and open water | Sunflower, nyjer and suet | Suet and sunflower; nectar on the coast |
+
+**In bear country, bear dates come first.** Seed feeders usually have to be down from March or April until November or December, whatever this table says. In parts of the South, bears stay active all winter. Check [bears and bird feeders](/problems/bears-and-bird-feeders/) and your [state or province page](/states/). In Hawaii, wildlife officials ask people [not to feed wild birds](/states/hawaii/).
 
 ## Fall: the easiest time to start
 

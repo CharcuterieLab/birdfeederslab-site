@@ -5,7 +5,7 @@ card: "How often to fill feeders"
 description: "How often to refill bird feeders, how much seed backyard birds eat, whether it's bad to let a feeder go empty, and how to budget for bird seed through winter."
 imageAlt: "Illustration: a person's hand pouring sunflower seed from a scoop into a half-empty tube feeder"
 cluster: care
-updated: 2026-12-23
+updated: 2026-12-30
 answer: "Refill feeders when they're empty or nearly empty, which for a busy feeder may be every day or two in winter and once a week in summer. In wet weather, fill only a few days' worth so seed doesn't spoil. A feeder that runs empty for a day or two won't hurt birds: they get most of their food from natural sources and simply move on to other food. Try to keep feeders full before storms and cold snaps."
 facts: Winter=Every 1 to 3 days for busy feeders | Summer=About weekly | Wet weather=Fill only a few days' worth | Empty for a few days=Birds will be fine | Keep full=Before storms and cold snaps
 related: /start/how-to-clean-a-bird-feeder/, /seasons/feeding-birds-before-a-snowstorm/, /start/is-feeding-birds-good-or-bad/, /foods/how-to-store-bird-seed/
@@ -24,6 +24,31 @@ How fast your feeder empties depends on how many birds you have, the season, the
 | Before a storm or cold snap | Fill everything the day before |
 
 **Tip:** in wet weather, fill feeders only partway. Fresh seed every few days beats a full feeder of soggy seed. See [moldy bird seed](/problems/moldy-bird-seed/).
+
+## How many days a full feeder lasts
+
+Match your feeder's size to how busy it is.
+
+| Feeder holds | Quiet yard (1 lb a week) | Typical yard (2 lb a week) | Busy yard (4 lb a week) |
+| --- | --- | --- | --- |
+| **1 lb** (small tube) | 7 days | 3 to 4 days | Under 2 days |
+| **2 lb** (medium tube) | 14 days | 7 days | 3 to 4 days |
+| **5 lb** (large tube or hopper) | 35 days: too long | 17 days: fill halfway | 9 days |
+| **12 lb** (big hopper) | 84 days: too long | 42 days: too long | 21 days: fill halfway |
+
+**The two-week rule:** never put in more than birds will eat in about two weeks. You should be [cleaning the feeder](/start/how-to-clean-a-bird-feeder/) by then anyway. In rain or humid heat, cut that to a few days.
+
+These are our own estimates for one feeder doing all the work. If you have two, each lasts about twice as long. In winter, expect a fill to run out about a fifth sooner. In summer it may last a third longer.
+
+**To find your feeder's size,** look for pounds or quarts on the box. A pound of black oil sunflower is about 5 cups.
+
+## What to buy
+
+Fewer refills, from our research-based picks. See every option in [the best squirrel-proof bird feeders](/best/squirrel-proof-bird-feeders/).
+
+::pick name=Brome Squirrel Buster Plus; badge=Fewer refills; asin=TBD; for=Holds about 5 lb and shuts out squirrels, so birds get the seed
+::pick name=Wagner's Four Season 100% Black Oil Sunflower Seed; badge=Seed; asin=TBD; for=Plain black oil sunflower, the seed most feeder birds eat
+::pick name=Behrens Galvanized Steel Locking Lid Can (6 gal); badge=Keeps it fresh; asin=TBD; for=Galvanized steel can that mice and squirrels can't chew
 
 ## How much do birds eat?
 
@@ -56,6 +81,10 @@ Every second or third refill, check for clumped seed, droppings or mold, and [cl
 ### Should I fill my bird feeder every day?
 
 Only if birds empty it every day. Otherwise, refill when it's empty or nearly so.
+
+### How long does 5 pounds of bird seed last?
+
+About two and a half weeks in a typical yard that uses 2 pounds a week. A quiet yard may stretch it to five weeks, and a busy one can finish it in nine days.
 
 ### Do birds leave if the feeder is empty?
 

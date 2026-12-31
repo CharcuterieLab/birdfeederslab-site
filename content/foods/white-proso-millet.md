@@ -5,11 +5,11 @@ card: "White proso millet"
 description: "White proso millet explained: the top small seed for juncos, sparrows and doves, how to offer it, why it draws house sparrows and cowbirds, and when to skip it."
 imageAlt: "Illustration: juncos and a sparrow eating white millet on a low platform"
 cluster: seeds
-updated: 2026-12-13
+updated: 2026-12-30
 answer: "White proso millet is the best small seed for ground-feeding birds: juncos, native sparrows, doves, towhees and quail. In a US Fish and Wildlife Service study, it was the top small seed and one of the two best foods overall. Scatter it on the ground or a low tray, only what birds eat in a day. Skip it if house sparrows, cowbirds or blackbirds are a problem: they love it too."
 facts: Top for=Juncos, native sparrows, doves, towhees | Offer=Ground or low tray, a day's worth | Draws=House sparrows, cowbirds, blackbirds | Better than=Red millet, milo, wheat | Cost=$ per pound
 related: /birds/dark-eyed-junco/, /foods/black-oil-sunflower/, /foods/bird-seed-chart/, /foods/cracked-corn/
-sources: USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+sources: Chewy: Millet bird seed prices|https://www.chewy.com/sp/millet-bird-seed; USGS Publications: Geis, Relative attractiveness of different foods at wild bird feeders (1980)|https://pubs.usgs.gov/publication/ssrw233; Geis 1980, full report (Internet Archive)|https://archive.org/details/specialscientifi233unit; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
 labnote: "In the Geis feeder study, house sparrows ate millets 2.7 to 4.8 times as often as striped sunflower. That's why millet is a great junco food and a poor choice where house sparrows dominate."
 ---
 Millet is the small, round, cream-colored seed in most mixes. On its own, white proso millet is the best way to feed the birds that hop around under your feeders.
@@ -22,6 +22,8 @@ Proso millet is a small grain. **White proso** is the variety birds prefer. **Re
 
 Our research-based picks. See every option in [the best bird seed](/best/bird-seed/).
 
+::pick name=Valley Farms White Millet (5 lb); badge=Plain white millet; asin=B092CLWMTY; for=Nothing but white proso millet, in a small bag you can use up while it's fresh
+::pick name=Woodlink Audubon 3-in-1 Platform Feeder; badge=Tray for it; asin=TBD; for=Tray that sits on the ground for doves and juncos, or hangs
 ::pick name=Wagner's Greatest Variety Wild Bird Food; badge=Millet-based mix; asin=TBD; for=Mix built around sunflower and millet, with little filler
 
 ## Birds that eat it (and birds that don't)
@@ -36,7 +38,20 @@ Our research-based picks. See every option in [the best bird seed](/best/bird-se
 | [House sparrow](/birds/house-sparrow/), [brown-headed cowbird](/birds/brown-headed-cowbird/), [red-winged blackbird](/birds/red-winged-blackbird/) | Top food (the downside) |
 | Chickadees, titmice, goldfinches | Rarely |
 
-Full comparison: [the bird seed chart](/foods/bird-seed-chart/).
+## White millet compared with other seeds
+
+| Seed | Best for | Main drawback | Per pound |
+| --- | --- | --- | --- |
+| **White millet** | Juncos, sparrows, doves | Draws house sparrows and cowbirds | $0.95 to $2.25 |
+| [Black oil sunflower](/foods/black-oil-sunflower/) | The most kinds of birds | Shells; squirrels love it | $0.55 to $1.52 |
+| [Safflower](/foods/safflower/) | Cardinals | Fewer kinds of birds eat it | $1.34 to $3.40 |
+| [Nyjer](/foods/nyjer/) | Goldfinches, siskins | Goes stale; costs more | $2.40 to $3.75 |
+| [Cracked corn](/foods/cracked-corn/) | Doves, quail, jays | Molds fast; draws rodents | Low |
+| [Red millet and milo](/foods/milo-and-fillers-in-bird-seed/) | A few ground birds | Most birds leave it to rot | Sold in cheap mixes |
+
+**In short:** buy sunflower first. Add white millet if you want juncos, sparrows and doves on the ground. Prices were seen in online stores in 2026 and will change.
+
+For every bird and every seed, see [the bird seed chart](/foods/bird-seed-chart/).
 
 ## What the research says
 
@@ -67,9 +82,27 @@ Cornell advises against millet if **cowbirds, blackbirds or house sparrows** are
 - Cowbirds or [grackles](/problems/keep-grackles-off-bird-feeders/) show up in spring and summer.
 - Millet piles up uneaten under hanging feeders.
 
+## How to choose a bag
+
+1. **Read the name on the label.** You want "white proso millet" or "white millet." Plain "millet" can mean red or golden.
+2. **Check the ingredients.** A bag of millet should list one thing. In a mix, white millet should come before any milo, wheat or oats.
+3. **Look at the seed.** It should be cream-colored, shiny and loose. Pass on bags with webbing, clumps or a musty smell.
+4. **Buy a size you'll finish.** At a pound a week, 5 pounds lasts about five weeks and 20 pounds about five months. Buy the big bag only for a busy yard in winter.
+5. **Compare the price per pound.** Named brands cost more than plain feed-store bags.
+
+| Bag we found | Price | Per pound |
+| --- | --- | --- |
+| Valley Farms, 20 lb | $35.00 | **$1.75** |
+| Old Potters, 25 lb | $45.99 | **$1.84** |
+| Cole's, 10 lb | $22.48 | **$2.25** |
+
+These are Chewy's prices, checked on December 30, 2026. Plain bags at farm and feed stores can cost about half as much, so call one near you before you order.
+
+**Already buying a mix?** If it has plenty of white millet, you don't need a separate bag. Spread a handful of the mix on the ground and see what's left at dusk.
+
 ## Cost and waste
 
-- **Cost:** $ per pound, one of the cheapest seeds.
+- **Cost:** $ per pound, one of the cheaper seeds when you buy plain bags.
 - **Waste:** low when offered on its own in small amounts; high in a hanging mix.
 
 ## Storage

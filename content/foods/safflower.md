@@ -5,11 +5,11 @@ card: "Safflower seed"
 description: "Safflower seed explained: cardinals love it, many squirrels and bully birds skip it. Which birds eat it, the feeders to use and how to switch birds over."
 imageAlt: "Illustration: a cardinal eating white safflower seed from a hopper feeder"
 cluster: seeds
-updated: 2026-12-13
+updated: 2026-12-30
 answer: "Safflower is a white, thick-shelled seed that cardinals love. Grosbeaks, chickadees, doves and native sparrows eat it too. Its big selling point is what it doesn't attract: according to Cornell, house sparrows, starlings and squirrels often avoid it, though some learn to eat it. Most birds still prefer sunflower, so use safflower when bully birds or squirrels are a problem, in a hopper or tray feeder."
 facts: Top for=Northern cardinals | Also eaten by=Grosbeaks, chickadees, doves, native sparrows | Often avoided by=House sparrows, starlings, squirrels | Feeders=Hopper, tray | Cost=$$ per pound
 related: /foods/black-oil-sunflower/, /birds/northern-cardinal/, /foods/bird-seed-chart/, /problems/keep-squirrels-off-bird-feeders/
-sources: Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; University of Florida IFAS: Bird seed and feeding (Ask IFAS)|https://ask.ifas.ufl.edu/uw192; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
+sources: Chewy: Kaytee Safflower Seed|https://www.chewy.com/kaytee-safflower-seed-wild-bird-food/dp/1221030; Chewy: Wagner's Safflower Seed|https://www.chewy.com/wagners-safflower-seed-premium-wild/dp/124703; Tractor Supply: Royal Wing wild bird food|https://www.tractorsupply.com/tsc/brand/royal%20wing/wild-birds; Perch and Feed: Best Bird Seed (Lyric price, October 2026)|https://perchandfeed.com/feeders/best-bird-seed/; Cornell Lab of Ornithology: Feeding Birds - A Quick Guide to Seed Types|https://www.allaboutbirds.org/news/?p=12374; Project FeederWatch: Food Types|https://feederwatch.org/learn/feeding-birds/food-types/; University of Florida IFAS: Bird seed and feeding (Ask IFAS)|https://ask.ifas.ufl.edu/uw192; Nebraska Extension: Feeding Birds (G2003)|https://extensionpubs.unl.edu/publication/g2003/html/view
 labnote: "Safflower wasn't part of the big 1980 Fish and Wildlife Service feeder study, so the evidence here comes from Cornell and FeederWatch guidance rather than a controlled test. Both agree: cardinals love it, and most other birds still prefer sunflower."
 ---
 Safflower is the seed people switch to when something else is eating everything. It's not the most popular seed, but it's the most selective.
@@ -66,6 +66,23 @@ Birds used to sunflower may ignore safflower at first.
 2. **Increase the share** each time you refill, over two to three weeks.
 3. **Go 100% safflower** once cardinals and chickadees are taking it.
 4. **Be patient.** Some birds take longer, and a few never switch.
+
+## Safflower brands and price per pound
+
+A bag of plain safflower has one ingredient, so there is little to choose between brands. The size of the bag changes the price far more than the name on it.
+
+| Brand and bag | Price | Per pound | Good for |
+| --- | --- | --- | --- |
+| Kaytee, 25 lb | $33.45 | **$1.34** | Best value, if you'll use it in a few months |
+| Wagner's, five 5 lb bags | $53.90 | **$2.16** | Sealed small bags that stay fresh |
+| Wagner's, 5 lb | $11.98 | **$2.40** | Trying it out |
+| Lyric Golden Safflower, 5 lb | $11.99 | **$2.40** | Trying it out |
+| Royal Wing, 20 lb (Tractor Supply) | About $49 | **About $2.45** | Picking up in a store |
+| Kaytee, 5 lb | $16.99 | **$3.40** | Skip it; the big bag costs $1.34 |
+
+Kaytee and Wagner's prices are from Chewy, checked on December 30, 2026. Lyric's is its own store price from October 2026, and Royal Wing's is the top of the range Tractor Supply listed. Prices change often, so check before you buy.
+
+**What to do:** start with a 5-pound bag, because some birds take weeks to switch and a few never do. Once cardinals and chickadees are eating it, move up to 25 pounds and cut your cost nearly in half. At 2 pounds a week, that bag lasts about 12 weeks.
 
 ## Cost and waste
 
