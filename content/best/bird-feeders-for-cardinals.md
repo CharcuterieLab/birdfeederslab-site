@@ -58,7 +58,7 @@ See [safflower vs sunflower](/foods/safflower-vs-sunflower/) to choose, or [the 
 
 - **Feed early and late:** cardinals are often the first and last birds at feeders
 - Put feeders **near dense shrubs or evergreens**, where cardinals feel safe
-- Keep feeders **4 to 6 feet off the ground**
+- Keep feeders **4 to 6 feet off the ground**; compare [hoppers](/best/hopper-feeders/) side by side
 - Scatter a little seed below the feeder; cardinals often feed on the ground too
 
 ## Questions

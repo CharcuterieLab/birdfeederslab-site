@@ -52,6 +52,8 @@ See [hopper feeders](/feeders/hopper-feeders/).
 
 The **Squirrel Buster Plus** tube has a ring perch that cardinals use, which gives you a tube's tidiness with a hopper's reach. Or hang one of each: a tube for small birds and a hopper for cardinals.
 
+See specific models in [the best tube feeders](/best/tube-feeders/) and [the best hopper feeders](/best/hopper-feeders/).
+
 ## Questions
 
 ### Do cardinals use tube feeders?

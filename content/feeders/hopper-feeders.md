@@ -22,7 +22,7 @@ Seed sits in a central bin under a roof. A gap at the bottom lets seed trickle o
 
 ## What to buy
 
-Our research-based hopper feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+Our research-based hopper feeder picks. See every option in [the best hopper bird feeders](/best/hopper-feeders/).
 
 ::pick name=Perky-Pet Squirrel-Be-Gone II Home Feeder (8 lb); badge=Best hopper; asin=TBD; for=Weight-activated perch bar on a classic hopper
 ::pick name=Woodlink Absolute II; badge=Big capacity; asin=TBD; for=Big-capacity hopper with weight-set perches
@@ -82,7 +82,7 @@ Cornell suggests a pole or a branch, with a baffle on the pole or rope to deter 
 
 Many yards use both: a hopper for big birds and a tube for small ones.
 
-For specific models, see the [best bird feeders](/best/bird-feeders/).
+For specific models, see the [best hopper feeders](/best/hopper-feeders/).
 
 See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
 

@@ -22,7 +22,7 @@ Seed sits in a clear tube and flows down to a series of ports. Each port has a s
 
 ## What to buy
 
-Our research-based tube feeder picks. See every option in [the best bird feeders for cardinals](/best/bird-feeders-for-cardinals/).
+Our research-based tube feeder picks. See every option in [the best tube bird feeders](/best/tube-feeders/).
 
 ::pick name=Brome Squirrel Buster Plus; badge=Best tube; asin=TBD; for=Weight-activated shutters close on squirrels and big birds; holds 5 lb of seed
 ::pick name=Brome Squirrel Buster Mini; badge=Budget tube; asin=TBD; for=Small, inexpensive squirrel-proof tube for sunflower and safflower
@@ -76,7 +76,7 @@ Step-by-step: [how to clean a bird feeder](/start/how-to-clean-a-bird-feeder/).
 - **Small birds only.** Cardinals and jays prefer a [hopper feeder](/feeders/hopper-feeders/) or platform.
 - **Wet seed in the bottom** if the feeder has a dead zone or poor drainage.
 
-For specific models, see the [best bird feeders](/best/bird-feeders/).
+For specific models, see the [best tube feeders](/best/tube-feeders/).
 
 See also: [tube vs hopper feeders](/feeders/tube-vs-hopper-feeders/).
 

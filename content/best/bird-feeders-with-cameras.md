@@ -5,7 +5,7 @@ card: "Best bird feeders with cameras"
 description: "Research-based picks for the best smart bird feeders with cameras, from Birdbuddy and Birdfy, with what AI bird ID really costs and the catches owners report."
 imageAlt: "Illustration: a cardinal and chickadee at a smart feeder with a small camera module, in a snowy yard"
 cluster: by-type
-updated: 2026-12-26
+updated: 2026-12-31
 disclosure: yes
 answer: "For most people, the Birdbuddy Home is the easiest camera feeder to live with: the most polished app, dual solar panels and room for 6 cups of seed, though automatic AI bird ID needs a paid plan. If you want no subscription, buy the Birdfy Feeder 2 Pro: automatic bird ID is now free for life on every Birdfy feeder. Every camera feeder still needs good Wi-Fi, sun for the solar panel and a squirrel plan."
 facts: Best overall=Birdbuddy Home | No subscription=Birdfy Feeder 2 Pro | Premium=Birdfy Feeder 2 Duo | Budget=Birdbuddy Nook | Must have=Strong Wi-Fi at the feeder
@@ -30,7 +30,7 @@ A camera feeder turns your phone into a window on the feeder: a notification whe
 | AI bird ID | Free but started manually; automatic with Premium | Free for life | Included for life | Free but started manually; automatic with Premium |
 | Power | Dual solar panels | Battery; solar panel in some bundles | Batteries; solar panel in some bundles | Battery, or solar roof version |
 | Wi-Fi | 2.4 and 5 GHz | Required (check band on listing) | Required (check band on listing) | 2.4 GHz only |
-| Seed | About 6 cups | About 1.25 L | Check listing | About 3.8 cups |
+| Seed | About 6 cups | 1.25 or 2.5 L (Birdfy's pages disagree) | Same bin as the Pro | About 3.8 cups |
 | Price tier | $$$ | $$$ | $$$$ | $$ |
 | App | Excellent | Good | Good | Excellent |
 | Squirrel resistance | Fair | Fair | Fair (alarm, but squirrels still eat) | Fair |
@@ -125,7 +125,7 @@ If you want live video for less, this solar feeder has a **2K camera**, holds **
 
 See [how we choose](/how-we-choose/) for our method.
 
-See also: [smart bird feeders under $100](/best/smart-bird-feeders-under-100/), [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/) and [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/).
+See also: [smart bird feeders under $100](/best/smart-bird-feeders-under-100/), [hummingbird feeders with cameras](/best/hummingbird-feeders-with-cameras/), [Birdbuddy vs Birdfy](/best/birdbuddy-vs-birdfy/) and [Birdfy 2 Pro vs 2 Duo](/best/birdfy-feeder-2-pro-vs-duo/).
 
 ## Questions
 

@@ -44,6 +44,7 @@ When a squirrel grabs the perch ring, a **battery-powered motor** spins it and t
 - **Want it to just work for years?** Squirrel Buster Plus.
 - **Want to watch squirrels get flung (gently)?** Yankee Flipper.
 - **Grackles or starlings too?** Squirrel Buster Plus, with the spring set to close for heavier birds.
+- **Small yard?** The smaller Squirrel Buster may be enough: see [Standard vs Plus](/best/squirrel-buster-standard-vs-plus/).
 - **Either way,** hang it at least 18 inches from anything squirrels can stand on, or [add a baffle](/best/squirrel-baffles/).
 
 ## Questions

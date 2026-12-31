@@ -44,6 +44,7 @@ Since November 2, 2026, automatic ID of **6,000+ species** is **free for life** 
 - **Want the nicest app and don't mind a membership?** Birdbuddy Home.
 - **Hate monthly fees?** Birdfy Feeder 2 Pro.
 - **Want more choices?** See [all our camera feeder picks](/best/bird-feeders-with-cameras/), or [smart feeders under $100](/best/smart-bird-feeders-under-100/).
+- **Choosing between Birdfy models?** See [Feeder 2 Pro vs 2 Duo](/best/birdfy-feeder-2-pro-vs-duo/).
 
 ## Questions
 

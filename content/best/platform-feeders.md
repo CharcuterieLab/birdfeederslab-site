@@ -49,7 +49,7 @@ A **10 by 10 inch** hanging tray. Chewy confirms it's made from **recycled plast
 
 - **[Black oil sunflower](/foods/black-oil-sunflower/)** for cardinals, chickadees and finches
 - **[White proso millet](/foods/white-proso-millet/)** and [cracked corn](/foods/cracked-corn/) for doves, juncos and sparrows
-- **[Peanuts](/foods/peanuts/)** for jays and woodpeckers
+- **[Peanuts](/foods/peanuts/)** for [jays](/best/bird-feeders-for-blue-jays/) and woodpeckers
 - **Fruit and mealworms** for robins, bluebirds and catbirds
 
 ## Questions

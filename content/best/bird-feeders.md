@@ -27,8 +27,8 @@ There's no single perfect feeder, because different birds eat in different ways.
 | Type | Our pick | Best for | Full guide |
 |---|---|---|---|
 | Squirrel-proof | Brome Squirrel Buster Plus | Yards with squirrels | [Best squirrel-proof feeders](/best/squirrel-proof-bird-feeders/) |
-| Tube | Droll Yankees Classic | Chickadees, finches, titmice | [Tube feeders](/feeders/tube-feeders/) |
-| Hopper | Perky-Pet Squirrel-Be-Gone II | Cardinals, jays, mixed flocks | [Hopper feeders](/feeders/hopper-feeders/) |
+| Tube | Droll Yankees Classic | Chickadees, finches, titmice | [Best tube feeders](/best/tube-feeders/) |
+| Hopper | Perky-Pet Squirrel-Be-Gone II | Cardinals, jays, mixed flocks | [Best hopper feeders](/best/hopper-feeders/) |
 | Combo | Woodlink Going Green Premier | Seed and suet in one | [Suet feeders](/feeders/suet-feeders/) |
 | Finch | Stokes Select Finch Feeder | Goldfinches, siskins | [Finch feeders](/feeders/finch-feeders/) |
 | Suet | Kettle Moraine Tail Prop | Woodpeckers | [Best suet feeders](/best/suet-feeders/) |

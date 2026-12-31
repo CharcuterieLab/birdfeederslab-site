@@ -24,7 +24,7 @@ Out West? Compare the [Steller's jay](/birds/stellers-jay/) and [California scru
 
 ## What to buy
 
-Our research-based picks for feeding this bird. See every option in [the best peanut feeders](/best/peanut-feeders/).
+Our research-based picks for feeding this bird. See every option in [the best bird feeders for blue jays](/best/bird-feeders-for-blue-jays/).
 
 ::pick name=Songbird Essentials Whole Peanut Wreath; badge=Peanut feeder; asin=TBD; for=Wreath that jays pull whole peanuts from
 ::pick name=Woodlink Going Green Premier Feeder with Suet Cages; badge=Hopper with suet cages; asin=TBD; for=Seed hopper with two suet cages in one feeder

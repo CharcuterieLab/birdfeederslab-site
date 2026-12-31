@@ -34,6 +34,7 @@ A spiral wire ring you thread whole peanuts onto. Birds & Blooms says blue jays 
 ## Peanut tips
 
 - Use **raw or roasted, unsalted** peanuts, never salted or flavored
+- Feeding jays? See [the best feeders for blue jays](/best/bird-feeders-for-blue-jays/)
 - Avoid **moldy** peanuts, which can carry aflatoxin; store them dry ([storage tips](/foods/how-to-store-bird-seed/))
 - In spring, use **mesh feeders** so birds can't take whole peanuts to nestlings
 - Peanuts also draw **squirrels**; see [keeping squirrels off feeders](/problems/keep-squirrels-off-bird-feeders/)
