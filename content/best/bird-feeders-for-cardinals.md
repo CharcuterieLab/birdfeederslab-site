@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Feeders for Cardinals (2026)"
+title: "Best Bird Feeders for Cardinals (2027)"
 h1: "The best bird feeders for cardinals"
 card: "Best feeders for cardinals"
 description: "Research-based feeder picks for cardinals: a squirrel-proof tube with a cardinal ring, big hoppers, an open platform tray, and the seed cardinals like best."

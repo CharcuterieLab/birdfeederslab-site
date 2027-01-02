@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Seed for Cardinals (2026): Blends and Bags"
+title: "Best Bird Seed for Cardinals (2027): Blends and Bags"
 h1: "The best bird seed for cardinals"
 card: "Best seed for cardinals"
 description: "Research-based seed picks for cardinals: a sunflower and safflower blend, a budget bag, a big bag, straight safflower, and an easy mix to make at home."

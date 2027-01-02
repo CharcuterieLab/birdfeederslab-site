@@ -1,11 +1,11 @@
 ---
-title: "Best Heated Birdbaths (2026): Deck, Pedestal and De-Icers"
+title: "Best Heated Birdbaths (2027): Deck, Pedestal and De-Icers"
 h1: "The best heated birdbaths"
 card: "Best heated birdbaths"
 description: "Research-based picks for the best heated birdbaths and birdbath de-icers: API deck-mount baths, Farm Innovators 3-in-1 and a de-icer for the bath you own."
 imageAlt: "Illustration: a heated birdbath on a deck rail with open water and a robin and bluebird drinking in snow"
 cluster: gear
-updated: 2026-12-26
+updated: 2027-01-01
 disclosure: yes
 answer: "For most yards, the API Heated Birdbath with EZ-Tilt Deck Mount is the best pick: a 20-inch, 2-inch-deep thermostatic bath that clamps to a deck rail and tilts to dump and clean. For a smaller or cheaper bath with three ways to mount it, choose the Farm Innovators 75-watt 3-in-1. If you already own a birdbath, a thermostatic de-icer keeps it open for far less. Every heated bath needs an outdoor GFCI outlet nearby."
 facts: Best overall=API Heated Birdbath with EZ-Tilt Deck Mount | Best value=Farm Innovators 3-in-1 (75 W) | Best de-icer=Thermostatic birdbath de-icer | Ideal depth=1 to 2 inches | Power=Outdoor GFCI outlet

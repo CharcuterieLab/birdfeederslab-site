@@ -1,5 +1,5 @@
 ---
-title: "Best Peanut Feeders (2026): Shelled and In-Shell"
+title: "Best Peanut Feeders (2027): Shelled and In-Shell"
 h1: "The best peanut feeders"
 card: "Best peanut feeders"
 description: "Research-based peanut feeder picks: a squirrel-proof nut feeder with two meshes for woodpeckers and jays, and a low-cost peanut wreath, plus peanut feeding tips."

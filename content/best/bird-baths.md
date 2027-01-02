@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Baths (2026): Pedestal, Solar and Deck"
+title: "Best Bird Baths (2027): Pedestal, Solar and Deck"
 h1: "The best bird baths"
 card: "Best bird baths"
 description: "Research-based bird bath picks: a solar fountain bath, a glazed ceramic pedestal, a deck-mount bath, a hanging glass bath and a solar pump for your bath."

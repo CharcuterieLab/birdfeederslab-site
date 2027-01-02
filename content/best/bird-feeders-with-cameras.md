@@ -1,11 +1,11 @@
 ---
-title: "Best Bird Feeders With Cameras (2026): No-Subscription Picks"
+title: "Best Bird Feeders With Cameras (2027): No-Subscription Picks"
 h1: "The best bird feeders with cameras"
 card: "Best bird feeders with cameras"
 description: "Research-based picks for the best smart bird feeders with cameras, from Birdbuddy and Birdfy, with what AI bird ID really costs and the catches owners report."
 imageAlt: "Illustration: a cardinal and chickadee at a smart feeder with a small camera module, in a snowy yard"
 cluster: by-type
-updated: 2026-12-31
+updated: 2027-01-01
 disclosure: yes
 answer: "For most people, the Birdbuddy Home is the easiest camera feeder to live with: the most polished app, dual solar panels and room for 6 cups of seed, though automatic AI bird ID needs a paid plan. If you want no subscription, buy the Birdfy Feeder 2 Pro: automatic bird ID is now free for life on every Birdfy feeder. Every camera feeder still needs good Wi-Fi, sun for the solar panel and a squirrel plan."
 facts: Best overall=Birdbuddy Home | No subscription=Birdfy Feeder 2 Pro | Premium=Birdfy Feeder 2 Duo | Budget=Birdbuddy Nook | Must have=Strong Wi-Fi at the feeder

@@ -1,5 +1,5 @@
 ---
-title: "Best Solar Bird Bath Fountains (2026): Sun or Shade"
+title: "Best Solar Bird Bath Fountains (2027): Sun or Shade"
 h1: "The best solar bird bath fountains"
 card: "Best solar bird bath fountains"
 description: "Research-based picks for solar bird bath fountains: a low-cost floating pump, one with a battery for clouds, a strong mid-price pump and a full bath set."

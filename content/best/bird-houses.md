@@ -1,5 +1,5 @@
 ---
-title: "Best Birdhouses (2026): Bluebird, Chickadee and Wren Boxes"
+title: "Best Birdhouses (2027): Bluebird, Chickadee and Wren Boxes"
 h1: "The best birdhouses and nest boxes"
 card: "Best birdhouses"
 description: "Research-based picks for nest boxes birds actually use: bluebird houses for East and West, a chickadee box, a recycled-plastic box and a predator guard."

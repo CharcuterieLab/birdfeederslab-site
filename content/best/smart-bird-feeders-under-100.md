@@ -1,11 +1,11 @@
 ---
-title: "Best Smart Bird Feeders Under $100 (2026)"
+title: "Best Smart Bird Feeders Under $100 (2027)"
 h1: "The best smart bird feeders under $100"
 card: "Best smart feeders under $100"
 description: "Research-based picks for smart bird feeders under $100: which cheap camera feeders name birds for free, which charge monthly, and how to use a feeder you own."
 imageAlt: "Illustration: a chickadee and a cardinal at a small camera bird feeder with a solar panel, on a pole in a garden"
 cluster: by-situation
-updated: 2026-12-26
+updated: 2027-01-01
 disclosure: yes
 answer: "The best smart bird feeder under $100 is the Birdfy Feeder Rookie. It was about $80 in late 2026 with a solar panel included, and it names birds free for life, so there's no monthly bill. If you can wait for a sale, the original Birdfy Feeder has a better camera and lands right around $100. The Harymor holds more seed, but bird ID needs a paid plan. If you like the feeder you have, add a Birdfy camera to it instead."
 facts: Best overall=Birdfy Feeder Rookie | Best on sale=Birdfy Feeder (2K) | Most seed=Harymor (2 liters) | Use your own feeder=Birdfy bird camera | Watch out for=Monthly fees for bird ID
@@ -22,6 +22,8 @@ When camera feeders first came out, one that could name birds cost $200 or more.
 ::pick name=Birdfy Bird Camera (for your own feeder); badge=Use the feeder you have; asin=B0CR1LYY9L; for=Mounts near a feeder, bath or nest box, with free bird ID
 
 **About prices:** these feeders go on and off sale every week. Everything here was near or under $100 at some point in the second half of 2026. Check today's price before you buy.
+
+**One more to know about:** Birdbuddy's small [Nook](/best/bird-feeders-with-cameras/) starts at $99, but only without the solar roof and only from Birdbuddy's own site. You'd have to charge the battery yourself.
 
 ## The real cost over three years
 

@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Feeders for Woodpeckers (2026)"
+title: "Best Bird Feeders for Woodpeckers (2027)"
 h1: "The best bird feeders for woodpeckers"
 card: "Best feeders for woodpeckers"
 description: "Research-based woodpecker feeder picks: a tail-prop suet feeder, a squirrel-proof peanut feeder, a suet log feeder, a squirrel-proof suet feeder and suet cakes."

@@ -1,11 +1,11 @@
 ---
-title: "Best Squirrel-Proof Bird Feeders (2026) That Actually Work"
+title: "Best Squirrel-Proof Bird Feeders (2027) That Actually Work"
 h1: "The best squirrel-proof bird feeders"
 card: "Best squirrel-proof bird feeders"
 description: "Research-based picks for the best squirrel-proof bird feeders: Squirrel Buster, Absolute II and Yankee Flipper, with what owners say and how to set them up right."
 imageAlt: "Illustration: a squirrel hanging on a closed weight-activated feeder while a cardinal waits on a branch"
 cluster: by-problem
-updated: 2026-12-07
+updated: 2027-01-01
 disclosure: yes
 answer: "The Brome Squirrel Buster Plus is the best squirrel-proof feeder for most yards: a squirrel's weight pulls down a metal shroud that closes all six ports, it holds 5.1 pounds of seed, and a cardinal ring lets bigger birds perch. For a small yard, the Squirrel Buster Standard or Mini does the same job for less. For a big flock, the 12-pound Woodlink Absolute II hopper fills less often. Hang any of them at least 18 inches from anything a squirrel can stand on."
 facts: Best overall=Brome Squirrel Buster Plus | Best compact=Squirrel Buster Standard | Best big hopper=Woodlink Absolute II | Most fun=Droll Yankees Yankee Flipper | Key setup=18 inches from any perch
@@ -88,9 +88,11 @@ Holds roughly **0.6 to 1 pound** of seed (listings vary) with **4 ports** and a 
 When a squirrel steps on the perch ring, a **battery-powered motor** spins it and the squirrel slides off. It holds **5 pounds** of seed with **4 ports**, and the rechargeable battery comes with a charger.
 
 **Common owner complaints**
-- **Motors and batteries wear out**; replacement power sticks are sold separately
+- **Motors and batteries wear out**; replacement power sticks are sold separately and can be hard to find
 - **Red squirrels and chipmunks** can be too light to trigger the spin
-- Highest price in this list
+- The price swings widely from store to store
+
+**Stock check, January 1, 2027:** the maker's own shop and many stores showed it out of stock. Amazon still had it in November. If you see it at a fair price, don't count on it being there next month. Perky-Pet's shop lists it at $99.99, and some stores ask about twice that.
 
 ## How to make any squirrel-proof feeder work
 

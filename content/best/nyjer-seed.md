@@ -1,5 +1,5 @@
 ---
-title: "Best Nyjer Seed (2026): Fresh Seed Finches Will Eat"
+title: "Best Nyjer Seed (2027): Fresh Seed Finches Will Eat"
 h1: "The best nyjer seed"
 card: "Best nyjer seed"
 description: "Research-based nyjer (thistle) seed picks for goldfinches and other finches, why freshness matters more than brand, and how to keep nyjer from going stale."

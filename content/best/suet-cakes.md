@@ -1,5 +1,5 @@
 ---
-title: "Best Suet Cakes (2026) for Woodpeckers and More"
+title: "Best Suet Cakes (2027) for Woodpeckers and More"
 h1: "The best suet cakes"
 card: "Best suet cakes"
 description: "Research-based suet cake picks: a simple five-ingredient cake, a high-energy nut cake, a no-melt insect cake for summer and suet plugs for log feeders."

@@ -1,11 +1,11 @@
 ---
-title: "Best Window Bird Feeders (2026): Suction-Cup Picks"
+title: "Best Window Bird Feeders (2027): Suction-Cup Picks"
 h1: "The best window bird feeders"
 card: "Best window bird feeders"
 description: "Research-based picks for the best window bird feeders: Nature's Hangout, Nature Anywhere and a window platform, with tips to keep suction cups stuck."
 imageAlt: "Illustration: a clear window feeder on glass with a chickadee and house finch, seen from inside a kitchen"
 cluster: by-type
-updated: 2026-12-07
+updated: 2027-01-01
 disclosure: yes
 answer: "For most people, the Nature's Hangout Window Bird Feeder is the best pick: a clear acrylic house with strong suction cups, a removable tray and room for several birds at once. The Nature Anywhere Window Bird Feeder is a close second with four suction cups and a sloped roof that keeps seed drier. Window feeders are also the safest feeders for window collisions, because birds can't build up speed before reaching the glass."
 facts: Best overall=Nature's Hangout | Runner-up=Nature Anywhere | Best tray=Birds Choice window platform | Best food=Sunflower hearts | Bonus=Safest for window strikes

@@ -5,10 +5,10 @@ card: "Best tube feeders"
 description: "Research-based tube feeder picks for yards with squirrels, baffled poles, busy flocks and small budgets, with sizes, days per fill, owner complaints and care."
 imageAlt: "Illustration: two chickadees, a goldfinch and a nuthatch feeding at a clear tube feeder with metal ports"
 cluster: by-type
-updated: 2026-12-31
+updated: 2027-01-01
 disclosure: yes
-answer: "The best tube feeder for most yards is the Brome Squirrel Buster Plus, because most yards have squirrels: it closes under their weight, holds 5.1 pounds of seed and has a ring for cardinals. If your feeder hangs on a pole with a baffle, you can buy a simpler tube. The Brome Mega 600 holds 4 pounds and comes apart by hand, and the Droll Yankees Classic is the long-time favorite when you can find it in stock. For a small budget, get the Squirrel Buster Mini."
-facts: Best overall=Brome Squirrel Buster Plus | Best on a baffled pole=Brome Mega 600 | Classic=Droll Yankees Classic | Easiest base to clean=Aspects Quick-Clean | Best budget=Brome Squirrel Buster Mini
+answer: "The best tube feeder for most yards is the Brome Squirrel Buster Plus, because most yards have squirrels: it closes under their weight, holds 5.1 pounds of seed and has a ring for cardinals. If your feeder hangs on a pole with a baffle, you can buy a simpler tube. The Brome Mega 600 holds 4 pounds and comes apart by hand, and the Aspects Quick-Clean has the easiest base to wash. For a small budget, get the Squirrel Buster Mini."
+facts: Best overall=Brome Squirrel Buster Plus | Best on a baffled pole=Brome Mega 600 | Easiest base to clean=Aspects Quick-Clean | Best budget=Brome Squirrel Buster Mini
 related: /feeders/tube-feeders/, /best/squirrel-buster-standard-vs-plus/, /best/finch-feeders/, /best/hopper-feeders/
 sources: Bob Vila: Best squirrel-proof bird feeders, tested|https://www.bobvila.com/reviews/best-squirrel-proof-bird-feeders/; Brome Bird Care: Squirrel Buster Plus|https://store.bromebirdcare.com/products/squirrel-buster-plus; Bob Vila: The best bird feeders, tested|https://www.bobvila.com/lawn-and-garden/best-bird-feeder/; Where's That Bird: Best bird feeders|https://wheresthatbird.com/us/guides/best-bird-feeders; Spear Head Spade: Best bird feeder (Brome Mega 600)|https://spearheadspade.com/blogs/garden-guides/best-bird-feeder; Thomas Acres: Best tube bird feeders|https://thomasacres.com/best-tube-bird-feeders/; Songbird Garden: Droll Yankees Classic with Ring Pull|https://www.songbirdgarden.com/store/Scripts/prodview.asp?idProduct=9415; BestNest: Droll Yankees A-6 Ring Pull|https://www.bestnest.com/ver2024/RTProduct.asp?SKU=DY-A-6RP; Hummzinger: Aspects Quick-Clean Big Tube|https://hummzinger.com/product/antique-brass-big-tube/; Bird Feeder Hub: Squirrel Buster models compared|https://birdfeederhub.com/brome-squirrel-buster-bird-feeder-review/; Cornell Lab of Ornithology: How to Choose the Right Kind of Bird Feeder|https://www.allaboutbirds.org/news/how-to-choose-the-right-kind-of-bird-feeder
 ---
@@ -20,17 +20,16 @@ These picks come from makers' specs, published tests and owner reports. We didn'
 
 ::pick name=Brome Squirrel Buster Plus; badge=Best overall; asin=TBD; for=Closes on squirrels, holds 5.1 lb, six ports and a ring for cardinals
 ::pick name=Brome Mega 600 Tube Feeder (4 lb); badge=Best on a baffled pole; asin=B07FYQV1PM; for=Four pounds of seed, metal ports, a vented tube and parts that come apart by hand
-::pick name=Droll Yankees Classic Tube Feeder with Ring Pull; badge=The classic; asin=TBD; for=Slim six-port tube; pull one ring and it comes apart
 ::pick name=Aspects Quick-Clean Seed Tube Feeder (large); badge=Easiest base to clean; asin=B001FTD7SW; for=The base pops off, and a deflector sends the last seeds to the ports
 ::pick name=Brome Squirrel Buster Mini; badge=Best budget; asin=TBD; for=The lowest-cost way to get a tube that shuts out squirrels
 
 ## Which one fits your yard?
 
-::diagram src=/images/diagrams/which-tube-feeder.png; alt=Chart: which tube feeder to buy. Squirrels can reach it, buy the Squirrel Buster Plus. Baffled pole and lots of birds, buy the Brome Mega 600. Baffled pole and a small flock, buy the Droll Yankees Classic or Aspects Quick-Clean. Small budget with squirrels, buy the Squirrel Buster Mini. Goldfinches only, buy a finch feeder; caption=Pick your yard, then your feeder. Free to share with a link back.
+::diagram src=/images/diagrams/which-tube-feeder.png; alt=Chart: which tube feeder to buy. Squirrels can reach it, buy the Squirrel Buster Plus. Baffled pole and lots of birds, buy the Brome Mega 600. Baffled pole and a small flock, buy the Aspects Quick-Clean. Small budget with squirrels, buy the Squirrel Buster Mini. Goldfinches only, buy a finch feeder; caption=Pick your yard, then your feeder. Free to share with a link back.
 
 ## How they compare
 
-| | Squirrel Buster Plus | Mega 600 | Droll Classic | Aspects large | Squirrel Buster Mini |
+| | Squirrel Buster Plus | Mega 600 | Droll Classic (sold out) | Aspects large | Squirrel Buster Mini |
 |---|---|---|---|---|---|
 | Stops squirrels | Yes | No | No | No | Yes |
 | Seed | 5.1 lb | 4 lb | About 1 lb | 1.75 quarts | About 1 lb |
@@ -70,7 +69,7 @@ If squirrels can't reach the feeder, you don't need to pay for a closing sleeve.
 
 **Watch for:** Brome says plainly that it's **not squirrel-proof**. Hang it from a tree branch and you'll be feeding squirrels.
 
-## Droll Yankees Classic: the feeder others copied
+## Droll Yankees Classic: worth it if you find one
 
 **Who it's for:** small flocks of chickadees, titmice and finches, on a baffled pole.
 
@@ -78,7 +77,7 @@ Droll Yankees sold the first tube feeder in 1969, and this is its direct descend
 
 **Watch for**
 - **It's small.** It holds about a pound of sunflower, so expect to refill it every few days.
-- **It comes and goes.** When we checked in December 2026, some stores had it and others showed it out of stock. If you can't find it, buy the Aspects instead.
+- **It's hard to get.** On January 1, 2027, Amazon and the maker's own shop both showed it out of stock, so we took it off our quick picks. A few local stores may still have one. Otherwise, buy the Aspects.
 - **It won't stop squirrels** from eating, even though they can't easily wreck it.
 
 ## Aspects Quick-Clean: easiest base to clean
@@ -144,7 +143,7 @@ The Brome Squirrel Buster Plus for most yards, because it handles squirrels and 
 
 ### Which tube feeder is easiest to clean?
 
-The Aspects Quick-Clean and the Droll Yankees Classic. The first has a base that pops off, and the second comes apart when you pull one ring.
+The Aspects Quick-Clean, because its whole base pops off without tools. The Brome Mega 600 also comes apart by hand.
 
 ### Are metal or plastic tube feeders better?
 

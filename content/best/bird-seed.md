@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Seed (2026): Sunflower, No-Mess Blends and More"
+title: "Best Bird Seed (2027): Sunflower, No-Mess Blends and More"
 h1: "The best bird seed"
 card: "Best bird seed"
 description: "Research-based picks for the best bird seed: 100% black oil sunflower, a no-mess sunflower heart option, a good mix, nyjer for finches and safflower for bully birds."

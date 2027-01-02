@@ -1,11 +1,11 @@
 ---
-title: "Best Bird Feeder Poles (2026): Picks for Every Yard"
+title: "Best Bird Feeder Poles (2027): Picks for Every Yard"
 h1: "The best bird feeder poles"
 card: "Best bird feeder poles"
 description: "Research-based bird feeder pole picks: a squirrel-proof pole system, a heavy-duty steel pole, a kit with a baffle, a tall multi-feeder hanger and a budget station."
 imageAlt: "Illustration: a tall dark metal feeder pole system with a baffle and four feeders in an open snowy lawn"
 cluster: gear
-updated: 2026-12-26
+updated: 2027-01-01
 disclosure: yes
 answer: "If squirrels are your main problem, a pole system with a built-in baffle such as the Squirrel Stopper Deluxe is the top pick. For heavy hoppers and camera feeders, choose a thick steel pole with a twist-in ground socket, like the Erva 5-piece pole. The Flanagan 92-inch kit comes with an 18-inch baffle, and the Best Choice Products 4-hook station is the budget option. Any pole works best 10 feet from jump-off points."
 facts: Best squirrel-proof=Squirrel Stopper Deluxe | Best heavy-duty=Erva 5-Piece Feeder Pole (80 in) | Best kit with baffle=Flanagan 92-inch pole kit | Most feeders=Erva Super Tall Trio Hanger (99 in) | Best budget=Best Choice Products 91-inch 4-hook station

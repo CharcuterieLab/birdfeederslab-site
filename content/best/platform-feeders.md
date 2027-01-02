@@ -1,5 +1,5 @@
 ---
-title: "Best Platform Feeders (2026): Tray and Ground"
+title: "Best Platform Feeders (2027): Tray and Ground"
 h1: "The best platform feeders"
 card: "Best platform feeders"
 description: "Research-based platform and tray feeder picks: a recycled-plastic hanging tray, a 3-in-1 tray that sits on the ground or hangs, and a compact tray for small spaces."

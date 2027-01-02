@@ -1,11 +1,11 @@
 ---
-title: "Best Nest Box Cameras (2026): Watch Birds Nest"
+title: "Best Nest Box Cameras (2027): Watch Birds Nest"
 h1: "The best nest box cameras"
 card: "Best nest box cameras"
 description: "Research-based nest box camera picks: a solar smart birdhouse with two cameras, and a small Wi-Fi camera that turns any birdhouse into a nest cam."
 imageAlt: "Illustration: a chickadee feeding chicks in a cutaway nest box with a camera, and the same nest on a phone screen"
 cluster: gear
-updated: 2026-12-26
+updated: 2027-01-01
 disclosure: yes
 answer: "For an all-in-one setup, the Birdfy Nest is the best nest box camera: a bamboo birdhouse with two cameras (inside the box and at the entrance), solar power and bird recognition, with no subscription for its nesting AI. To add a camera to a birdhouse you already have, the WIWACAM Wi-Fi Bird Box Camera fits inside most boxes and sends live video to your phone."
 facts: Best all-in-one=Birdfy Nest (dual camera, solar) | Best to add to your box=WIWACAM Wi-Fi Bird Box Camera | Night view=Both | Power=Solar (Birdfy); check the version (WIWACAM) | Set up by=Late winter, before nesting

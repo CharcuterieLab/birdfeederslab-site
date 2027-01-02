@@ -1,5 +1,5 @@
 ---
-title: "Best Suet Feeders (2026): Tail-Prop and Squirrel-Proof Picks"
+title: "Best Suet Feeders (2027): Tail-Prop and Squirrel-Proof Picks"
 h1: "The best suet feeders"
 card: "Best suet feeders"
 description: "Research-based picks for the best suet feeders: tail-prop feeders for woodpeckers, upside-down feeders that stop starlings, and a squirrel-proof option."

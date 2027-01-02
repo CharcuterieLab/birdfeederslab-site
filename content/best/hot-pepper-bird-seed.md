@@ -1,5 +1,5 @@
 ---
-title: "Best Hot Pepper Bird Seed for Squirrels (2026)"
+title: "Best Hot Pepper Bird Seed for Squirrels (2027)"
 h1: "The best hot pepper bird seed"
 card: "Best hot pepper bird seed"
 description: "Research-based hot pepper bird seed picks to keep squirrels off feeders, what the research says about whether it works and is safe, and when a baffle is better."

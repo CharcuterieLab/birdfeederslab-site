@@ -1,5 +1,5 @@
 ---
-title: "Best Bird Seed Storage Containers (2026)"
+title: "Best Bird Seed Storage Containers (2027)"
 h1: "The best bird seed storage containers"
 card: "Best seed storage containers"
 description: "Research-based bird seed storage picks: a galvanized steel can mice and squirrels can't chew, a large steel can for full bags, and an airtight bin for indoors."

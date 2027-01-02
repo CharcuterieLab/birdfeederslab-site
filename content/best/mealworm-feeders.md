@@ -1,5 +1,5 @@
 ---
-title: "Best Mealworm Feeders (2026) for Bluebirds"
+title: "Best Mealworm Feeders (2027) for Bluebirds"
 h1: "The best mealworm feeders for bluebirds"
 card: "Best mealworm feeders"
 description: "Research-based mealworm feeder picks for bluebirds: a cedar house feeder that keeps most starlings out, a steel-caged feeder and a low-cost open dish."

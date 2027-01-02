@@ -1,5 +1,5 @@
 ---
-title: "Best Squirrel Baffles (2026): Wrap-Around, Torpedo and Disk"
+title: "Best Squirrel Baffles (2027): Wrap-Around, Torpedo and Disk"
 h1: "The best squirrel baffles"
 card: "Best squirrel baffles"
 description: "Research-based picks for the best squirrel baffles: wrap-around cones, torpedo baffles for poles, wide disks for big squirrels and disks for hanging feeders."

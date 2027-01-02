@@ -1,5 +1,5 @@
 ---
-title: "Best Bluebird Houses (2026): East, West and Mountain"
+title: "Best Bluebird Houses (2027): East, West and Mountain"
 h1: "The best bluebird houses"
 card: "Best bluebird houses"
 description: "Research-based bluebird house picks: a cedar box with a viewing window, a budget box, one sized for the West, a recycled-plastic box and the guard to add."
