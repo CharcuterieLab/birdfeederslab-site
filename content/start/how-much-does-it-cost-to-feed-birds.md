@@ -3,7 +3,7 @@ title: "How Much Does It Cost to Feed Birds for a Year?"
 h1: "How much does it cost to feed birds?"
 card: "What feeding birds costs in a year"
 description: "What feeding backyard birds really costs in a year at three levels, from one simple feeder to a full setup, plus where the money goes and how to spend less."
-imageAlt: "Illustration: a bird feeder beside a bag of sunflower seed, a jar of coins and a notebook on a porch table"
+imageAlt: "Illustration: a jar of coins, a bag of sunflower seed and a notebook on a porch table, with house finches at a hopper feeder behind"
 cluster: decide
 updated: 2026-12-23
 answer: "A simple setup costs about $70 to $135 in the first year and $45 to $85 a year after that. A standard setup with a squirrel-proof feeder, pole, suet and birdbath runs about $260 to $540 the first year, then $95 to $200. A full setup with several feeders, a heated bath and a camera can pass $700. Seed is the cost that never stops, so buying big bags and keeping squirrels out saves the most."

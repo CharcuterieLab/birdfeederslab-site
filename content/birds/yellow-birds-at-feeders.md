@@ -3,7 +3,7 @@ title: "Yellow Birds at Your Feeder: Goldfinches, Siskins and More"
 h1: "Yellow birds at the feeder"
 card: "Which yellow bird is this?"
 description: "How to identify yellow birds at feeders: American goldfinch, pine siskin, evening grosbeak, pine warbler, yellow-rumped warbler and others, in summer and winter."
-imageAlt: "Illustration: a summer goldfinch, an evening grosbeak and a pine siskin on a feeder"
+imageAlt: "Illustration: a summer goldfinch, a winter goldfinch, a pine siskin and an evening grosbeak side by side on a branch"
 cluster: id
 updated: 2026-12-07
 answer: "The most common yellow bird at feeders is the American goldfinch: bright lemon yellow with a black cap and black wings in summer, dull olive-brown with black wings and pale wing bars in winter. A big, chunky yellow-and-black bird with a huge pale bill is an evening grosbeak. A streaky brown finch with yellow flashes in the wings is a pine siskin. In the South, pine warblers visit suet and seed."

@@ -3,7 +3,7 @@ title: "When to Take Down Hummingbird Feeders in Fall"
 h1: "When to take down hummingbird feeders"
 card: "When to take down hummingbird feeders"
 description: "Leaving hummingbird feeders up in fall won't stop migration. Keep them up 2 or more weeks after your last hummingbird, or all winter in the South and West."
-imageAlt: "Illustration: a late-season hummingbird at a feeder beside a shrub with turning autumn leaves"
+imageAlt: "Illustration: a female ruby-throated hummingbird at a feeder among orange autumn leaves and purple asters"
 cluster: timing
 updated: 2026-12-15
 answer: "Keep hummingbird feeders up for at least two weeks after you see your last hummingbird. Cornell Lab says several weeks. Feeders don't stop hummingbirds from migrating, because migration is triggered by day length, not food. Late birds from farther north still need fuel. On the Gulf Coast, in Florida, in the Southwest and along the Pacific Coast, you can keep one up all winter."

@@ -3,7 +3,7 @@ title: "Why Hummingbirds Fight at Feeders (and How to Stop It)"
 h1: "Why hummingbirds fight at feeders"
 card: "Why hummingbirds fight at feeders"
 description: "Why one hummingbird chases the others off your feeder, and the fix: several small feeders spread out so the birds can't see each other, plus more flowers."
-imageAlt: "Illustration: two hummingbirds facing off in midair beside a red feeder while a third waits on a branch"
+imageAlt: "Illustration: two male hummingbirds facing off in midair above a red feeder while a third waits on a twig"
 cluster: problems
 updated: 2026-12-15
 answer: "Hummingbirds fight because they defend rich food sources, and a feeder is the richest flower patch around. One dominant bird, often a male, guards it and chases others away. The fix is more feeding spots it can't defend: Cornell Lab says several small feeders spread out of sight of each other feed far more birds than one large one. Flowers help too."

@@ -3,7 +3,7 @@ title: "How to Keep Predators Out of Birdhouses: Baffles and Guards"
 h1: "How to keep predators out of birdhouses"
 card: "Predator-proofing birdhouses"
 description: "How to protect nest boxes from raccoons, cats, snakes and squirrels with stovepipe and cone baffles, Noel guards and smarter mounting."
-imageAlt: "Illustration: a nest box on a metal pole with a stovepipe baffle below and a wire mesh guard on the entrance"
+imageAlt: "Illustration: a nest box on a metal pole with a stovepipe baffle and a wire mesh guard on the entrance, with a raccoon stuck below"
 cluster: problems
 updated: 2026-12-14
 answer: "The most effective protection is mounting the box on a smooth metal pole with a baffle below it: a stovepipe baffle about 8 inches wide and 24 to 36 inches long, or a cone baffle. Add a Noel guard (a wire mesh tube on the entrance) if raccoons or cats reach in from the roof, skip the perch, keep the hole 6 inches or more above the floor, and keep the box away from trees, fences and brush piles predators can use."

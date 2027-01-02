@@ -3,7 +3,7 @@ title: "Plastic Bottle Bird Feeder: An Easy Recycled Craft for Kids"
 h1: "Plastic bottle bird feeder"
 card: "Plastic bottle bird feeder"
 description: "How to make a bird feeder from a plastic soda bottle and wooden spoons: step-by-step instructions, the right seed, drainage holes and safety tips."
-imageAlt: "Illustration: a recycled plastic bottle feeder with wooden spoon perches and a goldfinch and chickadee feeding"
+imageAlt: "Illustration: a plastic bottle feeder with two wooden spoons pushed through it, with a goldfinch and a chickadee on the handles"
 cluster: kids
 updated: 2026-12-23
 answer: "Wash and dry a 1- or 2-liter plastic bottle. An adult cuts two small holes on opposite sides, then pushes a wooden spoon through so the bowl sticks out on one side; repeat a few inches lower at a right angle. Widen the hole above each spoon bowl slightly so seed trickles out, poke tiny drainage holes in the bottom, fill with sunflower hearts or a no-filler mix, and hang it by the neck with twine."

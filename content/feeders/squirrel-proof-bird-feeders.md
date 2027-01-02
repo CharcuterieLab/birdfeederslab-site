@@ -3,7 +3,7 @@ title: "Squirrel-Proof Bird Feeders: How Each Type Works"
 h1: "Squirrel-proof bird feeders"
 card: "Squirrel-proof feeders"
 description: "How weight-activated, caged and spinning squirrel-proof feeders work, where each fails, and how to hang them so squirrels can't win."
-imageAlt: "Illustration: a squirrel on a weight-activated feeder with its ports closed"
+imageAlt: "Illustration: a gray squirrel hanging on a closed metal feeder while a chickadee and a titmouse wait on a branch"
 cluster: types
 updated: 2026-12-13
 answer: "Squirrel-proof feeders use one of three tricks: weight-activated feeders close their ports when a squirrel's weight pulls a shroud down, caged feeders keep squirrels (and big birds) at arm's length, and motorized spinners fling squirrels off. All three work much better when hung 8 to 10 feet from anything a squirrel can jump from, and none of them stop a squirrel that can drop onto the roof from a branch. Metal parts matter: squirrels chew plastic."

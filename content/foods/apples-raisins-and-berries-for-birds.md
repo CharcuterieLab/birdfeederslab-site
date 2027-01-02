@@ -3,7 +3,7 @@ title: "Apples, Raisins and Berries for Birds: How to Serve"
 h1: "Apples, raisins and berries for birds"
 card: "Apples, raisins and berries"
 description: "Can birds eat apples, raisins, grapes and berries? Yes, with the seeds out and raisins soaked. How to serve each fruit, which birds come, and what to avoid."
-imageAlt: "Illustration: an American robin and a cedar waxwing at a tray of apple chunks, berries and raisins in light snow"
+imageAlt: "Illustration: an American robin and a cedar waxwing at a snowy tray of apple chunks, raisins and berries"
 cluster: nectar-fruit
 updated: 2026-12-23
 answer: "Birds can eat apples, raisins, grapes and berries. Cut apples into small chunks and take out the seeds, soak raisins in water until they're soft, and halve large grapes. Serve them on an open tray or on the ground, a handful at a time, and clear leftovers daily. Robins, bluebirds, waxwings, mockingbirds and catbirds are the likely guests, and few of them ever touch a seed feeder."

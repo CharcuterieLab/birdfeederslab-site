@@ -3,7 +3,7 @@ title: "Bird Feeder Baffles: Types, Sizes and Where to Mount Them"
 h1: "Bird feeder baffles"
 card: "Bird feeder baffles"
 description: "Squirrel baffles explained: cylinder, cone and dome baffles, the sizes that work, the right mounting height and the mistakes that let squirrels past."
-imageAlt: "Illustration: a cylinder baffle on a feeder pole stopping a squirrel"
+imageAlt: "Illustration: a raccoon below a cylinder baffle and a squirrel below a cone baffle, with chickadees feeding safely above"
 cluster: station
 updated: 2026-12-13
 answer: "A baffle is a smooth barrier squirrels can't climb past or reach around. On a pole, use a cylinder (torpedo) baffle at least 6 inches wide and 18 inches long, or a wide cone, with its top 4 to 5 feet off the ground. Above a hanging feeder, use a dome at least 18 inches across. Baffles fail when they're too small, too low, or the feeder is within jumping distance of a tree, fence or roof."

@@ -3,7 +3,7 @@ title: "How to Store Bird Seed: Fresh, Dry and Pest-Free"
 h1: "How to store bird seed"
 card: "How to store bird seed"
 description: "How to store bird seed: the best containers, where to keep them, how long each seed lasts, signs it's gone bad, and how to kill and prevent pantry moths."
-imageAlt: "Illustration: a metal seed can with a tight lid on a shed shelf"
+imageAlt: "Illustration: two metal seed cans with tight lids, a small tin and a jar of peanuts on a shed bench"
 cluster: storage
 updated: 2026-12-23
 answer: "Store bird seed in a metal can with a tight lid, in a cool, dry place such as a garage or shed, off the floor. Metal keeps out mice and squirrels; a tight lid keeps out moisture and pantry moths. Buy only what you'll use in a month or two in warm weather. Throw out seed that's moldy, clumped or musty, and freeze new bags for about four days if moths are a problem."

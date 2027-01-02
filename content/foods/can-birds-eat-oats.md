@@ -3,7 +3,7 @@ title: "Can Birds Eat Oats? Raw Yes, Cooked No"
 h1: "Can birds eat oats?"
 card: "Oats"
 description: "Can wild birds eat oats? Dry rolled, quick or steel-cut oats are safe. Cooked oatmeal is not, because it sets hard on beaks. How to serve oats and who eats them."
-imageAlt: "Illustration: a robin and a song sparrow beside a scattering of dry rolled oats on a low tray"
+imageAlt: "Illustration: a song sparrow and an American robin at a low tray of dry rolled oats"
 cluster: scraps
 updated: 2026-12-23
 answer: "Yes, birds can eat oats as long as they're dry and plain. Rolled, quick and steel-cut oats are all fine straight from the box. Never put out cooked oatmeal: it turns gluey and can dry hard around a bird's beak. Skip flavored instant packets too. Oats are safe but not a favorite, so use them in small amounts, or stir them into homemade suet where birds do eat them."

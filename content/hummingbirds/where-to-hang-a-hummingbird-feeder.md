@@ -3,7 +3,7 @@ title: "Where to Hang a Hummingbird Feeder: Shade, Cover, Windows"
 h1: "Where to hang a hummingbird feeder"
 card: "Where to hang a hummingbird feeder"
 description: "Where to hang a hummingbird feeder: in light shade, near flowers and a perch, within 3 feet of a window or more than 30, and away from cats and other feeders."
-imageAlt: "Illustration: a red hummingbird feeder hanging from a shepherd's hook in dappled shade beside a flower bed, a few feet from a window"
+imageAlt: "Illustration: a red hummingbird feeder on a shepherd's hook in light shade beside flowers, close to a house window, with two hummingbirds"
 cluster: feeders
 updated: 2026-12-15
 answer: "Hang a hummingbird feeder in light shade, where the nectar spoils more slowly, near flowers and a shrub or small tree the birds can perch in. Put it within 3 feet of a window or more than 30 feet away to prevent collisions, and somewhere you can see and reach it easily. Keep it away from spots where cats can hide, and hang extra feeders out of sight of each other."

@@ -3,7 +3,7 @@ title: "Live Mealworms for Birds: Buy, Store and Raise Them"
 h1: "Live mealworms for birds"
 card: "Live mealworms"
 description: "How to buy live mealworms for birds, which size to get, how to keep them alive for weeks in the fridge, and how to raise your own in a set of plastic drawers."
-imageAlt: "Illustration: a hand holding a small glass dish of live mealworms as a bluebird watches from a post"
+imageAlt: "Illustration: a hand holding a small glass dish of live mealworms as a bluebird watches from a fence post"
 cluster: insects
 updated: 2026-12-23
 answer: "Buy live mealworms by the 500 or 1,000 online or in small tubs at a pet store, in the regular or medium size, not giant worms or superworms. Tip them out of the packaging into a smooth-sided bin with an inch or two of dry oats, then keep them in the fridge, where they'll last several weeks. Feed a small dish once or twice a day. To raise your own, you need three bins and about three months."

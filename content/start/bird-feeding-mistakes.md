@@ -3,7 +3,7 @@ title: "10 Common Bird Feeding Mistakes and How to Fix Them"
 h1: "10 common bird feeding mistakes (and easy fixes)"
 card: "10 common mistakes, with fixes"
 description: "The ten most common bird feeding mistakes, from dirty feeders to risky windows, with a quick fix for each one that you can do this weekend."
-imageAlt: "Illustration: a person cleaning a tube feeder on a porch table while finches wait on a nearby branch"
+imageAlt: "Illustration: a squirrel eating in a hopper feeder hung too close to a tree trunk while a cardinal, a chickadee and a titmouse wait"
 cluster: safety
 updated: 2026-12-23
 answer: "The most common bird feeding mistakes are not cleaning feeders, hanging them in the open or near unmarked windows, buying cheap mixes full of filler and leaving old or wet seed in the feeder. Others are skipping squirrel protection, forgetting water, storing seed badly, letting cats near feeders, ignoring bears and quitting too soon. Start with cleaning and windows, because those two protect birds' lives."

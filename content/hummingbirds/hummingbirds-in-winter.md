@@ -3,7 +3,7 @@ title: "Hummingbirds in Winter: Keeping Feeders From Freezing"
 h1: "Hummingbirds in winter"
 card: "Hummingbirds in winter"
 description: "Which hummingbirds stay all winter, why a winter hummingbird in the Southeast is probably a rufous, and safe ways to keep a hummingbird feeder from freezing."
-imageAlt: "Illustration: an Anna's hummingbird at a feeder on a frosty morning with a string of warm bulbs wrapped around the base"
+imageAlt: "Illustration: a male Anna's hummingbird at a frosty feeder with a string of warm bulbs wrapped around the base"
 cluster: timing
 updated: 2026-12-15
 answer: "Anna's hummingbirds stay all winter along the Pacific Coast from California to British Columbia, and several species winter in the desert Southwest, along the Gulf Coast and in Florida. In the Southeast, a winter hummingbird is more likely a rufous than a ruby-throated. Keep the nectar at 1:4. To stop it freezing, swap two feeders, bring it in at night, or warm it with incandescent bulbs or a hand warmer."

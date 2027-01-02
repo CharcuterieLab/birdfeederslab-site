@@ -3,7 +3,7 @@ title: "Platform Feeders: The Tray That Feeds the Most Birds"
 h1: "Platform feeders"
 card: "Platform feeders"
 description: "Platform and tray feeders explained: why they attract the most species, how height changes which birds come, screened bottoms, and the cleaning they need."
-imageAlt: "Illustration: a cardinal, dove and junco feeding on a platform tray feeder"
+imageAlt: "Illustration: a mourning dove, a cardinal and a blue jay at a roofed platform feeder on a pole"
 cluster: types
 updated: 2026-12-13
 answer: "A platform (tray) feeder is an open tray of food. Cornell says it attracts the widest variety of seed-eating birds, from cardinals and jays to doves, juncos and sparrows, but it's also the most open to squirrels, rain and bully birds. Height decides who comes: low trays draw ground birds, raised ones draw tube and hopper birds. Choose a screened bottom, put out about two days' food at a time, and clean it more often than any other feeder."

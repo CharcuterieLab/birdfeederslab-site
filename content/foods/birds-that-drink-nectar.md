@@ -3,7 +3,7 @@ title: "Birds That Drink Nectar (Besides Hummingbirds)"
 h1: "Which birds drink nectar?"
 card: "Which birds drink nectar"
 description: "Orioles, woodpeckers, house finches, verdins and more drink nectar and visit hummingbird feeders. Who to expect, why most birds skip it, and how to share."
-imageAlt: "Illustration: an oriole at an orange nectar feeder while a downy woodpecker clings to a hummingbird feeder behind it"
+imageAlt: "Illustration: a Baltimore oriole at an orange nectar feeder, and a downy woodpecker and a hummingbird at a red one"
 cluster: nectar-fruit
 updated: 2026-12-23
 answer: "Hummingbirds and orioles are the main nectar drinkers in North America, but Audubon counts at least 53 species that take it. At feeders, expect house finches, downy and other woodpeckers, and catbirds, plus verdins, Gila woodpeckers and cactus wrens in the desert Southwest. The same mix suits them all: 1 part plain white sugar to 4 parts water. Most seed-eating birds ignore nectar because they can't digest that kind of sugar well."

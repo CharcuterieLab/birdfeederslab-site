@@ -3,7 +3,7 @@ title: "Is Feeding Birds Good or Bad? What the Research Says"
 h1: "Is feeding birds good or bad?"
 card: "Is feeding birds good or bad?"
 description: "Does feeding birds help or hurt them? What studies say about survival and dependency, the real risks (disease, windows, cats) and how to feed birds responsibly."
-imageAlt: "Illustration: a chickadee leaving a clean feeder for a nearby pine with natural seed cones"
+imageAlt: "Illustration: a chickadee leaving a tube feeder while another feeds on a pine cone above goldenrod and aster seed heads"
 cluster: decide
 updated: 2026-12-06
 answer: "Done responsibly, feeding birds is generally good for them. Research shows feeders can improve winter survival for birds like chickadees, and that birds don't become dependent on feeders: they still get most of their food from natural sources. The real risks are disease at dirty, crowded feeders, window collisions, cats, and attracting bears or rodents. Clean feeders regularly, place them safely and keep cats indoors."

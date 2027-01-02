@@ -3,7 +3,7 @@ title: "Small Brown Birds at Your Feeder: How to Tell Them Apart"
 h1: "Small brown birds at the feeder"
 card: "Which small brown bird is this?"
 description: "How to identify small brown birds at feeders: house sparrows, song sparrows, house finch females, siskins, wrens, juncos and more, with the clues that separate them."
-imageAlt: "Illustration: a lineup of small brown birds on a fence rail: house sparrow, song sparrow, female house finch, pine siskin and Carolina wren"
+imageAlt: "Illustration: a female house sparrow, a song sparrow, a female house finch and a Carolina wren side by side on a fence rail"
 cluster: id
 updated: 2026-12-07
 answer: "Most small brown birds at feeders are one of a few species. Plain brown with a gray chest and a big flock: house sparrow (female). Streaky breast with a central spot: song sparrow. Streaky with a thick, curved bill: female house finch. Streaky with a sharp bill and yellow wing flashes: pine siskin. Rusty brown with a white eyebrow and cocked tail: Carolina wren. Look at the bill, breast and face pattern first."

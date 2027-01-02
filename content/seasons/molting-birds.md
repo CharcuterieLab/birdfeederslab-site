@@ -3,7 +3,7 @@ title: "Molting Birds: Bald Cardinals and Scruffy Blue Jays"
 h1: "Molting birds: why that cardinal is bald"
 card: "Molting and bald birds"
 description: "A bald cardinal or patchy blue jay in late summer is almost always molting, not sick. How long it lasts, how to tell molt from illness, and how to help."
-imageAlt: "Illustration: a bald northern cardinal with dark skin on its head perched beside a normal male cardinal in late summer"
+imageAlt: "Illustration: a bald, molting northern cardinal with bare gray skin on its head beside a normal male cardinal"
 cluster: summer
 updated: 2026-12-26
 answer: "A bald or patchy bird in late summer is almost always molting. Birds replace worn feathers after nesting, usually a few at a time, but some blue jays and cardinals drop all their head feathers at once. It looks alarming and is not a sickness. New feathers show within a week or so. Leave the bird alone, keep food fresh and offer clean water. Worry only if it also acts sick."

@@ -3,7 +3,7 @@ title: "Feeding Birds in December: What to Put Out and Who to Expect"
 h1: "Feeding birds in December"
 card: "Feeding birds in December"
 description: "A December bird feeding guide: the foods that matter most as cold sets in, which birds to expect at feeders, the Christmas Bird Count and a simple to-do list."
-imageAlt: "Illustration: cardinals and chickadees at feeders on a snowy December day"
+imageAlt: "Illustration: a pair of cardinals at a snowy hopper feeder and two chickadees on a suet cage in falling snow"
 cluster: months
 updated: 2026-12-01
 glance: "Suet and sunflower, open water, Christmas Bird Count"

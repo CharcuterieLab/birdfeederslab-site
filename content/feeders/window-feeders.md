@@ -3,7 +3,7 @@ title: "Window Bird Feeders: Close-Up Views, Safer for Birds"
 h1: "Window bird feeders"
 card: "Window feeders"
 description: "How window feeders work, why a feeder right on the glass is safer for birds, the 3-or-30 rule, which birds use them, best foods and how to make one stay put."
-imageAlt: "Illustration: a chickadee at a clear window feeder seen from inside a house"
+imageAlt: "Illustration: a titmouse and a goldfinch at a clear window feeder above a window box of pansies"
 cluster: types
 updated: 2026-12-13
 answer: "A window feeder sticks to the glass with suction cups or hooks into the window frame. It gives close-up views and, counterintuitively, is the safest feeder for preventing window strikes: birds see the feeder before the glass, and a bird that flies off from within 3 feet can't build up enough speed to be hurt. That's the 3-or-30 rule: keep feeders within 3 feet of windows or more than 30 feet away. Chickadees, titmice, nuthatches and finches use them most."

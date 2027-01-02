@@ -3,7 +3,7 @@ title: "Does Feeding Birds Stop Them From Migrating? No"
 h1: "Does feeding birds stop them from migrating?"
 card: "Does feeding stop migration?"
 description: "No, bird feeders do not keep birds from migrating. What really makes them leave, why feeders can help in fall, and what a late bird at your feeder means."
-imageAlt: "Illustration: a hummingbird at a red feeder with autumn leaves falling and a flock flying south in the distance"
+imageAlt: "Illustration: a goldfinch and a titmouse at a full feeder in autumn while a flock of geese flies away in the distance"
 cluster: fall
 updated: 2026-12-26
 answer: "No. Birds leave because the days get shorter, not because food runs out. Cornell Lab of Ornithology says keeping feeders up has no influence on whether a bird starts its journey south. You can leave seed and nectar feeders up all fall. They give migrants extra fuel, and they help late or weak birds that need it most. Leave hummingbird feeders up at least two weeks after you see your last one."

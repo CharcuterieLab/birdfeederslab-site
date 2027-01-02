@@ -3,7 +3,7 @@ title: "DIY Platform Bird Feeder: Build a Simple Wooden Tray Feeder"
 h1: "DIY platform bird feeder"
 card: "Build a platform feeder"
 description: "How to build a simple wooden platform bird feeder with a screen bottom for drainage: materials, cut list, step-by-step instructions and where to put it."
-imageAlt: "Illustration: a handmade cedar tray feeder with a screen bottom on a post, with cardinals, a junco and a dove"
+imageAlt: "Illustration: a handmade cedar tray feeder with a screen bottom on a post, with a mourning dove, a cardinal and a junco"
 cluster: build
 updated: 2026-12-23
 answer: "Build a square frame from four pieces of untreated cedar 1x3 board, about 16 inches on each side, and staple or screw stainless or aluminum window screen or hardware cloth across the bottom for drainage. Add small corner blocks for strength, sand the edges, and mount it on a post, set it on legs a foot off the ground, or hang it with chains. It feeds cardinals, doves, juncos, jays and bluebirds."

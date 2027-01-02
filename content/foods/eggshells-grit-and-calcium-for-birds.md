@@ -3,7 +3,7 @@ title: "Eggshells for Birds: How to Bake, Crush and Offer"
 h1: "Eggshells, grit and calcium for birds"
 card: "Eggshells, grit and calcium"
 description: "How to offer eggshells to birds: bake at 250°F for 20 minutes, crush and serve in a dish. Plus why birds need calcium and grit, and which birds come for it."
-imageAlt: "Illustration: a barn swallow and a bluebird at a shallow dish of crushed white eggshells on a post"
+imageAlt: "Illustration: a female bluebird and a barn swallow at a shallow dish of crushed white eggshells on a post"
 cluster: scraps
 updated: 2026-12-23
 answer: "Rinse eggshells, bake them at 250°F for 20 minutes to kill salmonella, let them cool, and crush them into pieces smaller than a dime. Offer them in a dish, on a low tray or on bare ground, away from your seed. Laying females need extra calcium in spring and early summer, and shells give it to them. Many seed eaters also swallow grit, such as coarse sand, to grind their food."

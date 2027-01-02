@@ -3,7 +3,7 @@ title: "Homemade Squirrel Baffle: How to Make a Stovepipe Baffle"
 h1: "How to make a homemade squirrel baffle"
 card: "Homemade squirrel baffle"
 description: "Make a squirrel and raccoon baffle from stovepipe: the materials, the size that works, step-by-step instructions and the mistakes that let squirrels past."
-imageAlt: "Illustration: a homemade galvanized stovepipe baffle on a feeder pole with tools and hardware cloth on a workbench"
+imageAlt: "Illustration: a stovepipe baffle on a feeder pole stopping a gray squirrel, with tin snips, hardware cloth and a hose clamp on a bench"
 cluster: build
 updated: 2026-12-09
 answer: "The most reliable homemade baffle is a section of 6-inch or 8-inch stovepipe or duct pipe, about 24 inches long, capped at the top and held on the pole by a hose clamp. Slide it over the pole so its top sits 4 to 5 feet off the ground, just below the feeder. Pipes narrower than 6 inches don't work: squirrels can wrap around them."

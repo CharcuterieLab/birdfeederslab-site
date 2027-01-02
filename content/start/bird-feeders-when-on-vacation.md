@@ -3,7 +3,7 @@ title: "Bird Feeders and Vacation: What to Do While You're Away"
 h1: "What to do with bird feeders when you go on vacation"
 card: "Feeders while you're away"
 description: "Going away? Birds will be fine without your feeder. What to do for a weekend, two weeks or a whole winter, and which feeders to take down first."
-imageAlt: "Illustration: a suitcase by a front door with a bird feeder and cardinals outside the window"
+imageAlt: "Illustration: a suitcase and sun hat by an open front door, with a pair of cardinals at a hopper feeder outside"
 cluster: care
 updated: 2026-12-23
 answer: "Go and enjoy your trip: birds don't depend on your feeder, and most will simply find food elsewhere until you're back. For a long weekend, fill up and leave. For a week or two, let the feeder run out, or ask a neighbor to refill it. Always take down hummingbird feeders if nobody can change the nectar. The one time to arrange help is severe cold, ice or deep snow."

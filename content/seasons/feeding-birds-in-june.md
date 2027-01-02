@@ -3,7 +3,7 @@ title: "Feeding Birds in June: Baby Birds and Busy Parents"
 h1: "Feeding birds in June"
 card: "Feeding birds in June"
 description: "A June bird feeding guide: fledglings at the feeder, what helps nesting parents, what to cut back as it warms up, and what to do about a baby bird you find."
-imageAlt: "Illustration: a downy woodpecker feeding its fledgling at a suet feeder in a leafy green yard"
+imageAlt: "Illustration: a male downy woodpecker feeding suet to its fledgling on a tree trunk beside a suet cage"
 cluster: months
 updated: 2026-12-26
 glance: "Fledglings at the feeder, parents hunting insects"

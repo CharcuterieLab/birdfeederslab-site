@@ -3,7 +3,7 @@ title: "Fall Sparrows at Your Feeder: Who Is That Brown Bird?"
 h1: "Fall sparrows at your feeder"
 card: "Fall sparrows at feeders"
 description: "New brown birds under the feeder in October? How to tell white-throated, white-crowned, fox and tree sparrows and juncos apart, and what to feed them."
-imageAlt: "Illustration: white-throated sparrows, a dark-eyed junco and a fox sparrow scratching in fallen leaves below a feeder"
+imageAlt: "Illustration: two white-throated sparrows, a dark-eyed junco and a fox sparrow feeding on millet among fallen leaves"
 cluster: fall
 updated: 2026-12-26
 answer: "The brown birds that appear under feeders in October are mostly sparrows down from the north for the winter. Dark-eyed juncos and white-throated sparrows come first, from late September into October, then fox sparrows and American tree sparrows in October and November. Look at the head: stripes, a rusty cap or a hood tells you most of it. Feed them white millet on the ground or a low tray, close to shrubs."

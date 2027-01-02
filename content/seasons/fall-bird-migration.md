@@ -3,7 +3,7 @@ title: "Fall Bird Migration: Who Leaves, Who Arrives, and When"
 h1: "Fall migration: who leaves and who arrives"
 card: "Fall migration: who and when"
 description: "Fall migration lasts from August to November. When orioles, hummingbirds and grosbeaks leave, when juncos and sparrows arrive, and what to put out each month."
-imageAlt: "Illustration: a line of small birds crossing a full moon above a yard with autumn trees and a glowing window"
+imageAlt: "Illustration: small birds crossing a full moon above a yard with autumn trees and one glowing window"
 cluster: fall
 updated: 2026-12-26
 answer: "Fall migration is long and slow. It starts in August, peaks from mid-August to mid-October in most of North America, and ends in November. Orioles leave first, by early September. Hummingbirds and rose-breasted grosbeaks follow in September. Then juncos, white-throated sparrows and tree sparrows arrive from the north in October and November. Keep feeders up. Food does not hold birds back, and it fuels the ones passing through."

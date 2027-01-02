@@ -3,7 +3,7 @@ title: "Feeding Birds in October: Juncos, Sparrows and Seed Heads"
 h1: "Feeding birds in October"
 card: "Feeding birds in October"
 description: "An October bird feeding guide: millet for juncos and sparrows, when to bring in nectar feeders, October Big Day, and setting up before the first freeze."
-imageAlt: "Illustration: dark-eyed juncos and white-throated sparrows under a feeder among fallen maple leaves"
+imageAlt: "Illustration: juncos and a white-throated sparrow among fallen maple leaves below a feeder as a blue jay lands with a peanut"
 cluster: months
 updated: 2026-12-26
 glance: "Juncos and sparrows arrive, feeders wake up"

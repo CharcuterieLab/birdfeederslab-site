@@ -3,7 +3,7 @@ title: "Woodpecker Pecking Your House? Why, and How to Stop It"
 h1: "Woodpecker pecking your house? Here is what to do"
 card: "Woodpecker pecking the house"
 description: "Why a woodpecker is pecking your siding, how to tell drumming from feeding or nesting by the holes, and the deterrents that worked in a Cornell study."
-imageAlt: "Illustration: a downy woodpecker clinging to the cedar siding of a house beside a hanging reflective streamer"
+imageAlt: "Illustration: a downy woodpecker on the cedar shingles of a house beside three holes, with reflective streamers hanging from the eaves"
 cluster: houses
 updated: 2026-12-23
 answer: "First look at the holes. No holes but lots of noise means drumming, which usually stops once nesting starts in spring. Small, uneven holes mean it's eating insects in the wood. Large, round holes mean it's making a home. Hang reflective streamers right where it pecks, starting today, because woodpeckers form habits. In a Cornell test, streamers were the only thing that worked with any consistency. Don't harm the bird: woodpeckers are protected by federal law."

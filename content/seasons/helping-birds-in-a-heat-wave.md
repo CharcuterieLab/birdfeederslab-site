@@ -3,7 +3,7 @@ title: "How to Help Birds in a Heat Wave: Water, Shade, Food"
 h1: "How to help birds in a heat wave"
 card: "Helping birds in a heat wave"
 description: "In extreme heat, water and shade help birds most. How to run a bird bath in hot weather, what to do with feeders and nest boxes, and signs of a bird in trouble."
-imageAlt: "Illustration: a robin and a house finch bathing in a shaded birdbath on a hot day while a crow pants with its bill open"
+imageAlt: "Illustration: a robin bathing and a house finch drinking at a shaded birdbath while a crow pants on a sunny fence"
 cluster: summer
 updated: 2026-12-26
 answer: "Give them water and shade. Keep a shallow bath full, set it in shade, and change the water every morning, twice a day in extreme heat. Move feeders out of the sun, fill them lightly, take suet down and change nectar daily. Birds cannot sweat, so an open bill and panting are normal on a hot day. A bird that is on the ground, limp or unable to fly needs help."

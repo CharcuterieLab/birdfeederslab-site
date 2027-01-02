@@ -3,7 +3,7 @@ title: "Milk Carton Bird Feeder: A Simple Kids' Project With a Roof"
 h1: "Milk carton bird feeder"
 card: "Milk carton bird feeder"
 description: "How to make a bird feeder from a milk or juice carton: cut windows, add a perch and drainage, decorate safely, fill with seed and hang it in your yard."
-imageAlt: "Illustration: a decorated milk carton feeder with a stick perch hanging from a tree with a titmouse looking in"
+imageAlt: "Illustration: a painted milk carton feeder with dowel perches hanging from a tree with a tufted titmouse looking in"
 cluster: kids
 updated: 2026-12-23
 answer: "Rinse and dry a half-gallon milk or juice carton. Cut a window about 2 inches wide and 3 inches tall on two opposite sides, at least 2 inches above the bottom so seed stays in. Poke a stick or dowel through below each window as a perch, punch small drainage holes in the base, and hang the carton by a hole punched through the top fold. Fill it with sunflower seed."

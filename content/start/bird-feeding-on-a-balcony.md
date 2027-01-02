@@ -3,7 +3,7 @@ title: "Bird Feeding on a Balcony or Apartment: A Small-Space Guide"
 h1: "Bird feeding on a balcony"
 card: "Feeding birds on a balcony"
 description: "How to feed birds from a balcony, apartment or condo: window and railing feeders, no-mess foods, keeping neighbors happy, and which birds will visit high up."
-imageAlt: "Illustration: a city apartment balcony with potted plants, a railing feeder and a window feeder with finches"
+imageAlt: "Illustration: a snowy city balcony with potted evergreens, a tube feeder with finches and a window feeder with a chickadee"
 cluster: setup
 updated: 2026-12-23
 answer: "You can feed birds from a balcony or apartment with a window feeder or a railing-mounted feeder. Use no-mess foods such as sunflower hearts, a hulled no-waste blend or a no-melt suet cake so shells don't drop on neighbors below, add a seed tray, and include a small dish of water and a few potted plants for cover. Check building or HOA rules first. Chickadees, finches, sparrows and cardinals visit even upper floors."

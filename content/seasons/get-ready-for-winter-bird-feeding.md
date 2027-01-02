@@ -3,7 +3,7 @@ title: "Get Ready for Winter Bird Feeding: A Fall Checklist"
 h1: "Get your yard ready for winter birds"
 card: "Get ready for winter"
 description: "A fall checklist for winter bird feeding: what to clean, what to buy before the first freeze, where to move feeders and how to set up heated water and shelter."
-imageAlt: "Illustration: a person hanging a suet feeder beside a heated birdbath and a stack of seed cans as the first snowflakes fall"
+imageAlt: "Illustration: a woman hanging a suet cage beside a heated birdbath, with metal seed cans and a clean feeder on the porch as snow starts to fall"
 cluster: fall
 updated: 2026-12-26
 answer: "Do it in October or early November, before the first hard freeze. Clean every feeder, rake the ground, and empty the nest boxes. Set up a suet feeder and a sunflower feeder somewhere sheltered from wind. Put in the pole and baffle before the ground freezes. Test the heated birdbath on an outdoor GFCI outlet. Then stock a month of seed in a metal can. Birds choose their winter routes in fall, so early feeders get more visitors."

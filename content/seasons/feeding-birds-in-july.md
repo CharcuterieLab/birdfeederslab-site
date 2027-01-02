@@ -3,7 +3,7 @@ title: "Feeding Birds in July: Heat, Water and Second Broods"
 h1: "Feeding birds in July"
 card: "Feeding birds in July"
 description: "A July bird feeding guide: how to keep seed and nectar safe in the heat, why water matters more than food, who visits in midsummer and when feeders go quiet."
-imageAlt: "Illustration: an American goldfinch on a thistle and a hummingbird at a shaded feeder on a bright July afternoon"
+imageAlt: "Illustration: a goldfinch on a thistle with down in its bill while a robin drinks from a shaded birdbath"
 cluster: months
 updated: 2026-12-26
 glance: "Water first, small fills, goldfinches nesting"

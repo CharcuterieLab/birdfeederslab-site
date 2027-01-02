@@ -3,7 +3,7 @@ title: "Bird Seed Ornaments: Easy Gelatin Recipe for Kids and Gifts"
 h1: "Bird seed ornaments"
 card: "Bird seed ornaments"
 description: "How to make bird seed ornaments with gelatin and flour in cookie cutters: an easy kid-friendly recipe, drying tips, safe hangers and ideas for gifting."
-imageAlt: "Illustration: heart, star and tree-shaped bird seed ornaments hanging from a snowy branch with chickadees"
+imageAlt: "Illustration: heart, star and tree-shaped bird seed ornaments hanging from a snowy branch with two chickadees"
 cluster: kids
 updated: 2026-12-07
 answer: "Mix 1 envelope of unflavored gelatin with 1/2 cup of warm water, then stir in 3/4 cup of flour, 3 tablespoons of corn syrup and 4 cups of bird seed. Press into greased cookie cutters on a baking sheet, poke a hole with a straw for the hanger, and let dry for at least 24 hours, flipping once. Hang them with natural twine on branches, and take down leftover twine when the seed is gone."

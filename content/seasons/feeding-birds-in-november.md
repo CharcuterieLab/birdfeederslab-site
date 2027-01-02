@@ -3,7 +3,7 @@ title: "Feeding Birds in November: Set Up for the Cold"
 h1: "Feeding birds in November"
 card: "Feeding birds in November"
 description: "A November bird feeding guide: suet and high-fat foods, getting water ready before the freeze, Project FeederWatch, late hummingbirds and winter finches."
-imageAlt: "Illustration: a tufted titmouse and a cardinal at a feeder with bare trees and the first light snow"
+imageAlt: "Illustration: a tufted titmouse, a pine siskin and a cardinal at a tube feeder in the first light snow"
 cluster: months
 updated: 2026-12-26
 glance: "Winter menu out, water heated, FeederWatch begins"

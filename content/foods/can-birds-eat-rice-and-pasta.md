@@ -3,7 +3,7 @@ title: "Can Birds Eat Rice and Pasta? Cooked, Raw and Plain"
 h1: "Can birds eat rice and pasta?"
 card: "Rice and pasta"
 description: "Can birds eat rice? Yes, raw or cooked, and it does not make them explode. How to serve plain rice and pasta, when to skip it, and which leftovers are safe."
-imageAlt: "Illustration: sparrows and a mourning dove picking at a small plate of plain cooked rice on a patio"
+imageAlt: "Illustration: two house sparrows and a mourning dove by a small plate of plain rice and chopped pasta on a patio"
 cluster: scraps
 updated: 2026-12-23
 answer: "Yes, birds can eat plain rice, raw or cooked. The story that rice swells up and kills them is a myth. Plain cooked pasta, chopped small, is safe too. Neither is very good food: both are mostly starch, with little of the fat birds need. Put out a spoonful or two with no salt, butter, oil or sauce, and take away cooked leftovers within a couple of hours."

@@ -3,7 +3,7 @@ title: "What Each Bird Food Costs per Month, Compared"
 h1: "What each bird food costs per month"
 card: "What each food costs per month"
 description: "Bird food costs per month compared: sunflower, hearts, safflower, nyjer, millet, peanuts, suet, live mealworms and nectar, with prices seen in December 2026."
-imageAlt: "Illustration: small jars of sunflower, nyjer, peanuts and mealworms lined up beside a pile of coins"
+imageAlt: "Illustration: jars of sunflower, nyjer, peanuts, millet and mealworms beside a pile of coins, with a goldfinch at the window"
 cluster: storage
 updated: 2026-12-23
 answer: "For one busy feeder, plain black oil sunflower costs about $5 to $13 a month, and it feeds the most kinds of birds. Nectar costs about $2, white millet $4 to $8, nyjer $5 to $8, a suet cake a week $5 to $9, and sunflower hearts about $15. Live mealworms are the one that surprises people: 100 a day for a nesting pair runs to about $60 a month."

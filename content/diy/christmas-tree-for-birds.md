@@ -3,7 +3,7 @@ title: "Christmas Tree for the Birds: Decorate It With Bird Treats"
 h1: "Christmas tree for the birds"
 card: "A Christmas tree for the birds"
 description: "How to decorate an outdoor Christmas tree for the birds with seed ornaments, fruit and suet, plus how to recycle your real tree as winter bird shelter."
-imageAlt: "Illustration: a small outdoor evergreen decorated with seed ornaments, orange slices and cranberry garlands, visited by cardinals"
+imageAlt: "Illustration: an outdoor evergreen with seed ornaments, orange slices, pine cones and cranberry-popcorn garlands, visited by two cardinals and a chickadee"
 cluster: station
 updated: 2026-12-07
 answer: "Pick an outdoor evergreen or shrub you can see from a window and decorate it with edible ornaments: bird seed ornaments, pine cone feeders, orange cups, apple slices, suet balls in mesh, and garlands of fresh cranberries and unsalted popcorn on natural twine. Skip tinsel, wire, glitter and anything with salt or sugar. After the holidays, set your real Christmas tree outside as shelter for birds."

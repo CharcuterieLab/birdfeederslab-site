@@ -3,7 +3,7 @@ title: "Feeding Birds in September: Migrants and Acorns"
 h1: "Feeding birds in September"
 card: "Feeding birds in September"
 description: "A September bird feeding guide: keep nectar up for late hummingbirds, help night migrants, expect quiet seed feeders and get ready for the first juncos."
-imageAlt: "Illustration: a blue jay carrying an acorn past a feeder while warblers forage in a shrub turning yellow"
+imageAlt: "Illustration: a blue jay carrying an acorn past a feeder while two yellow-rumped warblers forage in a shrub turning yellow"
 cluster: months
 updated: 2026-12-26
 glance: "Late hummingbirds, night migrants, jays burying acorns"

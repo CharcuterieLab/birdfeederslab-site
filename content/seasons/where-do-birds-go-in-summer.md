@@ -3,7 +3,7 @@ title: "Where Do Birds Go in Summer? Why Your Feeder Is Quiet"
 h1: "Where do birds go in summer?"
 card: "Why feeders go quiet in summer"
 description: "Birds vanish from feeders in summer for normal reasons: nesting, plenty of insects, ripe seeds and berries, and molting. When they return, and when to worry."
-imageAlt: "Illustration: an empty feeder in a lush summer garden while a cardinal feeds on berries in a shrub behind it"
+imageAlt: "Illustration: a full feeder with no birds while a cardinal eats berries and a robin brings caterpillars to its nest in the shrub behind"
 cluster: summer
 updated: 2026-12-26
 answer: "They are probably still close by. In early summer, birds are nesting and catching insects for their chicks. In July and August wild seeds and berries ripen, singing stops, and many birds hide while they grow new feathers. Cornell Lab says fewer feeder visits in late summer and early fall are common because natural food is plentiful. Most feeders pick up again in October and November."

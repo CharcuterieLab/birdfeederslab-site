@@ -3,7 +3,7 @@ title: "How to Check a Nest Box Without Disturbing the Birds"
 h1: "How to check a nest box"
 card: "Checking a nest box"
 description: "How often to check a nest box, the best time of day, how long to stay, when to stop checking before the young fledge, and how to share your records with NestWatch."
-imageAlt: "Illustration: a person quietly opening the side door of a nest box with a notebook in hand"
+imageAlt: "Illustration: a man with a notebook looking into an open nest box with pale blue eggs while a bluebird watches from a fence"
 cluster: care
 updated: 2026-12-14
 answer: "Check a nest box every 3 to 4 days during the nesting season, or weekly if that's all you can manage. Go in late morning or afternoon, never at dusk, tap the box before opening it, and spend no more than a minute. Skip checks in cold or rainy weather, avoid the first few days of incubation, and stop opening the box when the young are fully feathered and close to leaving, about 13 days old for bluebirds."

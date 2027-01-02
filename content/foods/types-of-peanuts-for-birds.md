@@ -3,7 +3,7 @@ title: "Types of Peanuts for Birds: Which Kind to Buy"
 h1: "Types of peanuts for birds: which to buy"
 card: "Peanut types, compared"
 description: "In the shell, splits, pieces or hearts? Raw or roasted? Which peanuts to buy for jays, woodpeckers and chickadees, what the labels mean and what to avoid."
-imageAlt: "Illustration: bowls of in-shell peanuts, peanut halves and peanut pieces with a blue jay reaching for one"
+imageAlt: "Illustration: a blue jay and a titmouse at three bowls of in-shell peanuts, shelled peanuts and peanut pieces"
 cluster: seeds
 updated: 2026-12-23
 answer: "For jays, buy whole peanuts in the shell. For woodpeckers, nuthatches, chickadees and titmice, buy shelled halves, also called splits, for a mesh feeder. Pieces are good on trays for wrens and small birds. Skip peanut hearts, which mostly draw starlings. Raw and dry-roasted are both fine, as long as there's no salt, oil, sugar or flavoring. Buy a little at a time, because peanuts mold easily."

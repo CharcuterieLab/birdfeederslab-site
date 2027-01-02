@@ -3,7 +3,7 @@ title: "Bird Feeding Glossary: Plain Meanings for Common Words"
 h1: "Bird feeding words, in plain English"
 card: "Plain-English glossary"
 description: "What do hopper, baffle, nyjer, suet and irruption mean? 42 bird feeding words explained in a sentence or two each, with how to say the odd ones."
-imageAlt: "Illustration: a labeled notebook sketch of a hopper feeder, a tube feeder and a pole baffle beside a cup of coffee"
+imageAlt: "Illustration: a sketchbook with drawings of a hopper feeder, a tube feeder, a suet cage and a pole baffle beside a cup of coffee, with a chickadee looking on"
 cluster: extras
 updated: 2026-12-23
 answer: "A hopper is a house-shaped feeder. A baffle is a shield that stops squirrels. Nyjer is a tiny black seed for finches. Suet is hard animal fat for woodpeckers. An irruption is a winter when northern birds move south in big numbers. This page explains 42 words you'll meet on this site and on seed bags."

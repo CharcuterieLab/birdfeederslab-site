@@ -3,7 +3,7 @@ title: "Feeding Birds With Limited Mobility: Easy-Reach Setups"
 h1: "Feeding birds from a chair or with limited mobility"
 card: "Feeding birds from a chair"
 description: "How to feed and watch birds if you use a wheelchair, can't lift or bend, or rarely get outside: easy-reach feeders, lighter filling and simple cleaning."
-imageAlt: "Illustration: an older woman seated by a window watching chickadees at a low feeder on a deck railing"
+imageAlt: "Illustration: an older woman in a wheelchair filling a tray feeder clamped to her deck railing while two chickadees wait"
 cluster: setup
 updated: 2026-12-23
 answer: "Put the feeder where you already sit, and bring it down to where you can reach it. A window feeder, a deck-rail clamp feeder or a hook at chest height all work from a chair. Fill with a light scoop or a small jug instead of the bag, use no-mess seed so there's nothing to rake, and pick a feeder that comes apart easily. If you can't get outside, a camera feeder or a helper once a week keeps it going."

@@ -3,7 +3,7 @@ title: "Milo and Other Fillers in Bird Seed: What to Avoid"
 h1: "Milo and other fillers in bird seed"
 card: "Milo and fillers"
 description: "What is the red round seed in bird seed? Usually milo. How to spot milo, red millet, wheat, oats and flax, which birds eat them, and when milo is worth buying."
-imageAlt: "Illustration: a pile of round red milo seeds left on a feeder tray after birds have picked out the sunflower"
+imageAlt: "Illustration: a house finch picking a sunflower seed from a tray full of leftover round red milo, with more milo spilled on the grass"
 cluster: mixes
 updated: 2026-12-23
 answer: "Filler is seed that adds weight to a bag but that most feeder birds won't eat. The main ones are milo, red millet, wheat, oats and flax. Milo is the round, red-brown one about the size of a BB. In the East, birds kick it out and it rots or feeds rodents. In the West it earns its place: Cornell found that Steller's jays, curve-billed thrashers and Gambel's quail chose milo over sunflower."

@@ -3,7 +3,7 @@ title: "Fall Yard Cleanup for Birds: What to Leave, What to Cut"
 h1: "Fall yard cleanup for birds"
 card: "Fall yard cleanup for birds"
 description: "Skip half your fall yard work and feed more birds. Which seed heads, leaves and stems to leave standing, what is worth cleaning up, and how to keep it tidy."
-imageAlt: "Illustration: goldfinches and a junco feeding on dried coneflowers and sunflowers in an autumn garden with leaves under shrubs"
+imageAlt: "Illustration: goldfinches on dried coneflowers and a sunflower head, and a junco in the fallen leaves, in an autumn garden"
 cluster: fall
 updated: 2026-12-26
 answer: "Leave the seed heads, the fallen leaves in your beds and any berries on the bush. Goldfinches, juncos and chickadees eat the seeds all winter, and insects hiding in leaves and stems feed next spring's birds. Clean up only what matters: leaves on paths, thick mats on lawns, diseased plants, invasive plants, and old seed under feeders. Do the cutting back in spring."

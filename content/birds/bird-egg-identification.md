@@ -3,7 +3,7 @@ title: "Whose Eggs Are These? Backyard Bird Egg ID Chart"
 h1: "Whose eggs are these?"
 card: "Whose eggs are these?"
 description: "Identify bird eggs in your yard by color, spots, size and nest. A tap-to-match finder and a chart of 19 common birds, from blue robin eggs to speckled wrens."
-imageAlt: "Illustration: a robin's nest with four plain blue-green eggs on a leafy branch, seen from above"
+imageAlt: "Illustration: an American robin beside its grass and mud nest holding four plain blue-green eggs"
 cluster: id
 updated: 2026-12-28
 answer: "Start with color. Plain blue eggs are usually a robin (about 1.1 inches, in a mud-lined nest) or a bluebird (smaller and paler, in a nest box). Plain white pairs on a flimsy twig nest are mourning doves. Small white eggs with reddish specks are wrens or chickadees. Look, take a quick photo and leave the eggs where they are. It's against U.S. law to take or keep them."

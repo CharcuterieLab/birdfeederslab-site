@@ -3,7 +3,7 @@ title: "How Much Bird Seed Do I Need? Free Calculator"
 h1: "How much bird seed do you need?"
 card: "How much seed your yard needs"
 description: "Work out how much bird seed your yard needs each week, how long a 20 or 40 lb bag will last and what it will cost, with a quick calculator and simple rules."
-imageAlt: "Illustration: a scoop of sunflower seed, a notebook and a bag of seed on a bench below a busy feeder"
+imageAlt: "Illustration: a scoop of sunflower seed, a blank notebook and a seed sack by a window, with chickadees and a titmouse at a tube feeder outside"
 cluster: storage
 updated: 2026-12-23
 answer: "Most yards use about 1 to 2 pounds of seed a week, and a busy yard with several feeders can use 4 or more. So a 20-pound bag lasts a typical yard about 10 weeks, and a 40-pound bag about 20. Winter raises that and summer lowers it. To find your own number, write the date on the bag when you open it and again when it's empty, then divide."

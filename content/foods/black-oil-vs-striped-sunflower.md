@@ -3,7 +3,7 @@ title: "Black Oil vs Striped Sunflower Seed for Birds"
 h1: "Black oil vs striped sunflower seed"
 card: "Black oil vs striped sunflower"
 description: "Black oil vs striped sunflower seed: shell thickness, fat, which birds can open each, cost, and why black oil is the better choice for most feeders."
-imageAlt: "Illustration: small black oil sunflower seeds next to larger gray-and-white striped sunflower seeds"
+imageAlt: "Illustration: a chickadee beside small black oil sunflower seeds and a blue jay beside larger striped sunflower seeds"
 cluster: seeds
 updated: 2026-12-20
 answer: "Black oil sunflower is better for most feeders: the seeds are smaller, with thinner shells and more fat, so chickadees, finches and nuthatches can open them easily. Striped sunflower has a thick, hard shell that small birds struggle with; cardinals, jays, grosbeaks and titmice crack it fine. Striped is mainly useful when house sparrows and blackbirds are a problem, since they find it harder to open."

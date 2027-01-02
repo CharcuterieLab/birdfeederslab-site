@@ -3,7 +3,7 @@ title: "Types of Hummingbirds in the US and Canada by Region"
 h1: "Which hummingbirds visit feeders where you live"
 card: "Hummingbirds by region"
 description: "Which hummingbirds come to feeders in your region: ruby-throated in the East, Anna's on the Pacific Coast, black-chinned and broad-tailed in the West and more."
-imageAlt: "Illustration: four hummingbirds side by side, a ruby-throated, an Anna's, a rufous and a black-chinned, at a row of flowers"
+imageAlt: "Illustration: four male hummingbirds side by side on a twig: ruby-throated, Anna's, rufous and black-chinned"
 cluster: species
 updated: 2026-12-15
 answer: "East of the Rockies, the ruby-throated hummingbird is the only one that nests; a rufous is the most likely surprise in fall and winter. On the Pacific Coast, Anna's hummingbirds live year-round and rufous and Allen's pass through or nest. In the Rockies and Great Basin, expect broad-tailed, black-chinned, calliope and migrating rufous. The desert Southwest has the most species, including Costa's, black-chinned and broad-billed."

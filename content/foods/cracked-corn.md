@@ -3,7 +3,7 @@ title: "Cracked Corn for Birds: Who Eats It, Downsides"
 h1: "Cracked corn"
 card: "Cracked corn"
 description: "Which birds eat cracked corn, what feeder studies found, how to offer it, why it draws blackbirds and rodents, and how to avoid moldy, aflatoxin-tainted corn."
-imageAlt: "Illustration: mourning doves and juncos eating cracked corn on a platform"
+imageAlt: "Illustration: two mourning doves and two juncos eating cracked corn from a low tray feeder in the snow"
 cluster: seeds
 updated: 2026-12-13
 answer: "Cracked corn is a cheap food for doves, quail, juncos, tree sparrows, jays and turkeys, best scattered on the ground or a low tray in small amounts. It's not a favorite of most feeder birds: a US Fish and Wildlife Service study found it eaten about a third as often as white millet. It also draws house sparrows, blackbirds, squirrels and rodents, and Cornell calls corn the bird food most likely to carry aflatoxin, so keep it dry and fresh."

@@ -3,7 +3,7 @@ title: "Feeding Birds in August: Quiet Feeders, Busy Hummingbirds"
 h1: "Feeding birds in August"
 card: "Feeding birds in August"
 description: "An August bird feeding guide: why feeders go quiet, how to handle the hummingbird rush, bald molting birds, wasps at the nectar and the first departures."
-imageAlt: "Illustration: several hummingbirds circling a red feeder in golden late-summer light above seeding coneflowers"
+imageAlt: "Illustration: four hummingbirds around a red feeder in golden evening light above coneflowers with a goldfinch"
 cluster: months
 updated: 2026-12-26
 glance: "Seed feeders quiet, hummingbirds at their busiest"

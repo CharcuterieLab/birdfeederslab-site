@@ -3,7 +3,7 @@ title: "No-Melt Suet: How to Feed Suet in Warm Weather"
 h1: "No-melt suet"
 card: "No-melt suet"
 description: "What no-melt suet is, why it holds its shape in heat, which birds eat it, how to feed suet safely in summer, and a simple homemade suet dough recipe."
-imageAlt: "Illustration: a downy woodpecker at a no-melt suet cake in summer"
+imageAlt: "Illustration: a downy woodpecker and an eastern bluebird at a firm suet cake in the shade of a maple"
 cluster: suet
 updated: 2026-12-13
 answer: "No-melt suet (also called suet dough or summer suet) is rendered suet mixed with flour, cornmeal or oats so it stays firm in warm weather. It's the safest way to feed suet in spring and summer, when woodpeckers, nuthatches, wrens and chickadees bring young to feeders. But no-melt isn't no-spoil: Cornell warns even heat-resistant blocks can go rancid in long heat waves. Hang it in shade, use small amounts and replace it often."

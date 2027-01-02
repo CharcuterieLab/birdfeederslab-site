@@ -3,7 +3,7 @@ title: "Finch Feeders: How to Pick One for Goldfinches"
 h1: "Finch feeders"
 card: "Finch feeders"
 description: "Finch feeders explained: nyjer tubes, upside-down feeders and mesh socks, which finches use them, what to fill them with and how to keep seed fresh."
-imageAlt: "Illustration: goldfinches clinging to a slim finch tube feeder"
+imageAlt: "Illustration: goldfinches in winter plumage on a nyjer tube feeder and a mesh finch sock"
 cluster: types
 updated: 2026-12-13
 answer: "Finch feeders have tiny ports or fine mesh that hold nyjer, the small black seed goldfinches love. The three main designs are nyjer tubes with slit ports, upside-down feeders with perches above the ports, and mesh socks birds cling to. They draw goldfinches, siskins, redpolls and house and purple finches, and squirrels mostly ignore them. The key is fresh, dry seed: fill small amounts and clean after wet weather."

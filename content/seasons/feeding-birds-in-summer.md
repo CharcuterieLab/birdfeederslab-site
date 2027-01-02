@@ -3,7 +3,7 @@ title: "Feeding Birds in Summer: What to Offer When It Is Hot"
 h1: "Feeding birds in summer"
 card: "Summer bird feeding guide"
 description: "Should you feed birds in summer? Yes, if you keep it fresh. What holds up in heat, what spoils, how often to clean and refill, and when to take feeders down."
-imageAlt: "Illustration: goldfinches, a cardinal and a downy woodpecker at a shaded feeder beside flowers and a full birdbath"
+imageAlt: "Illustration: goldfinches and a female cardinal at a shaded tube feeder above a full birdbath with a chickadee and summer flowers"
 cluster: summer
 updated: 2026-12-26
 answer: "Yes, you can feed birds all summer. They have plenty of wild food, so it is mostly for your enjoyment, but you will see parents bring their young. Fill feeders halfway, keep them in shade, and use sunflower, safflower and nyjer. Swap regular suet for no-melt or stop suet in long heat. Change nectar every two or three days, daily when it is very hot. Clean seed feeders at least every two weeks. In bear country, take them down."

@@ -3,7 +3,7 @@ title: "Tube vs Hopper Bird Feeder: Which Should You Get?"
 h1: "Tube vs hopper bird feeders"
 card: "Tube vs hopper feeders"
 description: "Tube vs hopper bird feeders compared: which birds use each, seed types, squirrel resistance, cleaning, and which to buy first for your yard."
-imageAlt: "Illustration: a tube feeder with goldfinches beside a hopper feeder with cardinals"
+imageAlt: "Illustration: goldfinches on a tube feeder beside a pair of cardinals on a wooden hopper feeder"
 cluster: types
 updated: 2026-12-23
 answer: "Get a tube feeder if you want chickadees, finches, titmice and nuthatches and less waste: small perches favor small birds, and seed stays dry. Get a hopper feeder if you want cardinals, grosbeaks, jays and doves too: the wide ledge fits bigger birds and holds a lot of seed. Hoppers are harder to clean and let more seed get wet. Many yards end up with one of each."

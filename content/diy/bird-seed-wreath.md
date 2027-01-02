@@ -3,7 +3,7 @@ title: "Bird Seed Wreath: Easy Bundt Pan Recipe for Gifts"
 h1: "Bird seed wreath"
 card: "Bird seed wreath"
 description: "How to make a bird seed wreath in a Bundt pan with gelatin, flour and seed: an easy holiday gift that hangs outside and feeds birds for weeks."
-imageAlt: "Illustration: a round bird seed wreath with a burlap bow hanging on a fence post with a cardinal and chickadee"
+imageAlt: "Illustration: a bird seed wreath with a burlap bow on a snowy fence post, with a cardinal on top and a chickadee feeding below"
 cluster: gifts
 updated: 2026-12-07
 answer: "Mix 2 envelopes of unflavored gelatin with 1 cup of warm water, then stir in 1.5 cups of flour, 6 tablespoons of corn syrup and 8 cups of bird seed. Pack it firmly into a greased Bundt pan, let it set for several hours, then turn it out and dry it for another 24 to 48 hours. Tie on a burlap or jute bow and hang it outdoors on a fence, post or tree."
